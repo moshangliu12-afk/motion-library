@@ -1,0 +1,5 @@
+source: https://github.com/ZeroLu/awesome-claude-motion-graphics
+commit: 77db775
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - 
