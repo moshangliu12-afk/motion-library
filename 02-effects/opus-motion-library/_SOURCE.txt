@@ -1,0 +1,6 @@
+source: https://github.com/GovinduSasanka/opus-motion-library
+commit: 7bde15a
+copied: 2026-12-09
+licence: MIT
+removed (large media):
+./site/public/media/highlight.mp4

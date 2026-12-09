@@ -247,5 +247,23 @@
   ],
   "适合管线": "找灵感/复刻",
   "source": "https://motiongit.com/templates?status=claim"
+ },
+ {
+  "path": "02-effects/opus-motion-library",
+  "summary": "616 个参数化 Remotion 动效 + 97 转场 + 148 风格 + 33 配方，自带 catalog.json、CLI 和 MCP",
+  "用途": "单个动效",
+  "技术": "Remotion/React/Three.js",
+  "licence": "MIT",
+  "tags": [
+   "remotion",
+   "转场",
+   "标题",
+   "图表",
+   "字幕条",
+   "3d",
+   "mcp"
+  ],
+  "适合管线": "青柠/猫学长/所有 Remotion 管线",
+  "source": "https://github.com/GovinduSasanka/opus-motion-library"
  }
 ]

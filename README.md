@@ -12,6 +12,7 @@
 | `01-video-pipelines/auto-motion` | 自动从素材生成动效 | 整片生成 | 未找到 licence，复用前确认 |
 | `01-video-pipelines/remotion-starter` | Remotion 起步模板 + kit | 脚手架 | MIT |
 | `01-video-pipelines/remotion-code-motion-explainer` | 代码讲解动画 | 讲解 | MIT |
+| `02-effects/opus-motion-library` | 616 个参数化 Remotion 动效、97 转场、148 风格（自带 catalog.json） | 单个动效 | MIT |
 | `02-effects/orencut` | OrenCut 51 种剪辑动效（catalog.json 自带） | 单个动效 | MIT |
 | `02-effects/vibe-motion-skills` | vibe-motion 技能集：打字机、迪士尼动画原则、3D 克拉德尼等 | 单个动效 | 未找到 licence，复用前确认 |
 | `02-effects/colorize` | 上色/调色效果 | 单个动效 | 未找到 licence，复用前确认 |
