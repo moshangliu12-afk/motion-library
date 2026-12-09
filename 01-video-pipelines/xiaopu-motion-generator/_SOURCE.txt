@@ -1,0 +1,5 @@
+source: https://github.com/xiaopu-ai/xiaopu-motion-generator
+commit: d361f2e
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - 
