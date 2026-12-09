@@ -1,0 +1,5 @@
+source: https://github.com/Vincentwei1021/video-talkcraft
+commit: 2faa786
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - 
