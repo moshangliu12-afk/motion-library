@@ -1,0 +1,19 @@
+source: https://github.com/Vincentwei1021/mg-styles-15
+commit: 16afcb7
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - ./demos/06-collage/assets/sfx/pages.wav
+  - ./videos/02-line-art.mp4
+  - ./videos/03-isometric.mp4
+  - ./videos/04-3d-render.mp4
+  - ./videos/05-cel-boil.mp4
+  - ./videos/06-collage.mp4
+  - ./videos/07-liquid.mp4
+  - ./videos/08-morph.mp4
+  - ./videos/09-bauhaus.mp4
+  - ./videos/10-synthwave.mp4
+  - ./videos/12-aurora-glass.mp4
+  - ./videos/18-hanazi.mp4
+  - ./videos/19-paperclip.mp4
+  - ./videos/20-pixel.mp4
+  - ./videos/22-hud.mp4
