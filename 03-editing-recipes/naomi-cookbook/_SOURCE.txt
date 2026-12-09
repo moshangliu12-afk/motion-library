@@ -1,0 +1,5 @@
+source: https://github.com/naomimetzger/cookbook
+commit: 4cbd025
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - 
