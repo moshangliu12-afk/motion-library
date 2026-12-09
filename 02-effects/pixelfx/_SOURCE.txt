@@ -1,0 +1,7 @@
+source: https://github.com/patch-gg/pixelfx
+commit: 5294518
+copied: 2026-12-09
+licence file: LICENSE
+removed (large media, 2):
+./docs/readme/acts.gif
+./docs/readme/montage.gif
