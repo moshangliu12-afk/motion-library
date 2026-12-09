@@ -12,6 +12,16 @@
 | `01-video-pipelines/auto-motion` | 自动从素材生成动效 | 整片生成 | 未找到 licence，复用前确认 |
 | `01-video-pipelines/remotion-starter` | Remotion 起步模板 + kit | 脚手架 | MIT |
 | `01-video-pipelines/remotion-code-motion-explainer` | 代码讲解动画 | 讲解 | MIT |
+| `01-video-pipelines/motion-tools-and-skills` | 多路线动效 skill 合集：Three.js+GSAP、HyperFrames、Remotion、Blender、ComfyUI，含发布片、新闻讲解等 | 整条管线 | MIT |
+| `02-effects/pixelfx` | 244 个像素风特效（爆炸、天气、火焰、闪电、魔法），带 Claude Code skill | 单个动效 | MIT |
+| `02-effects/claude-animation-base` | 手绘卡通吉祥物底座（p5.js + p5.brush），带表情、ANIMATION_GUIDE.md 时间与分镜指南 | 角色动画 | MIT |
+| `03-editing-recipes/video-shotcraft` | 124 张 Remotion 宣传片镜头配方卡，带卡点和音效设计的 Claude Code skill | 剪辑配方 | 见 LICENSE |
+| `04-styles/lemo-opuscar` | 99 种成片风格（纸片、水墨、复古终端、等距等），每种有风格指南 + 代码示范片 | 风格 | NOASSERTION（自定义条款，商用前看 LICENSE） |
+| `05-prompt-libraries/awesome-opus-5.5-video` | Opus 5.5 视频作品合集，自报 2,489 作品 + 592 条双语提示词 | 提示词库 | 未声明（仅参考） |
+| `05-prompt-libraries/awesome-opus-5-5-motion-design` | 468 个动效视频，463 个带完整提示词（prompts/） | 提示词库 | NOASSERTION（仅参考） |
+| `05-prompt-libraries/motion-prompt-zh` | Motion Prompt 动效词典中文版，画廊 motion-prompt.2077tech.com | 提示词库 | MIT |
+| `05-prompt-libraries/opus-video-prompts` | 54 个代码渲染视频案例，提示词可直接复制 | 提示词库 | 未声明（仅参考） |
+| `05-prompt-libraries/applied-ai-mograph-repos` | Applied AI《10 GitHub Repos for AI Motion Graphics》摘录：10 个仓 + 每个的调用提示词 | 提示词库 | 摘录（注明出处） |
 | `02-effects/opus-motion-library` | 616 个参数化 Remotion 动效、97 转场、148 风格（自带 catalog.json） | 单个动效 | MIT |
 | `02-effects/orencut` | OrenCut 51 种剪辑动效（catalog.json 自带） | 单个动效 | MIT |
 | `02-effects/vibe-motion-skills` | vibe-motion 技能集：打字机、迪士尼动画原则、3D 克拉德尼等 | 单个动效 | 未找到 licence，复用前确认 |

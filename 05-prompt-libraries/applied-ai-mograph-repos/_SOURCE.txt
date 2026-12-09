@@ -1,0 +1,3 @@
+source: https://www.its-applied-ai.com/r/mograph-repos
+copied: 2026-12-09
+note: 摘录整理，非全文
