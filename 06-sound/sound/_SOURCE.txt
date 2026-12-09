@@ -1,0 +1,5 @@
+source: https://github.com/vibe-motion/sound
+commit: 5cedc7e
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - 
