@@ -1,0 +1,5 @@
+source: https://github.com/liunnn1994/motion-prompt
+commit: 3636b50
+copied: 2026-12-09
+licence file: LICENSE
+removed (large media, 0):
