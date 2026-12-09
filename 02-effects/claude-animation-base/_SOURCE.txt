@@ -1,0 +1,5 @@
+source: https://github.com/JohnHeibel/ClaudeAnimationBase
+commit: 0ac8bf2
+copied: 2026-12-09
+licence file: LICENSE
+removed (large media, 0):
