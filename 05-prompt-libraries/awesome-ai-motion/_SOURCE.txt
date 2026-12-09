@@ -1,0 +1,5 @@
+source: https://github.com/guanmo-ai/awesome-ai-motion
+commit: 8c6f51d
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - 
