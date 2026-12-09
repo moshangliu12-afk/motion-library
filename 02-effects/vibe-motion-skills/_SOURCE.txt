@@ -1,0 +1,5 @@
+source: https://github.com/vibe-motion/skills
+commit: f558ec4
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - ./remotion-3d-ticker/assets/VerticalTicker.gif
