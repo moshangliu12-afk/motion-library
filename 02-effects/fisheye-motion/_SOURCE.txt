@@ -1,0 +1,5 @@
+source: https://github.com/vibe-motion/fisheye-motion
+commit: c163ee8
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - 
