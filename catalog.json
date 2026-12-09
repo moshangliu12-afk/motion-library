@@ -233,5 +233,19 @@
   ],
   "适合管线": "青柠/猫学长",
   "source": "https://oneshotted.io/"
+ },
+ {
+  "path": "05-prompt-libraries/motiongit-956",
+  "summary": "MotionGit 956 条待认领社区作品的完整提示词，带作者与原帖",
+  "用途": "提示词库",
+  "技术": "Three.js/Canvas/GSAP/Remotion 等",
+  "licence": "提示词归原作者，仅私用",
+  "tags": [
+   "motiongit",
+   "提示词",
+   "全文"
+  ],
+  "适合管线": "找灵感/复刻",
+  "source": "https://motiongit.com/templates?status=claim"
  }
 ]

@@ -1,0 +1,4 @@
+source: https://motiongit.com/templates?status=claim (community pieces, prompts as published by creators)
+copied: 2026-12-09 (user-supplied zip + xlsx, compiled by Muse)
+secrets: scanned, none found
+note: private use only; credit creators
