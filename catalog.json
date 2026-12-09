@@ -430,5 +430,22 @@
     ],
     "适合管线": "所有 Remotion 管线，点缀用",
     "source": "https://lottiefiles.com/popular-free-animations"
+  },
+  {
+    "path": "02-effects/animista-keyframes",
+    "summary": "Animista 670 个 CSS @keyframes：入场、出场、文字、强调、背景平移（scale、slide、flip、puff、jello、text-pop-up 等）",
+    "用途": "单个动效",
+    "技术": "CSS keyframes（Remotion 需改写为 interpolate）",
+    "licence": "FreeBSD",
+    "tags": [
+      "css",
+      "入场",
+      "出场",
+      "文字动画",
+      "强调",
+      "缓动"
+    ],
+    "适合管线": "网页/Daybreak 直接用；Remotion 管线参考改写",
+    "source": "https://animista.net/"
   }
 ]
