@@ -1,0 +1,9 @@
+source: https://github.com/OrenFang/orencut
+commit: 1d0a291
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - ./previews/01.mp4
+  - ./previews/23.mp4
+  - ./previews/37.mp4
+  - ./previews/39.mp4
+  - ./previews/51.mp4
