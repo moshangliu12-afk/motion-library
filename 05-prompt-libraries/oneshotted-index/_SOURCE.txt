@@ -1,0 +1,4 @@
+source: https://oneshotted.io/ (user-supplied index, 405 items, 2026-12-09)
+copied: 2026-12-09
+content: titles, type, framework, author, stats, detail links only; no prompt text
+note: oneshotted ToS 6 bans bulk copying; do not scrape prompts into this repo

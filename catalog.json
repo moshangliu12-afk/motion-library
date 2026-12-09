@@ -218,5 +218,20 @@
   ],
   "适合管线": "所有管线",
   "source": "https://github.com/vibe-motion/sound"
+ },
+ {
+  "path": "05-prompt-libraries/oneshotted-index",
+  "summary": "Oneshotted 405 个动效索引，按青柠 / 猫学长 / 通用细节分组，130 条有可信 prompt（需到详情页看）",
+  "用途": "提示词库",
+  "技术": "多种（GSAP/Three.js/Canvas/Remotion）",
+  "licence": "oneshotted 条款：只存索引",
+  "tags": [
+   "oneshotted",
+   "索引",
+   "青柠",
+   "猫学长"
+  ],
+  "适合管线": "青柠/猫学长",
+  "source": "https://oneshotted.io/"
  }
 ]

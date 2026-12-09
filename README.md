@@ -22,6 +22,7 @@
 | `05-prompt-libraries/awesome-opus5-5-videos` | 703 条 Opus 视频提示词 | 提示词库 | MIT |
 | `05-prompt-libraries/awesome-claude-motion-graphics` | 304 个 Claude 动态图形案例 | 提示词库 | MIT |
 | `05-prompt-libraries/motionface-replicate-112` | MotionFace 112 条复刻 prompt 索引（已脱敏，仅标题+片段页） | 提示词库 | MotionFace 条款，仅私用 |
+| `05-prompt-libraries/oneshotted-index` | Oneshotted 405 个动效索引（青柠 149 / 猫学长 213 / 通用 43） | 提示词库 | oneshotted 条款：只存索引 |
 | `06-sound/sound` | 音效技能：选音、混音 | 音效 | 未找到 licence，复用前确认 |
 
 ## 规则
