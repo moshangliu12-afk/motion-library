@@ -1,0 +1,6 @@
+source: https://github.com/vibe-motion/auto-motion
+commit: 17ead62
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - ./exampleFolder/.claude/skills/hyperframes-motion/examples/assets/background-tech-data-flow.mp4
+  - ./exampleFolder/.claude/skills/hyperframes-motion/examples/assets/hyperframes-showcase-hypecard.mp4
