@@ -414,5 +414,21 @@
     ],
     "适合管线": "选工具",
     "source": "https://www.its-applied-ai.com/r/mograph-repos"
+  },
+  {
+    "path": "02-effects/lottiefiles-index",
+    "summary": "LottieFiles 免费 Lottie 动画入口（仅索引）：图标微动效、对勾、加载、彩带、箭头等，按需单个下载",
+    "用途": "单个动效",
+    "技术": "Lottie/@remotion/lottie",
+    "licence": "Lottie Simple License（可商用，禁止汇编成素材库）",
+    "tags": [
+      "lottie",
+      "图标",
+      "微动效",
+      "加载",
+      "庆祝"
+    ],
+    "适合管线": "所有 Remotion 管线，点缀用",
+    "source": "https://lottiefiles.com/popular-free-animations"
   }
 ]

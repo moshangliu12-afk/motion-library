@@ -1,0 +1,3 @@
+source: https://lottiefiles.com/popular-free-animations
+copied: 2026-12-09
+note: index only, licence bars compiling Files into a similar collection
