@@ -1,0 +1,5 @@
+source: https://github.com/joeseesun/opus-video-prompts
+commit: 7977c80
+copied: 2026-12-09
+licence file: none
+removed (large media, 0):
