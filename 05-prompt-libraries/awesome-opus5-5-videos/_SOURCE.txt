@@ -1,0 +1,5 @@
+source: https://github.com/yihui-dev/awesome-opus5-5-videos
+commit: 92aee2f
+copied: 2026-12-09
+removed_large_media (get from source repo):
+  - 
