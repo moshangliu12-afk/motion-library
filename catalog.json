@@ -1,0 +1,222 @@
+[
+ {
+  "path": "01-video-pipelines/xiaopu-motion-generator",
+  "summary": "小普动效生成器：一句话生成 Remotion 动效视频，50 种模板",
+  "用途": "整片生成",
+  "技术": "Remotion",
+  "licence": "MIT",
+  "tags": [
+   "remotion",
+   "模板库",
+   "中文"
+  ],
+  "适合管线": "青柠/安静漫画",
+  "source": "https://github.com/xiaopu-ai/xiaopu-motion-generator"
+ },
+ {
+  "path": "01-video-pipelines/video-talkcraft",
+  "summary": "口播视频加工：字幕、版式、动效",
+  "用途": "口播加工",
+  "技术": "Remotion/FFmpeg",
+  "licence": "见 LICENSE + THIRD_PARTY_NOTICES",
+  "tags": [
+   "口播",
+   "字幕"
+  ],
+  "适合管线": "eva/自牧",
+  "source": "https://github.com/Vincentwei1021/video-talkcraft"
+ },
+ {
+  "path": "01-video-pipelines/huanyu-skills",
+  "summary": "Huanyu 技能合集（含 PPT 设计、GitHub 改造等）",
+  "用途": "技能合集",
+  "技术": "Claude skills",
+  "licence": "未确认",
+  "tags": [
+   "skills",
+   "ppt"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/Huanyu-Hibiki/Huanyu-Skills"
+ },
+ {
+  "path": "01-video-pipelines/auto-motion",
+  "summary": "自动从素材生成动效",
+  "用途": "整片生成",
+  "技术": "Agent",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "自动化"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/vibe-motion/auto-motion"
+ },
+ {
+  "path": "01-video-pipelines/remotion-starter",
+  "summary": "Remotion 起步模板 + kit",
+  "用途": "脚手架",
+  "技术": "Remotion",
+  "licence": "MIT",
+  "tags": [
+   "remotion",
+   "starter"
+  ],
+  "适合管线": "所有 Remotion 管线",
+  "source": "https://github.com/vibe-motion/remotion-starter"
+ },
+ {
+  "path": "01-video-pipelines/remotion-code-motion-explainer",
+  "summary": "代码讲解动画",
+  "用途": "讲解",
+  "技术": "Remotion",
+  "licence": "MIT",
+  "tags": [
+   "代码",
+   "讲解"
+  ],
+  "适合管线": "青柠长教程",
+  "source": "https://github.com/vibe-motion/remotion-code-motion-explainer"
+ },
+ {
+  "path": "02-effects/orencut",
+  "summary": "OrenCut 51 种剪辑动效（catalog.json 自带）",
+  "用途": "单个动效",
+  "技术": "Remotion",
+  "licence": "MIT",
+  "tags": [
+   "转场",
+   "文字",
+   "剪辑"
+  ],
+  "适合管线": "所有管线",
+  "source": "https://github.com/OrenFang/orencut"
+ },
+ {
+  "path": "02-effects/vibe-motion-skills",
+  "summary": "vibe-motion 技能集：打字机、迪士尼动画原则、3D 克拉德尼等",
+  "用途": "单个动效",
+  "技术": "Claude skills",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "打字机",
+   "动画原则",
+   "3d"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/vibe-motion/skills"
+ },
+ {
+  "path": "02-effects/colorize",
+  "summary": "上色/调色效果",
+  "用途": "单个动效",
+  "技术": "脚本",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "调色"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/vibe-motion/colorize"
+ },
+ {
+  "path": "02-effects/fisheye-motion",
+  "summary": "鱼眼镜头动效",
+  "用途": "单个动效",
+  "技术": "Web/Vite",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "鱼眼",
+   "镜头"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/vibe-motion/fisheye-motion"
+ },
+ {
+  "path": "03-editing-recipes/naomi-cookbook",
+  "summary": "剪辑配方合集",
+  "用途": "剪辑配方",
+  "技术": "多种",
+  "licence": "有版权声明，仅参考",
+  "tags": [
+   "配方"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/naomimetzger/cookbook"
+ },
+ {
+  "path": "04-styles/mg-styles-15",
+  "summary": "15 种 MG 动画风格及示例",
+  "用途": "风格",
+  "技术": "HTML/Remotion",
+  "licence": "MIT",
+  "tags": [
+   "mg",
+   "风格"
+  ],
+  "适合管线": "选风格时",
+  "source": "https://github.com/Vincentwei1021/mg-styles-15"
+ },
+ {
+  "path": "05-prompt-libraries/awesome-ai-motion",
+  "summary": "2,129 个 AI 动效作品与提示词",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "脚本 MIT；提示词归作者",
+  "tags": [
+   "提示词",
+   "作品集"
+  ],
+  "适合管线": "找灵感",
+  "source": "https://github.com/guanmo-ai/awesome-ai-motion"
+ },
+ {
+  "path": "05-prompt-libraries/awesome-opus5-5-videos",
+  "summary": "703 条 Opus 视频提示词",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "MIT",
+  "tags": [
+   "提示词"
+  ],
+  "适合管线": "找灵感",
+  "source": "https://github.com/yihui-dev/awesome-opus5-5-videos"
+ },
+ {
+  "path": "05-prompt-libraries/awesome-claude-motion-graphics",
+  "summary": "304 个 Claude 动态图形案例",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "MIT",
+  "tags": [
+   "claude",
+   "mg"
+  ],
+  "适合管线": "找灵感",
+  "source": "https://github.com/ZeroLu/awesome-claude-motion-graphics"
+ },
+ {
+  "path": "05-prompt-libraries/motionface-replicate-112",
+  "summary": "MotionFace 112 条复刻 prompt 索引（已脱敏，仅标题+片段页）",
+  "用途": "提示词库",
+  "技术": "Remotion",
+  "licence": "MotionFace 条款，仅私用",
+  "tags": [
+   "复刻",
+   "motionface"
+  ],
+  "适合管线": "复刻参考",
+  "source": "motionface.cc 复刻prompts (user-supplied txt, 112 items)"
+ },
+ {
+  "path": "06-sound/sound",
+  "summary": "音效技能：选音、混音",
+  "用途": "音效",
+  "技术": "脚本",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "音效",
+   "sfx"
+  ],
+  "适合管线": "所有管线",
+  "source": "https://github.com/vibe-motion/sound"
+ }
+]

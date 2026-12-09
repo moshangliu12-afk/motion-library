@@ -1,0 +1,4 @@
+source: motionface.cc 复刻prompts (user-supplied txt, 112 items)
+copied: 2026-12-09
+removed: signed COS video URLs, per-item Bearer bind tokens
+note: MotionFace ToS bans automation; index only, private repo only

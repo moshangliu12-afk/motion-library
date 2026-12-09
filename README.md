@@ -1,0 +1,30 @@
+# motion-library
+
+私有动效资料库，给 Claude Code / Codex / Antigravity 检索用。2026-12-09 建立。
+
+大于 25 MB 的文件和较大的 mp4/mov/webm/wav 已移除（约 573 个），需要时到各自源仓库取；每个文件夹的 `_SOURCE.txt` 写了来源、commit 和移除清单。
+
+| 文件夹 | 内容 | 用途 | Licence |
+|---|---|---|---|
+| `01-video-pipelines/xiaopu-motion-generator` | 小普动效生成器：一句话生成 Remotion 动效视频，50 种模板 | 整片生成 | MIT |
+| `01-video-pipelines/video-talkcraft` | 口播视频加工：字幕、版式、动效 | 口播加工 | 见 LICENSE + THIRD_PARTY_NOTICES |
+| `01-video-pipelines/huanyu-skills` | Huanyu 技能合集（含 PPT 设计、GitHub 改造等） | 技能合集 | 未确认 |
+| `01-video-pipelines/auto-motion` | 自动从素材生成动效 | 整片生成 | 未找到 licence，复用前确认 |
+| `01-video-pipelines/remotion-starter` | Remotion 起步模板 + kit | 脚手架 | MIT |
+| `01-video-pipelines/remotion-code-motion-explainer` | 代码讲解动画 | 讲解 | MIT |
+| `02-effects/orencut` | OrenCut 51 种剪辑动效（catalog.json 自带） | 单个动效 | MIT |
+| `02-effects/vibe-motion-skills` | vibe-motion 技能集：打字机、迪士尼动画原则、3D 克拉德尼等 | 单个动效 | 未找到 licence，复用前确认 |
+| `02-effects/colorize` | 上色/调色效果 | 单个动效 | 未找到 licence，复用前确认 |
+| `02-effects/fisheye-motion` | 鱼眼镜头动效 | 单个动效 | 未找到 licence，复用前确认 |
+| `03-editing-recipes/naomi-cookbook` | 剪辑配方合集 | 剪辑配方 | 有版权声明，仅参考 |
+| `04-styles/mg-styles-15` | 15 种 MG 动画风格及示例 | 风格 | MIT |
+| `05-prompt-libraries/awesome-ai-motion` | 2,129 个 AI 动效作品与提示词 | 提示词库 | 脚本 MIT；提示词归作者 |
+| `05-prompt-libraries/awesome-opus5-5-videos` | 703 条 Opus 视频提示词 | 提示词库 | MIT |
+| `05-prompt-libraries/awesome-claude-motion-graphics` | 304 个 Claude 动态图形案例 | 提示词库 | MIT |
+| `05-prompt-libraries/motionface-replicate-112` | MotionFace 112 条复刻 prompt 索引（已脱敏，仅标题+片段页） | 提示词库 | MotionFace 条款，仅私用 |
+| `06-sound/sound` | 音效技能：选音、混音 | 音效 | 未找到 licence，复用前确认 |
+
+## 规则
+- 新动效链接按类别放进对应文件夹，并更新 catalog.json。
+- 保留原 LICENSE 与署名；没有 licence 的只作参考。
+- 不提交任何 API key、token、签名链接。
