@@ -1,0 +1,5 @@
+source: https://github.com/motionvideohq/awesome-opus-5-5-motion-design
+commit: 89e3bf7
+copied: 2026-12-09
+licence file: LICENSE
+removed (large media, 0):
