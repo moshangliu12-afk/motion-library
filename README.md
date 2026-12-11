@@ -18,7 +18,7 @@
 | `03-editing-recipes/video-shotcraft` | 124 张 Remotion 宣传片镜头配方卡，带卡点和音效设计的 Claude Code skill | 剪辑配方 | 见 LICENSE | 能直接用 |
 | `04-styles/lemo-opuscar` | 99 种成片风格（纸片、水墨、复古终端、等距等），每种有风格指南 + 代码示范片 | 风格 | NOASSERTION（自定义条款，商用前看 LICENSE） | 只能参考 |
 | `05-prompt-libraries/awesome-opus-5.5-video` | Opus 5.5 视频作品索引，去重后 2,537 个作品，496 个链到外部提示词页 | 提示词库 | 未声明（仅参考） | 只能参考 |
-| `05-prompt-libraries/awesome-opus-5-5-motion-design` | 去重后 16 个动效视频（其余已并入 motiongit-956） | 提示词库 | NOASSERTION（仅参考） | 只能参考 |
+| `05-prompt-libraries/awesome-opus-5-5-motion-design` | 10 个动效视频（一句话级已删，其余已并入 motiongit-956） | 提示词库 | NOASSERTION（仅参考） | 只能参考 |
 | `05-prompt-libraries/motion-prompt-zh` | Motion Prompt 动效词典中文版，画廊 motion-prompt.2077tech.com | 提示词库 | MIT | 只能参考 |
 | `05-prompt-libraries/opus-video-prompts` | 中文导读 + 35 个案例，7 份独立提示词（重复的已链到 oneshotted） | 提示词库 | 未声明（仅参考） | 只能参考 |
 | `05-prompt-libraries/feishu-opus55-cases` | 飞书《Opus 5.5 动效大片案例》12 条中文提示词（一句话级已删），六类各 5 例 | 提示词库 | 未声明（仅参考） | 只能参考 |
