@@ -21,6 +21,7 @@
 | `05-prompt-libraries/awesome-opus-5-5-motion-design` | 468 个动效视频，463 个带完整提示词（prompts/） | 提示词库 | NOASSERTION（仅参考） |
 | `05-prompt-libraries/motion-prompt-zh` | Motion Prompt 动效词典中文版，画廊 motion-prompt.2077tech.com | 提示词库 | MIT |
 | `05-prompt-libraries/opus-video-prompts` | 54 个代码渲染视频案例，提示词可直接复制 | 提示词库 | 未声明（仅参考） |
+| `05-prompt-libraries/feishu-opus55-cases` | 飞书《Opus 5.5 动效大片案例》37 条中文提示词，六类各 5 例 | 提示词库 | 未声明（仅参考） |
 | `05-prompt-libraries/applied-ai-mograph-repos` | Applied AI《10 GitHub Repos for AI Motion Graphics》摘录：10 个仓 + 每个的调用提示词 | 提示词库 | 摘录（注明出处） |
 | `02-effects/lottiefiles-index` | LottieFiles 免费动画入口，仅索引（许可禁止汇编） | 单个动效 | Lottie Simple License |
 | `02-effects/animista-keyframes` | Animista 670 个 CSS 关键帧（入场、出场、文字、强调、背景） | 单个动效 | FreeBSD |

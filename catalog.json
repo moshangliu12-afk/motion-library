@@ -447,5 +447,20 @@
     ],
     "适合管线": "网页/Daybreak 直接用；Remotion 管线参考改写",
     "source": "https://animista.net/"
+  },
+  {
+    "path": "05-prompt-libraries/feishu-opus55-cases",
+    "summary": "飞书《Opus 5.5 动效大片案例》37 条中文提示词（产品片/科普/3D/MV/风格/基础动效）",
+    "用途": "提示词参考",
+    "技术": "HTML/代码动画",
+    "licence": "未声明（仅参考）",
+    "tags": [
+      "中文",
+      "提示词",
+      "opus-5.5",
+      "飞书"
+    ],
+    "适合管线": "青柠/安静漫画/水彩天蓝",
+    "source": "https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb"
   }
 ]
