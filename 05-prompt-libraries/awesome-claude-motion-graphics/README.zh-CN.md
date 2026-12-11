@@ -1971,27 +1971,6 @@ I want you to create a highly professional SaaS product launch video. Go and fin
 
 ---
 
-<a id="case-292"></a>
-
-### 292. Enxovaly 婴儿用品应用宣传片
-
-*用途：产品发布 · 风格：二维*
-
-https://github.com/user-attachments/assets/277c15b6-da15-41f8-990b-b1d8253d3b53
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-制作一段动感十足的15秒动态图形视频，展现你作为动效设计师的非凡实力，就像用于简历的作品集展示片。全力以赴。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N01](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
 <a id="case-293"></a>
 
 ### 293. Dub SaaS 发布宣传片
@@ -2011,27 +1990,6 @@ https://github.com/user-attachments/assets/32b8445b-e14f-45e1-aaec-5f253c36a01b
 </details>
 
 *来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N03](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
-<a id="case-294"></a>
-
-### 294. BlueVisa 出国服务宣传片
-
-*用途：产品发布 · 风格：二维*
-
-https://github.com/user-attachments/assets/e72dc6a8-6640-408d-bc60-68a93aed8e1b
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-制作一段动感十足的15秒动态图形视频，展现你作为动效设计师的非凡实力，就像用于简历的作品集展示片。全力以赴。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N04](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -3429,69 +3387,6 @@ make a dynamic 15-second motion graphics video that shows what an incredible qui
 
 ---
 
-<a id="case-284"></a>
-
-### 284. Stephan 作品集
-
-*用途：作品集 · 风格：未标注*
-
-https://github.com/user-attachments/assets/27f82784-c9d4-42d0-8243-94b37e66a75b
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-制作一支15秒的动态图形视频，展示你作为动效设计师的出色能力，就像简历中的作品集展示片。尽情发挥，全力以赴。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 M44](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
-<a id="case-285"></a>
-
-### 285. Ajith 作品集
-
-*用途：作品集 · 风格：未标注*
-
-https://github.com/user-attachments/assets/3832a6f1-5a35-4e8b-b6b3-97edab3828f4
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-制作一支15秒的动态图形视频，展示你作为动效设计师的出色能力，就像简历中的作品集展示片。尽情发挥，全力以赴。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 M07](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
-<a id="case-286"></a>
-
-### 286. shneural 作品集
-
-*用途：作品集 · 风格：未标注*
-
-https://github.com/user-attachments/assets/bf566297-864d-4721-841d-7af67b9491c5
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-制作一支15秒的动态图形视频，展示你作为动效设计师的出色能力，就像简历中的作品集展示片。尽情发挥，全力以赴。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 M08](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
 <a id="category-3"></a>
 
 ## 3. 科普与知识讲解
@@ -4554,48 +4449,6 @@ you are curious about something? ask claude!
 
 ---
 
-<a id="case-295"></a>
-
-### 295. 一颗光子：从太阳核心到你的瞳孔
-
-*用途：科普讲解 · 风格：未标注*
-
-https://github.com/user-attachments/assets/ddd7a40c-a088-47e3-9933-f3204a4687f0
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-做一段20秒的视频，任何主题都行，由你决定；做得疯狂一点。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N14](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
-<a id="case-296"></a>
-
-### 296. 令牌桶限流器：补充、放行与拒绝
-
-*用途：科普讲解 · 风格：信息图*
-
-https://github.com/user-attachments/assets/550f21ac-3b7f-4a7a-b6a9-714255911ee0
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-解释一个令牌桶限流器，只使用 Canvas，不使用任何库；每一帧都是时间的纯函数，这样我的渲染器就能对它截图。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N15](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
 <a id="category-4"></a>
 
 ## 4. 技术演示与可视化
@@ -5342,69 +5195,6 @@ Repo link: https://github.com/ishuagrawal/particle-beach
 
 </details>
 
-
----
-
-<a id="case-297"></a>
-
-### 297. Three.js A-1H天袭者飞机
-
-*用途：演示 · 风格：三维*
-
-https://github.com/user-attachments/assets/3a16ae16-4569-461a-b593-cbb0f78c3e3b
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-用 Three.js 构建一架道格拉斯 A-1H“天袭者”攻击机。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N18](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
-<a id="case-298"></a>
-
-### 298. 镀铬球体与形态重组3D作品集
-
-*用途：作品集 · 风格：三维*
-
-https://github.com/user-attachments/assets/a465a57f-6557-449a-8ca1-a88aacc3bb17
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-制作一段充满动感的15秒动态图形视频，展示你作为一名出色动效设计师的能力，就像用于简历的个人作品集一样。全力以赴。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N19](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
-<a id="case-299"></a>
-
-### 299. 混合动效作品集（含3D粒子段落）
-
-*用途：作品集 · 风格：二维、三维、粒子*
-
-https://github.com/user-attachments/assets/dbb47e4c-a6fc-424c-8636-3536863899de
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-制作一段充满动感的15秒动态图形视频，展示你作为一名出色动效设计师的能力，就像用于简历的个人作品集一样。全力以赴。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N20](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -8263,48 +8053,6 @@ https://github.com/user-attachments/assets/7da883ee-ef14-40fd-a686-da2226f4c76b
 
 ---
 
-<a id="case-301"></a>
-
-### 301. 每个音符皆来自碰撞的音乐机器
-
-*用途：音乐 · 风格：未标注*
-
-https://github.com/user-attachments/assets/fbcd8088-ee21-49b0-bfd4-75da70fb9d70
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-搭建一台运行45秒的机器，让它演奏一首原创乐曲，而且每个音符都必须来自一次看得见的碰撞。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N24](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
-<a id="case-302"></a>
-
-### 302. 人声与节拍精准同步的动态歌词MV
-
-*用途：音乐 · 风格：动态字体*
-
-https://github.com/user-attachments/assets/c9d294a4-6fb1-49f5-87d0-42efafcabe92
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-根据附上的音乐制作一支动态歌词动态图形视频，让歌词与动画同人声和节拍完美同步。让它看起来像是一位出色动效设计师用于简历的作品集展示片。放开手脚，全力以赴。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N25](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
 <a id="category-10"></a>
 
 ## 10. 品牌与标志动画
@@ -10327,27 +10075,6 @@ Turn a 2025 neuroscience study about strangers' brain reactions to movies growin
 
 ## 16. 风格动画与插画
 
-<a id="case-287"></a>
-
-### 287. 韩国秋夕像素夜景动画
-
-*用途：趣味 · 风格：像素*
-
-https://github.com/user-attachments/assets/52d19431-542b-4d6c-afd5-f801caf29af9
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-搜索适合韩国秋夕的元素，将它们组织成像素动画并制作出来。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N26](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
 <a id="case-288"></a>
 
 ### 288. 手绘动物从速写本中活起来
@@ -10369,93 +10096,9 @@ https://github.com/user-attachments/assets/a1b3b050-f97f-4a8d-b91e-377929c2aba8
 
 ---
 
-<a id="case-289"></a>
-
-### 289. 什么让一处地方像家：剪纸皮影剧场
-
-*用途：故事 · 风格：剪纸*
-
-https://github.com/user-attachments/assets/440358b1-9185-40aa-a743-d4605399e4ef
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-创建一段纯JavaScript动画。时长30至60秒，竖屏9:16，采用剪纸皮影剧场风格，配上柔和、贴切的音频（用代码制作），主题是：什么让一个地方有家的感觉？
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N28](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
-<a id="case-290"></a>
-
-### 290. Risograph孔版印刷风工作室介绍
-
-*用途：品牌 · 风格：孔版印刷*
-
-https://github.com/user-attachments/assets/147fcb20-5aa6-460e-9881-bda14d40fe03
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-以Risograph孔版印刷风格，制作关于我的工作室的内容。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N29](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
-<a id="case-291"></a>
-
-### 291. 像素艺术讲述大语言模型历史
-
-*用途：故事 · 风格：像素*
-
-https://github.com/user-attachments/assets/6bbdcfd9-772d-459e-bc79-eab3d8d673aa
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-用像素艺术渲染一个来回循环播放的动画，呈现大语言模型的历史。接着是递归自我改进（RSI）。然后画面变得他妈的疯狂。最长15秒。做成一个自包含的.html文件。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N30](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
-
 <a id="category-17"></a>
 
 ## 17. 动效原理与 UI 交接
-
-<a id="case-303"></a>
-
-### 303. 动效原理：形状、节奏与运动轨迹
-
-*用途：作品集 · 风格：二维*
-
-https://github.com/user-attachments/assets/a2fc1050-2470-4ce8-a038-6409977b57ed
-
-<details>
-<summary>提示词 · 飞书中文版本</summary>
-
-```text
-制作一段动感十足的15秒动态图形视频，展现你作为动效设计师的非凡实力，就像用于简历的作品集展示片。全力以赴。
-```
-
-</details>
-
-*来源：[飞书案例文档](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb) · [飞书 N08](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
-
----
 
 <a id="case-304"></a>
 

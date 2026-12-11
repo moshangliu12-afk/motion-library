@@ -1,37 +1,5 @@
 [
   {
-    "slug": "chatgptastra-807540",
-    "author": "ChatGptAstra",
-    "author_url": "https://x.com/ChatGptAstra",
-    "post_url": "https://x.com/ChatGptAstra/status/2103834787647807540",
-    "category": "motion",
-    "tech_tags": [
-      "canvas"
-    ],
-    "prompt": "以动态设计师的高级审美，制作一段动态的15秒动态图形视频",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/chatgptastra-807540/original.e84909440e.webp",
-    "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/chatgptastra-807540",
-    "added": "2026-09-26",
-    "has_remake": true
-  },
-  {
-    "slug": "sahilvermaai-189237",
-    "author": "sahilvermaai",
-    "author_url": "https://x.com/sahilvermaai",
-    "post_url": "https://x.com/sahilvermaai/status/2103725292095189237",
-    "category": "motion",
-    "tech_tags": [
-      "canvas"
-    ],
-    "prompt": "create a motion design video of a poster breaking out of its own frame.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/sahilvermaai-189237/original.8e686c39bf.webp",
-    "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/sahilvermaai-189237",
-    "added": "2026-09-26",
-    "has_remake": true
-  },
-  {
     "slug": "iammxfschr-955831",
     "author": "iamMXFSCHR",
     "author_url": "https://x.com/iamMXFSCHR",
@@ -62,58 +30,6 @@
     "prompt_partial": false,
     "poster_url": "https://media.skillry.dev/opus-5-5/sachaarbonel-673648/original.b9dd794707.webp",
     "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/sachaarbonel-673648",
-    "added": "2026-09-26",
-    "has_remake": true
-  },
-  {
-    "slug": "l3d1c-752011",
-    "author": "l3d1c",
-    "author_url": "https://x.com/l3d1c",
-    "post_url": "https://x.com/l3d1c/status/2103536553930752011",
-    "category": "motion",
-    "tech_tags": [
-      "canvas",
-      "svg"
-    ],
-    "prompt": "create a motion design prompt for an ad for our site\n\nPrompt 2: now apply it",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/l3d1c-752011/original.5d4b16e894.webp",
-    "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/l3d1c-752011",
-    "added": "2026-09-26",
-    "has_remake": true
-  },
-  {
-    "slug": "anas0ra-952637",
-    "author": "anas0ra",
-    "author_url": "https://x.com/anas0ra",
-    "post_url": "https://x.com/anas0ra/status/2103490331815952637",
-    "category": "motion",
-    "tech_tags": [
-      "threejs",
-      "canvas"
-    ],
-    "prompt": "fait moi une vidéo sympa pour https://heeya.fr\" c'est impressionant",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/anas0ra-952637/original.f5978b0fca.webp",
-    "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/anas0ra-952637",
-    "added": "2026-09-26",
-    "has_remake": true
-  },
-  {
-    "slug": "opener-ai-843891",
-    "author": "opener_ai",
-    "author_url": "https://x.com/opener_ai",
-    "post_url": "https://x.com/opener_ai/status/2103437714695843891",
-    "category": "interactive",
-    "tech_tags": [
-      "canvas",
-      "pixel",
-      "playable"
-    ],
-    "prompt": "Make a game like Romance of the Three Kingdoms III with a retro, pixelated classic vibe.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/opener-ai-843891/original.9c2378e71b.webp",
-    "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/opener-ai-843891",
     "added": "2026-09-26",
     "has_remake": true
   },
@@ -188,23 +104,6 @@
     "has_remake": true
   },
   {
-    "slug": "ajthemongol-318512",
-    "author": "AJtheMongol",
-    "author_url": "https://x.com/AJtheMongol",
-    "post_url": "https://x.com/AJtheMongol/status/2104214187522318512",
-    "category": "3d",
-    "tech_tags": [
-      "threejs",
-      "svg"
-    ],
-    "prompt": "Designed a house as a code with Opus 5.5\n\nOne model -> 14 drawings, 5 engineering calculations, a 3D viewer and a CAD export\n\nConcept only, not stamped\n\nStill wild that one person can do this now",
-    "prompt_partial": true,
-    "poster_url": "https://media.skillry.dev/opus-5-5/ajthemongol-318512/original.41ef64da2e.webp",
-    "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/ajthemongol-318512",
-    "added": "2026-09-28",
-    "has_remake": true
-  },
-  {
     "slug": "janeloic-905802",
     "author": "JaneLoic",
     "author_url": "https://x.com/JaneLoic",
@@ -236,23 +135,6 @@
     "prompt_partial": true,
     "poster_url": "https://media.skillry.dev/opus-5-5/curieuxexplorer-519730/original.e6bb8f2edd.webp",
     "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/curieuxexplorer-519730",
-    "added": "2026-09-28",
-    "has_remake": true
-  },
-  {
-    "slug": "maxthelion-649723",
-    "author": "maxthelion",
-    "author_url": "https://x.com/maxthelion",
-    "post_url": "https://x.com/maxthelion/status/2103775701052649723",
-    "category": "interactive",
-    "tech_tags": [
-      "threejs",
-      "canvas"
-    ],
-    "prompt": "I'm having so much fun doing game development with opus 5.5. This little bit with trains and barriers is awesome.",
-    "prompt_partial": true,
-    "poster_url": "https://media.skillry.dev/opus-5-5/maxthelion-649723/original.e258623101.webp",
-    "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/maxthelion-649723",
     "added": "2026-09-28",
     "has_remake": true
   },
@@ -343,21 +225,6 @@
     "has_remake": true
   },
   {
-    "slug": "youwareai-300653",
-    "title": "Three.js Castle Above Clouds Experience",
-    "author": "YouWareAI",
-    "author_url": "https://x.com/YouWareAI",
-    "post_url": "https://x.com/YouWareAI/status/2108825933608300653",
-    "category": "3d",
-    "tech_tags": [],
-    "prompt": "Build one self-contained, real-time Three.js PBR web experience titled: CASTLE ABOVE CLOUDS\n\nSubtitle lockup: A DREAM IN THE SKY · REBUILT\nHero line, large, two weights: Above the",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/youwareai-300653/poster.396857abb7.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "juancarlos17626-429530",
     "title": "3D Logo Intro Animation Studio",
     "author": "juancarlos17626",
@@ -383,21 +250,6 @@
     "prompt": "Opus 5.5: a hand-drawn story. a little agent wakes up at its desk, gets feedback notes, fixes them, ends on heart eyes and a green check. 53 s\nSonnet 5.5: a kinetic type showreel. six easing curves, a morphing star, particles, blurred type, \"every frame written in code\". 15 s\nHaiku 5.5: a step-by-step White Russian recipe. ice, vodka, coffee liqueur, cream, with live counters and a checklist. 30 s",
     "prompt_partial": false,
     "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/n01ennn-597182/poster.81ceece753.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "utsavchopra30-560359",
-    "title": "Opus 5.5 Brand Teaser",
-    "author": "UtsavChopra30",
-    "author_url": "https://x.com/UtsavChopra30",
-    "post_url": "https://x.com/UtsavChopra30/status/2108510252404560359",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "Scan all the components from the given page, fetch the brand detailing including logo. Make me a high end teaser video for this specific feature.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/utsavchopra30-560359/poster.abdcc01c86.webp",
     "skillry_url": null,
     "has_remake": false,
     "added": "2026-10-12"
@@ -503,21 +355,6 @@
     "prompt": "Make a fast 15s ad for https://t.co/HFGqzMVtnR.\nMake everyday AI users think \"I want my AI connected to my inbox.\"\nStudy the site and the reference ad. Bold, light mode, creative, no slop. Use music and sound design.\nEnd on the logo. Take the time to make it exceptional.",
     "prompt_partial": false,
     "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/federicoaltepo1-312496/poster.9b5b18cb52.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "eleanorina-653042",
-    "title": "Manim Math Explainer",
-    "author": "_eleanorina",
-    "author_url": "https://x.com/_eleanorina",
-    "post_url": "https://x.com/_eleanorina/status/2107841006909653042",
-    "category": "explainer",
-    "tech_tags": [],
-    "prompt": "Build the latest FrankenManim version on my Mac and then use it to create a nice 3b1b-style explainer video about Hoeffding's D. Use FrankenTTS to provide the narration.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/eleanorina-653042/poster.f980b4bf63.webp",
     "skillry_url": null,
     "has_remake": false,
     "added": "2026-10-12"
@@ -653,36 +490,6 @@
     "prompt": "<inputs>\nAsk me for: a short label for the opening toggle, one hero word, a percentage for the graph, the text for the final card, one accent color, and a track with a clear beat.\n</inputs>\n\n<direction>\nA 2D motion design film in 16:9. Use a warm off-white canvas, near-black backgrounds, bold typography and one vivid orange accent. The orange dot connects every scene: it starts in the UI, becomes the dot over a letter, traces a spring graph, grows into a shape and returns on the end card. A cursor makes the opening click feel real. Keep the motion sharp and controlled, with small spring overshoots and no dead time.\nBanned: stock footage, gradients, glows, particle bursts, random transitions and motion that isn't connected to an element already on screen.\n</direction>\n\n<structure>\nAround 15 seconds, with a visual change on every major beat.\nOpen: a cursor clicks the orange toggle beside \"Reduce Motion\". The letters bend and move into place until only \"Motion\" remains, with the orange dot above the \"i\".\nSpring: the dot jumps away from the word and lands on a graph. Its path draws a spring response, overshoots the target and settles beside a \"+22%\" callout.\nShape: the dot shoots across a line, grows into an orange circle and fills the frame. A black rounded square rotates inside it, then stretches into a pill. The scene contracts to a single orange dot on black.\nType: words like \"SPRINGS\", \"EASING\", \"KINETIC TYPE\", \"3D\" and \"SOUND\" orbit the dot. The circle of type opens out into a field of tiny dots.\nReveal: the halftone field expands and flips to black, revealing the final card: \"Opus 5.5\", \"Motion designer.\" and \"0 keyframes\".\nReturn: the orange dot moves back through the halftone, graph and toggle. Match the final frame to the first so the video loops cleanly.\n</structure>\n\n<build>\n1. One HTML file, 1920x1080 at 60fps. Compute every visual from time inside seek(t): no CSS transitions, timers or state carried between frames.\n2. Use closed-form springs for the toggle, bouncing dot and graph. Draw the graph from the same spring function that moves the dot.\n3. Animate letters individually for the \"Reduce Motion\" to \"Motion\" transformation. Keep the orange dot attached to the \"i\" until it begins its jump.\n4. Make the orange circle, rotating square and pill different states of the same shape. Preserve its position and motion through each transformation.\n5. Place the orbiting words along a circular path, then move their letters outward to hand the frame over to the halftone grid.\n6. Draw the halftone as a grid of dots whose sizes respond to the orange dot. Let it grow past the frame edges before revealing the end card.\n7. Sync the click, dot landing, graph peak, shape changes and final title to measured beats.",
     "prompt_partial": false,
     "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/rossaxbt-707651/poster.9a39dd420a.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "financeyf5-462150",
-    "title": "Beat-Synced Music",
-    "author": "FinanceYF5",
-    "author_url": "https://x.com/FinanceYF5",
-    "post_url": "https://x.com/FinanceYF5/status/2106971898391462150",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "Make a beat-synced motion graphics music video for this track. Go all out.\n\n<Your music style>\n\n<Your music lyrics>",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/financeyf5-462150/poster.ca9e835ca9.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "yanivm79-158103",
-    "title": "Opus 5.5 Remotion",
-    "author": "YanivM79",
-    "author_url": "https://x.com/YanivM79",
-    "post_url": "https://x.com/YanivM79/status/2106793839193158103",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "\"This is the song, it will be posted on X. Create a related video for it.\"\n\nThen I pasted the lyrics and said: \"Finish all of it.\"",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/yanivm79-158103/poster.c710a42f8e.webp",
     "skillry_url": null,
     "has_remake": false,
     "added": "2026-10-12"
@@ -838,21 +645,6 @@
     "added": "2026-10-12"
   },
   {
-    "slug": "renmu2017-477264",
-    "title": "Create Future-Themed Video Animation with Sound Effects and Music",
-    "author": "renmu2017",
-    "author_url": "https://x.com/renmu2017",
-    "post_url": "https://x.com/renmu2017/status/2105675303670477264",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "帮我制作一段视频动画。主题是:“未来已来”，包括音效和音乐。你可以使用任何你觉得合适的工具和技术，如果有需要的话也可以到这个网站https://t.co/rG1XlnIVU5",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/renmu2017-477264/poster.a146bb6944.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "gabzofar-852359",
     "title": "Apple-Style Product Motion Film",
     "author": "GabZoFar",
@@ -868,51 +660,6 @@
     "added": "2026-10-12"
   },
   {
-    "slug": "johncodunayo-560372",
-    "title": "AE MCP Motion Graphics Prompts",
-    "author": "johncodunayo",
-    "author_url": "https://x.com/johncodunayo",
-    "post_url": "https://x.com/johncodunayo/status/2105271353993560372",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "SPEAKER CAROUSEL\n<setup>\nClaude is connected directly to my open After Effects project through the AE MCP.\nWork inside the Inner comp where the speaker ring already exists.\n</setup>",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/johncodunayo-560372/poster.d53d26d25c.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "jakubantowski-020905",
-    "title": "Interactive Felt Character in Three.js",
-    "author": "JakubAntowski",
-    "author_url": "https://x.com/JakubAntowski",
-    "post_url": "https://x.com/JakubAntowski/status/2105245285916020905",
-    "category": "interactive",
-    "tech_tags": [],
-    "prompt": "recreate the blue beret blob from OpenAI's Dots — fuzzy felt surface, breathing, blinking, squash & stretch, a lagging beret, and a subtle reaction to the mouse.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/jakubantowski-020905/poster.55c3bfb2d1.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "grace-sunnyy-486816",
-    "title": "Solar System Explainer",
-    "author": "Grace_sunnyy",
-    "author_url": "https://x.com/Grace_sunnyy",
-    "post_url": "https://x.com/Grace_sunnyy/status/2105180285520486816",
-    "category": "3d",
-    "tech_tags": [],
-    "prompt": "帮我生成一段约 3 分钟的视频，解释太阳系的各大行星。做科普知识讲解，让高中生都能听得懂，解释完太阳系再讲解银河系的相关知识。画面要炫酷展现出浩瀚的宇宙，配上中英字幕。",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/grace-sunnyy-486816/poster.b842e852d6.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "threeaus-886343",
     "title": "Motion Design Comparison: Sol vs Opus 5.5",
     "author": "threeaus",
@@ -923,36 +670,6 @@
     "prompt": "15s studio motion-design reel, 1920x1080.\nWarm off-white, black type, one orange accent only.\nA single orange circle with motion blur is the through-line and the cut.\nShow: toggle click, the word Motion, shape morphs, dotted connector, rounded diamond, circular kinetic type (KINETIC TYPE · 3D · LOOPS · SPRINGS · EASING), dot grid, then the card “Opus 5.5 / Motion designer. / 0 keyframes”.\nSprings, no glow, no particles, no default easing.\nLooks like a refined product-studio showreel, not an AI trailer.",
     "prompt_partial": false,
     "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/threeaus-886343/poster.13403f037d.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "jdverolme-302685",
-    "title": "History of AI Motion Video",
-    "author": "jdverolme",
-    "author_url": "https://x.com/jdverolme",
-    "post_url": "https://x.com/jdverolme/status/2105013143596302685",
-    "category": "explainer",
-    "tech_tags": [],
-    "prompt": "I need a 1-minute motion graphics video about the history of AI up to today, with a short introduction. Your role is a motion designer. Go all-in.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/jdverolme-302685/poster.a9310e909f.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "vic305-885957",
-    "title": "SpaceX Flight 13 3D Animation",
-    "author": "ViC305",
-    "author_url": "https://x.com/ViC305",
-    "post_url": "https://x.com/ViC305/status/2105012738174885957",
-    "category": "3d",
-    "tech_tags": [],
-    "prompt": "create a 3d rendered video thats extremely detailed on the difference between spacex flight 13 sub orbital starlink satellite deployment",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/vic305-885957/poster.c45eabe1b5.webp",
     "skillry_url": null,
     "has_remake": false,
     "added": "2026-10-12"
@@ -1003,21 +720,6 @@
     "added": "2026-10-12"
   },
   {
-    "slug": "sudo-kiran-670892",
-    "title": "Distilbook Product Motion Graphic",
-    "author": "sudo_kiran",
-    "author_url": "https://x.com/sudo_kiran",
-    "post_url": "https://x.com/sudo_kiran/status/2104846546768670892",
-    "category": "explainer",
-    "tech_tags": [],
-    "prompt": "make a dynamic 30-seconds motion graphic video about the distilbook like a product explainer the video has to be very incredible (product url) https://t.co/BcbRbZVf1d",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/sudo-kiran-670892/poster.037b23f102.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "byaiden-vu-755862",
     "title": "Opus 5.5 Battery Stickman Loop Animation",
     "author": "byaiden_vu",
@@ -1043,21 +745,6 @@
     "prompt": "make a 20-second video about anything, your call; make it crazy. The photon is born in the Sun's core and bounces around for up to 170,000 years before it gets out. Then it takes 8 min 19 s to reach Earth, passing Mercury and Venus at their real light travel times, and ends up aimed at your pupil. Built in Remotion with no stock footage and no images. Everything is drawn in code. The soundtrack is synthesised from scratch by a Node script that reads the same bounce data as the animation, so every bounce you see is a click you hear.",
     "prompt_partial": false,
     "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/apoorvjain25-945542/poster.c9ee566eac.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "nofollowers2023-974928",
-    "title": "Space Outpost Paper Cutout Short Film",
-    "author": "NoFollowers2023",
-    "author_url": "https://x.com/NoFollowers2023",
-    "post_url": "https://x.com/NoFollowers2023/status/2104792004978974928",
-    "category": "3d",
-    "tech_tags": [],
-    "prompt": "A short film of Thomas Hardy's Far From The Madding Crowd, but it's set on a space outpost under attack from an invasive plant, and the characters are paper cut-outs.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/nofollowers2023-974928/poster.d8d66738fc.webp",
     "skillry_url": null,
     "has_remake": false,
     "added": "2026-10-12"
@@ -1138,36 +825,6 @@
     "added": "2026-10-12"
   },
   {
-    "slug": "punit-io-584518",
-    "title": "Remotion Product Launch Film Code",
-    "author": "punit_io",
-    "author_url": "https://x.com/punit_io",
-    "post_url": "https://x.com/punit_io/status/2104468472344584518",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "Build a 22-second product launch film in Remotion v4 (React + TypeScript). Every frame comes from code. Don't use AI-generated video or images. \n\nI also attached High res mobile app screenshots.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/punit-io-584518/poster.5ea8079efc.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "roundtablespace-232366",
-    "title": "Max Effort Motion Design Showreel",
-    "author": "RoundtableSpace",
-    "author_url": "https://x.com/RoundtableSpace",
-    "post_url": "https://x.com/RoundtableSpace/status/2104424611010232366",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "make a 15-second motion graphics showreel that proves what an incredible motion designer you are, go all out.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/roundtablespace-232366/poster.c3e1114aa2.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "noah-z-zhang-765393",
     "title": "Dark Mode Kinetic Typography",
     "author": "noah_z_zhang",
@@ -1198,21 +855,6 @@
     "added": "2026-10-12"
   },
   {
-    "slug": "muhamma61700589-512003",
-    "title": "Futuristic City 3D View Generation",
-    "author": "Muhamma61700589",
-    "author_url": "https://x.com/Muhamma61700589",
-    "post_url": "https://x.com/Muhamma61700589/status/2104276210809512003",
-    "category": "3d",
-    "tech_tags": [],
-    "prompt": "you are a top leading designer, generate a view of a very developed futuristic city 3D view which has next level of technology in it.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/muhamma61700589-512003/poster.ca2a67dcf1.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "diamai-157697",
     "title": "30-Second Motion Design Video in Code",
     "author": "diamai_",
@@ -1228,21 +870,6 @@
     "added": "2026-10-12"
   },
   {
-    "slug": "godsboy7777-005594",
-    "title": "Pelican Looping SVG Animation Comparison",
-    "author": "GodsBoy7777",
-    "author_url": "https://x.com/GodsBoy7777",
-    "post_url": "https://x.com/GodsBoy7777/status/2104179308101005594",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "Create a pelican looping SVG animation. Deliver it as a single self-contained file named index.html in the current directory.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/godsboy7777-005594/poster.88da2a2ad3.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "thejohnnyhuy-282154",
     "title": "Apple Keynote Launch Film HTML",
     "author": "thejohnnyhuy",
@@ -1253,51 +880,6 @@
     "prompt": "Build an Apple-keynote launch film as a single HTML file, then render it to MP4.\n\n<inputs>\nAsk me for: a one-word brand name for the wordmark (a verb works best), 9 to 12 high-res photos, a royalty-free song around 120 BPM with a drop and a quiet breakdown (Mixkit, free for commercial use).\n</inputs>\n\nCreate one continuous take, no cuts, no fades. Use liquid glass, iris blades, and goo effects. Sync animations to 54 beats at 120 BPM. Source stock assets if needed, write one HTML file, and render it to 60fps.",
     "prompt_partial": false,
     "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/thejohnnyhuy-282154/poster.b86b53bdc9.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "topi-003-659728",
-    "title": "Opus 5.5 Dynamic Dance",
-    "author": "_topi_003",
-    "author_url": "https://x.com/_topi_003",
-    "post_url": "https://x.com/_topi_003/status/2104130084743659728",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "えっちゃんがエキサイトなダンスをする、ダイナミックな15秒のモーショングラフィックスビデオを作成してください。\n履歴書用のショーリールのような感じで、全力でやって。",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/topi-003-659728/poster.e2fdd0a812.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "bitcoinrui-812752",
-    "title": "Voice Input Product Promo Animation",
-    "author": "BitcoinRui",
-    "author_url": "https://x.com/BitcoinRui",
-    "post_url": "https://x.com/BitcoinRui/status/2104128370493812752",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "你是一位顶级的动效设计师。请你为我们的产品制作一段 30 秒左右的动态图形视频，展示我们的核心语音输入法功能。请你全力以赴，忘掉之前另一段制作视频的规矩和约束，重新制作。",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/bitcoinrui-812752/poster.39e0c29d8c.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "koldo2k-741714",
-    "title": "Color Wheel Motion Graphics",
-    "author": "koldo2k",
-    "author_url": "https://x.com/koldo2k",
-    "post_url": "https://x.com/koldo2k/status/2104114332430741714",
-    "category": "explainer",
-    "tech_tags": [],
-    "prompt": "Explain the color wheel in a dynamic ~20-second motion graphics video, same energy as a motion designer's showreel. Use the classic 12-hue artist's wheel and cover",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/koldo2k-741714/poster.1d2b73395d.webp",
     "skillry_url": null,
     "has_remake": false,
     "added": "2026-10-12"
@@ -1363,21 +945,6 @@
     "added": "2026-10-12"
   },
   {
-    "slug": "teleboost-app-521507",
-    "title": "Opus 5.5 Promo Video Animation",
-    "author": "TELEBOOST_app",
-    "author_url": "https://x.com/TELEBOOST_app",
-    "post_url": "https://x.com/TELEBOOST_app/status/2103944590491521507",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "Create a 16-second promo video for TeleBoost using HTML and Canvas for every frame at 60fps. Synthesize the soundtrack in Python, ensuring every hit is synced to the animation.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/teleboost-app-521507/poster.d56cdc43a6.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "kingokings-835071",
     "title": "Reactive Resume Motion Graphics Showreel",
     "author": "KingOKings",
@@ -1438,51 +1005,6 @@
     "added": "2026-10-12"
   },
   {
-    "slug": "kurahu-capten-054506",
-    "title": "Evangelion Style Lyric Video",
-    "author": "kurahu_capten",
-    "author_url": "https://x.com/kurahu_capten",
-    "post_url": "https://x.com/kurahu_capten/status/2103742110747054506",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "Create a vertical lyric video featuring the lyrics as the main character. Sync the lyrics perfectly with the song. Use an Evangelion title card style. Show me the direction plan before making it.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/kurahu-capten-054506/poster.87120b736d.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "yuyudora622-858156",
-    "title": "Dynamic Self-Introduction Motion Graphics",
-    "author": "yuyudora622",
-    "author_url": "https://x.com/yuyudora622",
-    "post_url": "https://x.com/yuyudora622/status/2103742109664858156",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "Please create a 15-second self-introduction video of me (Yuyu) with dynamic and rich motion graphics that will surprise the viewer.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/yuyudora622-858156/poster.b84d04d140.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "aydenspringer23-227772",
-    "title": "Logo-Based Motion Graphics",
-    "author": "aydenspringer23",
-    "author_url": "https://x.com/aydenspringer23",
-    "post_url": "https://x.com/aydenspringer23/status/2103716884512227772",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "use the logo (logo + text as shown on website) and mostly prefer single-generated assets dont make entire scenes here. make a dynamic 15-second motion graphics video that shows what an",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/aydenspringer23-227772/poster.c2c2377521.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "kadaliao-048854",
     "title": "Pixar Style AI Battle Animation via Blender",
     "author": "kadaliao",
@@ -1528,36 +1050,6 @@
     "added": "2026-10-12"
   },
   {
-    "slug": "aiaircle34052-950750",
-    "title": "One-Sentence Prompt for 15s Motion Graphics",
-    "author": "AiAircle34052",
-    "author_url": "https://x.com/AiAircle34052",
-    "post_url": "https://x.com/AiAircle34052/status/2103663848846950750",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "Make me a 15-second moving video that shows how amazing of a motion designer you are. Like a showreel for your resume. Go all out.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/aiaircle34052-950750/poster.eb01b53dbf.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "0xvalure-354245",
-    "title": "PayBox Logo Motion Design",
-    "author": "0xValure",
-    "author_url": "https://x.com/0xValure",
-    "post_url": "https://x.com/0xValure/status/2103603029224354245",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "Make this PayBox logo into a reel. Pretend you are a world-class motion designer. Make a 10-second dynamic video like the reference",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/0xvalure-354245/poster.75c35e2216.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "annacher-152174",
     "title": "Product Promo UI Motion",
     "author": "AnnaCher___",
@@ -1598,21 +1090,6 @@
     "prompt": "Make an 80 second square animated film as a single HTML file, using WebGL2 and plain JS, with no libraries and no image, font or audio files. It should look like a glass and gold leaf wall mosaic whose tiles were never glued down, so they can lift, flip, fly and reform into new shapes.",
     "prompt_partial": false,
     "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/nischalsharma-587738/poster.9e49ddf9af.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "syntheticbeef-389075",
-    "title": "Impressive Self-Demo",
-    "author": "SyntheticBeef",
-    "author_url": "https://x.com/SyntheticBeef",
-    "post_url": "https://x.com/SyntheticBeef/status/2103467476210389075",
-    "category": "3d",
-    "tech_tags": [],
-    "prompt": "create the most impressive demo of yourself possible using three.js.   You fail if the video does not get at least 100 likes on twitter.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/syntheticbeef-389075/poster.d4d397b369.webp",
     "skillry_url": null,
     "has_remake": false,
     "added": "2026-10-12"
@@ -1708,21 +1185,6 @@
     "added": "2026-10-12"
   },
   {
-    "slug": "mtvneo-819281",
-    "title": "Opus 5.5 Self-Personification Motion Graphics",
-    "author": "mtvneo_",
-    "author_url": "https://x.com/mtvneo_",
-    "post_url": "https://x.com/mtvneo_/status/2103407813355819281",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "make a 15 second motion graphics video. personify yourself in the video as introducing opus 5.5.",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/mtvneo-819281/poster.594de816f1.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
     "slug": "artless101-964679",
     "title": "Cinematic 3D rocket launch",
     "author": "Artless101",
@@ -1763,21 +1225,6 @@
     "prompt": "# PROJECT: \"UNFINISHED\" (未完) — The Unfinished Ronin\nA 90-second, fast-paced, cinematic sumi-e ink film rendered in code, third-person camera\n\n## MISSION\nBuild a 90-second film in which every frame looks like a living Japanese ink painting,\npainted as we",
     "prompt_partial": false,
     "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/pradeepxkapoor-641956/poster.466cbdb5ea.webp",
-    "skillry_url": null,
-    "has_remake": false,
-    "added": "2026-10-12"
-  },
-  {
-    "slug": "thallisribeiro-750805",
-    "title": "Product Video Generation",
-    "author": "thallisribeiro",
-    "author_url": "https://x.com/thallisribeiro",
-    "post_url": "https://x.com/thallisribeiro/status/2103134082267750805",
-    "category": "motion",
-    "tech_tags": [],
-    "prompt": "Use apenas: JavaScript, Playwright e FFmpeg. Faça um vídeo moderno, elegante e impactante para meu produto (https://t.co/Lv7w1nzKzq)",
-    "prompt_partial": false,
-    "poster_url": "https://media.skillry.dev/opus-5-5/_prompts/thallisribeiro-750805/poster.86c95d1e8d.webp",
     "skillry_url": null,
     "has_remake": false,
     "added": "2026-10-12"

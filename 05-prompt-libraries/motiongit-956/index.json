@@ -24,102 +24,6 @@
     "chars": 1158
   },
   {
-    "no": 3,
-    "title": "一款完整的糖豆人式派对游戏",
-    "aspect": "16:9",
-    "duration": "00:47",
-    "author": "@MatthewBerman",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/MatthewBerman/status/2119868630989254665",
-    "page": "https://motiongit.com/community/fable52-matthewberman-254665",
-    "chars": 142
-  },
-  {
-    "no": 4,
-    "title": "Unreal 里的战争机器式射击游戏",
-    "aspect": "16:9",
-    "duration": "00:35",
-    "author": "@MatthewBerman",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/MatthewBerman/status/2119868629491789992",
-    "page": "https://motiongit.com/community/fable52-matthewberman-789992",
-    "chars": 111
-  },
-  {
-    "no": 5,
-    "title": "子弹穿过水气球",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@MatthewBerman",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/MatthewBerman/status/2119868636810953017",
-    "page": "https://motiongit.com/community/fable52-matthewberman-953017",
-    "chars": 94
-  },
-  {
-    "no": 6,
-    "title": "每个居民都会思考的欧洲小镇",
-    "aspect": "16:9",
-    "duration": "00:41",
-    "author": "@MatthewBerman",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/MatthewBerman/status/2119868638929060195",
-    "page": "https://motiongit.com/community/fable52-matthewberman-060195",
-    "chars": 117
-  },
-  {
-    "no": 7,
-    "title": "乘船穿过八个梦境般的世界",
-    "aspect": "16:9",
-    "duration": "00:57",
-    "author": "@kevin_t_ngo",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/kevin_t_ngo/status/2119868968307695818",
-    "page": "https://motiongit.com/community/fable52-kevin-t-ngo-695818",
-    "chars": 106
-  },
-  {
-    "no": 8,
-    "title": "把代码编译进生命游戏里运行",
-    "aspect": "16:9",
-    "duration": "01:00",
-    "author": "@maxleiter",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/maxleiter/status/2119869170871652487",
-    "page": "https://motiongit.com/community/fable52-maxleiter-652487",
-    "chars": 106
-  },
-  {
-    "no": 9,
-    "title": "游戏角色是怎么把动作衔接起来的",
-    "aspect": "16:9",
-    "duration": "01:00",
-    "author": "@dfeinition",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/dfeinition/status/2119870838606381391",
-    "page": "https://motiongit.com/community/fable52-dfeinition-381391",
-    "chars": 160
-  },
-  {
-    "no": 10,
-    "title": "可以破坏的体素城市",
-    "aspect": "16:9",
-    "duration": "00:59",
-    "author": "@mattshumer_",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/mattshumer_/status/2119870965106483384",
-    "page": "https://motiongit.com/community/fable52-mattshumer-483384",
-    "chars": 94
-  },
-  {
     "no": 11,
     "title": "自己组装起来的病毒衣壳",
     "aspect": "16:9",
@@ -144,42 +48,6 @@
     "chars": 267
   },
   {
-    "no": 13,
-    "title": "哈利·波特遇上堡垒之夜",
-    "aspect": "16:9",
-    "duration": "01:02",
-    "author": "@mattshumer_",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/mattshumer_/status/2119872098306810226",
-    "page": "https://motiongit.com/community/fable52-mattshumer-810226",
-    "chars": 55
-  },
-  {
-    "no": 14,
-    "title": "3D 镀铬标志的揭幕动画",
-    "aspect": "1:1",
-    "duration": "00:36",
-    "author": "@hello_amani",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/hello_amani/status/2119873980786237842",
-    "page": "https://motiongit.com/community/fable52-hello-amani-237842",
-    "chars": 95
-  },
-  {
-    "no": 15,
-    "title": "一笔一笔画成的人像",
-    "aspect": "1:1",
-    "duration": "00:35",
-    "author": "@devsvn2",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/devsvn2/status/2119875516216070289",
-    "page": "https://motiongit.com/community/fable52-devsvn2-070289",
-    "chars": 30
-  },
-  {
     "no": 16,
     "title": "逐个场景写代码做出的发布视频",
     "aspect": "1:1",
@@ -190,30 +58,6 @@
     "x": "https://x.com/AskVenice/status/2119875657954152572",
     "page": "https://motiongit.com/community/fable52-askvenice-152572",
     "chars": 218
-  },
-  {
-    "no": 17,
-    "title": "开往天堂的公路",
-    "aspect": "16:9",
-    "duration": "01:14",
-    "author": "@abhinavflac",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/abhinavflac/status/2119875975131676827",
-    "page": "https://motiongit.com/community/fable52-abhinavflac-676827",
-    "chars": 28
-  },
-  {
-    "no": 18,
-    "title": "等距视角的漂浮村庄",
-    "aspect": "16:9",
-    "duration": "00:07",
-    "author": "@josendev",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/josendev/status/2119876164051243409",
-    "page": "https://motiongit.com/community/fable52-josendev-243409",
-    "chars": 60
   },
   {
     "no": 19,
@@ -252,114 +96,6 @@
     "chars": 5996
   },
   {
-    "no": 22,
-    "title": "Mirror Earth：把整个地球做成游戏",
-    "aspect": "16:9",
-    "duration": "00:56",
-    "author": "@mattshumer_",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/mattshumer_/status/2119877065701036047",
-    "page": "https://motiongit.com/community/fable52-mattshumer-036047",
-    "chars": 141
-  },
-  {
-    "no": 23,
-    "title": "拼出一段宣言的键帽",
-    "aspect": "16:9",
-    "duration": "00:14",
-    "author": "@seanaiux",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/seanaiux/status/2119877685044240526",
-    "page": "https://motiongit.com/community/fable52-seanaiux-240526",
-    "chars": 20
-  },
-  {
-    "no": 24,
-    "title": "一条提示词建出的伊斯坦布尔",
-    "aspect": "16:9",
-    "duration": "00:38",
-    "author": "@petergostev",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/petergostev/status/2119877733488394520",
-    "page": "https://motiongit.com/community/fable52-petergostev-394520",
-    "chars": 46
-  },
-  {
-    "no": 25,
-    "title": "10 分钟做出的产品片",
-    "aspect": "16:9",
-    "duration": "00:36",
-    "author": "@mathiaschpl",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/mathiaschpl/status/2119878412181676283",
-    "page": "https://motiongit.com/community/fable52-mathiaschpl-676283",
-    "chars": 51
-  },
-  {
-    "no": 26,
-    "title": "一段讲自己的十秒动画",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@dariuusnv",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/dariuusnv/status/2119878952588329192",
-    "page": "https://motiongit.com/community/fable52-dariuusnv-329192",
-    "chars": 87
-  },
-  {
-    "no": 27,
-    "title": "把路径追踪器移植到 WebGPU",
-    "aspect": "16:9",
-    "duration": "01:35",
-    "author": "@aidanshandle",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/aidanshandle/status/2119879273196761464",
-    "page": "https://motiongit.com/community/fable52-aidanshandle-761464",
-    "chars": 153
-  },
-  {
-    "no": 28,
-    "title": "一款竞品调研工具的动效广告",
-    "aspect": "16:9",
-    "duration": "00:40",
-    "author": "@Gregoirechp",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/Gregoirechp/status/2119879667457073355",
-    "page": "https://motiongit.com/community/fable52-gregoirechp-073355",
-    "chars": 90
-  },
-  {
-    "no": 29,
-    "title": "在 Mirror Earth 里的雨夜驾驶",
-    "aspect": "16:9",
-    "duration": "00:26",
-    "author": "@mattshumer_",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/mattshumer_/status/2119879860344766782",
-    "page": "https://motiongit.com/community/fable52-mattshumer-766782",
-    "chars": 129
-  },
-  {
-    "no": 30,
-    "title": "一段行星主题的片头",
-    "aspect": "16:9",
-    "duration": "00:26",
-    "author": "@octuedit",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/octuedit/status/2119880089039171806",
-    "page": "https://motiongit.com/community/fable52-octuedit-171806",
-    "chars": 85
-  },
-  {
     "no": 31,
     "title": "霓虹东京的夜间赛车",
     "aspect": "16:9",
@@ -370,30 +106,6 @@
     "x": "https://x.com/nikodemszymansk/status/2119880518875435022",
     "page": "https://motiongit.com/community/fable52-nikodemszymansk-435022",
     "chars": 286
-  },
-  {
-    "no": 32,
-    "title": "飞越一片生机勃勃的世界",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@LexnLin",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/LexnLin/status/2119880654858977333",
-    "page": "https://motiongit.com/community/fable52-lexnlin-977333",
-    "chars": 79
-  },
-  {
-    "no": 33,
-    "title": "能在 Artifact 里直接玩的完整 FPS",
-    "aspect": "16:9",
-    "duration": "00:48",
-    "author": "@samsonfraser_",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/samsonfraser_/status/2119880736044159458",
-    "page": "https://motiongit.com/community/fable52-samsonfraser-159458",
-    "chars": 105
   },
   {
     "no": 34,
@@ -408,66 +120,6 @@
     "chars": 273
   },
   {
-    "no": 35,
-    "title": "活过来的粉笔画",
-    "aspect": "16:9",
-    "duration": "00:31",
-    "author": "@dfeinition",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/dfeinition/status/2119881243990859818",
-    "page": "https://motiongit.com/community/fable52-dfeinition-859818",
-    "chars": 40
-  },
-  {
-    "no": 36,
-    "title": "印象派像素画里的小河",
-    "aspect": "9:16",
-    "duration": "01:00",
-    "author": "@aimi_teno",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/aimi_teno/status/2119881949540229421",
-    "page": "https://motiongit.com/community/fable52-aimi-teno-229421",
-    "chars": 30
-  },
-  {
-    "no": 37,
-    "title": "40 万粒子的完美循环",
-    "aspect": "1:1",
-    "duration": "00:24",
-    "author": "@immadiuttej",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/immadiuttej/status/2119882515410538626",
-    "page": "https://motiongit.com/community/fable52-immadiuttej-538626",
-    "chars": 160
-  },
-  {
-    "no": 38,
-    "title": "Fable 5.2 给自己做的发布片",
-    "aspect": "16:9",
-    "duration": "00:41",
-    "author": "@imjustnewatai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/imjustnewatai/status/2119882760412434649",
-    "page": "https://motiongit.com/community/fable52-imjustnewatai-434649",
-    "chars": 66
-  },
-  {
-    "no": 39,
-    "title": "一次生成的魂系 Boss 战",
-    "aspect": "16:9",
-    "duration": "01:35",
-    "author": "@OneHitKillDev",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/OneHitKillDev/status/2119882801222709524",
-    "page": "https://motiongit.com/community/fable52-onehitkilldev-709524",
-    "chars": 67
-  },
-  {
     "no": 40,
     "title": "装着海底世界的音量滑块",
     "aspect": "16:9",
@@ -478,90 +130,6 @@
     "x": "https://x.com/N1njaCodex/status/2119883560937001387",
     "page": "https://motiongit.com/community/fable52-n1njacodex-001387",
     "chars": 6065
-  },
-  {
-    "no": 41,
-    "title": "从轨道俯瞰地球的发布视频",
-    "aspect": "16:9",
-    "duration": "00:22",
-    "author": "@octuedit",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/octuedit/status/2119883810133397978",
-    "page": "https://motiongit.com/community/fable52-octuedit-397978",
-    "chars": 78
-  },
-  {
-    "no": 42,
-    "title": "完整动起来的鹈鹕骑车",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@abhinavflac",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/abhinavflac/status/2119884257145581980",
-    "page": "https://motiongit.com/community/fable52-abhinavflac-581980",
-    "chars": 74
-  },
-  {
-    "no": 43,
-    "title": "一座漂浮的像素小岛",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@jumperz",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/jumperz/status/2119884258789757436",
-    "page": "https://motiongit.com/community/fable52-jumperz-757436",
-    "chars": 15
-  },
-  {
-    "no": 44,
-    "title": "一部电影是怎么撞毁一架真 747 的",
-    "aspect": "9:16",
-    "duration": "00:25",
-    "author": "@charan_kilari",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/charan_kilari/status/2119884295179538680",
-    "page": "https://motiongit.com/community/fable52-charan-kilari-538680",
-    "chars": 169
-  },
-  {
-    "no": 45,
-    "title": "一块机场出发信息牌",
-    "aspect": "16:9",
-    "duration": "00:12",
-    "author": "@QRoonjha",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/QRoonjha/status/2119885167045300593",
-    "page": "https://motiongit.com/community/fable52-qroonjha-300593",
-    "chars": 29
-  },
-  {
-    "no": 46,
-    "title": "蜘蛛把一个标志织进了网里",
-    "aspect": "16:9",
-    "duration": "01:30",
-    "author": "@sudoPhoeniX",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/sudoPhoeniX/status/2119885209621655872",
-    "page": "https://motiongit.com/community/fable52-sudophoenix-655872",
-    "chars": 62
-  },
-  {
-    "no": 47,
-    "title": "小巫师放飞了 Fable 5.2",
-    "aspect": "16:9",
-    "duration": "00:26",
-    "author": "@other__reality",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/other__reality/status/2119885430627913784",
-    "page": "https://motiongit.com/community/fable52-other-reality-913784",
-    "chars": 73
   },
   {
     "no": 48,
@@ -576,66 +144,6 @@
     "chars": 228
   },
   {
-    "no": 49,
-    "title": "八分钟做出的动效设计片",
-    "aspect": "16:9",
-    "duration": "00:40",
-    "author": "@titouangillet_",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/titouangillet_/status/2119885739769131093",
-    "page": "https://motiongit.com/community/fable52-titouangillet-131093",
-    "chars": 103
-  },
-  {
-    "no": 50,
-    "title": "重音 Teto 主唱的 Vocaloid 情歌",
-    "aspect": "16:9",
-    "duration": "00:24",
-    "author": "@peach2k2",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/peach2k2/status/2119885741773738033",
-    "page": "https://motiongit.com/community/fable52-peach2k2-738033",
-    "chars": 95
-  },
-  {
-    "no": 51,
-    "title": "34 分钟做出的街霸 2 复刻",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@BertrandDiouly",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/BertrandDiouly/status/2119886197648765001",
-    "page": "https://motiongit.com/community/fable52-bertranddiouly-765001",
-    "chars": 104
-  },
-  {
-    "no": 52,
-    "title": "讲 Fable 5.2 发布的像素闯关片",
-    "aspect": "9:16",
-    "duration": "00:56",
-    "author": "@thetansen",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/thetansen/status/2119886204716134791",
-    "page": "https://motiongit.com/community/fable52-thetansen-134791",
-    "chars": 83
-  },
-  {
-    "no": 53,
-    "title": "午后阳光下晾着的衣服",
-    "aspect": "16:9",
-    "duration": "00:19",
-    "author": "@dfeinition",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/dfeinition/status/2119886262211625062",
-    "page": "https://motiongit.com/community/fable52-dfeinition-625062",
-    "chars": 100
-  },
-  {
     "no": 54,
     "title": "秋天伏见稻荷大社的旅行广告",
     "aspect": "16:9",
@@ -646,114 +154,6 @@
     "x": "https://x.com/petergyang/status/2119886560992854431",
     "page": "https://motiongit.com/community/fable52-petergyang-854431",
     "chars": 384
-  },
-  {
-    "no": 55,
-    "title": "八条腿的机械漫游车",
-    "aspect": "16:9",
-    "duration": "00:43",
-    "author": "@scottstts",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/scottstts/status/2119886562003734829",
-    "page": "https://motiongit.com/community/fable52-scottstts-734829",
-    "chars": 107
-  },
-  {
-    "no": 56,
-    "title": "20 分钟渲染出的星系",
-    "aspect": "16:9",
-    "duration": "00:16",
-    "author": "@handsher_NGU",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/handsher_NGU/status/2119887298292863367",
-    "page": "https://motiongit.com/community/fable52-handsher-ngu-863367",
-    "chars": 54
-  },
-  {
-    "no": 57,
-    "title": "UFO 降落 51 区",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@danteeonsol",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2 · Three.js",
-    "x": "https://x.com/danteeonsol/status/2119887623070077213",
-    "page": "https://motiongit.com/community/fable52-danteeonsol-077213",
-    "chars": 107
-  },
-  {
-    "no": 58,
-    "title": "30 分钟一次成片的产品视频",
-    "aspect": "16:9",
-    "duration": "00:26",
-    "author": "@RuchTheophile",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/RuchTheophile/status/2119887652845715560",
-    "page": "https://motiongit.com/community/fable52-ruchtheophile-715560",
-    "chars": 80
-  },
-  {
-    "no": 59,
-    "title": "从黄金时刻到暴风雨的海面",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@ZryMiller",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/ZryMiller/status/2119887758777106941",
-    "page": "https://motiongit.com/community/fable52-zrymiller-106941",
-    "chars": 17
-  },
-  {
-    "no": 60,
-    "title": "Fable 5.2 用纯 JavaScript 做的自我介绍",
-    "aspect": "16:9",
-    "duration": "00:29",
-    "author": "@itssotsot",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/itssotsot/status/2119888070283845716",
-    "page": "https://motiongit.com/community/fable52-itssotsot-845716",
-    "chars": 102
-  },
-  {
-    "no": 61,
-    "title": "像素画风的切换开关",
-    "aspect": "16:9",
-    "duration": "00:12",
-    "author": "@seanaiux",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/seanaiux/status/2119888254753505512",
-    "page": "https://motiongit.com/community/fable52-seanaiux-505512",
-    "chars": 68
-  },
-  {
-    "no": 62,
-    "title": "一句最懒的提示词做出的整条片子",
-    "aspect": "16:9",
-    "duration": "01:26",
-    "author": "@ponken00",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/ponken00/status/2119888362148622656",
-    "page": "https://motiongit.com/community/fable52-ponken00-622656",
-    "chars": 76
-  },
-  {
-    "no": 63,
-    "title": "像拨篝火一样拨动的滑块",
-    "aspect": "1:1",
-    "duration": "00:14",
-    "author": "@crtvTeknologist",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/crtvTeknologist/status/2119888532886200528",
-    "page": "https://motiongit.com/community/fable52-crtvteknologist-200528",
-    "chars": 78
   },
   {
     "no": 64,
@@ -780,78 +180,6 @@
     "chars": 270
   },
   {
-    "no": 66,
-    "title": "30 分钟做出的体素射击游戏",
-    "aspect": "16:9",
-    "duration": "00:29",
-    "author": "@0xBunny",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/0xBunny/status/2119889077642391575",
-    "page": "https://motiongit.com/community/fable52-0xbunny-391575",
-    "chars": 52
-  },
-  {
-    "no": 67,
-    "title": "鹈鹕、自行车和一只手柄",
-    "aspect": "1:1",
-    "duration": "00:15",
-    "author": "@dummerspast39",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/dummerspast39/status/2119889279740432389",
-    "page": "https://motiongit.com/community/fable52-dummerspast39-432389",
-    "chars": 81
-  },
-  {
-    "no": 68,
-    "title": "灯塔守护人的短片",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@MarvellousDev",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/MarvellousDev/status/2119889511333380563",
-    "page": "https://motiongit.com/community/fable52-marvellousdev-380563",
-    "chars": 165
-  },
-  {
-    "no": 69,
-    "title": "在家就能造的宠物机器人",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@mattshumer_",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/mattshumer_/status/2119889518564147409",
-    "page": "https://motiongit.com/community/fable52-mattshumer-147409",
-    "chars": 109
-  },
-  {
-    "no": 70,
-    "title": "如果月球离地球只有三米",
-    "aspect": "9:16",
-    "duration": "01:00",
-    "author": "@ashen_one",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/ashen_one/status/2119889741600424363",
-    "page": "https://motiongit.com/community/fable52-ashen-one-424363",
-    "chars": 80
-  },
-  {
-    "no": 71,
-    "title": "白宫的过去与现在",
-    "aspect": "1:1",
-    "duration": "00:35",
-    "author": "@trymirage",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/trymirage/status/2119889897200972028",
-    "page": "https://motiongit.com/community/fable52-trymirage-972028",
-    "chars": 96
-  },
-  {
     "no": 72,
     "title": "根据参考视频建出的 3D 模型",
     "aspect": "16:9",
@@ -862,42 +190,6 @@
     "x": "https://x.com/higgsfield_ai/status/2119890046748938248",
     "page": "https://motiongit.com/community/fable52-higgsfield-ai-938248",
     "chars": 2537
-  },
-  {
-    "no": 73,
-    "title": "受 GTA 启发的驾驶模拟器",
-    "aspect": "16:9",
-    "duration": "01:03",
-    "author": "@ashwinntwt",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/ashwinntwt/status/2119890312382603459",
-    "page": "https://motiongit.com/community/fable52-ashwinntwt-603459",
-    "chars": 98
-  },
-  {
-    "no": 74,
-    "title": "一个口袋黑洞",
-    "aspect": "16:9",
-    "duration": "00:16",
-    "author": "@paulgrowthlab",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/paulgrowthlab/status/2119890500979499382",
-    "page": "https://motiongit.com/community/fable52-paulgrowthlab-499382",
-    "chars": 64
-  },
-  {
-    "no": 75,
-    "title": "AI 时代里人的感受",
-    "aspect": "16:9",
-    "duration": "00:43",
-    "author": "@nottherajyk",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/nottherajyk/status/2119890840067985571",
-    "page": "https://motiongit.com/community/fable52-nottherajyk-985571",
-    "chars": 70
   },
   {
     "no": 76,
@@ -912,54 +204,6 @@
     "chars": 354
   },
   {
-    "no": 77,
-    "title": "五分钟做出的空洞骑士式游戏",
-    "aspect": "16:9",
-    "duration": "00:42",
-    "author": "@pratyushrungta",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/pratyushrungta/status/2119891187511501310",
-    "page": "https://motiongit.com/community/fable52-pratyushrungta-501310",
-    "chars": 86
-  },
-  {
-    "no": 78,
-    "title": "一款图表工具的预告片",
-    "aspect": "9:16",
-    "duration": "00:28",
-    "author": "@al_maxgo",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/al_maxgo/status/2119891197317591040",
-    "page": "https://motiongit.com/community/fable52-al-maxgo-591040",
-    "chars": 192
-  },
-  {
-    "no": 79,
-    "title": "折叠屏手机铰链的工作原理",
-    "aspect": "16:9",
-    "duration": "01:00",
-    "author": "@Avenoxai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/Avenoxai/status/2119891378352058821",
-    "page": "https://motiongit.com/community/fable52-avenoxai-058821",
-    "chars": 76
-  },
-  {
-    "no": 80,
-    "title": "玻璃、琥珀与液态金属质感的字",
-    "aspect": "16:9",
-    "duration": "00:25",
-    "author": "@ioTanjiro",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/ioTanjiro/status/2119891527438606534",
-    "page": "https://motiongit.com/community/fable52-iotanjiro-606534",
-    "chars": 48
-  },
-  {
     "no": 81,
     "title": "Three.js 人体解剖浏览器",
     "aspect": "16:9",
@@ -970,102 +214,6 @@
     "x": "https://x.com/SimonasLTU1/status/2119891671219622262",
     "page": "https://motiongit.com/community/fable52-simonasltu1-622262",
     "chars": 322
-  },
-  {
-    "no": 82,
-    "title": "「能倒出来的磁铁」落地页",
-    "aspect": "16:9",
-    "duration": "00:27",
-    "author": "@ZryMiller",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/ZryMiller/status/2119892074464190684",
-    "page": "https://motiongit.com/community/fable52-zrymiller-190684",
-    "chars": 61
-  },
-  {
-    "no": 83,
-    "title": "《呐喊》背后的故事短片",
-    "aspect": "9:16",
-    "duration": "00:38",
-    "author": "@osmanaga__",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/osmanaga__/status/2119892099437146194",
-    "page": "https://motiongit.com/community/fable52-osmanaga-146194",
-    "chars": 62
-  },
-  {
-    "no": 84,
-    "title": "完全用 3D 渲染的黏土动画",
-    "aspect": "1:1",
-    "duration": "00:20",
-    "author": "@dfeinition",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/dfeinition/status/2119892208937517201",
-    "page": "https://motiongit.com/community/fable52-dfeinition-517201",
-    "chars": 69
-  },
-  {
-    "no": 85,
-    "title": "转起来就活了的走马盘",
-    "aspect": "1:1",
-    "duration": "00:20",
-    "author": "@dfeinition",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/dfeinition/status/2119892210376176088",
-    "page": "https://motiongit.com/community/fable52-dfeinition-176088",
-    "chars": 15
-  },
-  {
-    "no": 86,
-    "title": "从一只小生物到整个宇宙",
-    "aspect": "16:9",
-    "duration": "00:31",
-    "author": "@devteamdrew",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/devteamdrew/status/2119892540950241283",
-    "page": "https://motiongit.com/community/fable52-devteamdrew-241283",
-    "chars": 29
-  },
-  {
-    "no": 87,
-    "title": "四种视觉风格的笔记应用官网",
-    "aspect": "16:9",
-    "duration": "01:18",
-    "author": "@h00mankind",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/h00mankind/status/2119892979297165617",
-    "page": "https://motiongit.com/community/fable52-h00mankind-165617",
-    "chars": 89
-  },
-  {
-    "no": 88,
-    "title": "鹈鹕知道自己在被测试",
-    "aspect": "16:9",
-    "duration": "00:14",
-    "author": "@benjistacked",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/benjistacked/status/2119893035240849805",
-    "page": "https://motiongit.com/community/fable52-benjistacked-849805",
-    "chars": 113
-  },
-  {
-    "no": 89,
-    "title": "用汽水罐改装的科幻爆能枪",
-    "aspect": "16:9",
-    "duration": "00:38",
-    "author": "@abhinavflac",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/abhinavflac/status/2119893868816859332",
-    "page": "https://motiongit.com/community/fable52-abhinavflac-859332",
-    "chars": 68
   },
   {
     "no": 90,
@@ -1092,42 +240,6 @@
     "chars": 8138
   },
   {
-    "no": 92,
-    "title": "抖动像素风的土星",
-    "aspect": "1:1",
-    "duration": "00:08",
-    "author": "@josendev",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/josendev/status/2119894060521730048",
-    "page": "https://motiongit.com/community/fable52-josendev-730048",
-    "chars": 73
-  },
-  {
-    "no": 93,
-    "title": "会盖城堡的密码强度指示器",
-    "aspect": "1:1",
-    "duration": "00:17",
-    "author": "@crtvTeknologist",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/crtvTeknologist/status/2119894073024606617",
-    "page": "https://motiongit.com/community/fable52-crtvteknologist-606617",
-    "chars": 48
-  },
-  {
-    "no": 94,
-    "title": "贴着海面起飞的水上飞机",
-    "aspect": "16:9",
-    "duration": "00:40",
-    "author": "@LuminaBench",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/LuminaBench/status/2119894130943807746",
-    "page": "https://motiongit.com/community/fable52-luminabench-807746",
-    "chars": 124
-  },
-  {
     "no": 95,
     "title": "细节拉满的体素巴黎",
     "aspect": "16:9",
@@ -1138,18 +250,6 @@
     "x": "https://x.com/RezAIT00/status/2119894257519767656",
     "page": "https://motiongit.com/community/fable52-rezait00-767656",
     "chars": 1803
-  },
-  {
-    "no": 96,
-    "title": "瓦拉纳西河岸的天神排灯节",
-    "aspect": "16:9",
-    "duration": "00:38",
-    "author": "@sverma_231",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/sverma_231/status/2119894332656570708",
-    "page": "https://motiongit.com/community/fable52-sverma-231-570708",
-    "chars": 192
   },
   {
     "no": 97,
@@ -1164,54 +264,6 @@
     "chars": 811
   },
   {
-    "no": 98,
-    "title": "在设计画布上画出的火箭发射页",
-    "aspect": "16:9",
-    "duration": "00:13",
-    "author": "@amihai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/amihai/status/2119894821255205099",
-    "page": "https://motiongit.com/community/fable52-amihai-205099",
-    "chars": 67
-  },
-  {
-    "no": 99,
-    "title": "有十个关卡的引力弹弓游戏",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@jonathanhamiche",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/jonathanhamiche/status/2119894929795145756",
-    "page": "https://motiongit.com/community/fable52-jonathanhamiche-145756",
-    "chars": 127
-  },
-  {
-    "no": 100,
-    "title": "一条提示词加一份简报做出的完整落地页",
-    "aspect": "16:9",
-    "duration": "00:21",
-    "author": "@yalcinwebb",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/yalcinwebb/status/2119895050163286374",
-    "page": "https://motiongit.com/community/fable52-yalcinwebb-286374",
-    "chars": 95
-  },
-  {
-    "no": 101,
-    "title": "Three.js 里的日落海面",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@ericskavinski",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2 · Three.js",
-    "x": "https://x.com/ericskavinski/status/2119895601580016005",
-    "page": "https://motiongit.com/community/fable52-ericskavinski-016005",
-    "chars": 31
-  },
-  {
     "no": 102,
     "title": "守望先锋式的英雄乱斗",
     "aspect": "16:9",
@@ -1222,30 +274,6 @@
     "x": "https://x.com/Pumpnasterr/status/2119895877250609238",
     "page": "https://motiongit.com/community/fable52-pumpnasterr-609238",
     "chars": 200
-  },
-  {
-    "no": 103,
-    "title": "《我从未见过的海》",
-    "aspect": "16:9",
-    "duration": "01:45",
-    "author": "@jessalanfields",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/jessalanfields/status/2119895969957392730",
-    "page": "https://motiongit.com/community/fable52-jessalanfields-392730",
-    "chars": 165
-  },
-  {
-    "no": 104,
-    "title": "把海水抽干后的地球",
-    "aspect": "16:9",
-    "duration": "00:16",
-    "author": "@Ldataengineer",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/Ldataengineer/status/2119896030993146101",
-    "page": "https://motiongit.com/community/fable52-ldataengineer-146101",
-    "chars": 187
   },
   {
     "no": 105,
@@ -1260,54 +288,6 @@
     "chars": 239
   },
   {
-    "no": 106,
-    "title": "不到两分钟做出的火箭发射",
-    "aspect": "16:9",
-    "duration": "00:13",
-    "author": "@ZirkoMirko",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/ZirkoMirko/status/2119896335843529121",
-    "page": "https://motiongit.com/community/fable52-zirkomirko-529121",
-    "chars": 27
-  },
-  {
-    "no": 107,
-    "title": "照片级写实的日落灯塔",
-    "aspect": "16:9",
-    "duration": "00:25",
-    "author": "@viewsfrom02108",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/viewsfrom02108/status/2119896345729437907",
-    "page": "https://motiongit.com/community/fable52-viewsfrom02108-437907",
-    "chars": 101
-  },
-  {
-    "no": 108,
-    "title": "有鹈鹕骑车的体素小岛",
-    "aspect": "16:9",
-    "duration": "01:33",
-    "author": "@filicroval",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/filicroval/status/2119896439010811943",
-    "page": "https://motiongit.com/community/fable52-filicroval-811943",
-    "chars": 124
-  },
-  {
-    "no": 109,
-    "title": "中等思考强度下做出的汽车配置器",
-    "aspect": "16:9",
-    "duration": "01:00",
-    "author": "@RezAIT00",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/RezAIT00/status/2119896578987020389",
-    "page": "https://motiongit.com/community/fable52-rezait00-020389",
-    "chars": 148
-  },
-  {
     "no": 110,
     "title": "太空中的地球和八种毁灭方式",
     "aspect": "16:9",
@@ -1318,18 +298,6 @@
     "x": "https://x.com/0xVe1vet/status/2119896809669849204",
     "page": "https://motiongit.com/community/fable52-0xve1vet-849204",
     "chars": 303
-  },
-  {
-    "no": 111,
-    "title": "57 分钟给自己写出的发布片",
-    "aspect": "16:9",
-    "duration": "01:14",
-    "author": "@furkancavlakcom",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/furkancavlakcom/status/2119896886345695521",
-    "page": "https://motiongit.com/community/fable52-furkancavlakcom-695521",
-    "chars": 40
   },
   {
     "no": 112,
@@ -1356,66 +324,6 @@
     "chars": 201
   },
   {
-    "no": 114,
-    "title": "Three.js 短片《Discovery》",
-    "aspect": "16:9",
-    "duration": "01:41",
-    "author": "@YinYangYoeshi",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2 · Three.js",
-    "x": "https://x.com/YinYangYoeshi/status/2119897840965001317",
-    "page": "https://motiongit.com/community/fable52-yinyangyoeshi-001317",
-    "chars": 91
-  },
-  {
-    "no": 115,
-    "title": "PS2 画风的核爆",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@ConvictionFAQ",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/ConvictionFAQ/status/2119898203088937131",
-    "page": "https://motiongit.com/community/fable52-convictionfaq-937131",
-    "chars": 72
-  },
-  {
-    "no": 116,
-    "title": "15 分钟建出的旧金山模型",
-    "aspect": "16:9",
-    "duration": "01:31",
-    "author": "@sakshamships",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/sakshamships/status/2119898573135310965",
-    "page": "https://motiongit.com/community/fable52-sakshamships-310965",
-    "chars": 101
-  },
-  {
-    "no": 117,
-    "title": "里面藏着小世界的滑块",
-    "aspect": "16:9",
-    "duration": "00:34",
-    "author": "@repodoting",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/repodoting/status/2119898879340765513",
-    "page": "https://motiongit.com/community/fable52-repodoting-765513",
-    "chars": 71
-  },
-  {
-    "no": 118,
-    "title": "一个 SVG 做成的鹈鹕骑车动画",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@eyadnour",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/eyadnour/status/2119899260606910886",
-    "page": "https://motiongit.com/community/fable52-eyadnour-910886",
-    "chars": 175
-  },
-  {
     "no": 119,
     "title": "Three.js 里的 Minecraft 式世界",
     "aspect": "16:9",
@@ -1426,30 +334,6 @@
     "x": "https://x.com/teortaxesTex/status/2119899511317225567",
     "page": "https://motiongit.com/community/fable52-teortaxestex-225567",
     "chars": 225
-  },
-  {
-    "no": 120,
-    "title": "一次生成的六组网站动效",
-    "aspect": "16:9",
-    "duration": "00:42",
-    "author": "@MaybeFlorent",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/MaybeFlorent/status/2119899685011792255",
-    "page": "https://motiongit.com/community/fable52-maybeflorent-792255",
-    "chars": 59
-  },
-  {
-    "no": 121,
-    "title": "暴风雨中的灯塔",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@rohit3a",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/rohit3a/status/2119899684999487954",
-    "page": "https://motiongit.com/community/fable52-rohit3a-487954",
-    "chars": 71
   },
   {
     "no": 122,
@@ -1464,18 +348,6 @@
     "chars": 406
   },
   {
-    "no": 123,
-    "title": "把口述的读后感变成一条视频",
-    "aspect": "16:9",
-    "duration": "01:29",
-    "author": "@buriedstupidity",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/buriedstupidity/status/2119900194540322870",
-    "page": "https://motiongit.com/community/fable52-buriedstupidity-322870",
-    "chars": 177
-  },
-  {
     "no": 124,
     "title": "凭一张照片复原的机械计时器",
     "aspect": "1:1",
@@ -1488,18 +360,6 @@
     "chars": 215
   },
   {
-    "no": 125,
-    "title": "浏览器里的 1v1 射击游戏 Gilt & Gutter",
-    "aspect": "16:9",
-    "duration": "01:00",
-    "author": "@kevin_t_ngo",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/kevin_t_ngo/status/2119900487688622171",
-    "page": "https://motiongit.com/community/fable52-kevin-t-ngo-622171",
-    "chars": 135
-  },
-  {
     "no": 126,
     "title": "83 秒、全由代码生成的动漫短片",
     "aspect": "16:9",
@@ -1510,18 +370,6 @@
     "x": "https://x.com/noisyb0y1/status/2119900528197218472",
     "page": "https://motiongit.com/community/fable52-noisyb0y1-218472",
     "chars": 543
-  },
-  {
-    "no": 127,
-    "title": "沉浸式古耶路撒冷 3D 模型",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@kplikethebird",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/kplikethebird/status/2119900775727902732",
-    "page": "https://motiongit.com/community/fable52-kplikethebird-902732",
-    "chars": 117
   },
   {
     "no": 128,
@@ -1596,18 +444,6 @@
     "chars": 265
   },
   {
-    "no": 134,
-    "title": "剪纸风的日出动画",
-    "aspect": "1:1",
-    "duration": "00:37",
-    "author": "@eluchocha",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/eluchocha/status/2119902302001635455",
-    "page": "https://motiongit.com/community/fable52-eluchocha-635455",
-    "chars": 89
-  },
-  {
     "no": 135,
     "title": "给 ChatGPT 四周年做的庆生片",
     "aspect": "16:9",
@@ -1632,18 +468,6 @@
     "chars": 273
   },
   {
-    "no": 137,
-    "title": "零件转个不停的小星球",
-    "aspect": "16:9",
-    "duration": "01:08",
-    "author": "@leoy_dev",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/leoy_dev/status/2119903166149922853",
-    "page": "https://motiongit.com/community/fable52-leoy-dev-922853",
-    "chars": 26
-  },
-  {
     "no": 138,
     "title": "自己做声音设计的合成器键盘短片",
     "aspect": "16:9",
@@ -1656,18 +480,6 @@
     "chars": 252
   },
   {
-    "no": 139,
-    "title": "一路滚进深海的落地页",
-    "aspect": "16:9",
-    "duration": "00:25",
-    "author": "@pratyushrungta",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/pratyushrungta/status/2119903348354945416",
-    "page": "https://motiongit.com/community/fable52-pratyushrungta-945416",
-    "chars": 78
-  },
-  {
     "no": 140,
     "title": "用 Blender 搭出的星球大战战场",
     "aspect": "16:9",
@@ -1678,18 +490,6 @@
     "x": "https://x.com/adityavg13/status/2119903463735799971",
     "page": "https://motiongit.com/community/fable52-adityavg13-799971",
     "chars": 202
-  },
-  {
-    "no": 141,
-    "title": "一次生成的像素风树林",
-    "aspect": "1:1",
-    "duration": "00:40",
-    "author": "@JBabaTalks",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/JBabaTalks/status/2119903489270694319",
-    "page": "https://motiongit.com/community/fable52-jbabatalks-694319",
-    "chars": 48
   },
   {
     "no": 142,
@@ -1716,54 +516,6 @@
     "chars": 440
   },
   {
-    "no": 144,
-    "title": "一条提示词做出的武士对决",
-    "aspect": "16:9",
-    "duration": "00:44",
-    "author": "@tymarsha",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/tymarsha/status/2119904015454810582",
-    "page": "https://motiongit.com/community/fable52-tymarsha-810582",
-    "chars": 42
-  },
-  {
-    "no": 145,
-    "title": "代码渲染的深海潜水",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@g_beyrouti",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/g_beyrouti/status/2119904386826780943",
-    "page": "https://motiongit.com/community/fable52-g-beyrouti-780943",
-    "chars": 57
-  },
-  {
-    "no": 146,
-    "title": "没有一张生成图的 46 秒短片",
-    "aspect": "9:16",
-    "duration": "00:46",
-    "author": "@cube__lol",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/cube__lol/status/2119904449556832554",
-    "page": "https://motiongit.com/community/fable52-cube-lol-832554",
-    "chars": 157
-  },
-  {
-    "no": 147,
-    "title": "一只猫唤醒了一台旧机器人",
-    "aspect": "16:9",
-    "duration": "00:40",
-    "author": "@EngMoElgaraihy",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/EngMoElgaraihy/status/2119904813718643141",
-    "page": "https://motiongit.com/community/fable52-engmoelgaraihy-643141",
-    "chars": 197
-  },
-  {
     "no": 148,
     "title": "不用视频模型做出的东京雨巷",
     "aspect": "16:9",
@@ -1774,30 +526,6 @@
     "x": "https://x.com/higgsfield_ai/status/2119905141822484595",
     "page": "https://motiongit.com/community/fable52-higgsfield-ai-484595",
     "chars": 241
-  },
-  {
-    "no": 149,
-    "title": "体素风日式茶庭",
-    "aspect": "16:9",
-    "duration": "01:00",
-    "author": "@MooncastOnline",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/MooncastOnline/status/2119905190254145963",
-    "page": "https://motiongit.com/community/fable52-mooncastonline-145963",
-    "chars": 193
-  },
-  {
-    "no": 150,
-    "title": "在手机上跑的 AR 对战小游戏",
-    "aspect": "9:16",
-    "duration": "00:20",
-    "author": "@evrentkg",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/evrentkg/status/2119905501601272283",
-    "page": "https://motiongit.com/community/fable52-evrentkg-272283",
-    "chars": 173
   },
   {
     "no": 151,
@@ -1824,42 +552,6 @@
     "chars": 227
   },
   {
-    "no": 153,
-    "title": "重制的 ASCII 地牢动画",
-    "aspect": "16:9",
-    "duration": "00:08",
-    "author": "@josendev",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/josendev/status/2119906280118845704",
-    "page": "https://motiongit.com/community/fable52-josendev-845704",
-    "chars": 41
-  },
-  {
-    "no": 154,
-    "title": "让代码开口说话的共振峰合成器",
-    "aspect": "16:9",
-    "duration": "00:14",
-    "author": "@higgsfield_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/higgsfield_ai/status/2119906332077957629",
-    "page": "https://motiongit.com/community/fable52-higgsfield-ai-957629",
-    "chars": 138
-  },
-  {
-    "no": 155,
-    "title": "纯代码搭出的墨西哥城集市",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@higgsfield_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/higgsfield_ai/status/2119906341078945977",
-    "page": "https://motiongit.com/community/fable52-higgsfield-ai-945977",
-    "chars": 192
-  },
-  {
     "no": 156,
     "title": "不用 3D 软件，从零写的光线追踪器",
     "aspect": "16:9",
@@ -1870,90 +562,6 @@
     "x": "https://x.com/fuoeba/status/2119906486017307074",
     "page": "https://motiongit.com/community/fable52-fuoeba-307074",
     "chars": 468
-  },
-  {
-    "no": 157,
-    "title": "翻新 Mac 的发布片",
-    "aspect": "16:9",
-    "duration": "00:54",
-    "author": "@geniusyinka",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/geniusyinka/status/2119906654149832704",
-    "page": "https://motiongit.com/community/fable52-geniusyinka-832704",
-    "chars": 158
-  },
-  {
-    "no": 158,
-    "title": "细节满满的体素宝塔",
-    "aspect": "16:9",
-    "duration": "00:47",
-    "author": "@LuminaBench",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/LuminaBench/status/2119907096636657696",
-    "page": "https://motiongit.com/community/fable52-luminabench-657696",
-    "chars": 58
-  },
-  {
-    "no": 159,
-    "title": "用日语讲清天空为什么是蓝的",
-    "aspect": "16:9",
-    "duration": "00:55",
-    "author": "@yzr_koba",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/yzr_koba/status/2119907670077722932",
-    "page": "https://motiongit.com/community/fable52-yzr-koba-722932",
-    "chars": 74
-  },
-  {
-    "no": 160,
-    "title": "从零写出来的会唱歌的合成器",
-    "aspect": "16:9",
-    "duration": "00:50",
-    "author": "@higgsfield_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/higgsfield_ai/status/2119907675265987047",
-    "page": "https://motiongit.com/community/fable52-higgsfield-ai-987047",
-    "chars": 116
-  },
-  {
-    "no": 161,
-    "title": "苍蝇眼里的世界",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@higgsfield_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2 · Three.js",
-    "x": "https://x.com/higgsfield_ai/status/2119907841599496421",
-    "page": "https://motiongit.com/community/fable52-higgsfield-ai-496421",
-    "chars": 96
-  },
-  {
-    "no": 162,
-    "title": "藏着一片深海的音量滑块",
-    "aspect": "16:9",
-    "duration": "00:50",
-    "author": "@Elizaveta_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/Elizaveta_ai/status/2119907947132125485",
-    "page": "https://motiongit.com/community/fable52-elizaveta-ai-125485",
-    "chars": 142
-  },
-  {
-    "no": 163,
-    "title": "一张平面草图变成带贴图的 3D 房间",
-    "aspect": "16:9",
-    "duration": "00:14",
-    "author": "@higgsfield_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/higgsfield_ai/status/2119908486880342326",
-    "page": "https://motiongit.com/community/fable52-higgsfield-ai-342326",
-    "chars": 154
   },
   {
     "no": 164,
@@ -2016,102 +624,6 @@
     "chars": 244
   },
   {
-    "no": 169,
-    "title": "逐帧对上口型的语音",
-    "aspect": "16:9",
-    "duration": "00:19",
-    "author": "@higgsfield_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/higgsfield_ai/status/2119909938969580024",
-    "page": "https://motiongit.com/community/fable52-higgsfield-ai-580024",
-    "chars": 146
-  },
-  {
-    "no": 170,
-    "title": "15 分钟做出的 CRM 产品片",
-    "aspect": "16:9",
-    "duration": "01:21",
-    "author": "@hugo_grndd",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/hugo_grndd/status/2119909979381723615",
-    "page": "https://motiongit.com/community/fable52-hugo-grndd-723615",
-    "chars": 53
-  },
-  {
-    "no": 171,
-    "title": "用 Three.js 重建的 1940 年巴黎",
-    "aspect": "16:9",
-    "duration": "00:23",
-    "author": "@higgsfield_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2 · Three.js",
-    "x": "https://x.com/higgsfield_ai/status/2119910344998912507",
-    "page": "https://motiongit.com/community/fable52-higgsfield-ai-912507",
-    "chars": 149
-  },
-  {
-    "no": 172,
-    "title": "飞进一座旋涡星系",
-    "aspect": "16:9",
-    "duration": "00:08",
-    "author": "@handsher_NGU",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/handsher_NGU/status/2119910478025789655",
-    "page": "https://motiongit.com/community/fable52-handsher-ngu-789655",
-    "chars": 64
-  },
-  {
-    "no": 173,
-    "title": "Fable 5.2 给自己做的发布动画",
-    "aspect": "16:9",
-    "duration": "01:00",
-    "author": "@grafikcem",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/grafikcem/status/2119910525064937806",
-    "page": "https://motiongit.com/community/fable52-grafikcem-937806",
-    "chars": 135
-  },
-  {
-    "no": 174,
-    "title": "歌词卡点的动漫风音乐视频",
-    "aspect": "16:9",
-    "duration": "00:37",
-    "author": "@WesRoth",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/WesRoth/status/2119911161386934330",
-    "page": "https://motiongit.com/community/fable52-wesroth-934330",
-    "chars": 113
-  },
-  {
-    "no": 175,
-    "title": "Vela AI 的完整产品发布动画",
-    "aspect": "16:9",
-    "duration": "00:40",
-    "author": "@ercankeskinx",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/ercankeskinx/status/2120147659306713531",
-    "page": "https://motiongit.com/community/fable52-ercankeskinx-713531",
-    "chars": 36
-  },
-  {
-    "no": 176,
-    "title": "AI 宣布接管软件工程的动效短片",
-    "aspect": "9:16",
-    "duration": "00:47",
-    "author": "@iamwesleysmits",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2",
-    "x": "https://x.com/iamwesleysmits/status/2120230414568599912",
-    "page": "https://motiongit.com/community/fable52-iamwesleysmits-599912",
-    "chars": 184
-  },
-  {
     "no": 177,
     "title": "走进细节丰富的五十年代住宅",
     "aspect": "16:9",
@@ -2122,18 +634,6 @@
     "x": "https://x.com/calebfahlgren/status/2120680918914601165",
     "page": "https://motiongit.com/community/fable52-calebfahlgren-601165",
     "chars": 289
-  },
-  {
-    "no": 178,
-    "title": "双龙在山谷上空交战",
-    "aspect": "16:9",
-    "duration": "01:25",
-    "author": "@chetaslua",
-    "model": "Claude Opus 5.5",
-    "stack": "Fable 5.2 · Three.js",
-    "x": "https://x.com/chetaslua/status/2121176151234330707",
-    "page": "https://motiongit.com/community/fable52-chetaslua-330707",
-    "chars": 69
   },
   {
     "no": 179,
@@ -2148,42 +648,6 @@
     "chars": 2494
   },
   {
-    "no": 180,
-    "title": "HTML 应用演示与时间轴",
-    "aspect": "16:9",
-    "duration": "00:31",
-    "author": "@MengTo",
-    "model": "Claude Opus 5.5",
-    "stack": "HTML · UI",
-    "x": "https://x.com/MengTo/status/2112843787777249661",
-    "page": "https://motiongit.com/community/pm-mengto-a7f4679",
-    "chars": 46
-  },
-  {
-    "no": 181,
-    "title": "TasteSkill 仪表盘动态展示",
-    "aspect": "16:9",
-    "duration": "00:47",
-    "author": "@LexnLin",
-    "model": "Claude Opus 5.5",
-    "stack": "HTML · UI",
-    "x": "https://x.com/LexnLin/status/2112674349132194185",
-    "page": "https://motiongit.com/community/pm-lexnlin-f9b3bd8",
-    "chars": 86
-  },
-  {
-    "no": 183,
-    "title": "白球与键盘界面动效",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@naomixbt",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/rossaxbt/status/2108933141406638456",
-    "page": "https://motiongit.com/community/pm-rossaxbt-94583b",
-    "chars": 0
-  },
-  {
     "no": 184,
     "title": "像素吉祥物游戏开场",
     "aspect": "16:9",
@@ -2196,30 +660,6 @@
     "chars": 219
   },
   {
-    "no": 185,
-    "title": "社交增长分析产品片",
-    "aspect": "16:9",
-    "duration": "00:23",
-    "author": "@meetarno",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/meetarno/status/2102934732203782464",
-    "page": "https://motiongit.com/community/meetarno-782464",
-    "chars": 145
-  },
-  {
-    "no": 186,
-    "title": "湖上小舟三维场景",
-    "aspect": "16:9",
-    "duration": "00:59",
-    "author": "@EngMoElgaraihy",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/EngMoElgaraihy/status/2103038655178694832",
-    "page": "https://motiongit.com/community/engmoelgaraihy-694832",
-    "chars": 134
-  },
-  {
     "no": 187,
     "title": "雾中小刺猬动画短片",
     "aspect": "16:9",
@@ -2230,18 +670,6 @@
     "x": "https://x.com/superalesha/status/2103052154931970412",
     "page": "https://motiongit.com/community/superalesha-970412",
     "chars": 1006
-  },
-  {
-    "no": 188,
-    "title": "代码编辑器里的小驼鹿",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@p_trawka",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/1234lust/status/2103073554581671954",
-    "page": "https://motiongit.com/community/1234lust-671954",
-    "chars": 121
   },
   {
     "no": 189,
@@ -2328,18 +756,6 @@
     "chars": 306
   },
   {
-    "no": 196,
-    "title": "月球漫步舞蹈循环",
-    "aspect": "9:16",
-    "duration": "00:15",
-    "author": "@otatechie",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/otatechie/status/2103257988895035448",
-    "page": "https://motiongit.com/community/otatechie-035448",
-    "chars": 170
-  },
-  {
     "no": 197,
     "title": "末日博士积木搭建",
     "aspect": "16:9",
@@ -2350,18 +766,6 @@
     "x": "https://x.com/SammmAing/status/2103280356371702076",
     "page": "https://motiongit.com/community/sammmaing-702076",
     "chars": 413
-  },
-  {
-    "no": 198,
-    "title": "从房间到夸克的尺度旅程",
-    "aspect": "16:9",
-    "duration": "03:29",
-    "author": "@VictorTaelin",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/VictorTaelin/status/2103299766473875778",
-    "page": "https://motiongit.com/community/victortaelin-875778",
-    "chars": 176
   },
   {
     "no": 199,
@@ -2398,18 +802,6 @@
     "x": "https://x.com/CurieuxExplorer/status/2103373314354016717",
     "page": "https://motiongit.com/community/curieuxexplorer-016717",
     "chars": 1559
-  },
-  {
-    "no": 202,
-    "title": "人口弹珠数据动画",
-    "aspect": "9:16",
-    "duration": "00:59",
-    "author": "@rneayan",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/rneayan/status/2103400657856417829",
-    "page": "https://motiongit.com/community/rneayan-417829",
-    "chars": 178
   },
   {
     "no": 203,
@@ -2472,18 +864,6 @@
     "chars": 484
   },
   {
-    "no": 208,
-    "title": "轨道图书室低保真循环",
-    "aspect": "16:9",
-    "duration": "10:00",
-    "author": "@_drishtantk",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/_drishtantk/status/2103448068423356656",
-    "page": "https://motiongit.com/community/drishtantk-356656",
-    "chars": 105
-  },
-  {
     "no": 209,
     "title": "日文打字游戏宣传片",
     "aspect": "16:9",
@@ -2518,18 +898,6 @@
     "x": "https://x.com/hakimieiqbal/status/2103456326227496991",
     "page": "https://motiongit.com/community/hakimieiqbal-762926",
     "chars": 225
-  },
-  {
-    "no": 212,
-    "title": "霓虹歌词与时间主题",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@Kisalay_",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/Kisalay_/status/2103479649728921896",
-    "page": "https://motiongit.com/community/kisalay-921896",
-    "chars": 128
   },
   {
     "no": 213,
@@ -2614,30 +982,6 @@
     "x": "https://x.com/yama_kiyo/status/2103740786177134910",
     "page": "https://motiongit.com/community/yama-kiyo-134910",
     "chars": 115
-  },
-  {
-    "no": 221,
-    "title": "设计师个人介绍",
-    "aspect": "9:16",
-    "duration": "00:15",
-    "author": "@yuyudora622",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/yuyudora622/status/2103742104761676206",
-    "page": "https://motiongit.com/community/yuyudora622-858156",
-    "chars": 131
-  },
-  {
-    "no": 222,
-    "title": "黑底几何歌词动画",
-    "aspect": "9:16",
-    "duration": "00:47",
-    "author": "@kurahu_capten",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/kurahu_capten/status/2103741636635496583",
-    "page": "https://motiongit.com/community/kurahu-capten-054506",
-    "chars": 195
   },
   {
     "no": 223,
@@ -2748,18 +1092,6 @@
     "chars": 291
   },
   {
-    "no": 233,
-    "title": "普罗米修斯取火故事",
-    "aspect": "16:9",
-    "duration": "03:14",
-    "author": "@IliaReingold",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/IliaReingold/status/2103988928621486492",
-    "page": "https://motiongit.com/community/iliareingold-486492",
-    "chars": 167
-  },
-  {
     "no": 234,
     "title": "技术变革叙事宣传片",
     "aspect": "16:9",
@@ -2832,42 +1164,6 @@
     "chars": 539
   },
   {
-    "no": 240,
-    "title": "从皮肤到细胞的微观旅程",
-    "aspect": "16:9",
-    "duration": "02:30",
-    "author": "@CurieuxExplorer",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/CurieuxExplorer/status/2104108154506408141",
-    "page": "https://motiongit.com/community/curieuxexplorer-408141",
-    "chars": 119
-  },
-  {
-    "no": 241,
-    "title": "色轮与色彩和谐",
-    "aspect": "16:9",
-    "duration": "00:22",
-    "author": "@koldo2k",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/koldo2k/status/2104114329322704965",
-    "page": "https://motiongit.com/community/koldo2k-741714",
-    "chars": 163
-  },
-  {
-    "no": 242,
-    "title": "个人艺术作品集展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@nonbiri_AI",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/nonbiri_AI/status/2104122410027110674",
-    "page": "https://motiongit.com/community/nonbiri-ai-110674",
-    "chars": 88
-  },
-  {
     "no": 243,
     "title": "桌面组件极简宣传片",
     "aspect": "1:1",
@@ -2892,18 +1188,6 @@
     "chars": 571
   },
   {
-    "no": 245,
-    "title": "桌面代理跨设备宣传片",
-    "aspect": "16:9",
-    "duration": "00:32",
-    "author": "@ryan_morr",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/ryan_morr/status/2104249941136666741",
-    "page": "https://motiongit.com/community/ryan-morr-666741",
-    "chars": 171
-  },
-  {
     "no": 246,
     "title": "蜡笔钢琴房音乐循环",
     "aspect": "16:9",
@@ -2914,42 +1198,6 @@
     "x": "https://x.com/0xCodez/status/2104257855142474136",
     "page": "https://motiongit.com/community/0xcodez-474136",
     "chars": 700
-  },
-  {
-    "no": 247,
-    "title": "未来城市三维巡游",
-    "aspect": "16:9",
-    "duration": "00:23",
-    "author": "@Muhamma61700589",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/Muhamma61700589/status/2104276129381220369",
-    "page": "https://motiongit.com/community/muhamma61700589-512003",
-    "chars": 133
-  },
-  {
-    "no": 248,
-    "title": "好奇心与长期创造",
-    "aspect": "16:9",
-    "duration": "03:05",
-    "author": "@rohanpaul_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/rohanpaul_ai/status/2104352205176500542",
-    "page": "https://motiongit.com/community/rohanpaul-ai-500542",
-    "chars": 135
-  },
-  {
-    "no": 249,
-    "title": "天气精灵应用宣传片",
-    "aspect": "9:16",
-    "duration": "00:31",
-    "author": "@RiverRoadLabs",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/RiverRoadLabs/status/2104388651287269620",
-    "page": "https://motiongit.com/community/riverroadlabs-269620",
-    "chars": 83
   },
   {
     "no": 251,
@@ -2974,30 +1222,6 @@
     "x": "https://x.com/gandamu_ml/status/2104402167906124280",
     "page": "https://motiongit.com/community/gandamu-ml-124280",
     "chars": 221
-  },
-  {
-    "no": 253,
-    "title": "走出恐惧的手绘短片",
-    "aspect": "16:9",
-    "duration": "02:16",
-    "author": "@oxpsats",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/oxpsats/status/2104462072344182908",
-    "page": "https://motiongit.com/community/oxpsats-182908",
-    "chars": 89
-  },
-  {
-    "no": 254,
-    "title": "习惯跟踪产品发布片",
-    "aspect": "1:1",
-    "duration": "00:22",
-    "author": "@punit_io",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/punit_io/status/2104467016719774112",
-    "page": "https://motiongit.com/community/punit-io-584518",
-    "chars": 194
   },
   {
     "no": 255,
@@ -3048,18 +1272,6 @@
     "chars": 388
   },
   {
-    "no": 259,
-    "title": "炼金术动态设计秀",
-    "aspect": "16:9",
-    "duration": "00:13",
-    "author": "@dotey",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/dotey/status/2104649290668773568",
-    "page": "https://motiongit.com/community/dotey-773568",
-    "chars": 33
-  },
-  {
     "no": 260,
     "title": "音乐播放器界面动效",
     "aspect": "1:1",
@@ -3082,30 +1294,6 @@
     "x": "https://x.com/saltyAom/status/2104677989728620933",
     "page": "https://motiongit.com/community/saltyaom-620933",
     "chars": 258
-  },
-  {
-    "no": 262,
-    "title": "代码营销影片工作流",
-    "aspect": "16:9",
-    "duration": "01:35",
-    "author": "@charlessieg",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/charlessieg/status/2104688668405370949",
-    "page": "https://motiongit.com/community/charlessieg-370949",
-    "chars": 155
-  },
-  {
-    "no": 263,
-    "title": "超现实主义插画短片",
-    "aspect": "9:16",
-    "duration": "02:00",
-    "author": "@Lalulu_create",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/Lalulu_create/status/2104719121783091362",
-    "page": "https://motiongit.com/community/lalulu-create-091362",
-    "chars": 103
   },
   {
     "no": 264,
@@ -3156,30 +1344,6 @@
     "chars": 251
   },
   {
-    "no": 268,
-    "title": "显卡芯片微观巡游",
-    "aspect": "1:1",
-    "duration": "00:48",
-    "author": "@btc5887899",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/btc5887899/status/2104786451980288258",
-    "page": "https://motiongit.com/community/btc5887899-288258",
-    "chars": 89
-  },
-  {
-    "no": 269,
-    "title": "友谊与大脑的科学",
-    "aspect": "16:9",
-    "duration": "01:00",
-    "author": "@CurieuxExplorer",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/CurieuxExplorer/status/2104801713840590917",
-    "page": "https://motiongit.com/community/curieuxexplorer-590917",
-    "chars": 146
-  },
-  {
     "no": 270,
     "title": "黑夜水墨生成短片",
     "aspect": "16:9",
@@ -3190,30 +1354,6 @@
     "x": "https://x.com/obydulme/status/2104802322518052905",
     "page": "https://motiongit.com/community/obydulme-052905",
     "chars": 236
-  },
-  {
-    "no": 271,
-    "title": "糖果心跳像素音乐片",
-    "aspect": "16:9",
-    "duration": "01:04",
-    "author": "@hahazwei",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/hahazwei/status/2104809910152425483",
-    "page": "https://motiongit.com/community/hahazwei-425483",
-    "chars": 81
-  },
-  {
-    "no": 272,
-    "title": "蝴蝶折纸品牌短片",
-    "aspect": "16:9",
-    "duration": "00:13",
-    "author": "@Vignesh_rav",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/Vignesh_rav/status/2104837895773417649",
-    "page": "https://motiongit.com/community/vignesh-rav-417649",
-    "chars": 141
   },
   {
     "no": 273,
@@ -3250,18 +1390,6 @@
     "x": "https://x.com/humzaakhalid/status/2104873596527231330",
     "page": "https://motiongit.com/community/humzaakhalid-011081",
     "chars": 266
-  },
-  {
-    "no": 276,
-    "title": "漫画与曲线音乐片",
-    "aspect": "16:9",
-    "duration": "00:45",
-    "author": "@abhinavflac",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/abhinavflac/status/2104881648886251740",
-    "page": "https://motiongit.com/community/abhinavflac-251740",
-    "chars": 177
   },
   {
     "no": 277,
@@ -3348,30 +1476,6 @@
     "chars": 265
   },
   {
-    "no": 284,
-    "title": "星舰飞行任务解析",
-    "aspect": "16:9",
-    "duration": "02:41",
-    "author": "@ViC305",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/ViC305/status/2105012737218617555",
-    "page": "https://motiongit.com/community/vic305-885957",
-    "chars": 136
-  },
-  {
-    "no": 285,
-    "title": "思考机器发展史",
-    "aspect": "16:9",
-    "duration": "01:00",
-    "author": "@jdverolme",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/jdverolme/status/2105012857993576738",
-    "page": "https://motiongit.com/community/jdverolme-302685",
-    "chars": 146
-  },
-  {
     "no": 286,
     "title": "板块断层与地震仿真",
     "aspect": "16:9",
@@ -3396,66 +1500,6 @@
     "chars": 1267
   },
   {
-    "no": 288,
-    "title": "像素水豚温泉场景",
-    "aspect": "1:1",
-    "duration": "01:37",
-    "author": "@filicroval",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/filicroval/status/2105048723768168898",
-    "page": "https://motiongit.com/community/filicroval-168898",
-    "chars": 95
-  },
-  {
-    "no": 289,
-    "title": "报纸拼贴叙事解释片",
-    "aspect": "16:9",
-    "duration": "01:31",
-    "author": "@X7mdNet",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/X7mdNet/status/2105177788043157811",
-    "page": "https://motiongit.com/community/x7mdnet-157811",
-    "chars": 177
-  },
-  {
-    "no": 290,
-    "title": "太阳系与银河科普",
-    "aspect": "16:9",
-    "duration": "03:20",
-    "author": "@Grace_sunnyy",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/Grace_sunnyy/status/2105180179836576206",
-    "page": "https://motiongit.com/community/grace-sunnyy-486816",
-    "chars": 84
-  },
-  {
-    "no": 291,
-    "title": "推理加速产品发布片",
-    "aspect": "16:9",
-    "duration": "00:26",
-    "author": "@q970270495",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/q970270495/status/2105233470574497923",
-    "page": "https://motiongit.com/community/q970270495-497923",
-    "chars": 81
-  },
-  {
-    "no": 292,
-    "title": "贝雷帽毛毡小角色",
-    "aspect": "16:9",
-    "duration": "00:19",
-    "author": "@JakubAntowski",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/JakubAntowski/status/2105245039521628213",
-    "page": "https://motiongit.com/community/jakubantowski-020905",
-    "chars": 161
-  },
-  {
     "no": 293,
     "title": "从像素到未来的游戏史",
     "aspect": "16:9",
@@ -3468,18 +1512,6 @@
     "chars": 420
   },
   {
-    "no": 294,
-    "title": "紫色设计活动宣传片",
-    "aspect": "1:1",
-    "duration": "00:23",
-    "author": "@johncodunayo",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/johncodunayo/status/2105270766996701686",
-    "page": "https://motiongit.com/community/johncodunayo-560372",
-    "chars": 181
-  },
-  {
     "no": 295,
     "title": "现代房屋建造动画",
     "aspect": "16:9",
@@ -3490,18 +1522,6 @@
     "x": "https://x.com/techartist_/status/2105350783416021472",
     "page": "https://motiongit.com/community/techartist-021472",
     "chars": 237
-  },
-  {
-    "no": 296,
-    "title": "粒子云交互实验",
-    "aspect": "16:9",
-    "duration": "00:33",
-    "author": "@chudry223",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/chudry223/status/2105374954195657142",
-    "page": "https://motiongit.com/community/chudry223-657142",
-    "chars": 126
   },
   {
     "no": 297,
@@ -3540,18 +1560,6 @@
     "chars": 93
   },
   {
-    "no": 300,
-    "title": "水墨绘画交互对比",
-    "aspect": "16:9",
-    "duration": "00:25",
-    "author": "@YouWareAI",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/YouWareAI/status/2105656935622259061",
-    "page": "https://motiongit.com/community/youwareai-259061",
-    "chars": 129
-  },
-  {
     "no": 301,
     "title": "桌面录屏工具宣传片",
     "aspect": "16:9",
@@ -3574,18 +1582,6 @@
     "x": "https://x.com/Gdgtify/status/2105669567036989608",
     "page": "https://motiongit.com/community/gdgtify-989608",
     "chars": 4694
-  },
-  {
-    "no": 303,
-    "title": "未来已来的科技动效",
-    "aspect": "16:9",
-    "duration": "01:02",
-    "author": "@renmu2017",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/renmu2017/status/2105671467962950000",
-    "page": "https://motiongit.com/community/renmu2017-477264",
-    "chars": 87
   },
   {
     "no": 304,
@@ -3672,18 +1668,6 @@
     "chars": 153
   },
   {
-    "no": 311,
-    "title": "蒸汽机工作原理",
-    "aspect": "16:9",
-    "duration": "02:05",
-    "author": "@testlandblog",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/testlandblog/status/2105991032571617500",
-    "page": "https://motiongit.com/community/testlandblog-617500",
-    "chars": 94
-  },
-  {
     "no": 312,
     "title": "伽利略最速降线",
     "aspect": "16:9",
@@ -3768,18 +1752,6 @@
     "chars": 518
   },
   {
-    "no": 319,
-    "title": "小猫电影工作室",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@flxrnc",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/flxrnc/status/2106434118640619627",
-    "page": "https://motiongit.com/community/flxrnc-619627",
-    "chars": 186
-  },
-  {
     "no": 320,
     "title": "火箭升空轨迹仿真",
     "aspect": "16:9",
@@ -3802,54 +1774,6 @@
     "x": "https://x.com/tarunyadav9761/status/2106435688292053244",
     "page": "https://motiongit.com/community/tarunyadav9761-053244",
     "chars": 385
-  },
-  {
-    "no": 322,
-    "title": "尼莫点地理数据动画",
-    "aspect": "9:16",
-    "duration": "01:11",
-    "author": "@hariBuilds_",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/hariBuilds_/status/2106440528435007643",
-    "page": "https://motiongit.com/community/haribuilds-007643",
-    "chars": 171
-  },
-  {
-    "no": 323,
-    "title": "信念的纸张诗意短片",
-    "aspect": "9:16",
-    "duration": "00:41",
-    "author": "@paripune",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/paripune/status/2106458692669657175",
-    "page": "https://motiongit.com/community/paripune-657175",
-    "chars": 182
-  },
-  {
-    "no": 324,
-    "title": "时代广场广告竞价片",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@riyadbkhsh",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/riyadbkhsh/status/2106467130963300736",
-    "page": "https://motiongit.com/community/riyadbkhsh-300736",
-    "chars": 193
-  },
-  {
-    "no": 325,
-    "title": "五层塔建筑搭建",
-    "aspect": "16:9",
-    "duration": "00:19",
-    "author": "@dan__proggg",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/dan__proggg/status/2106477834873274533",
-    "page": "https://motiongit.com/community/dan-proggg-274533",
-    "chars": 158
   },
   {
     "no": 326,
@@ -3924,18 +1848,6 @@
     "chars": 262
   },
   {
-    "no": 332,
-    "title": "从史前到太空的像素史",
-    "aspect": "16:9",
-    "duration": "06:07",
-    "author": "@xodud_rkd",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/xodud_rkd/status/2106732228181160324",
-    "page": "https://motiongit.com/community/xodud-rkd-160324",
-    "chars": 93
-  },
-  {
     "no": 333,
     "title": "线稿到实景产品片",
     "aspect": "16:9",
@@ -3960,30 +1872,6 @@
     "chars": 2791
   },
   {
-    "no": 335,
-    "title": "鹈鹕骑车像素循环",
-    "aspect": "9:16",
-    "duration": "00:16",
-    "author": "@SadAlbert10",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/SadAlbert10/status/2106789700807856416",
-    "page": "https://motiongit.com/community/sadalbert10-856416",
-    "chars": 120
-  },
-  {
-    "no": 336,
-    "title": "耐心与创造的故事",
-    "aspect": "16:9",
-    "duration": "03:49",
-    "author": "@YanivM79",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/YanivM79/status/2106720729265795579",
-    "page": "https://motiongit.com/community/yanivm79-158103",
-    "chars": 130
-  },
-  {
     "no": 337,
     "title": "啤酒节小角色动画",
     "aspect": "1:1",
@@ -3994,30 +1882,6 @@
     "x": "https://x.com/uiNerd/status/2106842274537635877",
     "page": "https://motiongit.com/community/uinerd-635877",
     "chars": 254
-  },
-  {
-    "no": 338,
-    "title": "仓储物流三维仿真",
-    "aspect": "16:9",
-    "duration": "01:03",
-    "author": "@konstantinsaifo",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/konstantinsaifo/status/2106855420237169107",
-    "page": "https://motiongit.com/community/konstantinsaifo-169107",
-    "chars": 130
-  },
-  {
-    "no": 339,
-    "title": "人工智能节拍歌词",
-    "aspect": "16:9",
-    "duration": "04:30",
-    "author": "@FinanceYF5",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/FinanceYF5/status/2106971886429364625",
-    "page": "https://motiongit.com/community/financeyf5-462150",
-    "chars": 115
   },
   {
     "no": 340,
@@ -4068,18 +1932,6 @@
     "chars": 1335
   },
   {
-    "no": 344,
-    "title": "学习教练产品演示",
-    "aspect": "9:16",
-    "duration": "02:15",
-    "author": "@ligayabeebe",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/ligayabeebe/status/2107088216071323995",
-    "page": "https://motiongit.com/community/ligayabeebe-323995",
-    "chars": 153
-  },
-  {
     "no": 345,
     "title": "笔记发布插件宣传片",
     "aspect": "16:9",
@@ -4102,18 +1954,6 @@
     "x": "https://x.com/AiDinzeo/status/2107126979841708182",
     "page": "https://motiongit.com/community/aidinzeo-708182",
     "chars": 229
-  },
-  {
-    "no": 347,
-    "title": "跨平台数据流程产品片",
-    "aspect": "16:9",
-    "duration": "03:24",
-    "author": "@nilou_salehi",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/nilou_salehi/status/2107184179947458567",
-    "page": "https://motiongit.com/community/nilou-salehi-458567",
-    "chars": 119
   },
   {
     "no": 348,
@@ -4200,18 +2040,6 @@
     "chars": 215
   },
   {
-    "no": 355,
-    "title": "程序生成炸鸡厨房",
-    "aspect": "16:9",
-    "duration": "00:24",
-    "author": "@llama3dstudio",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/llama3dstudio/status/2107504609207918962",
-    "page": "https://motiongit.com/community/llama3dstudio-918962",
-    "chars": 125
-  },
-  {
     "no": 356,
     "title": "书房多米诺机关",
     "aspect": "16:9",
@@ -4222,18 +2050,6 @@
     "x": "https://x.com/techartist_/status/2107514291213697078",
     "page": "https://motiongit.com/community/techartist-697078",
     "chars": 248
-  },
-  {
-    "no": 357,
-    "title": "草地奶牛物理动画",
-    "aspect": "16:9",
-    "duration": "00:25",
-    "author": "@atif_0075",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/atif_0075/status/2107568937764639088",
-    "page": "https://motiongit.com/community/atif-0075-639088",
-    "chars": 191
   },
   {
     "no": 358,
@@ -4270,30 +2086,6 @@
     "x": "https://x.com/nakazakifam/status/2107715000227831964",
     "page": "https://motiongit.com/community/nakazakifam-831964",
     "chars": 170
-  },
-  {
-    "no": 361,
-    "title": "冰封记忆文字短片",
-    "aspect": "16:9",
-    "duration": "01:26",
-    "author": "@aicreataro",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/aicreataro/status/2107794785188864070",
-    "page": "https://motiongit.com/community/aicreataro-864070",
-    "chars": 135
-  },
-  {
-    "no": 362,
-    "title": "黑胶唱片音乐卡片",
-    "aspect": "16:9",
-    "duration": "00:14",
-    "author": "@tkz_aiart",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/tkz_aiart/status/2107799962037911786",
-    "page": "https://motiongit.com/community/tkz-aiart-864352",
-    "chars": 138
   },
   {
     "no": 363,
@@ -4380,18 +2172,6 @@
     "chars": 346
   },
   {
-    "no": 370,
-    "title": "社交营销代理发布片",
-    "aspect": "16:9",
-    "duration": "00:46",
-    "author": "@wilzerjb",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/wilzerjb/status/2107892042320007630",
-    "page": "https://motiongit.com/community/wilzerjb-007630",
-    "chars": 61
-  },
-  {
     "no": 371,
     "title": "搜索框生长与输入",
     "aspect": "16:9",
@@ -4402,30 +2182,6 @@
     "x": "https://x.com/cgclick/status/2107906341243081068",
     "page": "https://motiongit.com/community/cgclick-497325",
     "chars": 271
-  },
-  {
-    "no": 372,
-    "title": "桌面黏土场景四屏对比",
-    "aspect": "16:9",
-    "duration": "00:12",
-    "author": "@wikiwayne",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/wikiwayne/status/2107951058584486055",
-    "page": "https://motiongit.com/community/wikiwayne-486055",
-    "chars": 190
-  },
-  {
-    "no": 373,
-    "title": "黏土桌面动画对比",
-    "aspect": "16:9",
-    "duration": "01:06",
-    "author": "@wikiwayne",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/wikiwayne/status/2108025937212080350",
-    "page": "https://motiongit.com/community/wikiwayne-080350",
-    "chars": 181
   },
   {
     "no": 374,
@@ -4452,18 +2208,6 @@
     "chars": 134
   },
   {
-    "no": 376,
-    "title": "人工智能演化史",
-    "aspect": "16:9",
-    "duration": "02:03",
-    "author": "@btcup99",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/btcup99/status/2108152460523311469",
-    "page": "https://motiongit.com/community/btcup99-311469",
-    "chars": 87
-  },
-  {
     "no": 377,
     "title": "梦想之形三维艺术",
     "aspect": "16:9",
@@ -4486,18 +2230,6 @@
     "x": "https://x.com/0xverdao/status/2108188411844776363",
     "page": "https://motiongit.com/community/0xverdao-776363",
     "chars": 295
-  },
-  {
-    "no": 380,
-    "title": "山路追车分镜动画",
-    "aspect": "16:9",
-    "duration": "00:16",
-    "author": "@tonysurix",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/tonysurix/status/2108230699224596746",
-    "page": "https://motiongit.com/community/tonysurix-596746",
-    "chars": 136
   },
   {
     "no": 381,
@@ -4560,18 +2292,6 @@
     "chars": 464
   },
   {
-    "no": 386,
-    "title": "音画响应渲染引擎",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@BuildFastWithAI",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/BuildFastWithAI/status/2108403445304844291",
-    "page": "https://motiongit.com/community/buildfastwithai-844291",
-    "chars": 190
-  },
-  {
     "no": 387,
     "title": "刹车踏板应力解析",
     "aspect": "16:9",
@@ -4596,42 +2316,6 @@
     "chars": 138
   },
   {
-    "no": 389,
-    "title": "紫色评论组件发布片",
-    "aspect": "16:9",
-    "duration": "00:48",
-    "author": "@UtsavChopra30",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/UtsavChopra30/status/2108478302625071205",
-    "page": "https://motiongit.com/community/utsavchopra30-560359",
-    "chars": 145
-  },
-  {
-    "no": 390,
-    "title": "程序生成的大象",
-    "aspect": "16:9",
-    "duration": "00:43",
-    "author": "@Thusatharan",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/Thusatharan/status/2108511286795640926",
-    "page": "https://motiongit.com/community/thusatharan-640926",
-    "chars": 80
-  },
-  {
-    "no": 391,
-    "title": "一级方程式赛车进站",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@rubenssoto_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/rubenssoto_ai/status/2108512810774802657",
-    "page": "https://motiongit.com/community/rubenssoto-ai-802657",
-    "chars": 127
-  },
-  {
     "no": 392,
     "title": "交互式枯山水庭园",
     "aspect": "1:1",
@@ -4644,18 +2328,6 @@
     "chars": 518
   },
   {
-    "no": 393,
-    "title": "黄昏庄园与花园",
-    "aspect": "16:9",
-    "duration": "01:47",
-    "author": "@Thusatharan",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/Thusatharan/status/2108544807333433543",
-    "page": "https://motiongit.com/community/thusatharan-433543",
-    "chars": 179
-  },
-  {
     "no": 394,
     "title": "苹果产品进化史",
     "aspect": "16:9",
@@ -4666,30 +2338,6 @@
     "x": "https://x.com/aiRobertDaily/status/2108596616756416945",
     "page": "https://motiongit.com/community/airobertdaily-416945",
     "chars": 306
-  },
-  {
-    "no": 395,
-    "title": "云端城堡产品演示",
-    "aspect": "16:9",
-    "duration": "00:36",
-    "author": "@YouWareAI",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/YouWareAI/status/2108825604413870570",
-    "page": "https://motiongit.com/community/youwareai-300653",
-    "chars": 179
-  },
-  {
-    "no": 396,
-    "title": "彩色火山流体模拟",
-    "aspect": "16:9",
-    "duration": "00:37",
-    "author": "@pagustafsson",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/pagustafsson/status/2108936279081566609",
-    "page": "https://motiongit.com/community/pagustafsson-566609",
-    "chars": 182
   },
   {
     "no": 397,
@@ -4752,18 +2400,6 @@
     "chars": 793
   },
   {
-    "no": 402,
-    "title": "二维码编码与纠错",
-    "aspect": "16:9",
-    "duration": "01:46",
-    "author": "@eyadnour",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · audio",
-    "x": "https://x.com/eyadnour/status/2108314868189172216",
-    "page": "https://motiongit.com/community/eyadnour-172216",
-    "chars": 165
-  },
-  {
     "no": 403,
     "title": "涡扇发动机运行与拆解",
     "aspect": "16:9",
@@ -4786,18 +2422,6 @@
     "x": "https://x.com/aichrislee/status/2108709764817408244",
     "page": "https://motiongit.com/community/aichrislee-408244",
     "chars": 961
-  },
-  {
-    "no": 405,
-    "title": "雾中金门大桥",
-    "aspect": "16:9",
-    "duration": "00:25",
-    "author": "@MondemSuraj",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader",
-    "x": "https://x.com/MondemSuraj/status/2108716642540691517",
-    "page": "https://motiongit.com/community/mondemsuraj-691517",
-    "chars": 134
   },
   {
     "no": 406,
@@ -4872,30 +2496,6 @@
     "chars": 98
   },
   {
-    "no": 412,
-    "title": "网站状态管理",
-    "aspect": "16:9",
-    "duration": "00:13",
-    "author": "@wozu_co",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/wozu_co/status/2105662660779893062",
-    "page": "https://motiongit.com/community/pm-wozu-co-242285",
-    "chars": 99
-  },
-  {
-    "no": 413,
-    "title": "SEO 自动化宣传",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@utopyaszx",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/utopyaszx/status/2104665591428624771",
-    "page": "https://motiongit.com/community/pm-utopyaszx-1b2f94",
-    "chars": 166
-  },
-  {
     "no": 414,
     "title": "开关与动效文字",
     "aspect": "16:9",
@@ -4908,30 +2508,6 @@
     "chars": 3367
   },
   {
-    "no": 415,
-    "title": "视频转录宣传",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@tstfully",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/tstfully/status/2104033772949680192",
-    "page": "https://motiongit.com/community/pm-tstfully-0aa6b4",
-    "chars": 83
-  },
-  {
-    "no": 416,
-    "title": "高彩音乐角色",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@_topi_003",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/_topi_003/status/2104088986969055288",
-    "page": "https://motiongit.com/community/pm-topi-003-b0e12c",
-    "chars": 84
-  },
-  {
     "no": 417,
     "title": "圆环文字作品集",
     "aspect": "16:9",
@@ -4942,18 +2518,6 @@
     "x": "https://x.com/_topi_003/status/2104086342204592443",
     "page": "https://motiongit.com/community/pm-topi-003-9ca6b5",
     "chars": 90
-  },
-  {
-    "no": 418,
-    "title": "深色模式主题",
-    "aspect": "9:16",
-    "duration": "00:25",
-    "author": "@thilina_a",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/thilina_a/status/2104455320424915273",
-    "page": "https://motiongit.com/community/pm-thilina-a-891c09",
-    "chars": 176
   },
   {
     "no": 421,
@@ -4992,30 +2556,6 @@
     "chars": 5800
   },
   {
-    "no": 425,
-    "title": "暗色立体光影",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@robj3d3",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/robj3d3/status/2107040421989994822",
-    "page": "https://motiongit.com/community/pm-robj3d3-b18fad",
-    "chars": 148
-  },
-  {
-    "no": 426,
-    "title": "社交发布拼贴",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@reyzostyle",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/reyzostyle/status/2105421514665542114",
-    "page": "https://motiongit.com/community/pm-reyzostyle-b55864",
-    "chars": 179
-  },
-  {
     "no": 427,
     "title": "黑色粒子微光",
     "aspect": "16:9",
@@ -5026,54 +2566,6 @@
     "x": "https://x.com/RebutonePress/status/2103478369245688099",
     "page": "https://motiongit.com/community/pm-rebutonepress-810f78",
     "chars": 105
-  },
-  {
-    "no": 428,
-    "title": "广告批量制作",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@quickdesignio",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/quickdesignio/status/2103617779857338399",
-    "page": "https://motiongit.com/community/pm-quickdesignio-dd93d0",
-    "chars": 152
-  },
-  {
-    "no": 429,
-    "title": "像素夕阳演讲",
-    "aspect": "16:9",
-    "duration": "00:26",
-    "author": "@PluginPlay__",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/PluginPlay__/status/2103910844677472343",
-    "page": "https://motiongit.com/community/pm-pluginplay-3d4006",
-    "chars": 125
-  },
-  {
-    "no": 430,
-    "title": "角色品牌服务",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@paulo_kombucha",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/paulo_kombucha/status/2104481235028283883",
-    "page": "https://motiongit.com/community/pm-paulo-kombucha-96431c",
-    "chars": 81
-  },
-  {
-    "no": 431,
-    "title": "头像美化宣传",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@oliahmed205",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/oliahmed205/status/2104679078465069378",
-    "page": "https://motiongit.com/community/pm-oliahmed205-3e31c4",
-    "chars": 127
   },
   {
     "no": 433,
@@ -5088,42 +2580,6 @@
     "chars": 10311
   },
   {
-    "no": 434,
-    "title": "信号曲线可视化",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@Math_files",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/Math_files/status/2104486181853610052",
-    "page": "https://motiongit.com/community/pm-math-files-39c9d0",
-    "chars": 197
-  },
-  {
-    "no": 435,
-    "title": "画廊与海报展示",
-    "aspect": "16:9",
-    "duration": "00:52",
-    "author": "@listudio",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/listudio/status/2104431418114023803",
-    "page": "https://motiongit.com/community/pm-listudio-820c7b",
-    "chars": 136
-  },
-  {
-    "no": 436,
-    "title": "代理编程流程",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@LexnLin",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/LexnLin/status/2106891315371737480",
-    "page": "https://motiongit.com/community/pm-lexnlin-6161a6",
-    "chars": 31
-  },
-  {
     "no": 437,
     "title": "抽象文字竖屏",
     "aspect": "9:16",
@@ -5136,42 +2592,6 @@
     "chars": 994
   },
   {
-    "no": 438,
-    "title": "彩色物件陈列",
-    "aspect": "16:9",
-    "duration": "01:11",
-    "author": "@lemomo_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/lemomo_ai/status/2104070024575242622",
-    "page": "https://motiongit.com/community/pm-lemomo-ai-0d9cff",
-    "chars": 169
-  },
-  {
-    "no": 439,
-    "title": "暗色查询栏变形",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@Jazzen_Chen",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/Jazzen_Chen/status/2103751442393894989",
-    "page": "https://motiongit.com/community/pm-jazzen-chen-4542ae",
-    "chars": 63
-  },
-  {
-    "no": 440,
-    "title": "算力融资宣传",
-    "aspect": "16:9",
-    "duration": "00:18",
-    "author": "@JayScambler",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/JayScambler/status/2104634653491495095",
-    "page": "https://motiongit.com/community/pm-jayscambler-3f8889",
-    "chars": 156
-  },
-  {
     "no": 441,
     "title": "品牌与界面展示",
     "aspect": "16:9",
@@ -5182,54 +2602,6 @@
     "x": "https://x.com/jacksonfall/status/2103925420211229164",
     "page": "https://motiongit.com/community/pm-jacksonfall-54b2ac",
     "chars": 246
-  },
-  {
-    "no": 442,
-    "title": "蓝色粒子曲面",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@ismailfahmi",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/ismailfahmi/status/2103557833153466403",
-    "page": "https://motiongit.com/community/pm-ismailfahmi-557268",
-    "chars": 160
-  },
-  {
-    "no": 443,
-    "title": "紫色动效文字",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@influencer_seo",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/influencer_seo/status/2104827314400026936",
-    "page": "https://motiongit.com/community/pm-influencer-seo-ce8c33",
-    "chars": 177
-  },
-  {
-    "no": 444,
-    "title": "像素互动作品集",
-    "aspect": "16:9",
-    "duration": "00:25",
-    "author": "@ibrahimwasim240",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/ibrahimwasim240/status/2103943233432940763",
-    "page": "https://motiongit.com/community/pm-ibrahimwasim240-809370",
-    "chars": 108
-  },
-  {
-    "no": 445,
-    "title": "圆形变立体球",
-    "aspect": "16:9",
-    "duration": "00:29",
-    "author": "@HBCoop_",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/HBCoop_/status/2107139305324122491",
-    "page": "https://motiongit.com/community/pm-hbcoop-de365c",
-    "chars": 96
   },
   {
     "no": 446,
@@ -5268,42 +2640,6 @@
     "chars": 206
   },
   {
-    "no": 450,
-    "title": "查询栏状态变形",
-    "aspect": "1:1",
-    "duration": "00:16",
-    "author": "@en______ra",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/en______ra/status/2104035188061986980",
-    "page": "https://motiongit.com/community/pm-en-ra-81c6dd",
-    "chars": 194
-  },
-  {
-    "no": 451,
-    "title": "进度条文字排版",
-    "aspect": "16:9",
-    "duration": "00:43",
-    "author": "@Devius_Maximus",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/Devius_Maximus/status/2105069053521887428",
-    "page": "https://motiongit.com/community/pm-devius-maximus-beab45",
-    "chars": 160
-  },
-  {
-    "no": 452,
-    "title": "餐饮周年展示",
-    "aspect": "1:1",
-    "duration": "00:10",
-    "author": "@deebeeeff",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/deebeeeff/status/2104952364365234301",
-    "page": "https://motiongit.com/community/pm-deebeeeff-50fcd0",
-    "chars": 96
-  },
-  {
     "no": 453,
     "title": "斐波那契弹簧",
     "aspect": "16:9",
@@ -5314,18 +2650,6 @@
     "x": "https://x.com/ddryo_loos/status/2105824736072925621",
     "page": "https://motiongit.com/community/pm-ddryo-loos-300829",
     "chars": 112
-  },
-  {
-    "no": 454,
-    "title": "字母与标志动效",
-    "aspect": "16:9",
-    "duration": "01:27",
-    "author": "@BuildFastWithAI",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/BuildFastWithAI/status/2104451249269780900",
-    "page": "https://motiongit.com/community/pm-buildfastwithai-53234e",
-    "chars": 82
   },
   {
     "no": 455,
@@ -5340,30 +2664,6 @@
     "chars": 203
   },
   {
-    "no": 456,
-    "title": "橄榄球游戏场景",
-    "aspect": "16:9",
-    "duration": "02:47",
-    "author": "@blueoctopusai",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/blueoctopusai/status/2105116391439270222",
-    "page": "https://motiongit.com/community/pm-blueoctopusai-dd17bd",
-    "chars": 80
-  },
-  {
-    "no": 457,
-    "title": "品牌动效作品集",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@arjunsh1607",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/arjunsh1607/status/2104295133432922126",
-    "page": "https://motiongit.com/community/pm-arjunsh1607-93005d",
-    "chars": 102
-  },
-  {
     "no": 459,
     "title": "Prompt Motion 网站展示",
     "aspect": "16:9",
@@ -5374,18 +2674,6 @@
     "x": "https://x.com/antonio_kodheli/status/2107518066615582893",
     "page": "https://motiongit.com/community/pm-antonio-kodheli-490109",
     "chars": 4024
-  },
-  {
-    "no": 460,
-    "title": "红色角色标志",
-    "aspect": "16:9",
-    "duration": "00:52",
-    "author": "@anthonyriera",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/anthonyriera/status/2103784508860305566",
-    "page": "https://motiongit.com/community/pm-anthonyriera-9b1b2a",
-    "chars": 102
   },
   {
     "no": 461,
@@ -5400,18 +2688,6 @@
     "chars": 252
   },
   {
-    "no": 462,
-    "title": "笔记应用宣传",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@agonaliu_",
-    "model": "Claude Opus 5.5",
-    "stack": "—",
-    "x": "https://x.com/agonaliu_/status/2104117465475326227",
-    "page": "https://motiongit.com/community/pm-agonaliu-466a8f",
-    "chars": 162
-  },
-  {
     "no": 463,
     "title": "日文漫画文字",
     "aspect": "9:16",
@@ -5422,18 +2698,6 @@
     "x": "https://x.com/ayumi_t820/status/2104807505297871023",
     "page": "https://motiongit.com/community/ayumi-t820-871023",
     "chars": 148
-  },
-  {
-    "no": 464,
-    "title": "日文光带排版",
-    "aspect": "16:9",
-    "duration": "00:40",
-    "author": "@saxxyweb3",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap",
-    "x": "https://x.com/saxxyweb3/status/2104961677963690124",
-    "page": "https://motiongit.com/community/saxxyweb3-690124",
-    "chars": 164
   },
   {
     "no": 465,
@@ -5448,30 +2712,6 @@
     "chars": 122
   },
   {
-    "no": 466,
-    "title": "领事数据排行榜",
-    "aspect": "16:9",
-    "duration": "00:50",
-    "author": "@AylmerTH",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/AylmerTH/status/2105346401878356252",
-    "page": "https://motiongit.com/community/aylmerth-356252",
-    "chars": 67
-  },
-  {
-    "no": 467,
-    "title": "社交关注管理",
-    "aspect": "16:9",
-    "duration": "00:24",
-    "author": "@allodev",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/allodev/status/2105414480910069765",
-    "page": "https://motiongit.com/community/allodev-069765",
-    "chars": 138
-  },
-  {
     "no": 468,
     "title": "应用图标流动",
     "aspect": "16:9",
@@ -5482,18 +2722,6 @@
     "x": "https://x.com/colecornelll/status/2105751866051047465",
     "page": "https://motiongit.com/community/colecornelll-047465",
     "chars": 443
-  },
-  {
-    "no": 469,
-    "title": "创造者教育文字",
-    "aspect": "16:9",
-    "duration": "00:32",
-    "author": "@nehalmax",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap · css",
-    "x": "https://x.com/nehalmax/status/2105939128705802479",
-    "page": "https://motiongit.com/community/nehalmax-802479",
-    "chars": 60
   },
   {
     "no": 470,
@@ -5508,18 +2736,6 @@
     "chars": 156
   },
   {
-    "no": 471,
-    "title": "医疗助手宣传",
-    "aspect": "16:9",
-    "duration": "00:34",
-    "author": "@Alex_Leiro",
-    "model": "Claude Opus 5.5",
-    "stack": "css",
-    "x": "https://x.com/Alex_Leiro/status/2106032245848867087",
-    "page": "https://motiongit.com/community/alex-leiro-867087",
-    "chars": 19
-  },
-  {
     "no": 472,
     "title": "手绘乡村风景",
     "aspect": "16:9",
@@ -5530,18 +2746,6 @@
     "x": "https://x.com/rishit30g/status/2106061225851568278",
     "page": "https://motiongit.com/community/rishit30g-568278",
     "chars": 218
-  },
-  {
-    "no": 473,
-    "title": "动效设计文字",
-    "aspect": "16:9",
-    "duration": "00:45",
-    "author": "@0xRapzz",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap",
-    "x": "https://x.com/0xRapzz/status/2106062139920433554",
-    "page": "https://motiongit.com/community/0xrapzz-433554",
-    "chars": 18
   },
   {
     "no": 474,
@@ -5592,18 +2796,6 @@
     "chars": 242
   },
   {
-    "no": 478,
-    "title": "论文阅读竖屏",
-    "aspect": "9:16",
-    "duration": "00:28",
-    "author": "@xenit_v0",
-    "model": "Claude Opus 5.5",
-    "stack": "gsap · css",
-    "x": "https://x.com/xenit_v0/status/2106270979932532873",
-    "page": "https://motiongit.com/community/xenit-v0-532873",
-    "chars": 129
-  },
-  {
     "no": 479,
     "title": "蓝色放射图形",
     "aspect": "16:9",
@@ -5626,30 +2818,6 @@
     "x": "https://x.com/LeowenAI/status/2106666146456125931",
     "page": "https://motiongit.com/community/leowenai-125931",
     "chars": 806
-  },
-  {
-    "no": 481,
-    "title": "星空粒子光点",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@argbeknwn",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/argbeknwn/status/2106734468715466818",
-    "page": "https://motiongit.com/community/argbeknwn-466818",
-    "chars": 136
-  },
-  {
-    "no": 482,
-    "title": "大字招聘宣传",
-    "aspect": "16:9",
-    "duration": "00:39",
-    "author": "@SmitJainEditor",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/SmitJainEditor/status/2107019496078843957",
-    "page": "https://motiongit.com/community/smitjaineditor-843957",
-    "chars": 82
   },
   {
     "no": 483,
@@ -5688,66 +2856,6 @@
     "chars": 253
   },
   {
-    "no": 486,
-    "title": "股票应用宣传",
-    "aspect": "16:9",
-    "duration": "00:24",
-    "author": "@SaadPastaDev",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap · css",
-    "x": "https://x.com/SaadPastaDev/status/2107741413769347341",
-    "page": "https://motiongit.com/community/saadpastadev-347341",
-    "chars": 123
-  },
-  {
-    "no": 487,
-    "title": "手绘代理解说",
-    "aspect": "16:9",
-    "duration": "00:45",
-    "author": "@xamfonos_",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/xamfonos_/status/2107809209593004331",
-    "page": "https://motiongit.com/community/xamfonos-004331",
-    "chars": 21
-  },
-  {
-    "no": 488,
-    "title": "社交平台发布片",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@MaxHirsch13",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/MaxHirsch13/status/2107985883949600983",
-    "page": "https://motiongit.com/community/maxhirsch13-600983",
-    "chars": 133
-  },
-  {
-    "no": 489,
-    "title": "健康应用宣传",
-    "aspect": "9:16",
-    "duration": "00:14",
-    "author": "@leandroriviello",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/leandroriviello/status/2104728379798827135",
-    "page": "https://motiongit.com/community/leandroriviello-827135",
-    "chars": 83
-  },
-  {
-    "no": 490,
-    "title": "IdeaVim 代码展示",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@ideavim",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/ideavim/status/2105231699407986785",
-    "page": "https://motiongit.com/community/ideavim-986785",
-    "chars": 116
-  },
-  {
     "no": 491,
     "title": "HyperFrames 品牌片",
     "aspect": "16:9",
@@ -5758,42 +2866,6 @@
     "x": "https://x.com/liu8in/status/2105750054908891423",
     "page": "https://motiongit.com/community/liu8in-891423",
     "chars": 279
-  },
-  {
-    "no": 493,
-    "title": "代理协作宣传",
-    "aspect": "16:9",
-    "duration": "00:23",
-    "author": "@kzmucx",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/kzmucx/status/2107225121123402052",
-    "page": "https://motiongit.com/community/kzmucx-402052",
-    "chars": 83
-  },
-  {
-    "no": 494,
-    "title": "学习题库动画",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@joaquimcassano",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/joaquimcassano/status/2107237736121778239",
-    "page": "https://motiongit.com/community/joaquimcassano-778239",
-    "chars": 168
-  },
-  {
-    "no": 495,
-    "title": "红色数据竖屏",
-    "aspect": "9:16",
-    "duration": "00:39",
-    "author": "@Soumymaheshwri",
-    "model": "Claude Opus 5.5",
-    "stack": "css",
-    "x": "https://x.com/Soumymaheshwri/status/2107520392302825921",
-    "page": "https://motiongit.com/community/soumymaheshwri-825921",
-    "chars": 72
   },
   {
     "no": 496,
@@ -5820,18 +2892,6 @@
     "chars": 334
   },
   {
-    "no": 498,
-    "title": "轨道球体标志",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@arumii_movie",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs",
-    "x": "https://x.com/arumii_movie/status/2107737607908249613",
-    "page": "https://motiongit.com/community/arumii-movie-249613",
-    "chars": 67
-  },
-  {
     "no": 499,
     "title": "金色晶体标志",
     "aspect": "16:9",
@@ -5854,18 +2914,6 @@
     "x": "https://x.com/bridgemindai/status/2102462889160286423",
     "page": "https://motiongit.com/community/bridgemindai-286423",
     "chars": 272
-  },
-  {
-    "no": 501,
-    "title": "梦幻日程宣传",
-    "aspect": "16:9",
-    "duration": "00:32",
-    "author": "@Goldiez2599",
-    "model": "Claude Opus 5.5",
-    "stack": "css",
-    "x": "https://x.com/Goldiez2599/status/2102463234586685869",
-    "page": "https://motiongit.com/community/goldiez2599-685869",
-    "chars": 97
   },
   {
     "no": 502,
@@ -5916,18 +2964,6 @@
     "chars": 278
   },
   {
-    "no": 506,
-    "title": "游戏手柄展示",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@SafaElmali",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · svg · gsap",
-    "x": "https://x.com/SafaElmali/status/2102749298673004843",
-    "page": "https://motiongit.com/community/safaelmali-004843",
-    "chars": 132
-  },
-  {
     "no": 507,
     "title": "工具发现宣传",
     "aspect": "16:9",
@@ -5940,18 +2976,6 @@
     "chars": 302
   },
   {
-    "no": 509,
-    "title": "彩色房屋竖屏",
-    "aspect": "9:16",
-    "duration": "00:33",
-    "author": "@samissudo",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap",
-    "x": "https://x.com/samissudo/status/2102860811219927179",
-    "page": "https://motiongit.com/community/samissudo-927179",
-    "chars": 68
-  },
-  {
     "no": 510,
     "title": "单代码制作宣传",
     "aspect": "9:16",
@@ -5962,18 +2986,6 @@
     "x": "https://x.com/tycenjm/status/2103024522589098014",
     "page": "https://motiongit.com/community/tycenjm-098014",
     "chars": 286
-  },
-  {
-    "no": 511,
-    "title": "商务服务竖屏",
-    "aspect": "9:16",
-    "duration": "00:20",
-    "author": "@thallisribeiro",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/thallisribeiro/status/2103107359727829318",
-    "page": "https://motiongit.com/community/thallisribeiro-829318",
-    "chars": 173
   },
   {
     "no": 512,
@@ -6024,42 +3036,6 @@
     "chars": 1128
   },
   {
-    "no": 517,
-    "title": "缓动曲线展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@tequilafunks",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas",
-    "x": "https://x.com/tequilafunks/status/2103528644828127728",
-    "page": "https://motiongit.com/community/tequilafunks-127728",
-    "chars": 150
-  },
-  {
-    "no": 518,
-    "title": "手绘耳机动画",
-    "aspect": "16:9",
-    "duration": "00:28",
-    "author": "@ninjaswebcom",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/ninjaswebcom/status/2103537378283684126",
-    "page": "https://motiongit.com/community/ninjaswebcom-684126",
-    "chars": 56
-  },
-  {
-    "no": 519,
-    "title": "游戏社群排版",
-    "aspect": "16:9",
-    "duration": "00:38",
-    "author": "@Thuggy_Juice",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/Thuggy_Juice/status/2103539067317072370",
-    "page": "https://motiongit.com/community/thuggy-juice-072370",
-    "chars": 35
-  },
-  {
     "no": 520,
     "title": "用户增长计数",
     "aspect": "16:9",
@@ -6070,30 +3046,6 @@
     "x": "https://x.com/PiyushAaryan2/status/2103603040079196586",
     "page": "https://motiongit.com/community/piyushaaryan2-196586",
     "chars": 232
-  },
-  {
-    "no": 521,
-    "title": "古典货币时间线",
-    "aspect": "9:16",
-    "duration": "00:47",
-    "author": "@salmanr2d2",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/salmanr2d2/status/2103608284825661615",
-    "page": "https://motiongit.com/community/salmanr2d2-661615",
-    "chars": 69
-  },
-  {
-    "no": 522,
-    "title": "货币购买力变化",
-    "aspect": "9:16",
-    "duration": "00:15",
-    "author": "@cboyack",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/cboyack/status/2103617085402407181",
-    "page": "https://motiongit.com/community/cboyack-407181",
-    "chars": 154
   },
   {
     "no": 523,
@@ -6130,66 +3082,6 @@
     "x": "https://x.com/helloshiva0801/status/2103733875734438284",
     "page": "https://motiongit.com/community/helloshiva0801-438284",
     "chars": 357
-  },
-  {
-    "no": 526,
-    "title": "推文字符计数",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@TejasThange3",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · css",
-    "x": "https://x.com/TejasThange3/status/2103735653943128242",
-    "page": "https://motiongit.com/community/tejasthange3-128242",
-    "chars": 174
-  },
-  {
-    "no": 527,
-    "title": "彩色物件拖动",
-    "aspect": "16:9",
-    "duration": "00:32",
-    "author": "@lnkiai",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · svg · gsap · css",
-    "x": "https://x.com/lnkiai/status/2103759350330544254",
-    "page": "https://motiongit.com/community/lnkiai-544254",
-    "chars": 64
-  },
-  {
-    "no": 528,
-    "title": "粒子字母形变",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@ambiguous_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "shader · canvas",
-    "x": "https://x.com/ambiguous_ai/status/2103763542432505873",
-    "page": "https://motiongit.com/community/ambiguous-ai-505873",
-    "chars": 64
-  },
-  {
-    "no": 529,
-    "title": "城市住房宣传",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@heymrzak",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/heymrzak/status/2103768331782349060",
-    "page": "https://motiongit.com/community/heymrzak-349060",
-    "chars": 139
-  },
-  {
-    "no": 530,
-    "title": "漫画落物动画",
-    "aspect": "1:1",
-    "duration": "00:15",
-    "author": "@ambiguous_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · svg",
-    "x": "https://x.com/ambiguous_ai/status/2103813886684389509",
-    "page": "https://motiongit.com/community/ambiguous-ai-389509",
-    "chars": 62
   },
   {
     "no": 531,
@@ -6240,30 +3132,6 @@
     "chars": 251
   },
   {
-    "no": 535,
-    "title": "放射线品牌排版",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@mousszy_baby",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/mousszy_baby/status/2103966434280014197",
-    "page": "https://motiongit.com/community/mousszy-baby-014197",
-    "chars": 95
-  },
-  {
-    "no": 536,
-    "title": "AI 助手产品演示",
-    "aspect": "16:9",
-    "duration": "00:31",
-    "author": "@DJAdkison",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/DJAdkison/status/2104020177478394122",
-    "page": "https://motiongit.com/community/djadkison-394122",
-    "chars": 162
-  },
-  {
     "no": 537,
     "title": "日文编辑式竖屏",
     "aspect": "9:16",
@@ -6274,30 +3142,6 @@
     "x": "https://x.com/signalz_jp/status/2104022166471918002",
     "page": "https://motiongit.com/community/signalz-jp-918002",
     "chars": 178
-  },
-  {
-    "no": 538,
-    "title": "浮动账单文字",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@DustinDavis",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap · css",
-    "x": "https://x.com/DustinDavis/status/2104075537228644806",
-    "page": "https://motiongit.com/community/dustindavis-644806",
-    "chars": 113
-  },
-  {
-    "no": 539,
-    "title": "渐变输入框",
-    "aspect": "16:9",
-    "duration": "00:59",
-    "author": "@PIsajeski",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · css",
-    "x": "https://x.com/PIsajeski/status/2104124855302168993",
-    "page": "https://motiongit.com/community/pisajeski-168993",
-    "chars": 128
   },
   {
     "no": 540,
@@ -6360,18 +3204,6 @@
     "chars": 278
   },
   {
-    "no": 545,
-    "title": "上下文信息卡片",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@TheViableEdge",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/TheViableEdge/status/2104207707980869918",
-    "page": "https://motiongit.com/community/theviableedge-869918",
-    "chars": 156
-  },
-  {
     "no": 546,
     "title": "餐盘识别宣传",
     "aspect": "16:9",
@@ -6382,30 +3214,6 @@
     "x": "https://x.com/DannyVerkissen/status/2104212402875101463",
     "page": "https://motiongit.com/community/dannyverkissen-101463",
     "chars": 325
-  },
-  {
-    "no": 547,
-    "title": "连接器追踪宣传",
-    "aspect": "16:9",
-    "duration": "00:39",
-    "author": "@elliot_garreffa",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · css",
-    "x": "https://x.com/elliot_garreffa/status/2104213514944446825",
-    "page": "https://motiongit.com/community/elliot-garreffa-446825",
-    "chars": 146
-  },
-  {
-    "no": 548,
-    "title": "设计到导出流程",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@itsyashf",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/itsyashf/status/2104227261142692347",
-    "page": "https://motiongit.com/community/itsyashf-692347",
-    "chars": 97
   },
   {
     "no": 549,
@@ -6420,30 +3228,6 @@
     "chars": 996
   },
   {
-    "no": 550,
-    "title": "渐变励志竖屏",
-    "aspect": "9:16",
-    "duration": "00:15",
-    "author": "@zakisbuilding",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/zakisbuilding/status/2104389736647495680",
-    "page": "https://motiongit.com/community/zakisbuilding-495680",
-    "chars": 171
-  },
-  {
-    "no": 551,
-    "title": "光晕助手品牌",
-    "aspect": "16:9",
-    "duration": "00:22",
-    "author": "@devarshukani",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap",
-    "x": "https://x.com/devarshukani/status/2104432185277341827",
-    "page": "https://motiongit.com/community/devarshukani-341827",
-    "chars": 92
-  },
-  {
     "no": 552,
     "title": "搜索发展历史",
     "aspect": "1:1",
@@ -6454,18 +3238,6 @@
     "x": "https://x.com/rpa_dake/status/2104466394859593915",
     "page": "https://motiongit.com/community/rpa-dake-593915",
     "chars": 211
-  },
-  {
-    "no": 553,
-    "title": "航班数据动画",
-    "aspect": "16:9",
-    "duration": "00:44",
-    "author": "@pranavclickks",
-    "model": "Claude Opus 5.5",
-    "stack": "gsap · css",
-    "x": "https://x.com/pranavclickks/status/2104512280390254816",
-    "page": "https://motiongit.com/community/pranavclickks-254816",
-    "chars": 74
   },
   {
     "no": 554,
@@ -6492,18 +3264,6 @@
     "chars": 751
   },
   {
-    "no": 556,
-    "title": "线稿绘制流程",
-    "aspect": "16:9",
-    "duration": "00:51",
-    "author": "@Tardigrade111",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · svg · gsap",
-    "x": "https://x.com/Tardigrade111/status/2104620857826160686",
-    "page": "https://motiongit.com/community/tardigrade111-160686",
-    "chars": 131
-  },
-  {
     "no": 557,
     "title": "暗色新闻文字",
     "aspect": "9:16",
@@ -6526,42 +3286,6 @@
     "x": "https://x.com/jetbrains/status/2102459650125754812",
     "page": "https://motiongit.com/community/jetbrains-754812",
     "chars": 233
-  },
-  {
-    "no": 559,
-    "title": "红白品牌排版",
-    "aspect": "16:9",
-    "duration": "00:58",
-    "author": "@papaneco_life",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/papaneco_life/status/2102649707504038225",
-    "page": "https://motiongit.com/community/papaneco-life-038225",
-    "chars": 41
-  },
-  {
-    "no": 560,
-    "title": "漫画文字竖屏",
-    "aspect": "9:16",
-    "duration": "00:30",
-    "author": "@papaneco_life",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/papaneco_life/status/2102676815416541187",
-    "page": "https://motiongit.com/community/papaneco-life-541187",
-    "chars": 39
-  },
-  {
-    "no": 561,
-    "title": "流程节点宣传",
-    "aspect": "9:16",
-    "duration": "00:35",
-    "author": "@shushant_l",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/shushant_l/status/2102730243576619370",
-    "page": "https://motiongit.com/community/shushant-l-619370",
-    "chars": 156
   },
   {
     "no": 562,
@@ -6600,30 +3324,6 @@
     "chars": 279
   },
   {
-    "no": 565,
-    "title": "手绘程序员房间",
-    "aspect": "16:9",
-    "duration": "00:52",
-    "author": "@jake11moran",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/jake11moran/status/2103247490237825416",
-    "page": "https://motiongit.com/community/jake11moran-825416",
-    "chars": 76
-  },
-  {
-    "no": 566,
-    "title": "流程自动化竖屏",
-    "aspect": "9:16",
-    "duration": "00:59",
-    "author": "@Javi_llofriu",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · css",
-    "x": "https://x.com/Javi_llofriu/status/2103372534922059888",
-    "page": "https://motiongit.com/community/javi-llofriu-059888",
-    "chars": 174
-  },
-  {
     "no": 568,
     "title": "悬浮球体界面",
     "aspect": "16:9",
@@ -6636,18 +3336,6 @@
     "chars": 417
   },
   {
-    "no": 569,
-    "title": "宠物定位宣传",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@danilowm",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · css",
-    "x": "https://x.com/danilowm/status/2103661844661412022",
-    "page": "https://motiongit.com/community/danilowm-412022",
-    "chars": 196
-  },
-  {
     "no": 570,
     "title": "像素快递游戏",
     "aspect": "9:16",
@@ -6658,42 +3346,6 @@
     "x": "https://x.com/pauloalonso/status/2103703837869477996",
     "page": "https://motiongit.com/community/pauloalonso-477996",
     "chars": 204
-  },
-  {
-    "no": 571,
-    "title": "地图路线竖屏",
-    "aspect": "9:16",
-    "duration": "00:24",
-    "author": "@_petert",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · svg · css",
-    "x": "https://x.com/_petert/status/2103878940100350098",
-    "page": "https://motiongit.com/community/petert-350098",
-    "chars": 88
-  },
-  {
-    "no": 572,
-    "title": "柚子饮品广告",
-    "aspect": "9:16",
-    "duration": "00:24",
-    "author": "@_petert",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/_petert/status/2103885113528635793",
-    "page": "https://motiongit.com/community/petert-635793",
-    "chars": 84
-  },
-  {
-    "no": 573,
-    "title": "智能眼镜展示",
-    "aspect": "9:16",
-    "duration": "00:30",
-    "author": "@_petert",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader",
-    "x": "https://x.com/_petert/status/2103885710734540960",
-    "page": "https://motiongit.com/community/petert-540960",
-    "chars": 85
   },
   {
     "no": 574,
@@ -6732,18 +3384,6 @@
     "chars": 339
   },
   {
-    "no": 577,
-    "title": "旅游服务竖屏",
-    "aspect": "9:16",
-    "duration": "00:15",
-    "author": "@jayjohnsonai",
-    "model": "Claude Opus 5.5",
-    "stack": "shader · canvas · svg",
-    "x": "https://x.com/jayjohnsonai/status/2104188140718117305",
-    "page": "https://motiongit.com/community/jayjohnsonai-117305",
-    "chars": 164
-  },
-  {
     "no": 579,
     "title": "霓虹品牌动画",
     "aspect": "9:16",
@@ -6756,42 +3396,6 @@
     "chars": 149
   },
   {
-    "no": 580,
-    "title": "语音助手界面",
-    "aspect": "16:9",
-    "duration": "00:56",
-    "author": "@vince_builds",
-    "model": "Claude Opus 5.5",
-    "stack": "css",
-    "x": "https://x.com/vince_builds/status/2104257989100355650",
-    "page": "https://motiongit.com/community/vince-builds-355650",
-    "chars": 125
-  },
-  {
-    "no": 581,
-    "title": "金融服务图标",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@joao_felixl",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/joao_felixl/status/2104273407818809438",
-    "page": "https://motiongit.com/community/joao-felixl-809438",
-    "chars": 90
-  },
-  {
-    "no": 582,
-    "title": "箭头品牌标志",
-    "aspect": "9:16",
-    "duration": "00:59",
-    "author": "@jesscaroline7",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · svg · gsap",
-    "x": "https://x.com/jesscaroline7/status/2104336637752955094",
-    "page": "https://motiongit.com/community/jesscaroline7-955094",
-    "chars": 140
-  },
-  {
     "no": 583,
     "title": "日文极简排版",
     "aspect": "16:9",
@@ -6802,30 +3406,6 @@
     "x": "https://x.com/washow_cfo/status/2104595346882175311",
     "page": "https://motiongit.com/community/washow-cfo-175311",
     "chars": 128
-  },
-  {
-    "no": 584,
-    "title": "萌宠转产品界面",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@mattworkman",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/mattworkman/status/2104662818742309357",
-    "page": "https://motiongit.com/community/mattworkman-309357",
-    "chars": 184
-  },
-  {
-    "no": 591,
-    "title": "弯曲方块矩阵",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@kenn",
-    "model": "Claude Opus 5.5",
-    "stack": "shader · canvas",
-    "x": "https://x.com/kenn/status/2103337314021937232",
-    "page": "https://motiongit.com/community/kenn-937232",
-    "chars": 151
   },
   {
     "no": 592,
@@ -6852,18 +3432,6 @@
     "chars": 520
   },
   {
-    "no": 595,
-    "title": "网站作品展示",
-    "aspect": "16:9",
-    "duration": "00:45",
-    "author": "@melvynx",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap",
-    "x": "https://x.com/melvynx/status/2103714680577638493",
-    "page": "https://motiongit.com/community/melvynx-638493",
-    "chars": 118
-  },
-  {
     "no": 597,
     "title": "产品功能解说",
     "aspect": "16:9",
@@ -6888,42 +3456,6 @@
     "chars": 733
   },
   {
-    "no": 599,
-    "title": "AlanAI品牌展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@prasad_pilla",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/prasad_pilla/status/2103728953785496049",
-    "page": "https://motiongit.com/community/prasad-pilla-496049",
-    "chars": 129
-  },
-  {
-    "no": 600,
-    "title": "星夜小镇寻猫",
-    "aspect": "16:9",
-    "duration": "00:33",
-    "author": "@MandelDuck",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/MandelDuck/status/2103802923465768972",
-    "page": "https://motiongit.com/community/mandelduck-768972",
-    "chars": 132
-  },
-  {
-    "no": 602,
-    "title": "PayBox标志演绎",
-    "aspect": "16:9",
-    "duration": "00:09",
-    "author": "@0xValure",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas",
-    "x": "https://x.com/0xValure/status/2103603025579331584",
-    "page": "https://motiongit.com/community/0xvalure-331584",
-    "chars": 131
-  },
-  {
     "no": 603,
     "title": "产品界面连续变形",
     "aspect": "16:9",
@@ -6934,18 +3466,6 @@
     "x": "https://x.com/verbove/status/2103483957266268381",
     "page": "https://motiongit.com/community/verbove-268381",
     "chars": 1624
-  },
-  {
-    "no": 604,
-    "title": "球形粒子轨道",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@ayushunleashed",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/ayushunleashed/status/2103794962257084755",
-    "page": "https://motiongit.com/community/ayushunleashed-084755",
-    "chars": 150
   },
   {
     "no": 605,
@@ -6960,18 +3480,6 @@
     "chars": 955
   },
   {
-    "no": 606,
-    "title": "产品优势动态图形",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@Ishaaqahamed",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/Ishaaqahamed/status/2103837917538107563",
-    "page": "https://motiongit.com/community/ishaaqahamed-107563",
-    "chars": 162
-  },
-  {
     "no": 607,
     "title": "方块地形滚球",
     "aspect": "16:9",
@@ -6982,18 +3490,6 @@
     "x": "https://x.com/Dannnnnok/status/2103846630088716687",
     "page": "https://motiongit.com/community/dannnnnok-716687",
     "chars": 343
-  },
-  {
-    "no": 608,
-    "title": "菱形网格动效",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@codeSTACKr",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/codeSTACKr/status/2103656229717328129",
-    "page": "https://motiongit.com/community/codestackr-328129",
-    "chars": 150
   },
   {
     "no": 609,
@@ -7044,30 +3540,6 @@
     "chars": 318
   },
   {
-    "no": 613,
-    "title": "AIsa产品展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@0xfemyn",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · css",
-    "x": "https://x.com/0xfemyn/status/2103796337041137833",
-    "page": "https://motiongit.com/community/0xfemyn-137833",
-    "chars": 68
-  },
-  {
-    "no": 614,
-    "title": "模型切换界面",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@MisbahSy",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · css",
-    "x": "https://x.com/MisbahSy/status/2103831201114882277",
-    "page": "https://motiongit.com/community/misbahsy-882277",
-    "chars": 151
-  },
-  {
     "no": 615,
     "title": "星际战机协同作战",
     "aspect": "16:9",
@@ -7104,30 +3576,6 @@
     "chars": 8142
   },
   {
-    "no": 620,
-    "title": "海报突破画框",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@pankajkumar_dev",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/pankajkumar_dev/status/2103502614134718609",
-    "page": "https://motiongit.com/community/pankajkumar-dev-718609",
-    "chars": 71
-  },
-  {
-    "no": 621,
-    "title": "Flexprice产品展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@sudeepsd_",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas",
-    "x": "https://x.com/sudeepsd_/status/2103776623548158453",
-    "page": "https://motiongit.com/community/sudeepsd-158453",
-    "chars": 188
-  },
-  {
     "no": 622,
     "title": "地球轨道与数字",
     "aspect": "16:9",
@@ -7138,42 +3586,6 @@
     "x": "https://x.com/nolkeeg/status/2103841917603635633",
     "page": "https://motiongit.com/community/nolkeeg-635633",
     "chars": 483
-  },
-  {
-    "no": 623,
-    "title": "流动粒子云",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@wallt_white",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · particles",
-    "x": "https://x.com/wallt_white/status/2103750353585942703",
-    "page": "https://motiongit.com/community/wallt-white-942703",
-    "chars": 151
-  },
-  {
-    "no": 624,
-    "title": "Opus复古广告",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@1littlecoder",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/1littlecoder/status/2103746736980378066",
-    "page": "https://motiongit.com/community/1littlecoder-378066",
-    "chars": 101
-  },
-  {
-    "no": 625,
-    "title": "项目特性宣传片",
-    "aspect": "16:9",
-    "duration": "01:05",
-    "author": "@ezshine",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap",
-    "x": "https://x.com/ezshine/status/2103501705698750731",
-    "page": "https://motiongit.com/community/ezshine-750731",
-    "chars": 48
   },
   {
     "no": 626,
@@ -7198,30 +3610,6 @@
     "x": "https://x.com/lukasersil/status/2103742861971726495",
     "page": "https://motiongit.com/community/lukasersil-726495",
     "chars": 744
-  },
-  {
-    "no": 628,
-    "title": "向外展开的粒子",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@RaphaelAubryy",
-    "model": "Claude Opus 5.5",
-    "stack": "shader · canvas · css",
-    "x": "https://x.com/RaphaelAubryy/status/2103416909857190360",
-    "page": "https://motiongit.com/community/raphaelaubryy-190360",
-    "chars": 151
-  },
-  {
-    "no": 629,
-    "title": "方块棋盘变形",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@levabashidze",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/levabashidze/status/2103786742520184909",
-    "page": "https://motiongit.com/community/levabashidze-184909",
-    "chars": 170
   },
   {
     "no": 630,
@@ -7284,18 +3672,6 @@
     "chars": 489
   },
   {
-    "no": 636,
-    "title": "美国历史沙画",
-    "aspect": "16:9",
-    "duration": "02:00",
-    "author": "@Michaelzsguo",
-    "model": "Claude Opus 5.5",
-    "stack": "shader · canvas",
-    "x": "https://x.com/Michaelzsguo/status/2102592355165782312",
-    "page": "https://motiongit.com/community/michaelzsguo-782312",
-    "chars": 172
-  },
-  {
     "no": 637,
     "title": "小猪投递情书",
     "aspect": "16:9",
@@ -7306,18 +3682,6 @@
     "x": "https://x.com/jackfriks/status/2103132260589338762",
     "page": "https://motiongit.com/community/jackfriks-338762",
     "chars": 218
-  },
-  {
-    "no": 639,
-    "title": "注意力层品牌展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@theattnlayer",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/theattnlayer/status/2103776779064471834",
-    "page": "https://motiongit.com/community/theattnlayer-471834",
-    "chars": 180
   },
   {
     "no": 641,
@@ -7332,18 +3696,6 @@
     "chars": 5222
   },
   {
-    "no": 642,
-    "title": "MotionSites百万访问",
-    "aspect": "16:9",
-    "duration": "00:54",
-    "author": "@viktoroddy",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap · css",
-    "x": "https://x.com/viktoroddy/status/2103802280617402509",
-    "page": "https://motiongit.com/community/viktoroddy-402509",
-    "chars": 106
-  },
-  {
     "no": 643,
     "title": "竖屏混剪视觉实验",
     "aspect": "16:9",
@@ -7356,18 +3708,6 @@
     "chars": 326
   },
   {
-    "no": 645,
-    "title": "竖屏动态图形展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@ndhabarde11",
-    "model": "Claude Opus 5.5",
-    "stack": "shader · canvas · svg · gsap",
-    "x": "https://x.com/ndhabarde11/status/2103832593355686104",
-    "page": "https://motiongit.com/community/ndhabarde11-686104",
-    "chars": 168
-  },
-  {
     "no": 646,
     "title": "像素巫师施法",
     "aspect": "16:9",
@@ -7378,30 +3718,6 @@
     "x": "https://x.com/majidmanzarpour/status/2102476258948927543",
     "page": "https://motiongit.com/community/majidmanzarpour-927543",
     "chars": 2209
-  },
-  {
-    "no": 647,
-    "title": "迷幻动态图形循环",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@monokern",
-    "model": "Claude Opus 5.5",
-    "stack": "shader · webgl · canvas",
-    "x": "https://x.com/monokern/status/2103563538828832979",
-    "page": "https://motiongit.com/community/monokern-832979",
-    "chars": 175
-  },
-  {
-    "no": 648,
-    "title": "橙色软体球",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@zheke",
-    "model": "Claude Opus 5.5",
-    "stack": "shader · webgl · canvas · particles",
-    "x": "https://x.com/zheke/status/2103418664854622583",
-    "page": "https://motiongit.com/community/zheke-622583",
-    "chars": 66
   },
   {
     "no": 649,
@@ -7440,66 +3756,6 @@
     "chars": 631
   },
   {
-    "no": 655,
-    "title": "AI发展关键时刻",
-    "aspect": "16:9",
-    "duration": "02:52",
-    "author": "@kloss_xyz",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · css",
-    "x": "https://x.com/kloss_xyz/status/2103652674336067876",
-    "page": "https://motiongit.com/community/kloss-xyz-067876",
-    "chars": 59
-  },
-  {
-    "no": 656,
-    "title": "霓虹丝带结",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@eyishazyer",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/eyishazyer/status/2103816865852129686",
-    "page": "https://motiongit.com/community/eyishazyer-129686",
-    "chars": 151
-  },
-  {
-    "no": 658,
-    "title": "Chain项目介绍",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@SPEARwtf",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas",
-    "x": "https://x.com/SPEARwtf/status/2103857153308029058",
-    "page": "https://motiongit.com/community/spearwtf-029058",
-    "chars": 43
-  },
-  {
-    "no": 659,
-    "title": "Brieform产品介绍",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@MajorBaguette",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/MajorBaguette/status/2103849602826834228",
-    "page": "https://motiongit.com/community/majorbaguette-834228",
-    "chars": 55
-  },
-  {
-    "no": 660,
-    "title": "Quetzal动态展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@miskinho_",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/miskinho_/status/2103847584531956105",
-    "page": "https://motiongit.com/community/miskinho-956105",
-    "chars": 151
-  },
-  {
     "no": 661,
     "title": "日常消费产品广告",
     "aspect": "16:9",
@@ -7510,18 +3766,6 @@
     "x": "https://x.com/felipemoller/status/2103846311149936736",
     "page": "https://motiongit.com/community/felipemoller-936736",
     "chars": 267
-  },
-  {
-    "no": 662,
-    "title": "AI数据中心内部",
-    "aspect": "16:9",
-    "duration": "01:37",
-    "author": "@mdaman010",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · svg",
-    "x": "https://x.com/mdaman010/status/2103845689713111079",
-    "page": "https://motiongit.com/community/mdaman010-111079",
-    "chars": 46
   },
   {
     "no": 663,
@@ -7596,18 +3840,6 @@
     "chars": 557
   },
   {
-    "no": 669,
-    "title": "应用情感宣传片",
-    "aspect": "16:9",
-    "duration": "00:44",
-    "author": "@marklaunches",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/marklaunches/status/2103811146411041046",
-    "page": "https://motiongit.com/community/marklaunches-041046",
-    "chars": 59
-  },
-  {
     "no": 670,
     "title": "邮箱验证工具介绍",
     "aspect": "16:9",
@@ -7632,18 +3864,6 @@
     "chars": 8290
   },
   {
-    "no": 672,
-    "title": "摩洛哥政治历程",
-    "aspect": "16:9",
-    "duration": "03:31",
-    "author": "@TrigLyceee",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · css",
-    "x": "https://x.com/TrigLyceee/status/2103804459986161719",
-    "page": "https://motiongit.com/community/triglyceee-161719",
-    "chars": 74
-  },
-  {
     "no": 673,
     "title": "碎片聚合标志",
     "aspect": "16:9",
@@ -7654,30 +3874,6 @@
     "x": "https://x.com/Mounnna/status/2103802871934497266",
     "page": "https://motiongit.com/community/mounnna-497266",
     "chars": 247
-  },
-  {
-    "no": 674,
-    "title": "文章内容科普",
-    "aspect": "16:9",
-    "duration": "05:37",
-    "author": "@henkvaness",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/henkvaness/status/2103801351993975279",
-    "page": "https://motiongit.com/community/henkvaness-975279",
-    "chars": 38
-  },
-  {
-    "no": 675,
-    "title": "代码编辑器聊天演示",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@vfnuness",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/vfnuness/status/2103800512797704448",
-    "page": "https://motiongit.com/community/vfnuness-704448",
-    "chars": 151
   },
   {
     "no": 676,
@@ -7704,18 +3900,6 @@
     "chars": 12497
   },
   {
-    "no": 678,
-    "title": "AllInvestView展示",
-    "aspect": "16:9",
-    "duration": "00:42",
-    "author": "@rammanq",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/rammanq/status/2103788796022034553",
-    "page": "https://motiongit.com/community/rammanq-034553",
-    "chars": 105
-  },
-  {
     "no": 679,
     "title": "主题节拍动态展演",
     "aspect": "16:9",
@@ -7726,30 +3910,6 @@
     "x": "https://x.com/polydao/status/2103783134206566862",
     "page": "https://motiongit.com/community/polydao-566862",
     "chars": 223
-  },
-  {
-    "no": 680,
-    "title": "品牌功能发布短片",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@RatheeJaisal",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/RatheeJaisal/status/2103774864742154698",
-    "page": "https://motiongit.com/community/ratheejaisal-154698",
-    "chars": 123
-  },
-  {
-    "no": 681,
-    "title": "网站产品功能演示",
-    "aspect": "16:9",
-    "duration": "01:21",
-    "author": "@VisheshBaghell",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/VisheshBaghell/status/2103772327146119508",
-    "page": "https://motiongit.com/community/visheshbaghell-119508",
-    "chars": 93
   },
   {
     "no": 682,
@@ -7764,114 +3924,6 @@
     "chars": 1006
   },
   {
-    "no": 683,
-    "title": "NoHandsLabs展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@robvjourney",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/robvjourney/status/2103768390322237474",
-    "page": "https://motiongit.com/community/robvjourney-237474",
-    "chars": 159
-  },
-  {
-    "no": 684,
-    "title": "金色粒子星环",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@zaqailo",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas · svg",
-    "x": "https://x.com/zaqailo/status/2103768009017835623",
-    "page": "https://motiongit.com/community/zaqailo-835623",
-    "chars": 151
-  },
-  {
-    "no": 685,
-    "title": "项目特性动态展示",
-    "aspect": "16:9",
-    "duration": "01:46",
-    "author": "@paukraft",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap",
-    "x": "https://x.com/paukraft/status/2103766223133585863",
-    "page": "https://motiongit.com/community/paukraft-585863",
-    "chars": 184
-  },
-  {
-    "no": 686,
-    "title": "像素卡牌对战",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@aisongman",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · pixel · playable",
-    "x": "https://x.com/aisongman/status/2103763192971461057",
-    "page": "https://motiongit.com/community/aisongman-461057",
-    "chars": 94
-  },
-  {
-    "no": 687,
-    "title": "极简界面形态",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@mattiapomelli",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/mattiapomelli/status/2103757371357229129",
-    "page": "https://motiongit.com/community/mattiapomelli-229129",
-    "chars": 151
-  },
-  {
-    "no": 688,
-    "title": "地图数据仪表盘",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@levon96",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas",
-    "x": "https://x.com/levon96/status/2103757157078651291",
-    "page": "https://motiongit.com/community/levon96-651291",
-    "chars": 151
-  },
-  {
-    "no": 689,
-    "title": "星点阵列",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@RoxsaV2",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/RoxsaV2/status/2103749285846073412",
-    "page": "https://motiongit.com/community/roxsav2-073412",
-    "chars": 151
-  },
-  {
-    "no": 690,
-    "title": "彩色环形积木",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@TeslaChartz",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/TeslaChartz/status/2103746486978887985",
-    "page": "https://motiongit.com/community/teslachartz-887985",
-    "chars": 150
-  },
-  {
-    "no": 691,
-    "title": "求职个人介绍",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@blushpetal795",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/blushpetal795/status/2103744870041170220",
-    "page": "https://motiongit.com/community/blushpetal795-170220",
-    "chars": 180
-  },
-  {
     "no": 692,
     "title": "竖屏应用功能演示",
     "aspect": "16:9",
@@ -7882,30 +3934,6 @@
     "x": "https://x.com/Bilimfili1/status/2103743617848459762",
     "page": "https://motiongit.com/community/bilimfili1-459762",
     "chars": 701
-  },
-  {
-    "no": 693,
-    "title": "Anuprerna品牌解说",
-    "aspect": "16:9",
-    "duration": "00:54",
-    "author": "@AmitSingha89",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/AmitSingha89/status/2103737604277780553",
-    "page": "https://motiongit.com/community/amitsingha89-780553",
-    "chars": 87
-  },
-  {
-    "no": 694,
-    "title": "Cloudjoi产品展示",
-    "aspect": "16:9",
-    "duration": "01:16",
-    "author": "@lester_tyy",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/lester_tyy/status/2103733819568480587",
-    "page": "https://motiongit.com/community/lester-tyy-480587",
-    "chars": 95
   },
   {
     "no": 695,
@@ -7944,18 +3972,6 @@
     "chars": 202
   },
   {
-    "no": 698,
-    "title": "多人射击场景",
-    "aspect": "16:9",
-    "duration": "01:54",
-    "author": "@Ved_CJ",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas",
-    "x": "https://x.com/Ved_CJ/status/2103708392930066575",
-    "page": "https://motiongit.com/community/ved-cj-066575",
-    "chars": 117
-  },
-  {
     "no": 699,
     "title": "Mounis应用发布",
     "aspect": "16:9",
@@ -7966,18 +3982,6 @@
     "x": "https://x.com/MustaphaFenzar/status/2103708363074973906",
     "page": "https://motiongit.com/community/mustaphafenzar-973906",
     "chars": 210
-  },
-  {
-    "no": 700,
-    "title": "极简应用发布",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@gautam_mer1",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap",
-    "x": "https://x.com/gautam_mer1/status/2103703336780530003",
-    "page": "https://motiongit.com/community/gautam-mer1-530003",
-    "chars": 34
   },
   {
     "no": 701,
@@ -7992,42 +3996,6 @@
     "chars": 2208
   },
   {
-    "no": 702,
-    "title": "Bento产品展示",
-    "aspect": "16:9",
-    "duration": "00:40",
-    "author": "@bizibeast",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap · css",
-    "x": "https://x.com/bizibeast/status/2103696876130505124",
-    "page": "https://motiongit.com/community/bizibeast-505124",
-    "chars": 174
-  },
-  {
-    "no": 703,
-    "title": "流动状态文字",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@motiondsgnr",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/motiondsgnr/status/2103692944771313960",
-    "page": "https://motiongit.com/community/motiondsgnr-313960",
-    "chars": 151
-  },
-  {
-    "no": 704,
-    "title": "极简动态画面",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@karanb192",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · css",
-    "x": "https://x.com/karanb192/status/2103690266633032177",
-    "page": "https://motiongit.com/community/karanb192-032177",
-    "chars": 151
-  },
-  {
     "no": 705,
     "title": "日本高温数据故事",
     "aspect": "16:9",
@@ -8038,78 +4006,6 @@
     "x": "https://x.com/GroundControl/status/2103678647777230877",
     "page": "https://motiongit.com/community/groundcontrol-230877",
     "chars": 589
-  },
-  {
-    "no": 706,
-    "title": "Octostudio品牌展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@DesignByFusun",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · css",
-    "x": "https://x.com/DesignByFusun/status/2103672001206559069",
-    "page": "https://motiongit.com/community/designbyfusun-559069",
-    "chars": 179
-  },
-  {
-    "no": 707,
-    "title": "自旋玻璃对称破缺",
-    "aspect": "16:9",
-    "duration": "05:08",
-    "author": "@tak3sh8",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · audio",
-    "x": "https://x.com/tak3sh8/status/2103667481139441895",
-    "page": "https://motiongit.com/community/tak3sh8-441895",
-    "chars": 166
-  },
-  {
-    "no": 709,
-    "title": "Winkz批发业务介绍",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@ceowinkz",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/ceowinkz/status/2103647124126683602",
-    "page": "https://motiongit.com/community/ceowinkz-683602",
-    "chars": 176
-  },
-  {
-    "no": 710,
-    "title": "极简线条画面",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@akbuilds_",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/akbuilds_/status/2103646141271150675",
-    "page": "https://motiongit.com/community/akbuilds-150675",
-    "chars": 151
-  },
-  {
-    "no": 711,
-    "title": "蓝色粒子涡流",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@VanshWTFFF",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · particles",
-    "x": "https://x.com/VanshWTFFF/status/2103644352794992798",
-    "page": "https://motiongit.com/community/vanshwtfff-992798",
-    "chars": 139
-  },
-  {
-    "no": 712,
-    "title": "彩色几何拼贴",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@Web3Wesley",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · css · particles",
-    "x": "https://x.com/Web3Wesley/status/2103644329294365164",
-    "page": "https://motiongit.com/community/web3wesley-365164",
-    "chars": 151
   },
   {
     "no": 713,
@@ -8160,90 +4056,6 @@
     "chars": 2470
   },
   {
-    "no": 717,
-    "title": "球体与环绕轨道",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@seflless",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/seflless/status/2103629182487929329",
-    "page": "https://motiongit.com/community/seflless-929329",
-    "chars": 151
-  },
-  {
-    "no": 718,
-    "title": "横版冒险场景",
-    "aspect": "16:9",
-    "duration": "01:27",
-    "author": "@NoLit64",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · audio · playable",
-    "x": "https://x.com/NoLit64/status/2103628970000347627",
-    "page": "https://motiongit.com/community/nolit64-347627",
-    "chars": 38
-  },
-  {
-    "no": 719,
-    "title": "点阵波浪",
-    "aspect": "16:9",
-    "duration": "00:45",
-    "author": "@leadnotifi",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/leadnotifi/status/2103628028391960983",
-    "page": "https://motiongit.com/community/leadnotifi-960983",
-    "chars": 151
-  },
-  {
-    "no": 720,
-    "title": "荧光三角形轨道",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@tolgayhickiran",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/tolgayhickiran/status/2103619422128935120",
-    "page": "https://motiongit.com/community/tolgayhickiran-935120",
-    "chars": 151
-  },
-  {
-    "no": 722,
-    "title": "邮件通讯宣传片",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@KangarooHere",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/KangarooHere/status/2103617278671818789",
-    "page": "https://motiongit.com/community/kangaroohere-818789",
-    "chars": 169
-  },
-  {
-    "no": 724,
-    "title": "Flowdrive产品展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@manuelogomigo",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/manuelogomigo/status/2103614667038052364",
-    "page": "https://motiongit.com/community/manuelogomigo-052364",
-    "chars": 154
-  },
-  {
-    "no": 725,
-    "title": "内容数据分析界面",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@marouanegazouzi",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/marouanegazouzi/status/2103608571435131257",
-    "page": "https://motiongit.com/community/marouanegazouzi-131257",
-    "chars": 151
-  },
-  {
     "no": 726,
     "title": "民主与公共知情",
     "aspect": "16:9",
@@ -8266,18 +4078,6 @@
     "x": "https://x.com/dzhohola/status/2103605737595249003",
     "page": "https://motiongit.com/community/dzhohola-249003",
     "chars": 2711
-  },
-  {
-    "no": 728,
-    "title": "个人主题介绍",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@Madhav_XO",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/Madhav_XO/status/2103605007396524440",
-    "page": "https://motiongit.com/community/madhav-xo-524440",
-    "chars": 49
   },
   {
     "no": 729,
@@ -8316,42 +4116,6 @@
     "chars": 2711
   },
   {
-    "no": 732,
-    "title": "扭曲彩色方格",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@johnsavage_ai",
-    "model": "Claude Opus 5.5",
-    "stack": "shader · canvas",
-    "x": "https://x.com/johnsavage_ai/status/2103600308010041677",
-    "page": "https://motiongit.com/community/johnsavage-ai-041677",
-    "chars": 165
-  },
-  {
-    "no": 733,
-    "title": "星际文字穿梭",
-    "aspect": "16:9",
-    "duration": "00:22",
-    "author": "@PhongGT",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/PhongGT/status/2103591799189377247",
-    "page": "https://motiongit.com/community/phonggt-377247",
-    "chars": 151
-  },
-  {
-    "no": 734,
-    "title": "聊天界面变形",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@anxuanng",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/anxuanng/status/2103590725996990790",
-    "page": "https://motiongit.com/community/anxuanng-990790",
-    "chars": 151
-  },
-  {
     "no": 735,
     "title": "Opus自述动效",
     "aspect": "16:9",
@@ -8362,66 +4126,6 @@
     "x": "https://x.com/1littlecoder/status/2103587706999914649",
     "page": "https://motiongit.com/community/1littlecoder-914649",
     "chars": 202
-  },
-  {
-    "no": 736,
-    "title": "彩色线段粒子云",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@Shinskinakamoto",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/Shinskinakamoto/status/2103580532852589043",
-    "page": "https://motiongit.com/community/shinskinakamoto-589043",
-    "chars": 150
-  },
-  {
-    "no": 737,
-    "title": "蓝色粒子环",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@m1n9_k7",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/m1n9_k7/status/2103580011882295601",
-    "page": "https://motiongit.com/community/m1n9-k7-295601",
-    "chars": 150
-  },
-  {
-    "no": 738,
-    "title": "蓝色波面动效",
-    "aspect": "16:9",
-    "duration": "00:16",
-    "author": "@m1n9_k7",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · ai-image",
-    "x": "https://x.com/m1n9_k7/status/2103579630045466682",
-    "page": "https://motiongit.com/community/m1n9-k7-466682",
-    "chars": 151
-  },
-  {
-    "no": 739,
-    "title": "GeneSpectra展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@madebyjmayala",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/madebyjmayala/status/2103578285892649220",
-    "page": "https://motiongit.com/community/madebyjmayala-649220",
-    "chars": 138
-  },
-  {
-    "no": 740,
-    "title": "点阵颜色波纹",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@SagarmohanSingh",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/SagarmohanSingh/status/2103574041781322168",
-    "page": "https://motiongit.com/community/sagarmohansingh-322168",
-    "chars": 150
   },
   {
     "no": 741,
@@ -8448,30 +4152,6 @@
     "chars": 883
   },
   {
-    "no": 743,
-    "title": "个人宣传短片",
-    "aspect": "16:9",
-    "duration": "00:18",
-    "author": "@slvDev",
-    "model": "Claude Opus 5.5",
-    "stack": "gsap",
-    "x": "https://x.com/slvDev/status/2103569170075975986",
-    "page": "https://motiongit.com/community/slvdev-975986",
-    "chars": 35
-  },
-  {
-    "no": 744,
-    "title": "红色缓动曲线",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@CrazyAlphaaa",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/CrazyAlphaaa/status/2103568486249480622",
-    "page": "https://motiongit.com/community/crazyalphaaa-480622",
-    "chars": 151
-  },
-  {
     "no": 745,
     "title": "过度思考视觉主题",
     "aspect": "16:9",
@@ -8496,42 +4176,6 @@
     "chars": 434
   },
   {
-    "no": 747,
-    "title": "超智能共享宣言",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@advait_jayant",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/advait_jayant/status/2103565104243712107",
-    "page": "https://motiongit.com/community/advait-jayant-712107",
-    "chars": 175
-  },
-  {
-    "no": 748,
-    "title": "悬疑剧标题片头",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@abhinayguptha",
-    "model": "Claude Opus 5.5",
-    "stack": "shader · webgl · canvas",
-    "x": "https://x.com/abhinayguptha/status/2103565090721259981",
-    "page": "https://motiongit.com/community/abhinayguptha-259981",
-    "chars": 134
-  },
-  {
-    "no": 749,
-    "title": "粒子球面展开",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@blue_clarity",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · particles",
-    "x": "https://x.com/blue_clarity/status/2103564589065449603",
-    "page": "https://motiongit.com/community/blue-clarity-449603",
-    "chars": 151
-  },
-  {
     "no": 750,
     "title": "动态设计作品集",
     "aspect": "16:9",
@@ -8542,102 +4186,6 @@
     "x": "https://x.com/reflex_cloud/status/2103552840027304046",
     "page": "https://motiongit.com/community/reflex-cloud-304046",
     "chars": 544
-  },
-  {
-    "no": 751,
-    "title": "红色圆点矩阵",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@3xtihor",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/3xtihor/status/2103551886272159839",
-    "page": "https://motiongit.com/community/3xtihor-159839",
-    "chars": 151
-  },
-  {
-    "no": 752,
-    "title": "BasedAgency品牌片",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@dansushik",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/dansushik/status/2103547478482289121",
-    "page": "https://motiongit.com/community/dansushik-289121",
-    "chars": 181
-  },
-  {
-    "no": 753,
-    "title": "Ren项目动效",
-    "aspect": "16:9",
-    "duration": "00:29",
-    "author": "@macrohou",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · audio",
-    "x": "https://x.com/macrohou/status/2103545787875733862",
-    "page": "https://motiongit.com/community/macrohou-733862",
-    "chars": 135
-  },
-  {
-    "no": 754,
-    "title": "纵深文字透视",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@samuel_spitz",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/samuel_spitz/status/2103544855276503053",
-    "page": "https://motiongit.com/community/samuel-spitz-503053",
-    "chars": 198
-  },
-  {
-    "no": 755,
-    "title": "管道工手册主题片",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@Adamdesgns",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/Adamdesgns/status/2103542756555768014",
-    "page": "https://motiongit.com/community/adamdesgns-768014",
-    "chars": 181
-  },
-  {
-    "no": 756,
-    "title": "SEO外链工作原理",
-    "aspect": "16:9",
-    "duration": "01:54",
-    "author": "@stewchan2",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/stewchan2/status/2103542568361369810",
-    "page": "https://motiongit.com/community/stewchan2-369810",
-    "chars": 93
-  },
-  {
-    "no": 757,
-    "title": "蓝色方格波纹",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@ghinaiya_nirmal",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/ghinaiya_nirmal/status/2103540656182308943",
-    "page": "https://motiongit.com/community/ghinaiya-nirmal-308943",
-    "chars": 47
-  },
-  {
-    "no": 759,
-    "title": "银色球体阵列",
-    "aspect": "16:9",
-    "duration": "00:14",
-    "author": "@sahildesigner23",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/sahildesigner23/status/2103536115563307120",
-    "page": "https://motiongit.com/community/sahildesigner23-307120",
-    "chars": 151
   },
   {
     "no": 760,
@@ -8652,42 +4200,6 @@
     "chars": 268
   },
   {
-    "no": 761,
-    "title": "个人作品集展示",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@kikelopezdesign",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/kikelopezdesign/status/2103527289619173471",
-    "page": "https://motiongit.com/community/kikelopezdesign-173471",
-    "chars": 96
-  },
-  {
-    "no": 762,
-    "title": "球形粒子云",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@safarkhanshuvo",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · particles",
-    "x": "https://x.com/safarkhanshuvo/status/2103520091552059752",
-    "page": "https://motiongit.com/community/safarkhanshuvo-059752",
-    "chars": 150
-  },
-  {
-    "no": 763,
-    "title": "蓝色方块地形",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@LeonKohli",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · svg",
-    "x": "https://x.com/LeonKohli/status/2103517696038191220",
-    "page": "https://motiongit.com/community/leonkohli-191220",
-    "chars": 151
-  },
-  {
     "no": 764,
     "title": "宝可梦主题界面变形",
     "aspect": "16:9",
@@ -8698,18 +4210,6 @@
     "x": "https://x.com/TheGrootDev/status/2103516567824966114",
     "page": "https://motiongit.com/community/thegrootdev-966114",
     "chars": 5955
-  },
-  {
-    "no": 765,
-    "title": "Liinks应用广告",
-    "aspect": "16:9",
-    "duration": "00:17",
-    "author": "@charliie",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · css",
-    "x": "https://x.com/charliie/status/2103514073476334026",
-    "page": "https://motiongit.com/community/charliie-334026",
-    "chars": 35
   },
   {
     "no": 766,
@@ -8724,18 +4224,6 @@
     "chars": 224
   },
   {
-    "no": 767,
-    "title": "线条跑步角色",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@fionntobin",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/fionntobin/status/2103510776690479597",
-    "page": "https://motiongit.com/community/fionntobin-479597",
-    "chars": 151
-  },
-  {
     "no": 768,
     "title": "软件产品发布短片",
     "aspect": "16:9",
@@ -8746,42 +4234,6 @@
     "x": "https://x.com/LeanZubrezki/status/2103502063950766171",
     "page": "https://motiongit.com/community/leanzubrezki-766171",
     "chars": 520
-  },
-  {
-    "no": 769,
-    "title": "Alchemy基础设施展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@onewaysidewalks",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · svg · css",
-    "x": "https://x.com/onewaysidewalks/status/2103500011581440008",
-    "page": "https://motiongit.com/community/onewaysidewalks-440008",
-    "chars": 180
-  },
-  {
-    "no": 770,
-    "title": "极简横线动效",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@bhanujraj",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · css",
-    "x": "https://x.com/bhanujraj/status/2103496403544928454",
-    "page": "https://motiongit.com/community/bhanujraj-928454",
-    "chars": 150
-  },
-  {
-    "no": 771,
-    "title": "网站作品展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@andginja",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · css",
-    "x": "https://x.com/andginja/status/2103492000733618685",
-    "page": "https://motiongit.com/community/andginja-618685",
-    "chars": 55
   },
   {
     "no": 773,
@@ -8806,30 +4258,6 @@
     "x": "https://x.com/nezbuilds/status/2103487427365294391",
     "page": "https://motiongit.com/community/nezbuilds-294391",
     "chars": 2711
-  },
-  {
-    "no": 775,
-    "title": "Distilbook产品解说",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@sudo_kiran",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · css",
-    "x": "https://x.com/sudo_kiran/status/2103486573476254201",
-    "page": "https://motiongit.com/community/sudo-kiran-254201",
-    "chars": 142
-  },
-  {
-    "no": 776,
-    "title": "三维宝塔漫游",
-    "aspect": "16:9",
-    "duration": "01:18",
-    "author": "@BuildFastWithAI",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas",
-    "x": "https://x.com/BuildFastWithAI/status/2103483174957597035",
-    "page": "https://motiongit.com/community/buildfastwithai-597035",
-    "chars": 56
   },
   {
     "no": 777,
@@ -8868,18 +4296,6 @@
     "chars": 226
   },
   {
-    "no": 780,
-    "title": "紫色星系粒子",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@praburajkennady",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/praburajkennady/status/2103467326112972967",
-    "page": "https://motiongit.com/community/praburajkennady-972967",
-    "chars": 151
-  },
-  {
     "no": 781,
     "title": "软件产品发布短片",
     "aspect": "16:9",
@@ -8890,18 +4306,6 @@
     "x": "https://x.com/techyoutbe/status/2103465227807588678",
     "page": "https://motiongit.com/community/techyoutbe-588678",
     "chars": 519
-  },
-  {
-    "no": 782,
-    "title": "流体文字标识",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@sudo_kiran",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/sudo_kiran/status/2103463886372696074",
-    "page": "https://motiongit.com/community/sudo-kiran-696074",
-    "chars": 11
   },
   {
     "no": 783,
@@ -8952,54 +4356,6 @@
     "chars": 2711
   },
   {
-    "no": 787,
-    "title": "漫画风动态短片",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@madpencil_",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/madpencil_/status/2103449418460753990",
-    "page": "https://motiongit.com/community/madpencil-753990",
-    "chars": 41
-  },
-  {
-    "no": 788,
-    "title": "Omarchy主题展演",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@tcballard",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/tcballard/status/2103441222375268605",
-    "page": "https://motiongit.com/community/tcballard-268605",
-    "chars": 183
-  },
-  {
-    "no": 789,
-    "title": "彩色几何阵列",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@itsuki_dev",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · particles",
-    "x": "https://x.com/itsuki_dev/status/2103438087204618392",
-    "page": "https://motiongit.com/community/itsuki-dev-618392",
-    "chars": 151
-  },
-  {
-    "no": 790,
-    "title": "双股粒子涡流",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@dris1153",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/dris1153/status/2103433398069101043",
-    "page": "https://motiongit.com/community/dris1153-101043",
-    "chars": 151
-  },
-  {
     "no": 791,
     "title": "人生阶段循环",
     "aspect": "16:9",
@@ -9010,30 +4366,6 @@
     "x": "https://x.com/loicRambo/status/2103428454355980558",
     "page": "https://motiongit.com/community/loicrambo-980558",
     "chars": 402
-  },
-  {
-    "no": 792,
-    "title": "Mentis法语发布片",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@hugon001",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/hugon001/status/2103425679618609629",
-    "page": "https://motiongit.com/community/hugon001-609629",
-    "chars": 170
-  },
-  {
-    "no": 793,
-    "title": "ocrX应用发布",
-    "aspect": "16:9",
-    "duration": "00:33",
-    "author": "@mehul4795",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/mehul4795/status/2103420457110417532",
-    "page": "https://motiongit.com/community/mehul4795-417532",
-    "chars": 51
   },
   {
     "no": 794,
@@ -9070,126 +4402,6 @@
     "x": "https://x.com/techhalla/status/2103411244468498547",
     "page": "https://motiongit.com/community/techhalla-498547",
     "chars": 3878
-  },
-  {
-    "no": 797,
-    "title": "手绘品牌故事",
-    "aspect": "16:9",
-    "duration": "00:51",
-    "author": "@TomAndrieu96707",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap",
-    "x": "https://x.com/TomAndrieu96707/status/2103411144899875264",
-    "page": "https://motiongit.com/community/tomandrieu96707-875264",
-    "chars": 198
-  },
-  {
-    "no": 798,
-    "title": "产品代码库宣传片",
-    "aspect": "16:9",
-    "duration": "00:55",
-    "author": "@Ai_Baymax",
-    "model": "Claude Opus 5.5",
-    "stack": "gsap",
-    "x": "https://x.com/Ai_Baymax/status/2103411004902416787",
-    "page": "https://motiongit.com/community/ai-baymax-416787",
-    "chars": 54
-  },
-  {
-    "no": 799,
-    "title": "Opus拟人介绍",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@mtvneo_",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · svg",
-    "x": "https://x.com/mtvneo_/status/2103407629880148436",
-    "page": "https://motiongit.com/community/mtvneo-148436",
-    "chars": 96
-  },
-  {
-    "no": 800,
-    "title": "重量主题动态文字",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@hanifproduktif",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/hanifproduktif/status/2103404901451829311",
-    "page": "https://motiongit.com/community/hanifproduktif-829311",
-    "chars": 127
-  },
-  {
-    "no": 801,
-    "title": "示波器风格工作室片",
-    "aspect": "16:9",
-    "duration": "00:39",
-    "author": "@rneayan",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/rneayan/status/2103401461837406275",
-    "page": "https://motiongit.com/community/rneayan-406275",
-    "chars": 58
-  },
-  {
-    "no": 802,
-    "title": "孔版印刷工作室片",
-    "aspect": "16:9",
-    "duration": "01:09",
-    "author": "@rneayan",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap · css",
-    "x": "https://x.com/rneayan/status/2103401006281441493",
-    "page": "https://motiongit.com/community/rneayan-441493",
-    "chars": 41
-  },
-  {
-    "no": 803,
-    "title": "韩国秋夕像素动画",
-    "aspect": "16:9",
-    "duration": "00:12",
-    "author": "@hoyoyoda",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · pixel",
-    "x": "https://x.com/hoyoyoda/status/2103400046922543147",
-    "page": "https://motiongit.com/community/hoyoyoda-543147",
-    "chars": 41
-  },
-  {
-    "no": 804,
-    "title": "箭头流场纹理",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@rendesr",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · particles",
-    "x": "https://x.com/rendesr/status/2103395846578676116",
-    "page": "https://motiongit.com/community/rendesr-676116",
-    "chars": 146
-  },
-  {
-    "no": 805,
-    "title": "原创动画短片",
-    "aspect": "16:9",
-    "duration": "04:00",
-    "author": "@faroukzy",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/faroukzy/status/2103387771180138551",
-    "page": "https://motiongit.com/community/faroukzy-138551",
-    "chars": 50
-  },
-  {
-    "no": 806,
-    "title": "Celld产品解说",
-    "aspect": "16:9",
-    "duration": "00:53",
-    "author": "@0xnfrith",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/0xnfrith/status/2103358957050068999",
-    "page": "https://motiongit.com/community/0xnfrith-068999",
-    "chars": 58
   },
   {
     "no": 807,
@@ -9240,30 +4452,6 @@
     "chars": 307
   },
   {
-    "no": 812,
-    "title": "终端沉浸混剪",
-    "aspect": "16:9",
-    "duration": "00:46",
-    "author": "@supremebeme",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/supremebeme/status/2103272941832306746",
-    "page": "https://motiongit.com/community/supremebeme-306746",
-    "chars": 80
-  },
-  {
-    "no": 813,
-    "title": "企业产品演示",
-    "aspect": "16:9",
-    "duration": "01:10",
-    "author": "@vahidf24",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap · css",
-    "x": "https://x.com/vahidf24/status/2103258346690121886",
-    "page": "https://motiongit.com/community/vahidf24-121886",
-    "chars": 54
-  },
-  {
     "no": 814,
     "title": "Claude与GPT动画对决",
     "aspect": "16:9",
@@ -9274,18 +4462,6 @@
     "x": "https://x.com/ishuagra02/status/2103247844542922825",
     "page": "https://motiongit.com/community/ishuagra02-922825",
     "chars": 265
-  },
-  {
-    "no": 815,
-    "title": "Sotto应用教学",
-    "aspect": "16:9",
-    "duration": "01:00",
-    "author": "@1stnoel_",
-    "model": "Claude Opus 5.5",
-    "stack": "gsap",
-    "x": "https://x.com/1stnoel_/status/2103247530259603851",
-    "page": "https://motiongit.com/community/1stnoel-603851",
-    "chars": 96
   },
   {
     "no": 816,
@@ -9312,30 +4488,6 @@
     "chars": 1959
   },
   {
-    "no": 818,
-    "title": "武士动作演练",
-    "aspect": "16:9",
-    "duration": "00:18",
-    "author": "@chrisjdimarco",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · particles · physics",
-    "x": "https://x.com/chrisjdimarco/status/2103232192847524106",
-    "page": "https://motiongit.com/community/chrisjdimarco-524106",
-    "chars": 186
-  },
-  {
-    "no": 819,
-    "title": "火柴人海战",
-    "aspect": "16:9",
-    "duration": "00:12",
-    "author": "@andriyfernandes",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · audio",
-    "x": "https://x.com/andriyfernandes/status/2103225854599807308",
-    "page": "https://motiongit.com/community/andriyfernandes-807308",
-    "chars": 77
-  },
-  {
     "no": 820,
     "title": "Slideforge产品发布",
     "aspect": "16:9",
@@ -9348,66 +4500,6 @@
     "chars": 489
   },
   {
-    "no": 821,
-    "title": "加密主题动效",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@0xEvinho",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · particles · pixel",
-    "x": "https://x.com/0xEvinho/status/2103212966703436195",
-    "page": "https://motiongit.com/community/0xevinho-436195",
-    "chars": 50
-  },
-  {
-    "no": 822,
-    "title": "令牌桶限流演示",
-    "aspect": "16:9",
-    "duration": "00:18",
-    "author": "@ParkerRex",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · physics",
-    "x": "https://x.com/ParkerRex/status/2103206747846701462",
-    "page": "https://motiongit.com/community/parkerrex-701462",
-    "chars": 133
-  },
-  {
-    "no": 823,
-    "title": "Tented品牌配图演示",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@justincooperman",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · css",
-    "x": "https://x.com/justincooperman/status/2103201167367188876",
-    "page": "https://motiongit.com/community/justincooperman-188876",
-    "chars": 124
-  },
-  {
-    "no": 824,
-    "title": "英式Dubstep节拍",
-    "aspect": "16:9",
-    "duration": "01:01",
-    "author": "@Rames_Jusso",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/Rames_Jusso/status/2103200703598776559",
-    "page": "https://motiongit.com/community/rames-jusso-776559",
-    "chars": 37
-  },
-  {
-    "no": 825,
-    "title": "多平台游戏发布",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@deifosv",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · gsap · css",
-    "x": "https://x.com/deifosv/status/2103197522382786581",
-    "page": "https://motiongit.com/community/deifosv-786581",
-    "chars": 197
-  },
-  {
     "no": 826,
     "title": "梯度下降路径",
     "aspect": "16:9",
@@ -9418,18 +4510,6 @@
     "x": "https://x.com/anirockshady/status/2103195903012032809",
     "page": "https://motiongit.com/community/anirockshady-032809",
     "chars": 278
-  },
-  {
-    "no": 827,
-    "title": "卡通大逃杀界面",
-    "aspect": "16:9",
-    "duration": "03:05",
-    "author": "@MyCodeCoach",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · svg",
-    "x": "https://x.com/MyCodeCoach/status/2103181065976459574",
-    "page": "https://motiongit.com/community/mycodecoach-459574",
-    "chars": 121
   },
   {
     "no": 828,
@@ -9456,30 +4536,6 @@
     "chars": 5585
   },
   {
-    "no": 830,
-    "title": "天袭者攻击机展示",
-    "aspect": "16:9",
-    "duration": "00:39",
-    "author": "@BuildFastWithAI",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas",
-    "x": "https://x.com/BuildFastWithAI/status/2103152898708582551",
-    "page": "https://motiongit.com/community/buildfastwithai-582551",
-    "chars": 42
-  },
-  {
-    "no": 831,
-    "title": "环形光轨动效",
-    "aspect": "16:9",
-    "duration": "00:31",
-    "author": "@kantamk",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · physics · audio",
-    "x": "https://x.com/kantamk/status/2103148907228176511",
-    "page": "https://motiongit.com/community/kantamk-176511",
-    "chars": 33
-  },
-  {
     "no": 832,
     "title": "产品上架流程",
     "aspect": "16:9",
@@ -9504,30 +4560,6 @@
     "chars": 5086
   },
   {
-    "no": 834,
-    "title": "模型视角体验",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@SuryaRajendhran",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/SuryaRajendhran/status/2103122292343730437",
-    "page": "https://motiongit.com/community/suryarajendhran-730437",
-    "chars": 83
-  },
-  {
-    "no": 835,
-    "title": "ODATANO节奏混剪",
-    "aspect": "16:9",
-    "duration": "00:18",
-    "author": "@maxalexweber",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/maxalexweber/status/2103118009535459784",
-    "page": "https://motiongit.com/community/maxalexweber-459784",
-    "chars": 34
-  },
-  {
     "no": 836,
     "title": "台湾黑熊中秋祝福",
     "aspect": "16:9",
@@ -9538,18 +4570,6 @@
     "x": "https://x.com/eric_khun/status/2103112385380667455",
     "page": "https://motiongit.com/community/eric-khun-667455",
     "chars": 1137
-  },
-  {
-    "no": 837,
-    "title": "GravityDEX角色混剪",
-    "aspect": "16:9",
-    "duration": "00:38",
-    "author": "@MicheleHarmonic",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/MicheleHarmonic/status/2103111448352244175",
-    "page": "https://motiongit.com/community/micheleharmonic-244175",
-    "chars": 51
   },
   {
     "no": 838,
@@ -9564,18 +4584,6 @@
     "chars": 502
   },
   {
-    "no": 839,
-    "title": "推理服务宣传动效",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@lepadev",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap",
-    "x": "https://x.com/lepadev/status/2103101681806475414",
-    "page": "https://motiongit.com/community/lepadev-475414",
-    "chars": 127
-  },
-  {
     "no": 840,
     "title": "GridGenius故事短片",
     "aspect": "16:9",
@@ -9586,18 +4594,6 @@
     "x": "https://x.com/Anilraok/status/2103087766662009118",
     "page": "https://motiongit.com/community/anilraok-009118",
     "chars": 316
-  },
-  {
-    "no": 841,
-    "title": "移动应用启动画面",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@modaalbuilder",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · css",
-    "x": "https://x.com/modaalbuilder/status/2103053680945868989",
-    "page": "https://motiongit.com/community/modaalbuilder-868989",
-    "chars": 56
   },
   {
     "no": 842,
@@ -9636,18 +4632,6 @@
     "chars": 323
   },
   {
-    "no": 845,
-    "title": "DeFiSaver手绘解说",
-    "aspect": "16:9",
-    "duration": "00:58",
-    "author": "@_nikolajankovic",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/_nikolajankovic/status/2102867033100616097",
-    "page": "https://motiongit.com/community/nikolajankovic-616097",
-    "chars": 103
-  },
-  {
     "no": 846,
     "title": "烟花与光粒子演出",
     "aspect": "16:9",
@@ -9658,42 +4642,6 @@
     "x": "https://x.com/FornYapayZeka/status/2102888241443795431",
     "page": "https://motiongit.com/community/fornyapayzeka-795431",
     "chars": 718
-  },
-  {
-    "no": 847,
-    "title": "碰撞发声音乐机器",
-    "aspect": "16:9",
-    "duration": "00:47",
-    "author": "@KamStudioLabs",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · physics · audio",
-    "x": "https://x.com/KamStudioLabs/status/2102899866762440893",
-    "page": "https://motiongit.com/community/kamstudiolabs-440893",
-    "chars": 113
-  },
-  {
-    "no": 848,
-    "title": "十秒广告短片",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@GonzaloMacagno",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · css",
-    "x": "https://x.com/GonzaloMacagno/status/2102897651008344202",
-    "page": "https://motiongit.com/community/gonzalomacagno-344202",
-    "chars": 74
-  },
-  {
-    "no": 849,
-    "title": "不愿被修复的虫子",
-    "aspect": "16:9",
-    "duration": "01:30",
-    "author": "@KamStudioLabs",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · particles",
-    "x": "https://x.com/KamStudioLabs/status/2102903173161877996",
-    "page": "https://motiongit.com/community/kamstudiolabs-877996",
-    "chars": 79
   },
   {
     "no": 850,
@@ -9708,18 +4656,6 @@
     "chars": 361
   },
   {
-    "no": 851,
-    "title": "声音叙事无对白短片",
-    "aspect": "16:9",
-    "duration": "00:45",
-    "author": "@KamStudioLabs",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · audio",
-    "x": "https://x.com/KamStudioLabs/status/2102908742518100086",
-    "page": "https://motiongit.com/community/kamstudiolabs-100086",
-    "chars": 104
-  },
-  {
     "no": 852,
     "title": "海滩光粒子场景",
     "aspect": "16:9",
@@ -9732,18 +4668,6 @@
     "chars": 404
   },
   {
-    "no": 853,
-    "title": "横竖屏配乐短片",
-    "aspect": "16:9",
-    "duration": "00:30",
-    "author": "@PalashBagchi11",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas",
-    "x": "https://x.com/PalashBagchi11/status/2102924409124389221",
-    "page": "https://motiongit.com/community/palashbagchi11-389221",
-    "chars": 105
-  },
-  {
     "no": 854,
     "title": "爆炸冲击场景",
     "aspect": "16:9",
@@ -9754,66 +4678,6 @@
     "x": "https://x.com/FornYapayZeka/status/2102971287224135914",
     "page": "https://motiongit.com/community/fornyapayzeka-135914",
     "chars": 773
-  },
-  {
-    "no": 855,
-    "title": "电子光轨竞速",
-    "aspect": "16:9",
-    "duration": "00:45",
-    "author": "@0xRathi",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · physics · playable",
-    "x": "https://x.com/0xRathi/status/2102986585004511319",
-    "page": "https://motiongit.com/community/0xrathi-511319",
-    "chars": 17
-  },
-  {
-    "no": 856,
-    "title": "复古太空故事",
-    "aspect": "16:9",
-    "duration": "04:54",
-    "author": "@Ryzoft",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · particles",
-    "x": "https://x.com/Ryzoft/status/2102989395359887481",
-    "page": "https://motiongit.com/community/ryzoft-887481",
-    "chars": 160
-  },
-  {
-    "no": 857,
-    "title": "五幕滚动动画",
-    "aspect": "16:9",
-    "duration": "00:29",
-    "author": "@ercankeskinx",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg",
-    "x": "https://x.com/ercankeskinx/status/2102995443818897906",
-    "page": "https://motiongit.com/community/ercankeskinx-897906",
-    "chars": 89
-  },
-  {
-    "no": 858,
-    "title": "归属感剪纸剧场",
-    "aspect": "16:9",
-    "duration": "00:57",
-    "author": "@x4b47x",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · particles · audio",
-    "x": "https://x.com/x4b47x/status/2103019799614034026",
-    "page": "https://motiongit.com/community/x4b47x-034026",
-    "chars": 184
-  },
-  {
-    "no": 859,
-    "title": "文章速读讲解",
-    "aspect": "16:9",
-    "duration": "00:56",
-    "author": "@0xlangeai",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · css",
-    "x": "https://x.com/0xlangeai/status/2104119716533178533",
-    "page": "https://motiongit.com/community/0xlangeai-178533",
-    "chars": 20
   },
   {
     "no": 860,
@@ -9912,18 +4776,6 @@
     "chars": 245
   },
   {
-    "no": 868,
-    "title": "地震应变演示",
-    "aspect": "16:9",
-    "duration": "00:35",
-    "author": "@kureshirfan",
-    "model": "Claude Opus 5.5",
-    "stack": "svg",
-    "x": "https://x.com/kureshirfan/status/2103788564840386691",
-    "page": "https://motiongit.com/community/kureshirfan-386691",
-    "chars": 173
-  },
-  {
     "no": 869,
     "title": "中秋传统与团圆",
     "aspect": "16:9",
@@ -9984,18 +4836,6 @@
     "chars": 1077
   },
   {
-    "no": 874,
-    "title": "树木生态系统",
-    "aspect": "16:9",
-    "duration": "00:31",
-    "author": "@hunzai",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · audio",
-    "x": "https://x.com/hunzai/status/2103904436141842605",
-    "page": "https://motiongit.com/community/hunzai-842605",
-    "chars": 176
-  },
-  {
     "no": 875,
     "title": "火箭发动机拆解",
     "aspect": "16:9",
@@ -10030,18 +4870,6 @@
     "x": "https://x.com/arthurkatcher/status/2104198927549604161",
     "page": "https://motiongit.com/community/arthurkatcher-604161",
     "chars": 244
-  },
-  {
-    "no": 878,
-    "title": "UX设计决策演示",
-    "aspect": "16:9",
-    "duration": "00:42",
-    "author": "@moguzbulbul",
-    "model": "Claude Opus 5.5",
-    "stack": "svg · gsap · css",
-    "x": "https://x.com/moguzbulbul/status/2104206095313215591",
-    "page": "https://motiongit.com/community/moguzbulbul-215591",
-    "chars": 129
   },
   {
     "no": 879,
@@ -10092,18 +4920,6 @@
     "chars": 136
   },
   {
-    "no": 884,
-    "title": "像素立体动画",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@jarvis11x",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/jarvis11x/status/2103816821782544635",
-    "page": "https://motiongit.com/community/jarvis11x-544635",
-    "chars": 54
-  },
-  {
     "no": 885,
     "title": "网页三维作品集",
     "aspect": "16:9",
@@ -10126,18 +4942,6 @@
     "x": "https://x.com/0xSolty/status/2102888414219735200",
     "page": "https://motiongit.com/community/0xsolty-735200",
     "chars": 547
-  },
-  {
-    "no": 888,
-    "title": "泰姬陵立体模型",
-    "aspect": "16:9",
-    "duration": "00:50",
-    "author": "@CurieuxExplorer",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/CurieuxExplorer/status/2103038625483272483",
-    "page": "https://motiongit.com/community/curieuxexplorer-272483",
-    "chars": 149
   },
   {
     "no": 889,
@@ -10212,18 +5016,6 @@
     "chars": 1284
   },
   {
-    "no": 895,
-    "title": "城市路口车辆",
-    "aspect": "16:9",
-    "duration": "00:24",
-    "author": "@wzarok",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs",
-    "x": "https://x.com/wzarok/status/2103530789510283635",
-    "page": "https://motiongit.com/community/wzarok-283635",
-    "chars": 61
-  },
-  {
     "no": 896,
     "title": "卧室布局求解",
     "aspect": "16:9",
@@ -10234,18 +5026,6 @@
     "x": "https://x.com/goofyninjaaa/status/2103540288136315331",
     "page": "https://motiongit.com/community/goofyninjaaa-315331",
     "chars": 625
-  },
-  {
-    "no": 897,
-    "title": "立体动态展示",
-    "aspect": "16:9",
-    "duration": "00:15",
-    "author": "@FriskyGGG",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/FriskyGGG/status/2103766565389054427",
-    "page": "https://motiongit.com/community/friskyggg-054427",
-    "chars": 45
   },
   {
     "no": 898,
@@ -10380,18 +5160,6 @@
     "chars": 1576
   },
   {
-    "no": 910,
-    "title": "自行车产品演示",
-    "aspect": "16:9",
-    "duration": "00:48",
-    "author": "@EWashoku",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · svg",
-    "x": "https://x.com/EWashoku/status/2104211672370201053",
-    "page": "https://motiongit.com/community/ewashoku-201053",
-    "chars": 57
-  },
-  {
     "no": 911,
     "title": "泡泡对战场景",
     "aspect": "16:9",
@@ -10402,18 +5170,6 @@
     "x": "https://x.com/happycapyai/status/2103057174855634965",
     "page": "https://motiongit.com/community/happycapyai-634965",
     "chars": 118
-  },
-  {
-    "no": 912,
-    "title": "竞速胜利画面",
-    "aspect": "16:9",
-    "duration": "00:32",
-    "author": "@mrblock",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/mrblock/status/2103492984474096062",
-    "page": "https://motiongit.com/community/mrblock-096062",
-    "chars": 22
   },
   {
     "no": 913,
@@ -10488,18 +5244,6 @@
     "chars": 1014
   },
   {
-    "no": 919,
-    "title": "帆船航行场景",
-    "aspect": "16:9",
-    "duration": "00:31",
-    "author": "@mgfeller",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas · svg",
-    "x": "https://x.com/mgfeller/status/2103135019170779161",
-    "page": "https://motiongit.com/community/mgfeller-779161",
-    "chars": 199
-  },
-  {
     "no": 920,
     "title": "银河生存旅程",
     "aspect": "16:9",
@@ -10534,18 +5278,6 @@
     "x": "https://x.com/redp314/status/2103495629087642106",
     "page": "https://motiongit.com/community/redp314-642106",
     "chars": 277
-  },
-  {
-    "no": 923,
-    "title": "Antkeeper游戏预告",
-    "aspect": "16:9",
-    "duration": "00:40",
-    "author": "@jasperdeboer",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas",
-    "x": "https://x.com/jasperdeboer/status/2103593633832157391",
-    "page": "https://motiongit.com/community/jasperdeboer-157391",
-    "chars": 98
   },
   {
     "no": 924,
@@ -10584,30 +5316,6 @@
     "chars": 227
   },
   {
-    "no": 927,
-    "title": "日落金属探测",
-    "aspect": "16:9",
-    "duration": "00:24",
-    "author": "@zacxbt",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · audio",
-    "x": "https://x.com/zacxbt/status/2103789882309234711",
-    "page": "https://motiongit.com/community/zacxbt-234711",
-    "chars": 91
-  },
-  {
-    "no": 928,
-    "title": "Ruby编程主题游戏",
-    "aspect": "16:9",
-    "duration": "00:21",
-    "author": "@jstjs_",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · gsap",
-    "x": "https://x.com/jstjs_/status/2103807826699129051",
-    "page": "https://motiongit.com/community/jstjs-129051",
-    "chars": 83
-  },
-  {
     "no": 929,
     "title": "体素世界建造",
     "aspect": "16:9",
@@ -10632,18 +5340,6 @@
     "chars": 229
   },
   {
-    "no": 931,
-    "title": "银河像素竞速",
-    "aspect": "16:9",
-    "duration": "00:10",
-    "author": "@dmowlin",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · pixel",
-    "x": "https://x.com/dmowlin/status/2103830851897221566",
-    "page": "https://motiongit.com/community/dmowlin-221566",
-    "chars": 109
-  },
-  {
     "no": 932,
     "title": "轻量游戏演示",
     "aspect": "16:9",
@@ -10654,18 +5350,6 @@
     "x": "https://x.com/nQaze/status/2103853898301939886",
     "page": "https://motiongit.com/community/nqaze-939886",
     "chars": 237
-  },
-  {
-    "no": 933,
-    "title": "游戏概念画动效",
-    "aspect": "16:9",
-    "duration": "00:24",
-    "author": "@KenjiPhang",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · svg · gsap",
-    "x": "https://x.com/KenjiPhang/status/2103859812123750512",
-    "page": "https://motiongit.com/community/kenjiphang-750512",
-    "chars": 66
   },
   {
     "no": 934,
@@ -10716,30 +5400,6 @@
     "chars": 277
   },
   {
-    "no": 938,
-    "title": "Python学习冲浪",
-    "aspect": "16:9",
-    "duration": "00:52",
-    "author": "@deeprajO1",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/deeprajO1/status/2103938972426834106",
-    "page": "https://motiongit.com/community/deeprajo1-834106",
-    "chars": 177
-  },
-  {
-    "no": 939,
-    "title": "洪水摩托艇冒险",
-    "aspect": "16:9",
-    "duration": "00:11",
-    "author": "@vibechine",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas · playable",
-    "x": "https://x.com/vibechine/status/2103966021451465008",
-    "page": "https://motiongit.com/community/vibechine-465008",
-    "chars": 146
-  },
-  {
     "no": 940,
     "title": "月夜运河黑猫散步",
     "aspect": "16:9",
@@ -10762,18 +5422,6 @@
     "x": "https://x.com/aniketjart/status/2104004272946094296",
     "page": "https://motiongit.com/community/aniketjart-094296",
     "chars": 206
-  },
-  {
-    "no": 942,
-    "title": "SpoiledEgg游戏展示",
-    "aspect": "16:9",
-    "duration": "00:29",
-    "author": "@waseemkhalo",
-    "model": "Claude Opus 5.5",
-    "stack": "canvas · pixel",
-    "x": "https://x.com/waseemkhalo/status/2104018205580636267",
-    "page": "https://motiongit.com/community/waseemkhalo-636267",
-    "chars": 165
   },
   {
     "no": 943,
@@ -10800,18 +5448,6 @@
     "chars": 208
   },
   {
-    "no": 945,
-    "title": "神庙风格跑酷",
-    "aspect": "16:9",
-    "duration": "00:27",
-    "author": "@itsjdraven",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · playable",
-    "x": "https://x.com/itsjdraven/status/2104059393222557760",
-    "page": "https://motiongit.com/community/itsjdraven-557760",
-    "chars": 146
-  },
-  {
     "no": 946,
     "title": "骰子主题游戏",
     "aspect": "16:9",
@@ -10822,66 +5458,6 @@
     "x": "https://x.com/izmaelmag/status/2104070894251282849",
     "page": "https://motiongit.com/community/izmaelmag-282849",
     "chars": 813
-  },
-  {
-    "no": 947,
-    "title": "水面打水漂",
-    "aspect": "16:9",
-    "duration": "00:44",
-    "author": "@llama3dstudio",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · playable",
-    "x": "https://x.com/llama3dstudio/status/2104115092124012980",
-    "page": "https://motiongit.com/community/llama3dstudio-012980",
-    "chars": 51
-  },
-  {
-    "no": 948,
-    "title": "立体植物防御",
-    "aspect": "16:9",
-    "duration": "00:59",
-    "author": "@HelloVyom",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · playable",
-    "x": "https://x.com/HelloVyom/status/2104140498344800659",
-    "page": "https://motiongit.com/community/hellovyom-800659",
-    "chars": 71
-  },
-  {
-    "no": 949,
-    "title": "跳伞游戏",
-    "aspect": "16:9",
-    "duration": "00:47",
-    "author": "@RealFedeURU",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas · playable",
-    "x": "https://x.com/RealFedeURU/status/2104154307071475858",
-    "page": "https://motiongit.com/community/realfedeuru-475858",
-    "chars": 35
-  },
-  {
-    "no": 950,
-    "title": "九十年代城市冒险",
-    "aspect": "16:9",
-    "duration": "00:14",
-    "author": "@Alex_Vainshtein",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · particles",
-    "x": "https://x.com/Alex_Vainshtein/status/2104197450307195332",
-    "page": "https://motiongit.com/community/alex-vainshtein-195332",
-    "chars": 178
-  },
-  {
-    "no": 951,
-    "title": "河岸草地漫游",
-    "aspect": "16:9",
-    "duration": "00:20",
-    "author": "@BrenBuilds",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · shader · canvas",
-    "x": "https://x.com/BrenBuilds/status/2104199715076386902",
-    "page": "https://motiongit.com/community/brenbuilds-386902",
-    "chars": 88
   },
   {
     "no": 952,
@@ -10918,18 +5494,6 @@
     "x": "https://x.com/codrops/status/2104217304611340299",
     "page": "https://motiongit.com/community/codrops-340299",
     "chars": 466
-  },
-  {
-    "no": 955,
-    "title": "粒子交互网站",
-    "aspect": "16:9",
-    "duration": "00:23",
-    "author": "@zhang_baoqing",
-    "model": "Claude Opus 5.5",
-    "stack": "threejs · canvas · particles",
-    "x": "https://x.com/zhang_baoqing/status/2104081777119920413",
-    "page": "https://motiongit.com/community/zhang-baoqing-920413",
-    "chars": 31
   },
   {
     "no": 956,

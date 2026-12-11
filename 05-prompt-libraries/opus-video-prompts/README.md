@@ -29,28 +29,11 @@ Opus 5.5 本身**不输出视频文件**。它的做法是写代码画出每一�
 4. 等它写代码、渲染、自检，拿到 MP4
 ```
 
-最短的测试提示词（Deedy 用它做出了发布片，作者说约 1 分钟、2 美元）：
-
-```text
-make a modern slick and punchy video for a modern startup that works on inference
-```
-
-中文用户可以直接试这条（WY）：
-
-```text
-做一个动画，快速回顾中华五千年的历史。风格轻松有趣，动画格式为线稿，添加合适的音乐，请务必做到引人入胜
-```
 
 ## 📋 提示词速查
 
 | # | 提示词 | 作者 | 类型 | 文件 |
 |---|---|---|---|---|
-| 01 | 推理创业公司发布视频 | Deedy (@deedydas) | 一句话 | [打开](prompts/01-inference-startup-launch.md) |
-| 02 | 15 秒动态设计作品集（Max effort） | Stephan Livera | 一句话 | [打开](prompts/02-motion-showreel-15s.md) |
-| 03 | 中华五千年历史速览（线稿动画） | WY (@akokoi1) | 一句话 · 中文 | [打开](prompts/03-china-5000-years-lineart.md) |
-| 04 | 一个 30 秒的 Opus 5 广告（致敬苹果《1984》） | 1LittleCoder（据 YouMind 收录） | 一句话 | [打开](prompts/04-opus-1984-ad.md) |
-| 05 | 讲解 Transformer 的 JS 视频 | 宝玉（据 YouMind 收录） | 一句话 · 中文 | [打开](prompts/05-transformer-explainer-js.md) |
-| 06 | 从房间一路放大到夸克 | Taelin（据 YouMind 收录，英文原文的中文转述） | 一句话 | [打开](prompts/06-room-to-quarks-zoom.md) |
 | 07 | 30 秒企业讲解片模板 | Alex Prompter (@alex_prompter) | 模板 · 填空 | [打开](../oneshotted-index/recipes/explain-a-business-in-five-scenes.md) |
 | 08 | 鸡尾酒配方动态图解（Negroni） | Rory Flynn (@Ror_Fly) | 参考图 | [打开](../oneshotted-index/recipes/an-animated-cocktail-recipe.md) |
 | 09 | 大气环流科普（带 TTS 旁白与双语字幕） | WY (@akokoi1) | 中文 · TTS | [打开](../oneshotted-index/recipes/atmospheric-circulation-explained.md) |
@@ -69,64 +52,6 @@ make a modern slick and punchy video for a modern startup that works on inferenc
 ## ✨ 精选提示词
 
 短提示词直接展开，长提示词折叠了，点开即可复制。
-
-### 2.1 一句话即可出片
-
-#### 01. 推理创业公司发布视频
-
-作者：Deedy (@deedydas) · [原帖](https://x.com/deedydas/status/2102787937482252537) · [单独文件](prompts/01-inference-startup-launch.md)
-
-作者称 1 分钟、约 2 美元做完。只有一句话，没有指定任何工具。
-
-```text
-make a modern slick and punchy video for a modern startup that works on inference
-```
-
-#### 02. 15 秒动态设计作品集（Max effort）
-
-作者：Stephan Livera · [原帖](https://x.com/stephanlivera/status/2103315922098470926) · [单独文件](prompts/02-motion-showreel-15s.md)
-
-effort 调到 Max，让模型自由发挥。
-
-```text
-make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
-```
-
-#### 03. 中华五千年历史速览（线稿动画）
-
-作者：WY (@akokoi1) · [原帖](https://x.com/akokoi1/status/2102584165220962502) · [单独文件](prompts/03-china-5000-years-lineart.md)
-
-作者表示提示词“只有一句”。
-
-```text
-做一个动画，快速回顾中华五千年的历史。风格轻松有趣，动画格式为线稿，添加合适的音乐，请务必做到引人入胜
-```
-
-#### 04. 一个 30 秒的 Opus 5 广告（致敬苹果《1984》）
-
-作者：1LittleCoder（据 YouMind 收录） · [原帖](https://youmind.com/opus-5-5-prompts) · [单独文件](prompts/04-opus-1984-ad.md)
-
-YouMind 只收录了开头一句，完整原文以原帖为准。
-
-```text
-create a 30 second ad for Opus 5
-```
-
-#### 05. 讲解 Transformer 的 JS 视频
-
-作者：宝玉（据 YouMind 收录） · [原帖](https://youmind.com/opus-5-5-prompts) · [单独文件](prompts/05-transformer-explainer-js.md)
-
-```text
-帮我用 JS 做一个视频，主题是：什么是 Transformer
-```
-
-#### 06. 从房间一路放大到夸克
-
-作者：Taelin（据 YouMind 收录，英文原文的中文转述） · [原帖](https://youmind.com/opus-5-5-prompts) · [单独文件](prompts/06-room-to-quarks-zoom.md)
-
-```text
-做一段动画：从一个房间开始，镜头推进到一台 MacBook，再进入 Apple M4 芯片，然后到原子，最后到夸克
-```
 
 ### 2.2 带结构的讲解与营销片模板
 
@@ -428,14 +353,12 @@ Build a complete scene, not a mockup. Test the final HTML directly in a desktop 
 
 | 类别 | 案例 | 作者 | 实现方式 / 要点 | 耗时成本 |
 |---|---|---|---|---|
-| 产品广告 | [推理创业公司发布视频](https://x.com/deedydas/status/2102787937482252537) | Deedy | 一句话提示，模型自选工具 | 1 分钟，约 2 美元 |
 | 产品广告 | [Shotbase 产品发布视频](https://x.com/Miguel07Code/status/2102441708395041170) | Miguel07Code | Opus 5.5 + HyperFrames | — |
 | 产品广告 | [可继续编辑的 AE 发布广告](https://x.com/seiiiiiiiiiiru/status/2102636308707287201) | SEIIIRU | Claude 操作 Higgsfield 与 After Effects，工程可在 AE 内继续改 | Pro 套餐 5% 用量，约 150 日元 |
 | 产品广告 | [旁白驱动的 AE 广告](https://x.com/seiiiiiiiiiiru/status/2103227982592831846) | SEIIIRU | Gemini 3.8 Flash TTS 生成旁白，Claude 在 AE 中配画面、音乐、音效 | — |
 | 产品广告 | [BLVCKOUT 非官方广告](https://x.com/ystknsh/status/2102766871007436993) | ystknsh | MulmoCast 出片，Opus 写脚本和动画，Gemini 出图和配音，ElevenLabs 配乐 | — |
 | 产品广告 | [Mole 产品宣传片](https://x.com/berryxia/status/2103419787565216023) | Berryxia | 把“输入产品，产出宣传片”封装成可复用 Skill | — |
 | 产品广告 | [App 宣传片两支](https://dannystuart.substack.com/p/claude-code-opus-remotion-agentic-promo-video) | Danny Stuart | Remotion，先出分镜再写代码 | 每支约 10 分钟 |
-| 动态图形 | [15 秒动态设计作品集](https://x.com/stephanlivera/status/2103315922098470926) | Stephan Livera | Max effort，一句话 | — |
 | 科普讲解 | [研究论文动画讲解](https://x.com/deedydas/status/2103141339651350646) | Deedy | Claude 自选 Manim、Kokoro-82M 和 FFmpeg，在网页对话里完成 | — |
 | 科普讲解 | [物理竞赛压轴题讲解](https://x.com/akokoi1/status/2102680453912449223) | WY | 复用大气环流提示词，换成具体题目 | — |
 | 科普讲解 | [Transformer 讲解视频](https://youmind.com/opus-5-5-prompts) | 宝玉 | 用 JS 做视频 | — |

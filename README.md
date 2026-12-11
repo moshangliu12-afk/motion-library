@@ -20,8 +20,8 @@
 | `05-prompt-libraries/awesome-opus-5.5-video` | Opus 5.5 视频作品索引，去重后 2,537 个作品，496 个链到外部提示词页 | 提示词库 | 未声明（仅参考） | 只能参考 |
 | `05-prompt-libraries/awesome-opus-5-5-motion-design` | 去重后 16 个动效视频（其余已并入 motiongit-956） | 提示词库 | NOASSERTION（仅参考） | 只能参考 |
 | `05-prompt-libraries/motion-prompt-zh` | Motion Prompt 动效词典中文版，画廊 motion-prompt.2077tech.com | 提示词库 | MIT | 只能参考 |
-| `05-prompt-libraries/opus-video-prompts` | 中文导读 + 35 个案例，13 份独立提示词（重复的已链到 oneshotted） | 提示词库 | 未声明（仅参考） | 只能参考 |
-| `05-prompt-libraries/feishu-opus55-cases` | 飞书《Opus 5.5 动效大片案例》37 条中文提示词，六类各 5 例 | 提示词库 | 未声明（仅参考） | 只能参考 |
+| `05-prompt-libraries/opus-video-prompts` | 中文导读 + 35 个案例，7 份独立提示词（重复的已链到 oneshotted） | 提示词库 | 未声明（仅参考） | 只能参考 |
+| `05-prompt-libraries/feishu-opus55-cases` | 飞书《Opus 5.5 动效大片案例》12 条中文提示词（一句话级已删），六类各 5 例 | 提示词库 | 未声明（仅参考） | 只能参考 |
 | `05-prompt-libraries/applied-ai-mograph-repos` | Applied AI《10 GitHub Repos for AI Motion Graphics》摘录：10 个仓 + 每个的调用提示词 | 提示词库 | 摘录（注明出处） | 只能参考 |
 | `02-effects/lottiefiles-index` | LottieFiles 免费动画入口，仅索引（许可禁止汇编） | 单个动效 | Lottie Simple License | 只能参考 |
 | `02-effects/animista-keyframes` | Animista 670 个 CSS 关键帧（入场、出场、文字、强调、背景） | 单个动效 | FreeBSD | 能直接用 |
@@ -32,11 +32,11 @@
 | `02-effects/fisheye-motion` | 鱼眼镜头动效 | 单个动效 | 未找到 licence，复用前确认 | 只能参考 |
 | `03-editing-recipes/naomi-cookbook` | 剪辑配方合集 | 剪辑配方 | 有版权声明，仅参考 | 只能参考 |
 | `04-styles/mg-styles-15` | 15 种 MG 动画风格及示例 | 风格 | MIT | 能直接用 |
-| `05-prompt-libraries/awesome-ai-motion` | 去重后 1,634 个 AI 动效作品，70 条带提示词 | 提示词库 | 脚本 MIT；提示词归作者 | 只能参考 |
-| `05-prompt-libraries/awesome-opus5-5-videos` | 去重后 118 条 Opus 视频提示词 | 提示词库 | MIT | 只能参考 |
-| `05-prompt-libraries/awesome-claude-motion-graphics` | 去重后 28 个 Claude 动态图形案例 | 提示词库 | MIT | 只能参考 |
+| `05-prompt-libraries/awesome-ai-motion` | 去重后 1,634 个 AI 动效作品，13 条带提示词 | 提示词库 | 脚本 MIT；提示词归作者 | 只能参考 |
+| `05-prompt-libraries/awesome-opus5-5-videos` | 82 条 Opus 视频提示词（一句话级已删） | 提示词库 | MIT | 只能参考 |
+| `05-prompt-libraries/awesome-claude-motion-graphics` | 11 个 Claude 动态图形案例（一句话级已删） | 提示词库 | MIT | 只能参考 |
 | `05-prompt-libraries/motionface-replicate-112` | MotionFace 112 条复刻 prompt 索引（已脱敏，仅标题+片段页） | 提示词库 | MotionFace 条款，仅私用 | 只能参考 |
-| `05-prompt-libraries/motiongit-956` | MotionGit 912 条社区作品完整提示词（全库主提示词库） | 提示词库 | 归原作者，仅私用 | 只能参考 |
+| `05-prompt-libraries/motiongit-956` | MotionGit 459 条社区作品完整提示词（一句话级已删）（全库主提示词库） | 提示词库 | 归原作者，仅私用 | 只能参考 |
 | `05-prompt-libraries/oneshotted-index` | Oneshotted 405 个动效索引（青柠 149 / 猫学长 213 / 通用 43） | 提示词库 | oneshotted 条款：只存索引 | 只能参考 |
 | `06-sound/sound` | 音效技能：选音、混音 | 音效 | 未找到 licence，复用前确认 | 只能参考 |
 
@@ -45,3 +45,4 @@
 - 保留原 LICENSE 与署名；没有 licence 的只作参考。
 - catalog.json 每条有「可用性」：能直接用（有代码、授权清楚）/ 只能参考（只有提示词或索引，或授权不清）。新增条目必须标。
 - 不提交任何 API key、token、签名链接。
+- 不收「一句话」提示词：提示词正文只有一两句、没有具体要求的（英文约 200 字符以下、中文约 90 字以下，或「同上」）不入库，2026-12-11 已清掉约 600 条。
