@@ -38,13 +38,7 @@ Want to make one yourself? **[Claude video skills, tested and graded on Agent Sk
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
-| [15-second motion designer showreel (the original viral prompt)](https://x.com/stephanlivera/status/2103315922098470926) | Opus 5.5 | [@stephanlivera](https://x.com/stephanlivera) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103315922098470926) |
-| [Showreel from the viral one-liner (Skia + Blender)](https://x.com/shneural/status/2103151003272962130) | Opus 5.5 | [@shneural](https://x.com/shneural) | 0:32 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103151003272962130) |
-| [Code-based UI motion design showreel](https://x.com/twoclipping/status/2103273003555402193) | Opus 5.5 | [@twoclipping](https://x.com/twoclipping) | 0:14 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103273003555402193) |
 | [High-energy motion graphics showreel](https://x.com/crvdesign0/status/2103817034618339682) | Opus 5.5 | [@crvdesign0](https://x.com/crvdesign0) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103817034618339682) |
-| [15-second motion showreel rendered with Remotion](https://x.com/ajith_io/status/2103449416325890146) | Opus 5.5 | [@ajith_io](https://x.com/ajith_io) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103449416325890146) |
-| [Motion showreel generated at xhigh effort](https://x.com/kenn/status/2103337314021937232) | Opus 5.5 | [@kenn](https://x.com/kenn) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103337314021937232) |
-| [Animated pixel art wizard casting a spell](https://x.com/majidmanzarpour/status/2102476258948927543) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 0:11 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102476258948927543) |
 | [Motion design launch video](https://x.com/gauravsbuilding/status/2104370091672711402) | Opus 5.5 | [@gauravsbuilding](https://x.com/gauravsbuilding) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104370091672711402) |
 
 ## Product demos & ads
@@ -55,11 +49,9 @@ Want to make one yourself? **[Claude video skills, tested and graded on Agent Sk
 |---|---|---|---|---|
 | [Buildable life-size LEGO duck design](https://x.com/victormustar/status/2103110908444631120) | Opus 5.5 | [@victormustar](https://x.com/victormustar) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103110908444631120) |
 | [Apple HomeView mock commercial](https://x.com/kevin_t_ngo/status/2110722582689546297) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 1:22 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110722582689546297) |
-| [AI inference startup launch video](https://x.com/deedydas/status/2102787937482252537) | Opus 5.5 | [@deedydas](https://x.com/deedydas) | 0:26 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102787937482252537) |
 | [Working computer built from logic gates with OS](https://x.com/mattshumer_/status/2104301990985498783) | Opus 5.5 | [@mattshumer_](https://x.com/mattshumer_) | 1:02 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104301990985498783) |
 | [3D gym equipment builder app](https://x.com/wesbos/status/2102450119975277027) | Opus 5.5 | [@wesbos](https://x.com/wesbos) | 0:18 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102450119975277027) |
 | [Character builder with sliders demo](https://x.com/magnific/status/2104587476014964879) | Opus 5.5 | [@magnific](https://x.com/magnific) | 0:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104587476014964879) |
-| [Personal website redesign trailer](https://x.com/trq212/status/2102477340920152162) | Opus 5.5 | [@trq212](https://x.com/trq212) | 1:35 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102477340920152162) |
 | [Cross-platform disk cleanup app](https://x.com/0xMovez/status/2115870373300326503) | Opus 5.5 | [@0xMovez](https://x.com/0xMovez) | 0:35 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115870373300326503) |
 
 ## Explainers & education
@@ -68,14 +60,9 @@ Want to make one yourself? **[Claude video skills, tested and graded on Agent Sk
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
-| [Interactive camera focus lens lab](https://x.com/RyanSael/status/2102591147927654847) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:32 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102591147927654847) |
-| [Interactive Raptor 3 rocket engine explainer](https://x.com/konstantinsaifo/status/2104094723887501736) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:35 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104094723887501736) |
-| [AI documentary about superintelligence](https://x.com/gavinpurcell/status/2103304514329854102) | Opus 5.5 | [@gavinpurcell](https://x.com/gavinpurcell) | 5:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103304514329854102) |
-| [Pixel art neural network training animation](https://x.com/DotCSV/status/2102737776219168939) | Opus 5.5 | [@DotCSV](https://x.com/DotCSV) | 0:56 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102737776219168939) |
 | [Vox-style engraved map explainer animation](https://x.com/treyscalez/status/2124805520263422440) | Opus 5.5 | [@treyscalez](https://x.com/treyscalez) | 0:32 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2124805520263422440) |
 | [Human progress to future animated film](https://x.com/imjustnewatai/status/2106081142143168580) | Fable 5.5 (preview) | [@imjustnewatai](https://x.com/imjustnewatai) | 3:09 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106081142143168580) |
 | [Hour-by-hour simulation of Singapore occupying Batam](https://x.com/hanifproduktif/status/2109572982444265656) | Opus 5.5 | [@hanifproduktif](https://x.com/hanifproduktif) | 4:21 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109572982444265656) |
-| [History of AI documentary short film](https://x.com/kimmonismus/status/2102844654169575547) | Opus 5.5 | [@kimmonismus](https://x.com/kimmonismus) | 3:00 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102844654169575547) |
 
 ## Characters & stories
 
@@ -85,12 +72,9 @@ Want to make one yourself? **[Claude video skills, tested and graded on Agent Sk
 |---|---|---|---|---|
 | [Moss-Covered Giant Robot Awakens at Sunrise](https://x.com/chetaslua/status/2117169796290916732) | Opus 5.5 / Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 1:21 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117169796290916732) |
 | [Hand-inked cartoon cel animated short](https://x.com/treyscalez/status/2126041304421323256) | Opus 5.5 | [@treyscalez](https://x.com/treyscalez) | 1:42 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2126041304421323256) |
-| [Dystopian AI short film](https://x.com/Skoorbkaz/status/2113392757548941441) | Opus 5.5 | [@Skoorbkaz](https://x.com/Skoorbkaz) | 11:40 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113392757548941441) |
 | [Video predicting the next 50 years](https://x.com/andrewjiang/status/2102987981695132140) | Opus 5.5 | [@andrewjiang](https://x.com/andrewjiang) | 4:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102987981695132140) |
 | [AI self-introduction song and video](https://x.com/johnknopf/status/2103698854399099057) | Opus 5.5 | [@johnknopf](https://x.com/johnknopf) | 5:25 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103698854399099057) |
-| [Battle of Austerlitz procedural film](https://x.com/WinterArc2125/status/2103116235009347650) | Opus 5.5 | [@WinterArc2125](https://x.com/WinterArc2125) | 5:01 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103116235009347650) |
 | [Red Fox Wakes a Forgotten Library](https://x.com/chetaslua/status/2117224839010459987) | Opus 5.5 / Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 0:58 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117224839010459987) |
-| [Animation of an imagined social media feed](https://x.com/pleometric/status/2102572941699354900) | Opus 5.5 | [@pleometric](https://x.com/pleometric) | 0:47 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102572941699354900) |
 
 ## 3D worlds & simulations
 
@@ -104,7 +88,6 @@ Want to make one yourself? **[Claude video skills, tested and graded on Agent Sk
 | [Visualization of humanity's biggest scam](https://x.com/ivanainai/status/2105764877986099545) | Opus 5.5 | [@ivanainai](https://x.com/ivanainai) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105764877986099545) |
 | [Watermelon rubber band burst simulation](https://x.com/vib3coded/status/2104928244382277727) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104928244382277727) |
 | [Pelican riding a bike in Three.js](https://x.com/addyosmani/status/2102436416437580159) | Opus 5.5 | [@addyosmani](https://x.com/addyosmani) | 1:31 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102436416437580159) |
-| [Floor plan to 3D interior design tool](https://x.com/akokoi1/status/2104520072014508316) | Opus 5.5 | [@akokoi1](https://x.com/akokoi1) | 0:33 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104520072014508316) |
 | [Three-body problem physics simulation in Bend2](https://x.com/zAdrielsan/status/2105822678519001360) | Fable 5.5 (preview) | [@zAdrielsan](https://x.com/zAdrielsan) | 2:14 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105822678519001360) |
 
 ## Games
@@ -128,13 +111,11 @@ Want to make one yourself? **[Claude video skills, tested and graded on Agent Sk
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
-| [Remake of the 'Claude Pop' music video](https://x.com/donaldjewkes/status/2102801274173587569) | Opus 5.5 | [@donaldjewkes](https://x.com/donaldjewkes) | 2:22 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102801274173587569) |
 | [Bach-style fugue composition](https://x.com/aug5thmusic/status/2102758849619062796) | Opus 5.5 | [@aug5thmusic](https://x.com/aug5thmusic) | 2:10 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102758849619062796) |
 | [Autonomous 3D printer bed-clearing solution](https://x.com/mattshumer_/status/2104777202684301750) | Opus 5.5 | [@mattshumer_](https://x.com/mattshumer_) | 0:25 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104777202684301750) |
 | [Talking-head video edited into a motion-graphics cut](https://x.com/condzxyz/status/2109454493415023080) | Opus 5.5 | [@condzxyz](https://x.com/condzxyz) | 6:19 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109454493415023080) |
 | [Bilingual Gossip Video](https://x.com/dotey/status/2106144184449085474) | Opus 5.5 | [@dotey](https://x.com/dotey) | 5:51 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106144184449085474) |
 | [Automated branded video edit with voice sync](https://x.com/Aykutuces/status/2110019799342260630) | Opus 5.5 | [@Aykutuces](https://x.com/Aykutuces) | 1:14 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110019799342260630) |
-| [AI-edited talking-head video](https://x.com/sab8a/status/2103144778481475686) | Opus 5.5 | [@sab8a](https://x.com/sab8a) | 0:37 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103144778481475686) |
 | [Bass music generated with code](https://x.com/aj_dev_smith/status/2102504509637587339) | Opus 5.5 | [@aj_dev_smith](https://x.com/aj_dev_smith) | 2:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102504509637587339) |
 
 ## Model comparisons
@@ -146,7 +127,6 @@ Want to make one yourself? **[Claude video skills, tested and graded on Agent Sk
 | [AI self-portrait challenge: Sonnet 5.5 vs GPT-6 Astra](https://x.com/siyabuilt/status/2104924603126603893) | Sonnet 5.5 | [@siyabuilt](https://x.com/siyabuilt) | 0:42 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104924603126603893) |
 | [Interactive gummy orange slice comparison](https://x.com/vib3coded/status/2121646685319221546) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2121646685319221546) |
 | [Gummy bear soft-body physics scene](https://x.com/semichenkko/status/2110131790136401989) | Opus 5.5 | [@semichenkko](https://x.com/semichenkko) | 0:13 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110131790136401989) |
-| [Glitter sticker effect comparison](https://x.com/ann_nnng/status/2104159923886244176) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:13 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104159923886244176) |
 | [Jelly candy simulation comparison](https://x.com/vib3coded/status/2103741107225907467) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103741107225907467) |
 | [Watermelon rubber band test: Opus 5.5 vs GPT-6 Astra](https://x.com/vib3coded/status/2104994617573970308) | Opus 5.5 / Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104994617573970308) |
 | [Cathedral of Ice model comparison](https://x.com/EnvolDev/status/2119907318729245180) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2119907318729245180) |

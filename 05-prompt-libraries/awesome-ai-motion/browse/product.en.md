@@ -21,8 +21,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103835273813496100"><img src="../assets/covers/2103835273813496100.jpg" width="225" alt="A continuous launch film with shape morphs and liquid glass"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A one-line prompt for an inference startup launch</strong><br><sub><a href="https://x.com/deedydas">@deedydas</a> · Product &amp; marketing</sub><br><sub>0:26 · Bookmarks 4,697</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102787937482252537">▶ Play</a> · <a href="https://x.com/deedydas/status/2102787937482252537">Original post</a></td>
-<td width="50%" valign="top"><strong>A continuous launch film with shape morphs and liquid glass</strong><br><sub><a href="https://x.com/twoclipping">@twoclipping</a> · Product &amp; marketing</sub><br><sub>0:29 · Bookmarks 3,745</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103835273813496100">▶ Play</a> · <a href="https://x.com/twoclipping/status/2103835273813496100">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -31,8 +29,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103469807375208546"><img src="../assets/covers/2103469807375208546.jpg" width="400" alt="A Forty-Second Distilbook Launch Film"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Beat-Synced Product Motion Ad</strong><br><sub><a href="https://x.com/twoclipping">@twoclipping</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks 1,422 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102554209166000267">▶ Play</a> · <a href="https://x.com/twoclipping/status/2102554209166000267">Original post</a></td>
-<td width="50%" valign="top"><strong>A Forty-Second Distilbook Launch Film</strong><br><sub><a href="https://x.com/ajith_io">@ajith_io</a> · Product &amp; marketing</sub><br><sub>0:40 · Bookmarks 847 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103469807375208546">▶ Play</a> · <a href="https://x.com/ajith_io/status/2103469807375208546">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -41,8 +37,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103499977632997524"><img src="../assets/covers/2103499977632997524.jpg" width="400" alt="Explain a business in five scenes"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Continuous UI Launch Film for Food Ordering</strong><br><sub><a href="https://x.com/ultimaxbt">@ultimaxbt</a> · Product &amp; marketing</sub><br><sub>0:16 · Bookmarks 843 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108210884799549714">▶ Play</a> · <a href="https://x.com/ultimaxbt/status/2108210884799549714">Original post</a></td>
-<td width="50%" valign="top"><strong>Explain a business in five scenes</strong><br><sub><a href="https://x.com/alex_prompter">@alex_prompter</a> · Product &amp; marketing</sub><br><sub>0:35 · Bookmarks 659</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103499977632997524">▶ Play</a> · <a href="https://x.com/alex_prompter/status/2103499977632997524">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -52,7 +46,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>One Prompt, Two Opus Motion Workflows</strong><br><sub><a href="https://x.com/motion_so">@motion_so</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks 420 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107507518817878117">▶ Play</a> · <a href="https://x.com/motion_so/status/2107507518817878117">Original post</a></td>
-<td width="50%" valign="top"><strong>Punchy Promo for a Writing Tool</strong><br><sub><a href="https://x.com/shribuilds">@shribuilds</a> · Product &amp; marketing</sub><br><sub>0:41 · Bookmarks 383 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102827288190689364">▶ Play</a> · <a href="https://x.com/shribuilds/status/2102827288190689364">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -62,7 +55,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Inbox Zero: a code-based product-video workflow</strong><br><sub><a href="https://x.com/elie2222">@elie2222</a> · Product &amp; marketing</sub><br><sub>0:58 · Bookmarks 371 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107186094777434454">▶ Play</a> · <a href="https://x.com/elie2222/status/2107186094777434454">Original post</a></td>
-<td width="50%" valign="top"><strong>MakerMap: a continuous product journey</strong><br><sub><a href="https://x.com/verbove">@verbove</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks 334</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103483957266268381">▶ Play</a> · <a href="https://x.com/verbove/status/2103483957266268381">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -71,8 +63,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107217691505516612"><img src="../assets/covers/2107217691505516612.jpg" width="225" alt="Orbit: A Product Launch through One Transforming Shape"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Short Film from App Redesign Assets</strong><br><sub><a href="https://x.com/jackfriks">@jackfriks</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks 192 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103132260589338762">▶ Play</a> · <a href="https://x.com/jackfriks/status/2103132260589338762">Original post</a></td>
-<td width="50%" valign="top"><strong>Orbit: A Product Launch through One Transforming Shape</strong><br><sub><a href="https://x.com/0xnicc0">@0xnicc0</a> · Product &amp; marketing</sub><br><sub>0:12 · Bookmarks 61 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107217691505516612">▶ Play</a> · <a href="https://x.com/0xnicc0/status/2107217691505516612">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -81,8 +71,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106640261623537875"><img src="../assets/covers/2106640261623537875.jpg" width="400" alt="AI In Public: visuals and sound written in code"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Distilbook: score inspiration and a composition prompt</strong><br><sub><a href="https://x.com/ajith_io">@ajith_io</a> · Product &amp; marketing</sub><br><sub>0:40 · Bookmarks 57</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103800569584562538">▶ Play</a> · <a href="https://x.com/ajith_io/status/2103800569584562538">Original post</a></td>
-<td width="50%" valign="top"><strong>AI In Public: visuals and sound written in code</strong><br><sub><a href="https://x.com/humzaakhalid">@humzaakhalid</a> · Product &amp; marketing</sub><br><sub>0:24 · Bookmarks 56</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106640261623537875">▶ Play</a> · <a href="https://x.com/humzaakhalid/status/2106640261623537875">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -91,8 +79,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103237884564414633"><img src="../assets/covers/2103237884564414633.jpg" width="400" alt="Browser Product Teaser Recut"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>From a Brand Content Wall to a People Network</strong><br><sub><a href="https://x.com/humzaakhalid">@humzaakhalid</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks 33 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104873596527231330">▶ Play</a> · <a href="https://x.com/humzaakhalid/status/2104873596527231330">Original post</a></td>
-<td width="50%" valign="top"><strong>Browser Product Teaser Recut</strong><br><sub><a href="https://x.com/jake11moran">@jake11moran</a> · Product &amp; marketing</sub><br><sub>0:27 · Bookmarks 25 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103237884564414633">▶ Play</a> · <a href="https://x.com/jake11moran/status/2103237884564414633">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -101,8 +87,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106656877342023818"><img src="../assets/covers/2106656877342023818.jpg" width="127" alt="Pet Daily Life: A Vertical Phone Interface Launch Film"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Geometric Monochrome Film for PayBox</strong><br><sub><a href="https://x.com/0xValure">@0xValure</a> · Product &amp; marketing</sub><br><sub>0:10 · Bookmarks 22 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103603025579331584">▶ Play</a> · <a href="https://x.com/0xValure/status/2103603025579331584">Original post</a></td>
-<td width="50%" valign="top"><strong>Pet Daily Life: A Vertical Phone Interface Launch Film</strong><br><sub><a href="https://x.com/shengtang135754">@shengtang135754</a> · Product &amp; marketing</sub><br><sub>0:23 · Bookmarks 13 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106656877342023818">▶ Play</a> · <a href="https://x.com/shengtang135754/status/2106656877342023818">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -111,8 +95,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106714120842338585"><img src="../assets/covers/2106714120842338585.jpg" width="400" alt="An Unofficial Recreation of Clawd Moving into a Workbench"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>RedShip’s Animated Product Story</strong><br><sub><a href="https://x.com/aschapmann">@aschapmann</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 12 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104230888812724497">▶ Play</a> · <a href="https://x.com/aschapmann/status/2104230888812724497">Original post</a></td>
-<td width="50%" valign="top"><strong>An Unofficial Recreation of Clawd Moving into a Workbench</strong><br><sub><a href="https://x.com/leo114119">@leo114119</a> · Product &amp; marketing</sub><br><sub>0:59 · Bookmarks 11 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106714120842338585">▶ Play</a> · <a href="https://x.com/leo114119/status/2106714120842338585">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -121,8 +103,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104336637752955094"><img src="../assets/covers/2104336637752955094.jpg" width="127" alt="Onde Fica: real app footage and a mixed-tool reel"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A 30-second product motion brief</strong><br><sub><a href="https://x.com/sudo_kiran">@sudo_kiran</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 11</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103761658745335993">▶ Play</a> · <a href="https://x.com/sudo_kiran/status/2103761658745335993">Original post</a></td>
-<td width="50%" valign="top"><strong>Onde Fica: real app footage and a mixed-tool reel</strong><br><sub><a href="https://x.com/jesscaroline7">@jesscaroline7</a> · Product &amp; marketing</sub><br><sub>1:00 · Bookmarks 8</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104336637752955094">▶ Play</a> · <a href="https://x.com/jesscaroline7/status/2104336637752955094">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -131,7 +111,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102787822855893072"><img src="../assets/covers/2102787822855893072.jpg" width="127" alt="Ad for a UI Components Product"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Graphic Motion for the Masko Referral Program</strong><br><sub><a href="https://x.com/paulo_kombucha">@paulo_kombucha</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104481235028283883">▶ Play</a> · <a href="https://x.com/paulo_kombucha/status/2104481235028283883">Original post</a></td>
 <td width="50%" valign="top"><strong>Ad for a UI Components Product</strong><br><sub><a href="https://x.com/deweytn">@deweytn</a> · Product &amp; marketing</sub><br><sub>0:26 · Bookmarks 4 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102787822855893072">▶ Play</a> · <a href="https://x.com/deweytn/status/2102787822855893072">Original post</a></td>
 </tr>
 </tbody>
@@ -141,8 +120,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103600734017392708"><img src="../assets/covers/2103600734017392708.jpg" width="400" alt="A Studio1 Kinetic Launch Intro"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A SaaS Launch Film from Project Overview to Comments</strong><br><sub><a href="https://x.com/Screeendev">@Screeendev</a> · Product &amp; marketing</sub><br><sub>0:52 · Bookmarks 4 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108333562462408823">▶ Play</a> · <a href="https://x.com/Screeendev/status/2108333562462408823">Original post</a></td>
-<td width="50%" valign="top"><strong>A Studio1 Kinetic Launch Intro</strong><br><sub><a href="https://x.com/Astrodevil_">@Astrodevil_</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 4 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103600734017392708">▶ Play</a> · <a href="https://x.com/Astrodevil_/status/2103600734017392708">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -152,7 +129,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Model Launch Concept Film</strong><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · Product &amp; marketing</sub><br><sub>0:32 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103133462798483752">▶ Play</a> · <a href="https://x.com/marcthecreatorr/status/2103133462798483752">Original post</a></td>
-<td width="50%" valign="top"><strong>A Developer Portfolio Motion Reel</strong><br><sub><a href="https://x.com/wani_shola">@wani_shola</a> · Product &amp; marketing</sub><br><sub>1:42 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103769906638459278">▶ Play</a> · <a href="https://x.com/wani_shola/status/2103769906638459278">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -161,8 +137,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104249941136666741"><img src="../assets/covers/2104249941136666741.jpg" width="400" alt="Hoplite feature launch animation"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A 3D Timeline of Apple Products</strong><br><sub><a href="https://x.com/aiRobertDaily">@aiRobertDaily</a> · Product &amp; marketing</sub><br><sub>0:38 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108596616756416945">▶ Play</a> · <a href="https://x.com/aiRobertDaily/status/2108596616756416945">Original post</a></td>
-<td width="50%" valign="top"><strong>Hoplite feature launch animation</strong><br><sub><a href="https://x.com/ryan_morr">@ryan_morr</a> · Product &amp; marketing</sub><br><sub>0:32 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104249941136666741">▶ Play</a> · <a href="https://x.com/ryan_morr/status/2104249941136666741">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -171,8 +145,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106701206764544303"><img src="../assets/covers/2106701206764544303.jpg" width="400" alt="A Scientific Agent Workflow Told with Animated Components"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Animated Resume from X Activity</strong><br><sub><a href="https://x.com/lemcosmos">@lemcosmos</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104771218503352649">▶ Play</a> · <a href="https://x.com/lemcosmos/status/2104771218503352649">Original post</a></td>
-<td width="50%" valign="top"><strong>A Scientific Agent Workflow Told with Animated Components</strong><br><sub><a href="https://x.com/elkrispis">@elkrispis</a> · Product &amp; marketing</sub><br><sub>1:30 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106701206764544303">▶ Play</a> · <a href="https://x.com/elkrispis/status/2106701206764544303">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -181,7 +153,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108326197516198346"><img src="../assets/covers/2108326197516198346.jpg" width="400" alt="A One-line Trailer Test for a Roblox Game"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Coffee-Colored UI Motion for App Updates</strong><br><sub><a href="https://x.com/thilina_a">@thilina_a</a> · Product &amp; marketing</sub><br><sub>0:25 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104455320424915273">▶ Play</a> · <a href="https://x.com/thilina_a/status/2104455320424915273">Original post</a></td>
 <td width="50%" valign="top"><strong>A One-line Trailer Test for a Roblox Game</strong><br><sub><a href="https://x.com/Aryanpxcr7">@Aryanpxcr7</a> · Product &amp; marketing</sub><br><sub>0:41 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108326197516198346">▶ Play</a> · <a href="https://x.com/Aryanpxcr7/status/2108326197516198346">Original post</a></td>
 </tr>
 </tbody>
@@ -201,8 +172,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107184179947458567"><img src="../assets/covers/2107184179947458567.jpg" width="400" alt="Explaining Across Automation through an Invoice Flow"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Supasito: From Message Cards to a Folder</strong><br><sub><a href="https://x.com/wozu_co">@wozu_co</a> · Product &amp; marketing</sub><br><sub>0:14 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105662660779893062">▶ Play</a> · <a href="https://x.com/wozu_co/status/2105662660779893062">Original post</a></td>
-<td width="50%" valign="top"><strong>Explaining Across Automation through an Invoice Flow</strong><br><sub><a href="https://x.com/nilou_salehi">@nilou_salehi</a> · Product &amp; marketing</sub><br><sub>3:25 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107184179947458567">▶ Play</a> · <a href="https://x.com/nilou_salehi/status/2107184179947458567">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -212,7 +181,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Glaido Product Demo with a Jingle</strong><br><sub><a href="https://x.com/AIJackRoberts">@AIJackRoberts</a> · Product &amp; marketing</sub><br><sub>0:26 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107869205588848985">▶ Play</a> · <a href="https://x.com/AIJackRoberts/status/2107869205588848985">Original post</a></td>
-<td width="50%" valign="top"><strong>An analytics product made from real web assets</strong><br><sub><a href="https://x.com/zigapoto">@zigapoto</a> · Product &amp; marketing</sub><br><sub>1:00 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103746671591256286">▶ Play</a> · <a href="https://x.com/zigapoto/status/2103746671591256286">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -222,7 +190,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A promotional animation for deckuse</strong><br><sub><a href="https://x.com/feiflow">@feiflow</a> · Product &amp; marketing</sub><br><sub>1:05 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104039666093572362">▶ Play</a> · <a href="https://x.com/feiflow/status/2104039666093572362">Original post</a></td>
-<td width="50%" valign="top"><strong>Turning Site Optimization into a Product Film</strong><br><sub><a href="https://x.com/andrewmichaelsa">@andrewmichaelsa</a> · Product &amp; marketing</sub><br><sub>1:24 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104490962139385936">▶ Play</a> · <a href="https://x.com/andrewmichaelsa/status/2104490962139385936">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -232,7 +199,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>SF Symbols Picker Product Animation</strong><br><sub><a href="https://x.com/21Terrence1">@21Terrence1</a> · Product &amp; marketing</sub><br><sub>0:25 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109225353243988478">▶ Play</a> · <a href="https://x.com/21Terrence1/status/2109225353243988478">Original post</a></td>
-<td width="50%" valign="top"><strong>Commotion: A Multi-Window Workflow in Motion</strong><br><sub><a href="https://x.com/Amol909S">@Amol909S</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103456534768607293">▶ Play</a> · <a href="https://x.com/Amol909S/status/2103456534768607293">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -241,7 +207,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104765209596612730"><img src="../assets/covers/2104765209596612730.jpg" width="400" alt="Creative Promo from a Single Instruction"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Accompli: Turning Task Completion into Motion</strong><br><sub><a href="https://x.com/punit_io">@punit_io</a> · Product &amp; marketing</sub><br><sub>0:22 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104467016719774112">▶ Play</a> · <a href="https://x.com/punit_io/status/2104467016719774112">Original post</a></td>
 <td width="50%" valign="top"><strong>Creative Promo from a Single Instruction</strong><br><sub><a href="https://x.com/nikomaster01">@nikomaster01</a> · Product &amp; marketing</sub><br><sub>0:47 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104765209596612730">▶ Play</a> · <a href="https://x.com/nikomaster01/status/2104765209596612730">Original post</a></td>
 </tr>
 </tbody>
@@ -251,8 +216,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108478302625071205"><img src="../assets/covers/2108478302625071205.jpg" width="400" alt="Bragly: Dimensional Launch Cards for Review Widgets"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A tile build revealing an advertisement</strong><br><sub><a href="https://x.com/tanabe_fragm">@tanabe_fragm</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107644501372322001">▶ Play</a> · <a href="https://x.com/tanabe_fragm/status/2107644501372322001">Original post</a></td>
-<td width="50%" valign="top"><strong>Bragly: Dimensional Launch Cards for Review Widgets</strong><br><sub><a href="https://x.com/UtsavChopra30">@UtsavChopra30</a> · Product &amp; marketing</sub><br><sub>0:48 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108478302625071205">▶ Play</a> · <a href="https://x.com/UtsavChopra30/status/2108478302625071205">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -272,7 +235,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Personal Story Told with Numbers and Maps</strong><br><sub><a href="https://x.com/kumiko_shiraki">@kumiko_shiraki</a> · Product &amp; marketing</sub><br><sub>0:48 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103771566982959414">▶ Play</a> · <a href="https://x.com/kumiko_shiraki/status/2103771566982959414">Original post</a></td>
-<td width="50%" valign="top"><strong>Import Steps and Rhythmic Dots for Lumail</strong><br><sub><a href="https://x.com/melvynx">@melvynx</a> · Product &amp; marketing</sub><br><sub>0:45 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103714680577638493">▶ Play</a> · <a href="https://x.com/melvynx/status/2103714680577638493">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -281,8 +243,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103801834930606193"><img src="../assets/covers/2103801834930606193.jpg" width="400" alt="Records and Music Cards in a Spotify-Themed Film"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Motion Profile for a Traveling Web Director</strong><br><sub><a href="https://x.com/yuyudora622">@yuyudora622</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103742104761676206">▶ Play</a> · <a href="https://x.com/yuyudora622/status/2103742104761676206">Original post</a></td>
-<td width="50%" valign="top"><strong>Records and Music Cards in a Spotify-Themed Film</strong><br><sub><a href="https://x.com/brainextends">@brainextends</a> · Product &amp; marketing</sub><br><sub>0:18 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103801834930606193">▶ Play</a> · <a href="https://x.com/brainextends/status/2103801834930606193">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -292,7 +252,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Homeview: A 3D Product Launch Concept</strong><br><sub><a href="https://x.com/everestchris6">@everestchris6</a> · Product &amp; marketing</sub><br><sub>0:19 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110426116288827709">▶ Play</a> · <a href="https://x.com/everestchris6/status/2110426116288827709">Original post</a></td>
-<td width="50%" valign="top"><strong>Loops and Verification Graphics for Alan</strong><br><sub><a href="https://x.com/prasad_pilla">@prasad_pilla</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103728953785496049">▶ Play</a> · <a href="https://x.com/prasad_pilla/status/2103728953785496049">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -301,8 +260,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103796337041137833"><img src="../assets/covers/2103796337041137833.jpg" width="400" alt="Numbers and API Graphics in an AIsa Launch Film"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Geometric Character Story for Cheese Camera</strong><br><sub><a href="https://x.com/Mileson07">@Mileson07</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103717347790065690">▶ Play</a> · <a href="https://x.com/Mileson07/status/2103717347790065690">Original post</a></td>
-<td width="50%" valign="top"><strong>Numbers and API Graphics in an AIsa Launch Film</strong><br><sub><a href="https://x.com/0xfemyn">@0xfemyn</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103796337041137833">▶ Play</a> · <a href="https://x.com/0xfemyn/status/2103796337041137833">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -311,8 +268,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103811146411041046"><img src="../assets/covers/2103811146411041046.jpg" width="180" alt="Walking toward Everest in a Step-Count Film"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Orbital Launch Film for a Backend Tool Directory</strong><br><sub><a href="https://x.com/deeprajO1">@deeprajO1</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104490501340623150">▶ Play</a> · <a href="https://x.com/deeprajO1/status/2104490501340623150">Original post</a></td>
-<td width="50%" valign="top"><strong>Walking toward Everest in a Step-Count Film</strong><br><sub><a href="https://x.com/marklaunches">@marklaunches</a> · Product &amp; marketing</sub><br><sub>0:44 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103811146411041046">▶ Play</a> · <a href="https://x.com/marklaunches/status/2103811146411041046">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -321,8 +276,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103847584531956105"><img src="../assets/covers/2103847584531956105.jpg" width="400" alt="A Graphic Ad about Content Iteration for Quetzal"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Turning a Personal Portfolio into a Motion Film</strong><br><sub><a href="https://x.com/heyiammallik">@heyiammallik</a> · Product &amp; marketing</sub><br><sub>0:34 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103837803587293397">▶ Play</a> · <a href="https://x.com/heyiammallik/status/2103837803587293397">Original post</a></td>
-<td width="50%" valign="top"><strong>A Graphic Ad about Content Iteration for Quetzal</strong><br><sub><a href="https://x.com/miskinho_">@miskinho_</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103847584531956105">▶ Play</a> · <a href="https://x.com/miskinho_/status/2103847584531956105">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -331,7 +284,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103564958604964039"><img src="../assets/covers/2103564958604964039.jpg" width="400" alt="Quotas and Glowing Panels for AgentHud"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Purple Process Cards for Email Verification</strong><br><sub><a href="https://x.com/KmAsiff">@KmAsiff</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103810247131549880">▶ Play</a> · <a href="https://x.com/KmAsiff/status/2103810247131549880">Original post</a></td>
 <td width="50%" valign="top"><strong>Quotas and Glowing Panels for AgentHud</strong><br><sub><a href="https://x.com/Jazzen_Chen">@Jazzen_Chen</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103564958604964039">▶ Play</a> · <a href="https://x.com/Jazzen_Chen/status/2103564958604964039">Original post</a></td>
 </tr>
 </tbody>
@@ -341,8 +293,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103733819568480587"><img src="../assets/covers/2103733819568480587.jpg" width="400" alt="Search and Experience Cards for CloudJoi"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Voice Reception Launch Film for Apointa</strong><br><sub><a href="https://x.com/FractaDev">@FractaDev</a> · Product &amp; marketing</sub><br><sub>0:48 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103941789744861266">▶ Play</a> · <a href="https://x.com/FractaDev/status/2103941789744861266">Original post</a></td>
-<td width="50%" valign="top"><strong>Search and Experience Cards for CloudJoi</strong><br><sub><a href="https://x.com/lester_tyy">@lester_tyy</a> · Product &amp; marketing</sub><br><sub>1:16 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103733819568480587">▶ Play</a> · <a href="https://x.com/lester_tyy/status/2103733819568480587">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -351,8 +301,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103788796022034553"><img src="../assets/covers/2103788796022034553.jpg" width="225" alt="Investment Data Graphics for AllInvestView"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Autonomous-Company Motion Film for NoHands Labs</strong><br><sub><a href="https://x.com/robvjourney">@robvjourney</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103768390322237474">▶ Play</a> · <a href="https://x.com/robvjourney/status/2103768390322237474">Original post</a></td>
-<td width="50%" valign="top"><strong>Investment Data Graphics for AllInvestView</strong><br><sub><a href="https://x.com/rammanq">@rammanq</a> · Product &amp; marketing</sub><br><sub>0:42 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103788796022034553">▶ Play</a> · <a href="https://x.com/rammanq/status/2103788796022034553">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -361,8 +309,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103431573752500632"><img src="../assets/covers/2103431573752500632.jpg" width="400" alt="Stanza Collaboration Interface Promo"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Brand Connection Graphics for a Wholesale Business</strong><br><sub><a href="https://x.com/ceowinkz">@ceowinkz</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103647124126683602">▶ Play</a> · <a href="https://x.com/ceowinkz/status/2103647124126683602">Original post</a></td>
-<td width="50%" valign="top"><strong>Stanza Collaboration Interface Promo</strong><br><sub><a href="https://x.com/FumiyaMizuguchi">@FumiyaMizuguchi</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103431573752500632">▶ Play</a> · <a href="https://x.com/FumiyaMizuguchi/status/2103431573752500632">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -371,8 +317,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103541149709615243"><img src="../assets/covers/2103541149709615243.jpg" width="400" alt="DistilBook Marks and Reading Cards"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Coded Promo in Messages, Curves and Screens</strong><br><sub><a href="https://x.com/xelandre__">@xelandre__</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103473030160687413">▶ Play</a> · <a href="https://x.com/xelandre__/status/2103473030160687413">Original post</a></td>
-<td width="50%" valign="top"><strong>DistilBook Marks and Reading Cards</strong><br><sub><a href="https://x.com/ajith_io">@ajith_io</a> · Product &amp; marketing</sub><br><sub>0:32 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103541149709615243">▶ Play</a> · <a href="https://x.com/ajith_io/status/2103541149709615243">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -381,8 +325,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103604431627452427"><img src="../assets/covers/2103604431627452427.jpg" width="400" alt="Supademo Motion for Voice and Product Interfaces"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Sprites Promo in Continuous Interface Morphs</strong><br><sub><a href="https://x.com/AnnaCher___">@AnnaCher___</a> · Product &amp; marketing</sub><br><sub>0:42 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103571096549433425">▶ Play</a> · <a href="https://x.com/AnnaCher___/status/2103571096549433425">Original post</a></td>
-<td width="50%" valign="top"><strong>Supademo Motion for Voice and Product Interfaces</strong><br><sub><a href="https://x.com/jhylee95">@jhylee95</a> · Product &amp; marketing</sub><br><sub>0:24 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103604431627452427">▶ Play</a> · <a href="https://x.com/jhylee95/status/2103604431627452427">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -391,8 +333,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103614797501673648"><img src="../assets/covers/2103614797501673648.jpg" width="400" alt="A Launch Film for a Collaborative Work Product"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Flowdrive Motion for Uploads and Transfers</strong><br><sub><a href="https://x.com/manuelogomigo">@manuelogomigo</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103614667038052364">▶ Play</a> · <a href="https://x.com/manuelogomigo/status/2103614667038052364">Original post</a></td>
-<td width="50%" valign="top"><strong>A Launch Film for a Collaborative Work Product</strong><br><sub><a href="https://x.com/sachaarbonel">@sachaarbonel</a> · Product &amp; marketing</sub><br><sub>0:59 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103614797501673648">▶ Play</a> · <a href="https://x.com/sachaarbonel/status/2103614797501673648">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -401,8 +341,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103845264649761062"><img src="../assets/covers/2103845264649761062.jpg" width="400" alt="A Markdown Type Promo for mdfor.dev"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Jev Titles, Tables and Animated Curves</strong><br><sub><a href="https://x.com/Mr_Buzzoni">@Mr_Buzzoni</a> · Product &amp; marketing</sub><br><sub>0:24 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103783134206566862">▶ Play</a> · <a href="https://x.com/Mr_Buzzoni/status/2103783134206566862">Original post</a></td>
-<td width="50%" valign="top"><strong>A Markdown Type Promo for mdfor.dev</strong><br><sub><a href="https://x.com/HO_BA">@HO_BA</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103845264649761062">▶ Play</a> · <a href="https://x.com/HO_BA/status/2103845264649761062">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -421,7 +359,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111927727318245426"><img src="../assets/covers/2111927727318245426.jpg" width="400" alt="Earshot: Every Sound Is Code"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Taxtello Accounts and Animated Data Cards</strong><br><sub><a href="https://x.com/daniel_haida">@daniel_haida</a> · Product &amp; marketing</sub><br><sub>0:14 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104139720829636937">▶ Play</a> · <a href="https://x.com/daniel_haida/status/2104139720829636937">Original post</a></td>
 <td width="50%" valign="top"><strong>Earshot: Every Sound Is Code</strong><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 7,155 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111927727318245426">▶ Play</a> · <a href="https://x.com/LexnLin/status/2111927727318245426">Original post</a></td>
 </tr>
 </tbody>
@@ -431,7 +368,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105255710531674358"><img src="../assets/covers/2105255710531674358.jpg" width="400" alt="Stickers and Pixel Games for an Event"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>UDC: An Animated Conference Poster</strong><br><sub><a href="https://x.com/johncodunayo">@johncodunayo</a> · Product &amp; marketing</sub><br><sub>0:24 · Bookmarks 3,756 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105270766996701686">▶ Play</a> · <a href="https://x.com/johncodunayo/status/2105270766996701686">Original post</a></td>
 <td width="50%" valign="top"><strong>Stickers and Pixel Games for an Event</strong><br><sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · Product &amp; marketing</sub><br><sub>0:50 · Bookmarks 2,277 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105255710531674358">▶ Play</a> · <a href="https://x.com/tkm_hmng8/status/2105255710531674358">Original post</a></td>
 </tr>
 </tbody>
@@ -441,7 +377,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104148233106723099"><img src="../assets/covers/2104148233106723099.jpg" width="400" alt="A Fully Coded Launch Film for a Fictional Calendar App"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Shotbase product launch animation</strong><br><sub><a href="https://x.com/Miguel07Code">@Miguel07Code</a> · Product &amp; marketing</sub><br><sub>0:58 · Bookmarks 1,683 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102441708395041170">▶ Play</a> · <a href="https://x.com/Miguel07Code/status/2102441708395041170">Original post</a></td>
 <td width="50%" valign="top"><strong>A Fully Coded Launch Film for a Fictional Calendar App</strong><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · Product &amp; marketing</sub><br><sub>0:33 · Bookmarks 1,240 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104148233106723099">▶ Play</a> · <a href="https://x.com/LexnLin/status/2104148233106723099">Original post</a></td>
 </tr>
 </tbody>
@@ -452,7 +387,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Personal website redesign trailer</strong><br><sub><a href="https://x.com/trq212">@trq212</a> · Product &amp; marketing</sub><br><sub>1:35 · Bookmarks 1,122 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102477340920152162">▶ Play</a> · <a href="https://x.com/trq212/status/2102477340920152162">Original post</a></td>
-<td width="50%" valign="top"><strong>Claude Makes Its Own Typographic Ad</strong><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · Product &amp; marketing</sub><br><sub>0:14 · Bookmarks 1,119 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106101651010449796">▶ Play</a> · <a href="https://x.com/LexnLin/status/2106101651010449796">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -462,7 +396,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Tutorial for Code-Drawn Product Ads</strong><br><sub><a href="https://x.com/Lucas_IA_">@Lucas_IA_</a> · Product &amp; marketing</sub><br><sub>1:12 · Bookmarks 1,119 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103152093733253544">▶ Play</a> · <a href="https://x.com/Lucas_IA_/status/2103152093733253544">Original post</a></td>
-<td width="50%" valign="top"><strong>A NovaChat Interface Promo</strong><br><sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 1,110 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103723183899852885">▶ Play</a> · <a href="https://x.com/ann_nnng/status/2103723183899852885">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -491,7 +424,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103592504386101512"><img src="../assets/covers/2103592504386101512.jpg" width="400" alt="A One-on-One Basketball Trailer with Blocky Players"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Editable After Effects launch video</strong><br><sub><a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 597 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102636308707287201">▶ Play</a> · <a href="https://x.com/seiiiiiiiiiiru/status/2102636308707287201">Original post</a></td>
 <td width="50%" valign="top"><strong>A One-on-One Basketball Trailer with Blocky Players</strong><br><sub><a href="https://x.com/databallr">@databallr</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 596 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103592504386101512">▶ Play</a> · <a href="https://x.com/databallr/status/2103592504386101512">Original post</a></td>
 </tr>
 </tbody>
@@ -502,7 +434,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Colorful Launch Film for a Roblox Game</strong><br><sub><a href="https://x.com/dataX_e">@dataX_e</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 596 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104967024812118196">▶ Play</a> · <a href="https://x.com/dataX_e/status/2104967024812118196">Original post</a></td>
-<td width="50%" valign="top"><strong>Narration led After Effects ad</strong><br><sub><a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a> · Product &amp; marketing</sub><br><sub>0:29 · Bookmarks 588 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103227982592831846">▶ Play</a> · <a href="https://x.com/seiiiiiiiiiiru/status/2103227982592831846">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -522,7 +453,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Continuous Camera Move Through a Product Page</strong><br><sub><a href="https://x.com/cleeeeeeeeement">@cleeeeeeeeement</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 428 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110039903312425385">▶ Play</a> · <a href="https://x.com/cleeeeeeeeement/status/2110039903312425385">Original post</a></td>
-<td width="50%" valign="top"><strong>TypingMind's Polygonal Brain Mark</strong><br><sub><a href="https://x.com/tdinh_me">@tdinh_me</a> · Product &amp; marketing</sub><br><sub>0:21 · Bookmarks 420 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103704250329301409">▶ Play</a> · <a href="https://x.com/tdinh_me/status/2103704250329301409">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -551,8 +481,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104093497561436573"><img src="../assets/covers/2104093497561436573.jpg" width="400" alt="A PCB Enclosure and Printable Parts Promo"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Dub: A Globe of Particles</strong><br><sub><a href="https://x.com/steventey">@steventey</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 300 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103625902211088880">▶ Play</a> · <a href="https://x.com/steventey/status/2103625902211088880">Original post</a></td>
-<td width="50%" valign="top"><strong>A PCB Enclosure and Printable Parts Promo</strong><br><sub><a href="https://x.com/VectorCrossProd">@VectorCrossProd</a> · Product &amp; marketing</sub><br><sub>0:10 · Bookmarks 271 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104093497561436573">▶ Play</a> · <a href="https://x.com/VectorCrossProd/status/2104093497561436573">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -632,7 +560,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Single-Prompt Blender Desk Film</strong><br><sub><a href="https://x.com/rileybrown">@rileybrown</a> · Product &amp; marketing</sub><br><sub>2:33 · Bookmarks 135 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111285052617445438">▶ Play</a> · <a href="https://x.com/rileybrown/status/2111285052617445438">Original post</a></td>
-<td width="50%" valign="top"><strong>Hoodie Merchandise Launch Motion</strong><br><sub><a href="https://x.com/bridgemindai">@bridgemindai</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 127 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102462889160286423">▶ Play</a> · <a href="https://x.com/bridgemindai/status/2102462889160286423">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -642,7 +569,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A fictional model-launch video comparison</strong><br><sub><a href="https://x.com/mesmerlord">@mesmerlord</a> · Product &amp; marketing</sub><br><sub>1:20 · Bookmarks 122 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105771088374288692">▶ Play</a> · <a href="https://x.com/mesmerlord/status/2105771088374288692">Original post</a></td>
-<td width="50%" valign="top"><strong>Elysia: Code Fragments Become Paper Planes</strong><br><sub><a href="https://x.com/saltyAom">@saltyAom</a> · Product &amp; marketing</sub><br><sub>1:34 · Bookmarks 121 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104677989728620933">▶ Play</a> · <a href="https://x.com/saltyAom/status/2104677989728620933">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -702,7 +628,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Minimal Launch Film for Duet</strong><br><sub><a href="https://x.com/AlchainHust">@AlchainHust</a> · Product &amp; marketing</sub><br><sub>0:29 · Bookmarks 80 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2113061393541050715">▶ Play</a> · <a href="https://x.com/AlchainHust/status/2113061393541050715">Original post</a></td>
-<td width="50%" valign="top"><strong>Notion column permissions: four directions to a final cut</strong><br><sub><a href="https://x.com/wustep">@wustep</a> · Product &amp; marketing</sub><br><sub>0:32 · Bookmarks 78</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104610435571884086">▶ Play</a> · <a href="https://x.com/wustep/status/2104610435571884086">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -722,7 +647,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Retro-Future Roadster Test-Drive Film</strong><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · Product &amp; marketing</sub><br><sub>1:05 · Bookmarks 58 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111887585639624828">▶ Play</a> · <a href="https://x.com/kevin_t_ngo/status/2111887585639624828">Original post</a></td>
-<td width="50%" valign="top"><strong>A clinic-visit memory app launch film</strong><br><sub><a href="https://x.com/seri_nonnon">@seri_nonnon</a> · Product &amp; marketing</sub><br><sub>0:43 · Bookmarks 56</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106192761632231813">▶ Play</a> · <a href="https://x.com/seri_nonnon/status/2106192761632231813">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -781,7 +705,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109609404450607352"><img src="../assets/covers/2109609404450607352.jpg" width="400" alt="An Assembly Line for USDai"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>DistilBook: Pages and Rings of Light</strong><br><sub><a href="https://x.com/sudo_kiran">@sudo_kiran</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 43 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104846546768670892">▶ Play</a> · <a href="https://x.com/sudo_kiran/status/2104846546768670892">Original post</a></td>
 <td width="50%" valign="top"><strong>An Assembly Line for USDai</strong><br><sub><a href="https://x.com/0xZergs">@0xZergs</a> · Product &amp; marketing</sub><br><sub>1:44 · Bookmarks 42 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109609404450607352">▶ Play</a> · <a href="https://x.com/0xZergs/status/2109609404450607352">Original post</a></td>
 </tr>
 </tbody>
@@ -812,7 +735,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Messages Moving Through a 3D Workspace</strong><br><sub><a href="https://x.com/ai4everyday">@ai4everyday</a> · Product &amp; marketing</sub><br><sub>1:13 · Bookmarks 34 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109085665694519714">▶ Play</a> · <a href="https://x.com/ai4everyday/status/2109085665694519714">Original post</a></td>
-<td width="50%" valign="top"><strong>Futurepost extension motion reel</strong><br><sub><a href="https://x.com/allodev">@allodev</a> · Product &amp; marketing</sub><br><sub>0:25 · Bookmarks 33</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105414480910069765">▶ Play</a> · <a href="https://x.com/allodev/status/2105414480910069765">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -831,7 +753,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104734251295863242"><img src="../assets/covers/2104734251295863242.jpg" width="400" alt="Wells Intelligence"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A HyperFrames trending celebration film</strong><br><sub><a href="https://x.com/liu8in">@liu8in</a> · Product &amp; marketing</sub><br><sub>0:17 · Bookmarks 28</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105750054908891423">▶ Play</a> · <a href="https://x.com/liu8in/status/2105750054908891423">Original post</a></td>
 <td width="50%" valign="top"><strong>Wells Intelligence</strong><br><sub><a href="https://x.com/kyle_e_walker">@kyle_e_walker</a> · Product &amp; marketing</sub><br><sub>1:14 · Bookmarks 27 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104734251295863242">▶ Play</a> · <a href="https://x.com/kyle_e_walker/status/2104734251295863242">Original post</a></td>
 </tr>
 </tbody>
@@ -851,7 +772,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104225890800705789"><img src="../assets/covers/2104225890800705789.jpg" width="400" alt="A Code-Rendered Mac Launch Film"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Shillz: real UI and code-generated music</strong><br><sub><a href="https://x.com/colecornelll">@colecornelll</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 24</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105751866051047465">▶ Play</a> · <a href="https://x.com/colecornelll/status/2105751866051047465">Original post</a></td>
 <td width="50%" valign="top"><strong>A Code-Rendered Mac Launch Film</strong><br><sub><a href="https://x.com/charliejhills">@charliejhills</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks 21 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104225890800705789">▶ Play</a> · <a href="https://x.com/charliejhills/status/2104225890800705789">Original post</a></td>
 </tr>
 </tbody>
@@ -881,8 +801,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103290592679879074"><img src="../assets/covers/2103290592679879074.jpg" width="400" alt="SAHI: From Trading Screens to Space"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Drawn Walkthrough of DeFi Saver</strong><br><sub><a href="https://x.com/_nikolajankovic">@_nikolajankovic</a> · Product &amp; marketing</sub><br><sub>0:58 · Bookmarks 17 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102867033100616097">▶ Play</a> · <a href="https://x.com/_nikolajankovic/status/2102867033100616097">Original post</a></td>
-<td width="50%" valign="top"><strong>SAHI: From Trading Screens to Space</strong><br><sub><a href="https://x.com/dale_vaz">@dale_vaz</a> · Product &amp; marketing</sub><br><sub>0:47 · Bookmarks 17 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103290592679879074">▶ Play</a> · <a href="https://x.com/dale_vaz/status/2103290592679879074">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -891,7 +809,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102853289259729328"><img src="../assets/covers/2102853289259729328.jpg" width="127" alt="Animated Football Player Recommendations"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Developer and Open-Source Portfolio Reel</strong><br><sub><a href="https://x.com/iammukeshm">@iammukeshm</a> · Product &amp; marketing</sub><br><sub>0:35 · Bookmarks 14 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103511739585421585">▶ Play</a> · <a href="https://x.com/iammukeshm/status/2103511739585421585">Original post</a></td>
 <td width="50%" valign="top"><strong>Animated Football Player Recommendations</strong><br><sub><a href="https://x.com/Luchigatica">@Luchigatica</a> · Product &amp; marketing</sub><br><sub>0:39 · Bookmarks 14 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102853289259729328">▶ Play</a> · <a href="https://x.com/Luchigatica/status/2102853289259729328">Original post</a></td>
 </tr>
 </tbody>
@@ -902,7 +819,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A HanaAgent 1.0 Promo Experiment</strong><br><sub><a href="https://x.com/lilililiMozi">@lilililiMozi</a> · Product &amp; marketing</sub><br><sub>0:58 · Bookmarks 14 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108115329948037522">▶ Play</a> · <a href="https://x.com/lilililiMozi/status/2108115329948037522">Original post</a></td>
-<td width="50%" valign="top"><strong>Two Japanese Product Ad Variants</strong><br><sub><a href="https://x.com/inoue_aix">@inoue_aix</a> · Product &amp; marketing</sub><br><sub>1:00 · Bookmarks 14 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104155161883234322">▶ Play</a> · <a href="https://x.com/inoue_aix/status/2104155161883234322">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -912,7 +828,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Seven Hundred Launches</strong><br><sub><a href="https://x.com/Suryanshti777">@Suryanshti777</a> · Product &amp; marketing</sub><br><sub>1:05 · Bookmarks 13 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104617112673427527">▶ Play</a> · <a href="https://x.com/Suryanshti777/status/2104617112673427527">Original post</a></td>
-<td width="50%" valign="top"><strong>Tokyo Tower in a 3D Promo Sequence</strong><br><sub><a href="https://x.com/Maruo_0314">@Maruo_0314</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 13 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104159752095998343">▶ Play</a> · <a href="https://x.com/Maruo_0314/status/2104159752095998343">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -952,7 +867,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>LiteLLM Day Zero</strong><br><sub><a href="https://x.com/MisbahSy">@MisbahSy</a> · Product &amp; marketing</sub><br><sub>0:10 · Bookmarks 8 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102486455126020521">▶ Play</a> · <a href="https://x.com/MisbahSy/status/2102486455126020521">Original post</a></td>
-<td width="50%" valign="top"><strong>Nafa: a Product Marketing Film from One Workflow</strong><br><sub><a href="https://x.com/SaadPastaDev">@SaadPastaDev</a> · Product &amp; marketing</sub><br><sub>0:25 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107741413769347341">▶ Play</a> · <a href="https://x.com/SaadPastaDev/status/2107741413769347341">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -961,7 +875,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111017059442397559"><img src="../assets/covers/2111017059442397559.jpg" width="225" alt="Tesla Roadster: A Geometric Breakdown"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>own.page: a cinematic launch film</strong><br><sub><a href="https://x.com/ElitzaVasileva">@ElitzaVasileva</a> · Product &amp; marketing</sub><br><sub>0:45 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107187734414582139">▶ Play</a> · <a href="https://x.com/ElitzaVasileva/status/2107187734414582139">Original post</a></td>
 <td width="50%" valign="top"><strong>Tesla Roadster: A Geometric Breakdown</strong><br><sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111017059442397559">▶ Play</a> · <a href="https://x.com/ann_nnng/status/2111017059442397559">Original post</a></td>
 </tr>
 </tbody>
@@ -972,7 +885,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Halloween Festival: an Automatically Shot World Promo</strong><br><sub><a href="https://x.com/yuripi_2023">@yuripi_2023</a> · Product &amp; marketing</sub><br><sub>0:59 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108379423808635005">▶ Play</a> · <a href="https://x.com/yuripi_2023/status/2108379423808635005">Original post</a></td>
-<td width="50%" valign="top"><strong>Unofficial BLVCKOUT promo</strong><br><sub><a href="https://x.com/ystknsh">@ystknsh</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102766871007436993">▶ Play</a> · <a href="https://x.com/ystknsh/status/2102766871007436993">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1002,7 +914,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Omia: Windows in a 3D Corridor</strong><br><sub><a href="https://x.com/xiaoerzhan">@xiaoerzhan</a> · Product &amp; marketing</sub><br><sub>1:31 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104076374281510985">▶ Play</a> · <a href="https://x.com/xiaoerzhan/status/2104076374281510985">Original post</a></td>
-<td width="50%" valign="top"><strong>An Anti-LinkedIn Launch Video</strong><br><sub><a href="https://x.com/MaxHirsch13">@MaxHirsch13</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks 4 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107985883949600983">▶ Play</a> · <a href="https://x.com/MaxHirsch13/status/2107985883949600983">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1012,7 +923,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>YouWare Launch Video: Opus, Sol and Fable Compared</strong><br><sub><a href="https://x.com/yrzhe_top">@yrzhe_top</a> · Product &amp; marketing</sub><br><sub>0:40 · Bookmarks 4 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102752585371226241">▶ Play</a> · <a href="https://x.com/yrzhe_top/status/2102752585371226241">Original post</a></td>
-<td width="50%" valign="top"><strong>TopSlash product launch film</strong><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · Product &amp; marketing</sub><br><sub>0:57 · Bookmarks 4</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107547689819017555">▶ Play</a> · <a href="https://x.com/EnvolDev/status/2107547689819017555">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1041,7 +951,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103829449359966629"><img src="../assets/covers/2103829449359966629.jpg" width="180" alt="Motion Ad for a Productivity Site"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>LongCat: a halftone launch film led by cat eyes</strong><br><sub><a href="https://x.com/LeowenAI">@LeowenAI</a> · Product &amp; marketing</sub><br><sub>0:25 · Bookmarks 3</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106666146456125931">▶ Play</a> · <a href="https://x.com/LeowenAI/status/2106666146456125931">Original post</a></td>
 <td width="50%" valign="top"><strong>Motion Ad for a Productivity Site</strong><br><sub><a href="https://x.com/shushant_l">@shushant_l</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103829449359966629">▶ Play</a> · <a href="https://x.com/shushant_l/status/2103829449359966629">Original post</a></td>
 </tr>
 </tbody>
@@ -1051,7 +960,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111179478638739856"><img src="../assets/covers/2111179478638739856.jpg" width="400" alt="A Transparent Cutaway of the Roadster Thrust System"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>KotoSearch: from product browsing to narration sync</strong><br><sub><a href="https://x.com/tetsu_tetsu333">@tetsu_tetsu333</a> · Product &amp; marketing</sub><br><sub>0:52 · Bookmarks 3</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106177888265576886">▶ Play</a> · <a href="https://x.com/tetsu_tetsu333/status/2106177888265576886">Original post</a></td>
 <td width="50%" valign="top"><strong>A Transparent Cutaway of the Roadster Thrust System</strong><br><sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · Product &amp; marketing</sub><br><sub>0:22 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111179478638739856">▶ Play</a> · <a href="https://x.com/cherry_mx_reds/status/2111179478638739856">Original post</a></td>
 </tr>
 </tbody>
@@ -1062,7 +970,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Inkwell: a DeepSeek brand-intro experiment</strong><br><sub><a href="https://x.com/ItsmeAjayKV">@ItsmeAjayKV</a> · Product &amp; marketing</sub><br><sub>0:38 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106616126776230055">▶ Play</a> · <a href="https://x.com/ItsmeAjayKV/status/2106616126776230055">Original post</a></td>
-<td width="50%" valign="top"><strong>Scroll+ product introduction film</strong><br><sub><a href="https://x.com/xenit_v0">@xenit_v0</a> · Product &amp; marketing</sub><br><sub>0:28 · Bookmarks 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106270979932532873">▶ Play</a> · <a href="https://x.com/xenit_v0/status/2106270979932532873">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1081,7 +988,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106941357915058661"><img src="../assets/covers/2106941357915058661.jpg" width="400" alt="Atlasnote-pro: a Git-history film"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Introducing Sotto Language Learning</strong><br><sub><a href="https://x.com/1stnoel_">@1stnoel_</a> · Product &amp; marketing</sub><br><sub>1:00 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103247530259603851">▶ Play</a> · <a href="https://x.com/1stnoel_/status/2103247530259603851">Original post</a></td>
 <td width="50%" valign="top"><strong>Atlasnote-pro: a Git-history film</strong><br><sub><a href="https://x.com/Tao100086">@Tao100086</a> · Product &amp; marketing</sub><br><sub>2:06 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106941357915058661">▶ Play</a> · <a href="https://x.com/Tao100086/status/2106941357915058661">Original post</a></td>
 </tr>
 </tbody>
@@ -1101,7 +1007,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104360004715446416"><img src="../assets/covers/2104360004715446416.jpg" width="180" alt="Motion Experiments for an Ad Library"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Vertical UI Motion from an Alarm to a Floor Plan</strong><br><sub><a href="https://x.com/Soumymaheshwri">@Soumymaheshwri</a> · Product &amp; marketing</sub><br><sub>0:39 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107520392302825921">▶ Play</a> · <a href="https://x.com/Soumymaheshwri/status/2107520392302825921">Original post</a></td>
 <td width="50%" valign="top"><strong>Motion Experiments for an Ad Library</strong><br><sub><a href="https://x.com/uglyrobot">@uglyrobot</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104360004715446416">▶ Play</a> · <a href="https://x.com/uglyrobot/status/2104360004715446416">Original post</a></td>
 </tr>
 </tbody>
@@ -1121,8 +1026,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104528012746309680"><img src="../assets/covers/2104528012746309680.jpg" width="127" alt="Synclify DM: one beat file for visuals and music"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Promo for ten indie apps</strong><br><sub><a href="https://x.com/chapi13">@chapi13</a> · Product &amp; marketing</sub><br><sub>0:27 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104206465863131449">▶ Play</a> · <a href="https://x.com/chapi13/status/2104206465863131449">Original post</a></td>
-<td width="50%" valign="top"><strong>Synclify DM: one beat file for visuals and music</strong><br><sub><a href="https://x.com/apoorvjain25">@apoorvjain25</a> · Product &amp; marketing</sub><br><sub>0:51 · Bookmarks 1</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104528012746309680">▶ Play</a> · <a href="https://x.com/apoorvjain25/status/2104528012746309680">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1152,7 +1055,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Namashkar Bharat Website Promo</strong><br><sub><a href="https://x.com/ajinkya_shejul">@ajinkya_shejul</a> · Product &amp; marketing</sub><br><sub>0:32 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105221279100141928">▶ Play</a> · <a href="https://x.com/ajinkya_shejul/status/2105221279100141928">Original post</a></td>
-<td width="50%" valign="top"><strong>Brand Explainer Using Existing Product UI</strong><br><sub><a href="https://x.com/imthatcarlos">@imthatcarlos</a> · Product &amp; marketing</sub><br><sub>0:59 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102849219388133592">▶ Play</a> · <a href="https://x.com/imthatcarlos/status/2102849219388133592">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1162,7 +1064,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Product Motion with Messages and Keycaps</strong><br><sub><a href="https://x.com/thomasaas">@thomasaas</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105023469918560464">▶ Play</a> · <a href="https://x.com/thomasaas/status/2105023469918560464">Original post</a></td>
-<td width="50%" valign="top"><strong>TradingHouse Trading Graphics</strong><br><sub><a href="https://x.com/_Tony_TT_">@_Tony_TT_</a> · Product &amp; marketing</sub><br><sub>0:56 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103227891009872147">▶ Play</a> · <a href="https://x.com/_Tony_TT_/status/2103227891009872147">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1172,7 +1073,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Imagine MCP Launch Motion</strong><br><sub><a href="https://x.com/ImagineArt_X">@ImagineArt_X</a> · Product &amp; marketing</sub><br><sub>0:49 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104771867781574928">▶ Play</a> · <a href="https://x.com/ImagineArt_X/status/2104771867781574928">Original post</a></td>
-<td width="50%" valign="top"><strong>Lernok product teaser</strong><br><sub><a href="https://x.com/nehalmax">@nehalmax</a> · Product &amp; marketing</sub><br><sub>0:32 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105939128705802479">▶ Play</a> · <a href="https://x.com/nehalmax/status/2105939128705802479">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1191,7 +1091,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107367341973717334"><img src="../assets/covers/2107367341973717334.jpg" width="400" alt="An HTML showreel for a personal résumé"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>grouped.news: A Launch Ad Using Site Design Tokens</strong><br><sub><a href="https://x.com/l3d1c">@l3d1c</a> · Product &amp; marketing</sub><br><sub>0:34 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104649028193632524">▶ Play</a> · <a href="https://x.com/l3d1c/status/2104649028193632524">Original post</a></td>
 <td width="50%" valign="top"><strong>An HTML showreel for a personal résumé</strong><br><sub><a href="https://x.com/offcod8">@offcod8</a> · Product &amp; marketing</sub><br><sub>0:41 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107367341973717334">▶ Play</a> · <a href="https://x.com/offcod8/status/2107367341973717334">Original post</a></td>
 </tr>
 </tbody>
@@ -1211,8 +1110,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107809209593004331"><img src="../assets/covers/2107809209593004331.jpg" width="400" alt="A Remotion Explainer about ZenRows Fetching"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Cardilife: bilingual films from one project</strong><br><sub><a href="https://x.com/DengenT">@DengenT</a> · Product &amp; marketing</sub><br><sub>0:56 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107425308773412996">▶ Play</a> · <a href="https://x.com/DengenT/status/2107425308773412996">Original post</a></td>
-<td width="50%" valign="top"><strong>A Remotion Explainer about ZenRows Fetching</strong><br><sub><a href="https://x.com/xamfonos_">@xamfonos_</a> · Product &amp; marketing</sub><br><sub>0:45 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107809209593004331">▶ Play</a> · <a href="https://x.com/xamfonos_/status/2107809209593004331">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1222,7 +1119,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Model Introduces Itself in Particles</strong><br><sub><a href="https://x.com/olezhavich">@olezhavich</a> · Product &amp; marketing</sub><br><sub>0:12 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108802612669891048">▶ Play</a> · <a href="https://x.com/olezhavich/status/2108802612669891048">Original post</a></td>
-<td width="50%" valign="top"><strong>PaymentForm's Line-Built Mark</strong><br><sub><a href="https://x.com/Mounnna">@Mounnna</a> · Product &amp; marketing</sub><br><sub>0:16 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103802871934497266">▶ Play</a> · <a href="https://x.com/Mounnna/status/2103802871934497266">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1231,8 +1127,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103885710734540960"><img src="../assets/covers/2103885710734540960.jpg" width="127" alt="A mixed-tool Meta VR introduction"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A 3D commercial for a fictional drink</strong><br><sub><a href="https://x.com/_petert">@_petert</a> · Product &amp; marketing</sub><br><sub>0:24 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103885113528635793">▶ Play</a> · <a href="https://x.com/_petert/status/2103885113528635793">Original post</a></td>
-<td width="50%" valign="top"><strong>A mixed-tool Meta VR introduction</strong><br><sub><a href="https://x.com/_petert">@_petert</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103885710734540960">▶ Play</a> · <a href="https://x.com/_petert/status/2103885710734540960">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1241,8 +1135,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104595346882175311"><img src="../assets/covers/2104595346882175311.jpg" width="400" alt="A Stylized HyperFrames Commercial Experiment"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A one-pass Lysa product teaser</strong><br><sub><a href="https://x.com/devarshukani">@devarshukani</a> · Product &amp; marketing</sub><br><sub>0:22 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104432185277341827">▶ Play</a> · <a href="https://x.com/devarshukani/status/2104432185277341827">Original post</a></td>
-<td width="50%" valign="top"><strong>A Stylized HyperFrames Commercial Experiment</strong><br><sub><a href="https://x.com/washow_cfo">@washow_cfo</a> · Product &amp; marketing</sub><br><sub>0:37 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104595346882175311">▶ Play</a> · <a href="https://x.com/washow_cfo/status/2104595346882175311">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1252,7 +1144,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A car showcase with editorial typography</strong><br><sub><a href="https://x.com/msbr_dev">@msbr_dev</a> · Product &amp; marketing</sub><br><sub>0:28 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105666912097358187">▶ Play</a> · <a href="https://x.com/msbr_dev/status/2105666912097358187">Original post</a></td>
-<td width="50%" valign="top"><strong>A fifteen-second fictional business reel</strong><br><sub><a href="https://x.com/asei_ikarashi">@asei_ikarashi</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105976102074437835">▶ Play</a> · <a href="https://x.com/asei_ikarashi/status/2105976102074437835">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1292,7 +1183,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Taxtello: Receipts and German Type</strong><br><sub><a href="https://x.com/daniel_haida">@daniel_haida</a> · Product &amp; marketing</sub><br><sub>0:31 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108595684236755242">▶ Play</a> · <a href="https://x.com/daniel_haida/status/2108595684236755242">Original post</a></td>
-<td width="50%" valign="top"><strong>A Brand Timeline Told with a Hand-Drawn Globe</strong><br><sub><a href="https://x.com/TomAndrieu96707">@TomAndrieu96707</a> · Product &amp; marketing</sub><br><sub>0:52 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103411144899875264">▶ Play</a> · <a href="https://x.com/TomAndrieu96707/status/2103411144899875264">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1301,8 +1191,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104206756482334921"><img src="../assets/covers/2104206756482334921.jpg" width="127" alt="BIRIBIRI: real replays into bilingual game trailers"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Cartoon Presenter Introduces Eight AI Skills</strong><br><sub><a href="https://x.com/QinElke">@QinElke</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104176976261271655">▶ Play</a> · <a href="https://x.com/QinElke/status/2104176976261271655">Original post</a></td>
-<td width="50%" valign="top"><strong>BIRIBIRI: real replays into bilingual game trailers</strong><br><sub><a href="https://x.com/mappletour">@mappletour</a> · Product &amp; marketing</sub><br><sub>0:32 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104206756482334921">▶ Play</a> · <a href="https://x.com/mappletour/status/2104206756482334921">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1311,8 +1199,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104227261142692347"><img src="../assets/covers/2104227261142692347.jpg" width="400" alt="Social video from reference screenshots"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Moveno website material promo</strong><br><sub><a href="https://x.com/DannyVerkissen">@DannyVerkissen</a> · Product &amp; marketing</sub><br><sub>0:46 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104212402875101463">▶ Play</a> · <a href="https://x.com/DannyVerkissen/status/2104212402875101463">Original post</a></td>
-<td width="50%" valign="top"><strong>Social video from reference screenshots</strong><br><sub><a href="https://x.com/itsyashf">@itsyashf</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104227261142692347">▶ Play</a> · <a href="https://x.com/itsyashf/status/2104227261142692347">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1351,7 +1237,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107352553382195584"><img src="../assets/covers/2107352553382195584.jpg" width="127" alt="A dim-sum restaurant film with HyperFrames"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A launch film built from one video reference</strong><br><sub><a href="https://x.com/Sonali_Sahu_09">@Sonali_Sahu_09</a> · Product &amp; marketing</sub><br><sub>0:46 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106265463378350200">▶ Play</a> · <a href="https://x.com/Sonali_Sahu_09/status/2106265463378350200">Original post</a></td>
 <td width="50%" valign="top"><strong>A dim-sum restaurant film with HyperFrames</strong><br><sub><a href="https://x.com/realunclena">@realunclena</a> · Product &amp; marketing</sub><br><sub>0:22 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107352553382195584">▶ Play</a> · <a href="https://x.com/realunclena/status/2107352553382195584">Original post</a></td>
 </tr>
 </tbody>
@@ -1362,7 +1247,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Lives Mobile: film and loupe animation</strong><br><sub><a href="https://x.com/ohmyangboy">@ohmyangboy</a> · Product &amp; marketing</sub><br><sub>0:57 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107369442602876972">▶ Play</a> · <a href="https://x.com/ohmyangboy/status/2107369442602876972">Original post</a></td>
-<td width="50%" valign="top"><strong>A Launch Film for the Ajoflow Concept Brand</strong><br><sub><a href="https://x.com/Thegawdstiles">@Thegawdstiles</a> · Product &amp; marketing</sub><br><sub>0:37 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107481252785738178">▶ Play</a> · <a href="https://x.com/Thegawdstiles/status/2107481252785738178">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1391,7 +1275,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103015561076564319"><img src="../assets/covers/2103015561076564319.jpg" width="400" alt="Short Film Introducing a New Project"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Dark Launch Film for DataGran</strong><br><sub><a href="https://x.com/charlesmendez">@charlesmendez</a> · Product &amp; marketing</sub><br><sub>0:57 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102847039415476517">▶ Play</a> · <a href="https://x.com/charlesmendez/status/2102847039415476517">Original post</a></td>
 <td width="50%" valign="top"><strong>Short Film Introducing a New Project</strong><br><sub><a href="https://x.com/haidaulau">@haidaulau</a> · Product &amp; marketing</sub><br><sub>2:29 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103015561076564319">▶ Play</a> · <a href="https://x.com/haidaulau/status/2103015561076564319">Original post</a></td>
 </tr>
 </tbody>
@@ -1422,7 +1305,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>AKAI Cinematic Product Clip</strong><br><sub><a href="https://x.com/rao_abhi_17">@rao_abhi_17</a> · Product &amp; marketing</sub><br><sub>0:29 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104773492491346349">▶ Play</a> · <a href="https://x.com/rao_abhi_17/status/2104773492491346349">Original post</a></td>
-<td width="50%" valign="top"><strong>An IdeaVim Product Promo</strong><br><sub><a href="https://x.com/ideavim">@ideavim</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105231699407986785">▶ Play</a> · <a href="https://x.com/ideavim/status/2105231699407986785">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1441,7 +1323,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106044513177194584"><img src="../assets/covers/2106044513177194584.jpg" width="225" alt="A short video built around mobile messaging"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Spanish-Language Promo for Integrated Clinic Tools</strong><br><sub><a href="https://x.com/Alex_Leiro">@Alex_Leiro</a> · Product &amp; marketing</sub><br><sub>0:34 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106032245848867087">▶ Play</a> · <a href="https://x.com/Alex_Leiro/status/2106032245848867087">Original post</a></td>
 <td width="50%" valign="top"><strong>A short video built around mobile messaging</strong><br><sub><a href="https://x.com/aeng_t5">@aeng_t5</a> · Product &amp; marketing</sub><br><sub>0:44 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106044513177194584">▶ Play</a> · <a href="https://x.com/aeng_t5/status/2106044513177194584">Original post</a></td>
 </tr>
 </tbody>
@@ -1452,7 +1333,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Hourline: a 15-second world-clock app ad</strong><br><sub><a href="https://x.com/LiveTranscriber">@LiveTranscriber</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106659260683948113">▶ Play</a> · <a href="https://x.com/LiveTranscriber/status/2106659260683948113">Original post</a></td>
-<td width="50%" valign="top"><strong>10xColleges: A Product Story in Chat and Light</strong><br><sub><a href="https://x.com/ligayabeebe">@ligayabeebe</a> · Product &amp; marketing</sub><br><sub>2:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107088216071323995">▶ Play</a> · <a href="https://x.com/ligayabeebe/status/2107088216071323995">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1462,7 +1342,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Litra: a reading-app launch film</strong><br><sub><a href="https://x.com/xserart">@xserart</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107149734100062383">▶ Play</a> · <a href="https://x.com/xserart/status/2107149734100062383">Original post</a></td>
-<td width="50%" valign="top"><strong>An iterated Synclify Link in Bio launch film</strong><br><sub><a href="https://x.com/apoorvjain25">@apoorvjain25</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107157871356150112">▶ Play</a> · <a href="https://x.com/apoorvjain25/status/2107157871356150112">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1522,7 +1401,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Claude-orchestrated self-introduction</strong><br><sub><a href="https://x.com/flyfox666">@flyfox666</a> · Product &amp; marketing</sub><br><sub>1:00 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107663573048803633">▶ Play</a> · <a href="https://x.com/flyfox666/status/2107663573048803633">Original post</a></td>
-<td width="50%" valign="top"><strong>An Aidelly Business Motion Explainer</strong><br><sub><a href="https://x.com/wilzerjb">@wilzerjb</a> · Product &amp; marketing</sub><br><sub>0:46 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107892042320007630">▶ Play</a> · <a href="https://x.com/wilzerjb/status/2107892042320007630">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1621,8 +1499,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103759350330544254"><img src="../assets/covers/2103759350330544254.jpg" width="400" alt="Phone Interfaces and Connections for M3E Canvas"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Offline-Task Graphics for OpenClaw</strong><br><sub><a href="https://x.com/kentcdodds">@kentcdodds</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103638102333858193">▶ Play</a> · <a href="https://x.com/kentcdodds/status/2103638102333858193">Original post</a></td>
-<td width="50%" valign="top"><strong>Phone Interfaces and Connections for M3E Canvas</strong><br><sub><a href="https://x.com/lnkiai">@lnkiai</a> · Product &amp; marketing</sub><br><sub>0:32 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103759350330544254">▶ Play</a> · <a href="https://x.com/lnkiai/status/2103759350330544254">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1641,7 +1517,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103776902960042359"><img src="../assets/covers/2103776902960042359.jpg" width="400" alt="Workflow and Decision Cards for Xp0"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Web Cards and Visitor Milestones for MotionSites</strong><br><sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · Product &amp; marketing</sub><br><sub>0:54 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103802280617402509">▶ Play</a> · <a href="https://x.com/viktoroddy/status/2103802280617402509">Original post</a></td>
 <td width="50%" valign="top"><strong>Workflow and Decision Cards for Xp0</strong><br><sub><a href="https://x.com/tomcupr">@tomcupr</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103776902960042359">▶ Play</a> · <a href="https://x.com/tomcupr/status/2103776902960042359">Original post</a></td>
 </tr>
 </tbody>
@@ -1652,7 +1527,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>An Arabic Motion Ad for a Property Listing</strong><br><sub><a href="https://x.com/alfageeh9">@alfageeh9</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103771626395357203">▶ Play</a> · <a href="https://x.com/alfageeh9/status/2103771626395357203">Original post</a></td>
-<td width="50%" valign="top"><strong>Prayer Times and Reading Cards for Mounis</strong><br><sub><a href="https://x.com/MustaphaFenzar">@MustaphaFenzar</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103708363074973906">▶ Play</a> · <a href="https://x.com/MustaphaFenzar/status/2103708363074973906">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1661,7 +1535,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106746350905774451"><img src="../assets/covers/2106746350905774451.jpg" width="400" alt="A Pixel-Character Ad for Snap to Grid"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Nodes and Code in a TanStack AI Launch Film</strong><br><sub><a href="https://x.com/HowDevelop">@HowDevelop</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103840883812733090">▶ Play</a> · <a href="https://x.com/HowDevelop/status/2103840883812733090">Original post</a></td>
 <td width="50%" valign="top"><strong>A Pixel-Character Ad for Snap to Grid</strong><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106746350905774451">▶ Play</a> · <a href="https://x.com/flxrnc/status/2106746350905774451">Original post</a></td>
 </tr>
 </tbody>
@@ -1671,7 +1544,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110334942362337403"><img src="../assets/covers/2110334942362337403.jpg" width="126" alt="Party Rice: A Vertical Food Brand Film"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Cards and Bold Type in a SuperLaunch Film</strong><br><sub><a href="https://x.com/CharuMitraDubey">@CharuMitraDubey</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103956360803328233">▶ Play</a> · <a href="https://x.com/CharuMitraDubey/status/2103956360803328233">Original post</a></td>
 <td width="50%" valign="top"><strong>Party Rice: A Vertical Food Brand Film</strong><br><sub><a href="https://x.com/Bamdalas">@Bamdalas</a> · Product &amp; marketing</sub><br><sub>0:24 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110334942362337403">▶ Play</a> · <a href="https://x.com/Bamdalas/status/2110334942362337403">Original post</a></td>
 </tr>
 </tbody>
@@ -1681,8 +1553,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104075537228644806"><img src="../assets/covers/2104075537228644806.jpg" width="400" alt="A Blue-and-White Privacy Promo"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>City Places and Sticker Cards for Gofy</strong><br><sub><a href="https://x.com/heymrzak">@heymrzak</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103768331782349060">▶ Play</a> · <a href="https://x.com/heymrzak/status/2103768331782349060">Original post</a></td>
-<td width="50%" valign="top"><strong>A Blue-and-White Privacy Promo</strong><br><sub><a href="https://x.com/DustinDavis">@DustinDavis</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104075537228644806">▶ Play</a> · <a href="https://x.com/DustinDavis/status/2104075537228644806">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1691,8 +1561,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104020177478394122"><img src="../assets/covers/2104020177478394122.jpg" width="400" alt="A Motion Ad for Verde's Team Memory"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Interface Story about Assembly-File Problems</strong><br><sub><a href="https://x.com/proanaliteg">@proanaliteg</a> · Product &amp; marketing</sub><br><sub>0:35 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103895246593458642">▶ Play</a> · <a href="https://x.com/proanaliteg/status/2103895246593458642">Original post</a></td>
-<td width="50%" valign="top"><strong>A Motion Ad for Verde's Team Memory</strong><br><sub><a href="https://x.com/DJAdkison">@DJAdkison</a> · Product &amp; marketing</sub><br><sub>0:31 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104020177478394122">▶ Play</a> · <a href="https://x.com/DJAdkison/status/2104020177478394122">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1701,8 +1569,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106435688292053244"><img src="../assets/covers/2106435688292053244.jpg" width="400" alt="A Voice-Feature Launch Film for Murmur"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Graphic Performance Spec Film for the Audi RS 6</strong><br><sub><a href="https://x.com/Dys_hay">@Dys_hay</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103819139307749645">▶ Play</a> · <a href="https://x.com/Dys_hay/status/2103819139307749645">Original post</a></td>
-<td width="50%" valign="top"><strong>A Voice-Feature Launch Film for Murmur</strong><br><sub><a href="https://x.com/tarunyadav9761">@tarunyadav9761</a> · Product &amp; marketing</sub><br><sub>0:53 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106435688292053244">▶ Play</a> · <a href="https://x.com/tarunyadav9761/status/2106435688292053244">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1711,8 +1577,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102472633057206409"><img src="../assets/covers/2102472633057206409.jpg" width="400" alt="GetStopover Flight Cards and Destinations"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>From Scheduling Chat to Calendar</strong><br><sub><a href="https://x.com/Goldiez2599">@Goldiez2599</a> · Product &amp; marketing</sub><br><sub>0:32 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102463234586685869">▶ Play</a> · <a href="https://x.com/Goldiez2599/status/2102463234586685869">Original post</a></td>
-<td width="50%" valign="top"><strong>GetStopover Flight Cards and Destinations</strong><br><sub><a href="https://x.com/priyansh0327">@priyansh0327</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102472633057206409">▶ Play</a> · <a href="https://x.com/priyansh0327/status/2102472633057206409">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1721,7 +1585,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102666619029999989"><img src="../assets/covers/2102666619029999989.jpg" width="400" alt="A Promo of Notifications and Product Screens"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Planning Manager Event-Card Promo</strong><br><sub><a href="https://x.com/alanschwegler">@alanschwegler</a> · Product &amp; marketing</sub><br><sub>0:36 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102634404774629665">▶ Play</a> · <a href="https://x.com/alanschwegler/status/2102634404774629665">Original post</a></td>
 <td width="50%" valign="top"><strong>A Promo of Notifications and Product Screens</strong><br><sub><a href="https://x.com/chhddavid">@chhddavid</a> · Product &amp; marketing</sub><br><sub>0:50 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102666619029999989">▶ Play</a> · <a href="https://x.com/chhddavid/status/2102666619029999989">Original post</a></td>
 </tr>
 </tbody>
@@ -1741,7 +1604,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102893439159251247"><img src="../assets/covers/2102893439159251247.jpg" width="126" alt="A Cartoon-Branded Payment App Ad"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Audivo Cartoon-Podcast and Command-Card Ad</strong><br><sub><a href="https://x.com/localjulius">@localjulius</a> · Product &amp; marketing</sub><br><sub>0:53 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102725361922625706">▶ Play</a> · <a href="https://x.com/localjulius/status/2102725361922625706">Original post</a></td>
 <td width="50%" valign="top"><strong>A Cartoon-Branded Payment App Ad</strong><br><sub><a href="https://x.com/gonahmias">@gonahmias</a> · Product &amp; marketing</sub><br><sub>0:38 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102893439159251247">▶ Play</a> · <a href="https://x.com/gonahmias/status/2102893439159251247">Original post</a></td>
 </tr>
 </tbody>
@@ -1751,8 +1613,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103053680945868989"><img src="../assets/covers/2103053680945868989.jpg" width="165" alt="Colorful Mobile App Splash Animation"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Vertical Typography Ad for Live Music</strong><br><sub><a href="https://x.com/GonzaloMacagno">@GonzaloMacagno</a> · Product &amp; marketing</sub><br><sub>0:10 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102897651008344202">▶ Play</a> · <a href="https://x.com/GonzaloMacagno/status/2102897651008344202">Original post</a></td>
-<td width="50%" valign="top"><strong>Colorful Mobile App Splash Animation</strong><br><sub><a href="https://x.com/modaalbuilder">@modaalbuilder</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103053680945868989">▶ Play</a> · <a href="https://x.com/modaalbuilder/status/2103053680945868989">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1762,7 +1622,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>An App Promo in Feature Lists and Titles</strong><br><sub><a href="https://x.com/yayoi_threee">@yayoi_threee</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103106389489127504">▶ Play</a> · <a href="https://x.com/yayoi_threee/status/2103106389489127504">Original post</a></td>
-<td width="50%" valign="top"><strong>Hand-Drawn AppSumo Agent Promo</strong><br><sub><a href="https://x.com/mattbean">@mattbean</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103146389412917572">▶ Play</a> · <a href="https://x.com/mattbean/status/2103146389412917572">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1772,7 +1631,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>CodePilot Interface and Typography Promo</strong><br><sub><a href="https://x.com/op7418">@op7418</a> · Product &amp; marketing</sub><br><sub>0:50 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103148288400924827">▶ Play</a> · <a href="https://x.com/op7418/status/2103148288400924827">Original post</a></td>
-<td width="50%" valign="top"><strong>A Squad Team-Card and Metrics Promo</strong><br><sub><a href="https://x.com/pbteja1998">@pbteja1998</a> · Product &amp; marketing</sub><br><sub>1:05 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103176101497651644">▶ Play</a> · <a href="https://x.com/pbteja1998/status/2103176101497651644">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1791,7 +1649,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103407771102421285"><img src="../assets/covers/2103407771102421285.jpg" width="400" alt="TETUMEMO Personal-Brand Type Animation"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Typing Musou Game Promo</strong><br><sub><a href="https://x.com/Typingmusou">@Typingmusou</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103406623595081798">▶ Play</a> · <a href="https://x.com/Typingmusou/status/2103406623595081798">Original post</a></td>
 <td width="50%" valign="top"><strong>TETUMEMO Personal-Brand Type Animation</strong><br><sub><a href="https://x.com/tetumemo">@tetumemo</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103407771102421285">▶ Play</a> · <a href="https://x.com/tetumemo/status/2103407771102421285">Original post</a></td>
 </tr>
 </tbody>
@@ -1801,7 +1658,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103437700783038710"><img src="../assets/covers/2103437700783038710.jpg" width="400" alt="An Agency Introduction in Blue-and-White Charts"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Vertical Promo of Question Cards and Rankings</strong><br><sub><a href="https://x.com/hugon001">@hugon001</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103425679618609629">▶ Play</a> · <a href="https://x.com/hugon001/status/2103425679618609629">Original post</a></td>
 <td width="50%" valign="top"><strong>An Agency Introduction in Blue-and-White Charts</strong><br><sub><a href="https://x.com/baptistelcx">@baptistelcx</a> · Product &amp; marketing</sub><br><sub>1:18 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103437700783038710">▶ Play</a> · <a href="https://x.com/baptistelcx/status/2103437700783038710">Original post</a></td>
 </tr>
 </tbody>
@@ -1811,8 +1667,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103500011581440008"><img src="../assets/covers/2103500011581440008.jpg" width="400" alt="Alchemy Motion with Cubes and Payment Networks"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Japanese Brand Typography for Shin Majin-Shiki</strong><br><sub><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · Product &amp; marketing</sub><br><sub>0:10 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103497319899693327">▶ Play</a> · <a href="https://x.com/Majin_AppSheet/status/2103497319899693327">Original post</a></td>
-<td width="50%" valign="top"><strong>Alchemy Motion with Cubes and Payment Networks</strong><br><sub><a href="https://x.com/onewaysidewalks">@onewaysidewalks</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103500011581440008">▶ Play</a> · <a href="https://x.com/onewaysidewalks/status/2103500011581440008">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1821,7 +1675,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103502674758951193"><img src="../assets/covers/2103502674758951193.jpg" width="400" alt="Nebius Cost Curves in Motion"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>AI Arena Promoted with Cards and Interface Motion</strong><br><sub><a href="https://x.com/ezshine">@ezshine</a> · Product &amp; marketing</sub><br><sub>1:06 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103501705698750731">▶ Play</a> · <a href="https://x.com/ezshine/status/2103501705698750731">Original post</a></td>
 <td width="50%" valign="top"><strong>Nebius Cost Curves in Motion</strong><br><sub><a href="https://x.com/demian_ai">@demian_ai</a> · Product &amp; marketing</sub><br><sub>1:06 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103502674758951193">▶ Play</a> · <a href="https://x.com/demian_ai/status/2103502674758951193">Original post</a></td>
 </tr>
 </tbody>
@@ -1832,7 +1685,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Mem0 Memories, Metrics and Nodes</strong><br><sub><a href="https://x.com/himanshutwtxs">@himanshutwtxs</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103503774203752450">▶ Play</a> · <a href="https://x.com/himanshutwtxs/status/2103503774203752450">Original post</a></td>
-<td width="50%" valign="top"><strong>A Graphic-Card Promo for DistilBook</strong><br><sub><a href="https://x.com/itisRazak">@itisRazak</a> · Product &amp; marketing</sub><br><sub>0:40 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103517930424332386">▶ Play</a> · <a href="https://x.com/itisRazak/status/2103517930424332386">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1841,7 +1693,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103540805575278645"><img src="../assets/covers/2103540805575278645.jpg" width="400" alt="Netlify AI Gateway Nodes and Type"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Promo in French Type and Interface Labels</strong><br><sub><a href="https://x.com/Thuggy_Juice">@Thuggy_Juice</a> · Product &amp; marketing</sub><br><sub>0:38 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103539067317072370">▶ Play</a> · <a href="https://x.com/Thuggy_Juice/status/2103539067317072370">Original post</a></td>
 <td width="50%" valign="top"><strong>Netlify AI Gateway Nodes and Type</strong><br><sub><a href="https://x.com/thisiskp_">@thisiskp_</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103540805575278645">▶ Play</a> · <a href="https://x.com/thisiskp_/status/2103540805575278645">Original post</a></td>
 </tr>
 </tbody>
@@ -1851,8 +1702,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103552840027304046"><img src="../assets/covers/2103552840027304046.jpg" width="400" alt="Reflex: Type, Waves and Color Changes"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Typographic Launch Film for Ren</strong><br><sub><a href="https://x.com/macrohou">@macrohou</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103545787875733862">▶ Play</a> · <a href="https://x.com/macrohou/status/2103545787875733862">Original post</a></td>
-<td width="50%" valign="top"><strong>Reflex: Type, Waves and Color Changes</strong><br><sub><a href="https://x.com/reflex_cloud">@reflex_cloud</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103552840027304046">▶ Play</a> · <a href="https://x.com/reflex_cloud/status/2103552840027304046">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1861,8 +1710,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103565104243712107"><img src="../assets/covers/2103565104243712107.jpg" width="400" alt="A DreamFort Manifesto in Type and Networks"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Particles and Charts for Drone Emprit</strong><br><sub><a href="https://x.com/ismailfahmi">@ismailfahmi</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103557833153466403">▶ Play</a> · <a href="https://x.com/ismailfahmi/status/2103557833153466403">Original post</a></td>
-<td width="50%" valign="top"><strong>A DreamFort Manifesto in Type and Networks</strong><br><sub><a href="https://x.com/advait_jayant">@advait_jayant</a> · Product &amp; marketing</sub><br><sub>0:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103565104243712107">▶ Play</a> · <a href="https://x.com/advait_jayant/status/2103565104243712107">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1871,7 +1718,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103578446056321426"><img src="../assets/covers/2103578446056321426.jpg" width="400" alt="A Personal-Account Promo in Type and Symbols"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Data-and-Type Promo for Gene Spectra</strong><br><sub><a href="https://x.com/madebyjmayala">@madebyjmayala</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103578285892649220">▶ Play</a> · <a href="https://x.com/madebyjmayala/status/2103578285892649220">Original post</a></td>
 <td width="50%" valign="top"><strong>A Personal-Account Promo in Type and Symbols</strong><br><sub><a href="https://x.com/superalesha">@superalesha</a> · Product &amp; marketing</sub><br><sub>0:25 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103578446056321426">▶ Play</a> · <a href="https://x.com/superalesha/status/2103578446056321426">Original post</a></td>
 </tr>
 </tbody>
@@ -1922,7 +1768,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>ClimbX Motion with Marks and Information Cards</strong><br><sub><a href="https://x.com/DanielSmidstrup">@DanielSmidstrup</a> · Product &amp; marketing</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104013515623170390">▶ Play</a> · <a href="https://x.com/DanielSmidstrup/status/2104013515623170390">Original post</a></td>
-<td width="50%" valign="top"><strong>Myfolio Reader Intro Animation</strong><br><sub><a href="https://x.com/BogdanDragomir">@BogdanDragomir</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104045641538412658">▶ Play</a> · <a href="https://x.com/BogdanDragomir/status/2104045641538412658">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1961,7 +1806,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104455061636083919"><img src="../assets/covers/2104455061636083919.jpg" width="400" alt="A Launch Reel of Product Links and Model Marks"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Pixel Up Labs Motion Showreel</strong><br><sub><a href="https://x.com/arjunsh1607">@arjunsh1607</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104295133432922126">▶ Play</a> · <a href="https://x.com/arjunsh1607/status/2104295133432922126">Original post</a></td>
 <td width="50%" valign="top"><strong>A Launch Reel of Product Links and Model Marks</strong><br><sub><a href="https://x.com/ephraimduncan">@ephraimduncan</a> · Product &amp; marketing</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104455061636083919">▶ Play</a> · <a href="https://x.com/ephraimduncan/status/2104455061636083919">Original post</a></td>
 </tr>
 </tbody>

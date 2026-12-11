@@ -12,7 +12,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>机器人穿越十二种画风</strong><br><sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · 角色动画</sub><br><sub>1:15 · 收藏 532</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103099194693271874">▶ 播放</a> · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">原帖</a></td>
-<td width="50%" valign="top"><strong>像素巫师的施法循环</strong><br><sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · 角色动画</sub><br><sub>0:11 · 收藏 2,639</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102476258948927543">▶ 播放</a> · <a href="https://x.com/majidmanzarpour/status/2102476258948927543">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -21,7 +20,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105816670896009224"><img src="../assets/covers/2105816670896009224.jpg" width="400" alt="茶杯角色与浮世绘海浪"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>像素巴黎的雨夜循环</strong><br><sub><a href="https://x.com/minosdevs">@minosdevs</a> · 角色动画</sub><br><sub>0:06 · 收藏 1,338 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103112945341251920">▶ 播放</a> · <a href="https://x.com/minosdevs/status/2103112945341251920">原帖</a></td>
 <td width="50%" valign="top"><strong>茶杯角色与浮世绘海浪</strong><br><sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · 角色动画</sub><br><sub>0:17 · 收藏 457 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105816670896009224">▶ 播放</a> · <a href="https://x.com/cherry_mx_reds/status/2105816670896009224">原帖</a></td>
 </tr>
 </tbody>
@@ -41,7 +39,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111215178532491265"><img src="../assets/covers/2111215178532491265.jpg" width="400" alt="西部荒漠风格的立体俄罗斯方块"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>电池里的火柴人</strong><br><sub><a href="https://x.com/byaiden_vu">@byaiden_vu</a> · 角色动画</sub><br><sub>0:15 · 收藏 11 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104846047256469948">▶ 播放</a> · <a href="https://x.com/byaiden_vu/status/2104846047256469948">原帖</a></td>
 <td width="50%" valign="top"><strong>西部荒漠风格的立体俄罗斯方块</strong><br><sub><a href="https://x.com/SimonasLTU1">@SimonasLTU1</a> · 角色动画</sub><br><sub>0:59 · 收藏 4 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111215178532491265">▶ 播放</a> · <a href="https://x.com/SimonasLTU1/status/2111215178532491265">原帖</a></td>
 </tr>
 </tbody>
@@ -52,7 +49,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>ASHEN FRONTIER：横版废土游戏</strong><br><sub><a href="https://x.com/jiangjiangling">@jiangjiangling</a> · 角色动画</sub><br><sub>0:30 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107399895011434935">▶ 播放</a> · <a href="https://x.com/jiangjiangling/status/2107399895011434935">原帖</a></td>
-<td width="50%" valign="top"><strong>大模型历史的像素回旋镖</strong><br><sub><a href="https://x.com/PluginPlay__">@PluginPlay__</a> · 角色动画</sub><br><sub>0:26 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103910844677472343">▶ 播放</a> · <a href="https://x.com/PluginPlay__/status/2103910844677472343">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -61,8 +57,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104193522715029657"><img src="../assets/covers/2104193522715029657.jpg" width="127" alt="三辆载具合体的机器人动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>啤酒节最后一声干杯</strong><br><sub><a href="https://x.com/uiNerd">@uiNerd</a> · 角色动画</sub><br><sub>0:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106842274537635877">▶ 播放</a> · <a href="https://x.com/uiNerd/status/2106842274537635877">原帖</a></td>
-<td width="50%" valign="top"><strong>三辆载具合体的机器人动画</strong><br><sub><a href="https://x.com/allforbigfire">@allforbigfire</a> · 角色动画</sub><br><sub>0:25 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104193522715029657">▶ 播放</a> · <a href="https://x.com/allforbigfire/status/2104193522715029657">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -72,7 +66,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>单页里的像素波斯王子关卡</strong><br><sub><a href="https://x.com/iannuttall">@iannuttall</a> · 角色动画</sub><br><sub>2:25 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102685186919932404">▶ 播放</a> · <a href="https://x.com/iannuttall/status/2102685186919932404">原帖</a></td>
-<td width="50%" valign="top"><strong>像素城市里的鹈鹕自行车</strong><br><sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 角色动画</sub><br><sub>0:37 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106789700807856416">▶ 播放</a> · <a href="https://x.com/SadAlbert10/status/2106789700807856416">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -322,7 +315,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>独轮胎的城市跑酷</strong><br><sub><a href="https://x.com/oguzthedev">@oguzthedev</a> · 角色动画</sub><br><sub>0:20 · 收藏 56 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2113274109354520936">▶ 播放</a> · <a href="https://x.com/oguzthedev/status/2113274109354520936">原帖</a></td>
-<td width="50%" valign="top"><strong>代码搭建舞台上的卡通群舞</strong><br><sub><a href="https://x.com/oab10don">@oab10don</a> · 角色动画</sub><br><sub>0:10 · 收藏 56 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105879685322457273">▶ 播放</a> · <a href="https://x.com/oab10don/status/2105879685322457273">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -351,7 +343,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107378136933355651"><img src="../assets/covers/2107378136933355651.jpg" width="358" alt="毛绒水母的伞体与触手"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Another World 风格的夜间驾驶</strong><br><sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · 角色动画</sub><br><sub>4:17 · 收藏 43 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104402167906124280">▶ 播放</a> · <a href="https://x.com/gandamu_ml/status/2104402167906124280">原帖</a></td>
 <td width="50%" valign="top"><strong>毛绒水母的伞体与触手</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 角色动画</sub><br><sub>0:17 · 收藏 26 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107378136933355651">▶ 播放</a> · <a href="https://x.com/vib3coded/status/2107378136933355651">原帖</a></td>
 </tr>
 </tbody>
@@ -472,7 +463,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Gregg：从蛋中诞生的吉祥物</strong><br><sub><a href="https://x.com/MyWestLord">@MyWestLord</a> · 角色动画</sub><br><sub>0:19 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109297316242812936">▶ 播放</a> · <a href="https://x.com/MyWestLord/status/2109297316242812936">原帖</a></td>
-<td width="50%" valign="top"><strong>小猫片场：导演、灯光与微缩舞台</strong><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · 角色动画</sub><br><sub>0:15 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106434118640619627">▶ 播放</a> · <a href="https://x.com/flxrnc/status/2106434118640619627">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -481,7 +471,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111477720806834269"><img src="../assets/covers/2111477720806834269.jpg" width="400" alt="伊斯坦布尔的飞行出租车游戏"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>像素创业者的发射旅程</strong><br><sub><a href="https://x.com/HenriToivar">@HenriToivar</a> · 角色动画</sub><br><sub>0:43 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102832525798445215">▶ 播放</a> · <a href="https://x.com/HenriToivar/status/2102832525798445215">原帖</a></td>
 <td width="50%" valign="top"><strong>伊斯坦布尔的飞行出租车游戏</strong><br><sub><a href="https://x.com/AIMevzulari">@AIMevzulari</a> · 角色动画</sub><br><sub>0:40 · 收藏 4 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111477720806834269">▶ 播放</a> · <a href="https://x.com/AIMevzulari/status/2111477720806834269">原帖</a></td>
 </tr>
 </tbody>
@@ -531,7 +520,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106743642668875913"><img src="../assets/covers/2106743642668875913.jpg" width="400" alt="Inkrunner：画出通关路径"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Claude Code 吉祥物角色短片</strong><br><sub><a href="https://x.com/rishit30g">@rishit30g</a> · 角色动画</sub><br><sub>0:10 · 收藏 1</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106061225851568278">▶ 播放</a> · <a href="https://x.com/rishit30g/status/2106061225851568278">原帖</a></td>
 <td width="50%" valign="top"><strong>Inkrunner：画出通关路径</strong><br><sub><a href="https://x.com/cryptowluha">@cryptowluha</a> · 角色动画</sub><br><sub>0:27 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106743642668875913">▶ 播放</a> · <a href="https://x.com/cryptowluha/status/2106743642668875913">原帖</a></td>
 </tr>
 </tbody>
@@ -542,7 +530,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>模型角色的四支抽卡风动效</strong><br><sub><a href="https://x.com/nelvOfficial">@nelvOfficial</a> · 角色动画</sub><br><sub>0:32 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106063780891459846">▶ 播放</a> · <a href="https://x.com/nelvOfficial/status/2106063780891459846">原帖</a></td>
-<td width="50%" valign="top"><strong>角色插画短片与自动配音音效</strong><br><sub><a href="https://x.com/ayumi_t820">@ayumi_t820</a> · 角色动画</sub><br><sub>0:12 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104807505297871023">▶ 播放</a> · <a href="https://x.com/ayumi_t820/status/2104807505297871023">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -581,7 +568,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104721373545558470"><img src="../assets/covers/2104721373545558470.jpg" width="400" alt="Fureha Fumu：原创角色三维动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>游戏概念图的三段动画实验</strong><br><sub><a href="https://x.com/KenjiPhang">@KenjiPhang</a> · 角色动画</sub><br><sub>0:24 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103859812123750512">▶ 播放</a> · <a href="https://x.com/KenjiPhang/status/2103859812123750512">原帖</a></td>
 <td width="50%" valign="top"><strong>Fureha Fumu：原创角色三维动画</strong><br><sub><a href="https://x.com/Kta_Z">@Kta_Z</a> · 角色动画</sub><br><sub>0:23 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104721373545558470">▶ 播放</a> · <a href="https://x.com/Kta_Z/status/2104721373545558470">原帖</a></td>
 </tr>
 </tbody>
@@ -601,7 +587,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108329897563160663"><img src="../assets/covers/2108329897563160663.jpg" width="400" alt="动漫对话风格的失败样片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>程序化奶牛的奔跑与摆尾</strong><br><sub><a href="https://x.com/atif_0075">@atif_0075</a> · 角色动画</sub><br><sub>0:25 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107568937764639088">▶ 播放</a> · <a href="https://x.com/atif_0075/status/2107568937764639088">原帖</a></td>
 <td width="50%" valign="top"><strong>动漫对话风格的失败样片</strong><br><sub><a href="https://x.com/EthanStryhaus">@EthanStryhaus</a> · 角色动画</sub><br><sub>1:20 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108329897563160663">▶ 播放</a> · <a href="https://x.com/EthanStryhaus/status/2108329897563160663">原帖</a></td>
 </tr>
 </tbody>
@@ -621,7 +606,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104225527401972058"><img src="../assets/covers/2104225527401972058.jpg" width="400" alt="像素人物对话与舞台动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>CatWalk：月夜运河边的黑猫</strong><br><sub><a href="https://x.com/blitast_studio">@blitast_studio</a> · 角色动画</sub><br><sub>0:36 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104003920251257328">▶ 播放</a> · <a href="https://x.com/blitast_studio/status/2104003920251257328">原帖</a></td>
 <td width="50%" valign="top"><strong>像素人物对话与舞台动画</strong><br><sub><a href="https://x.com/chapi13">@chapi13</a> · 角色动画</sub><br><sub>1:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104225527401972058">▶ 播放</a> · <a href="https://x.com/chapi13/status/2104225527401972058">原帖</a></td>
 </tr>
 </tbody>
@@ -682,7 +666,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Willowmere 的程序化小镇</strong><br><sub><a href="https://x.com/jurlycat">@jurlycat</a> · 角色动画</sub><br><sub>1:01 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104002281641542008">▶ 播放</a> · <a href="https://x.com/jurlycat/status/2104002281641542008">原帖</a></td>
-<td width="50%" valign="top"><strong>从稀有到传说的三维宝箱</strong><br><sub><a href="https://x.com/op7418">@op7418</a> · 角色动画</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103724883301814408">▶ 播放</a> · <a href="https://x.com/op7418/status/2103724883301814408">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -741,8 +724,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103280356371702076"><img src="../assets/covers/2103280356371702076.jpg" width="400" alt="毁灭博士积木的分步搭建"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>代码角色的月球漫步</strong><br><sub><a href="https://x.com/otatechie">@otatechie</a> · 角色动画</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103257988895035448">▶ 播放</a> · <a href="https://x.com/otatechie/status/2103257988895035448">原帖</a></td>
-<td width="50%" valign="top"><strong>毁灭博士积木的分步搭建</strong><br><sub><a href="https://x.com/SammmAing">@SammmAing</a> · 角色动画</sub><br><sub>0:57 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103280356371702076">▶ 播放</a> · <a href="https://x.com/SammmAing/status/2103280356371702076">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -762,7 +743,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Live2D 角色的表情变化</strong><br><sub><a href="https://x.com/manaimovie">@manaimovie</a> · 角色动画</sub><br><sub>0:53 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103495077721231664">▶ 播放</a> · <a href="https://x.com/manaimovie/status/2103495077721231664">原帖</a></td>
-<td width="50%" valign="top"><strong>卡通橘猫穿过城市街道</strong><br><sub><a href="https://x.com/wzarok">@wzarok</a> · 角色动画</sub><br><sub>0:24 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103530789510283635">▶ 播放</a> · <a href="https://x.com/wzarok/status/2103530789510283635">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -832,7 +812,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>纸面角色走入三维世界</strong><br><sub><a href="https://x.com/chetanankola">@chetanankola</a> · 角色动画</sub><br><sub>0:16 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2117069916121817591">▶ 播放</a> · <a href="https://x.com/chetanankola/status/2117069916121817591">原帖</a></td>
-<td width="50%" valign="top"><strong>云海中的等距水车村庄</strong><br><sub><a href="https://x.com/josendev">@josendev</a> · 角色动画</sub><br><sub>0:08 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119876164051243409">▶ 播放</a> · <a href="https://x.com/josendev/status/2119876164051243409">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -841,8 +820,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119896335843529121"><img src="../assets/covers/2119896335843529121.jpg" width="400" alt="卡通火箭从搭建现场飞向月球"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>河上船屋：印象派像素的昼夜</strong><br><sub><a href="https://x.com/aimi_teno">@aimi_teno</a> · 角色动画</sub><br><sub>1:00 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119881949540229421">▶ 播放</a> · <a href="https://x.com/aimi_teno/status/2119881949540229421">原帖</a></td>
-<td width="50%" valign="top"><strong>卡通火箭从搭建现场飞向月球</strong><br><sub><a href="https://x.com/ZirkoMirko">@ZirkoMirko</a> · 角色动画</sub><br><sub>0:14 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119896335843529121">▶ 播放</a> · <a href="https://x.com/ZirkoMirko/status/2119896335843529121">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -851,8 +828,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119903489270694319"><img src="../assets/covers/2119903489270694319.jpg" width="236" alt="九棵像素树的风与落叶"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>SVG 鹈鹕：脚踏、车轮与海岸循环</strong><br><sub><a href="https://x.com/eyadnour">@eyadnour</a> · 角色动画</sub><br><sub>0:10 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119899260606910886">▶ 播放</a> · <a href="https://x.com/eyadnour/status/2119899260606910886">原帖</a></td>
-<td width="50%" valign="top"><strong>九棵像素树的风与落叶</strong><br><sub><a href="https://x.com/JBabaTalks">@JBabaTalks</a> · 角色动画</sub><br><sub>0:41 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119903489270694319">▶ 播放</a> · <a href="https://x.com/JBabaTalks/status/2119903489270694319">原帖</a></td>
 </tr>
 </tbody>
 <tbody>

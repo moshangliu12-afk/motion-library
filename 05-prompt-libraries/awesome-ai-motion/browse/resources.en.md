@@ -167,7 +167,6 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Related tool**：[HyperFrames video production tool](https://github.com/heygen-com/hyperframes) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/b0596000838d513200d64d6cad9ad0298d287785/LICENSE)
   The creator links this tool, whose Apache-2.0 license was checked. It is a general tool repository; the full project for this film was not obtained.
-  [Link source](https://x.com/liu8in/status/2105750054908891423) · Link checked 2026-10-09 17:12 UTC
 
 ## [A Code-Rendered Mac Launch Film](../cases/2104225890800705789.en.md) · @charliejhills
 
@@ -196,7 +195,6 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Related tool**：[HyperFrames](https://github.com/heygen-com/hyperframes/tree/9a27b9f9349b43b9fd194a95ace830d7cbe38b42) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/9a27b9f9349b43b9fd194a95ace830d7cbe38b42/LICENSE)
   The creator explicitly lists it among the tools used for this video; this is a general production tool, not the film's project source. This pinned commit declares Apache-2.0.
-  [Link source](https://x.com/washow_cfo/status/2104595346882175311) · Link checked 2026-09-30 09:55 UTC
 
 ## [An explainer for the dplanner project](../cases/2106067189300113572.en.md) · @knutsi
 
@@ -217,13 +215,11 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Direct source**：[BIRIBIRI game and public HTML](https://biribiri-game.web.app/) · No license specified
   The creator-linked game page contains readable inline implementation and Japanese/English entry points. This is game code; the trailer project and a project-wide reuse license were not obtained.
-  [Link source](https://x.com/mappletour/status/2104206756482334921) · Link checked 2026-10-10 04:56 UTC
 
 ## [An IdeaVim Product Promo](../cases/2105231699407986785.en.md) · @ideavim
 
 - **Related tool**：[HyperFrames](https://github.com/heygen-com/hyperframes/tree/9a27b9f9349b43b9fd194a95ace830d7cbe38b42) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/9a27b9f9349b43b9fd194a95ace830d7cbe38b42/LICENSE)
   The original post credits HyperFrames; this is the general production tool.
-  [Link source](https://x.com/ideavim/status/2105231699407986785) · Link checked 2026-09-30 10:04 UTC
 
 ## [docs-governance: a documentation-tool film](../cases/2107397947168362555.en.md) · @GdML1b0OFr90679
 
@@ -302,7 +298,6 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Public web page**：[Creator’s interactive work](https://cannon.wasmer.app/)
   Linked by the creator; full interaction and availability were not verified in this pass.
-  [Link source](https://x.com/thebuggeddev/status/2107449104926482912) · Link checked 2026-10-19 09:12 UTC
 
 ## [Huashu: a whiteboard explainer sample](../cases/2107018546194882678.en.md) · @AlchainHust
 
@@ -512,15 +507,12 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Direct source**：[Ant-colony example film source](https://github.com/buildwithhanif/claude-animation-skill/tree/main/examples/ant-colony) · [MIT](https://github.com/buildwithhanif/claude-animation-skill/blob/4ddb8c80fdec96dc9f55d4b9bdee60bde6f0134b/LICENSE)
   The repository includes film.mjs and the rendering script for the ant-colony example.
-  [Link source](https://x.com/hanifproduktif/status/2102742924148830211) · Link checked 2026-09-29 06:17 UTC
 - **Related tool**：[Creator’s Claude Animation skill](https://github.com/buildwithhanif/claude-animation-skill) · [MIT](https://github.com/buildwithhanif/claude-animation-skill/blob/4ddb8c80fdec96dc9f55d4b9bdee60bde6f0134b/LICENSE)
-  [Link source](https://x.com/hanifproduktif/status/2102742924148830211) · Link checked 2026-09-29 06:17 UTC
 
 ## [Local Session History Becomes Animation](../cases/2103247490237825416.en.md) · @jake11moran
 
 - **Related tool**：[Session Story animation skill](https://github.com/heygen-com/hyperframes-community-skills/tree/master/skills/session-story) · [Apache-2.0](https://github.com/heygen-com/hyperframes-community-skills/blob/ba7a0bb6d3567d124c51f6074625043bfe0b32eb/LICENSE)
   Provides the skill and example engine, not the creator’s private session history. The bundled engine has a separate MIT license.
-  [Link source](https://x.com/jake11moran/status/2103247490237825416) · Link checked 2026-09-29 06:17 UTC
 
 ## [SwiftUI Thinking-Text Animations](../cases/2109056620831649927.en.md) · @amos\_gyamfi
 
@@ -567,7 +559,6 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Direct source**：[Single-page animation and render scripts](https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427) · No license specified
   Public HTML, audio-analysis and frame-rendering scripts. No overall license or soundtrack reuse permission was found.
-  [Link source](https://x.com/__morse/status/2103485566570369333) · Link checked 2026-11-03 09:18 UTC
 
 ## [A Collection of 184 SwiftUI Text Animations](../cases/2104216792877154656.en.md) · @amos\_gyamfi
 
@@ -652,9 +643,7 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Direct source**：[Single-page brick-animation project](https://github.com/Sam1983Aing/doom-in-bricks) · No license specified
   A publicly readable unofficial character-brick demo with no overall license found; character and brand rights are not established.
-  [Link source](https://x.com/SammmAing/status/2103280356371702076) · Link checked 2026-11-03 09:18 UTC
 - **Public web page**：[View the brick assembly online](https://sam1983aing.github.io/doom-in-bricks/)
-  [Link source](https://x.com/SammmAing/status/2103280356371702076) · Link checked 2026-11-03 09:18 UTC
 
 ## [A Live2D Character Yawns and Sneezes](../cases/2103384608301830297.en.md) · @rotejin
 
@@ -909,9 +898,7 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Direct source**：[Rigid-body scenes and solver source](https://github.com/sbobyn/three-avbd) · [MIT](https://github.com/sbobyn/three-avbd/blob/main/LICENSE)
   Code is MIT licensed; the repository lists additional third-party software notices that must be retained when applicable.
-  [Link source](https://x.com/nybobs/status/2103385835328680050) · Link checked 2026-10-24 12:19 UTC
 - **Public web page**：[Browser rigid-body physics demo](https://three-avbd.vercel.app/)
-  [Link source](https://x.com/nybobs/status/2103385835328680050) · Link checked 2026-10-24 12:19 UTC
 
 ## [An Interactive Falcon 9 Landing Simulation](../cases/2109061641027678483.en.md) · @konstantinsaifo
 
@@ -943,13 +930,11 @@ Public work pages also count as implementation references; a web link alone does
 ## [A Beach of Glowing Particles and Ribbons](../cases/2102920408743678129.en.md) · @ishuagra02
 
 - **Public web page**：[The creator's interactive scene](https://particle-beach.vercel.app/)
-  [Link source](https://x.com/ishuagra02/status/2102920408743678129) · Link checked 2026-10-22 08:41 UTC
 
 ## [Ladprao Flood Ski: drains and water chases](../cases/2103966021451465008.en.md) · @vibechine
 
 - **Direct source**：[Flood Ski game and public HTML](https://ladprao-flood-ski.vercel.app/) · No license specified
   The creator-linked game page contains readable inline implementation with external dependencies including Three.js. A project-wide reuse license was not verified.
-  [Link source](https://x.com/vibechine/status/2103966021451465008) · Link checked 2026-10-10 04:56 UTC
 
 ## [SOMNOLITH α: an Abstract Exploration Game](../cases/2108481299707203767.en.md) · @minima\_ai
 
@@ -1003,7 +988,6 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Direct source**：[Jiggle Buddies and public HTML](https://www.angiecarel.com/jiggle-buddies) · No license specified
   The creator-linked game page contains readable inline implementation. The browser displays 3D jelly characters and interaction controls; a project-wide reuse license was not verified.
-  [Link source](https://x.com/angie_carel/status/2103876982819954689) · Link checked 2026-10-10 04:56 UTC
 
 ## [The Apex Rush: A Single-File 3D Browser Game](../cases/2104820347875045751.en.md) · @sidgiri2104
 
@@ -1028,13 +1012,11 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Public web page**：[Pixel Racer project and game page](https://velven.ai/david/pixel-racer)
   The creator post attributes the work to Opus 5.5, while the current page lists Claude Fable 5.1. Both attributions are retained without inferring a version history.
-  [Link source](https://x.com/dmowlin/status/2103830851897221566) · Link checked 2026-10-10 04:57 UTC
 
 ## [Black Bulls hideout: visitors as floating lights](../cases/2103938636173742305.en.md) · @lribes4
 
 - **Public web page**：[Black Bulls hideout page](https://ribes.cc/hideout/)
   The creator links the 3D page describing visitor lights and a draggable view. A page link does not establish access to a complete project or a reuse license.
-  [Link source](https://x.com/lribes4/status/2103938636173742305) · Link checked 2026-10-10 04:57 UTC
 
 ## [Casper: a 3D ghost mascot on the web](../cases/2105595903943774360.en.md) · @bazfurby
 
@@ -1076,7 +1058,6 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Public web page**：[Low Tide game page](https://low-tide.netlify.app/)
   The creator links a game page with mechanics and controls; this is the game entry, without the complete trailer production project.
-  [Link source](https://x.com/boona11/status/2103830083446415751) · Link checked 2026-10-10 04:57 UTC
 
 ## [A 3D Bicycle Product Demo](../cases/2104211672370201053.en.md) · @EWashoku
 
@@ -1230,7 +1211,6 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Related tool**：[HyperFrames](https://github.com/heygen-com/hyperframes/tree/9a27b9f9349b43b9fd194a95ace830d7cbe38b42) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/9a27b9f9349b43b9fd194a95ace830d7cbe38b42/LICENSE)
   The creator explicitly lists HyperFrames staging/edit, JavaScript and ThreeJS; HyperFrames is recorded only as a general tool, not as proof that this film's source is public.
-  [Link source](https://x.com/mattworkman/status/2104662818742309357) · Link checked 2026-09-30 09:55 UTC
 
 ## [A Three.js Co-op Horror Game Showcase](../cases/2104747385692053930.en.md) · @AmaySignedIn
 
@@ -1344,4 +1324,3 @@ Public work pages also count as implementation references; a web link alone does
 
 - **Direct source**：[This film’s storyboard, scenes and revision notes](https://github.com/okazaky/claude-skill-lyric-mv-3d/tree/main/examples/yoru-code) · [MIT](https://github.com/okazaky/claude-skill-lyric-mv-3d/blob/main/LICENSE)
   Adapted from Giacomo Magnanini’s mexicat/pdoom-video. Song and lyric files are excluded; the code license does not cover those assets.
-  [Link source](https://x.com/okazaky/status/2107826563786084783) · Link checked 2026-11-02 08:50 UTC

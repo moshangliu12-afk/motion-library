@@ -51,15 +51,15 @@ make a modern slick and punchy video for a modern startup that works on inferenc
 | 04 | 一个 30 秒的 Opus 5 广告（致敬苹果《1984》） | 1LittleCoder（据 YouMind 收录） | 一句话 | [打开](prompts/04-opus-1984-ad.md) |
 | 05 | 讲解 Transformer 的 JS 视频 | 宝玉（据 YouMind 收录） | 一句话 · 中文 | [打开](prompts/05-transformer-explainer-js.md) |
 | 06 | 从房间一路放大到夸克 | Taelin（据 YouMind 收录，英文原文的中文转述） | 一句话 | [打开](prompts/06-room-to-quarks-zoom.md) |
-| 07 | 30 秒企业讲解片模板 | Alex Prompter (@alex_prompter) | 模板 · 填空 | [打开](prompts/07-business-explainer-30s.md) |
-| 08 | 鸡尾酒配方动态图解（Negroni） | Rory Flynn (@Ror_Fly) | 参考图 | [打开](prompts/08-negroni-recipe-explainer.md) |
-| 09 | 大气环流科普（带 TTS 旁白与双语字幕） | WY (@akokoi1) | 中文 · TTS | [打开](prompts/09-atmospheric-circulation-tts.md) |
-| 10 | 真人口播改成线稿动画讲解 | Axton (@AxtonLiu) | 中文 · 改编已有视频 | [打开](prompts/10-talking-head-to-lineart.md) |
+| 07 | 30 秒企业讲解片模板 | Alex Prompter (@alex_prompter) | 模板 · 填空 | [打开](../oneshotted-index/recipes/explain-a-business-in-five-scenes.md) |
+| 08 | 鸡尾酒配方动态图解（Negroni） | Rory Flynn (@Ror_Fly) | 参考图 | [打开](../oneshotted-index/recipes/an-animated-cocktail-recipe.md) |
+| 09 | 大气环流科普（带 TTS 旁白与双语字幕） | WY (@akokoi1) | 中文 · TTS | [打开](../oneshotted-index/recipes/atmospheric-circulation-explained.md) |
+| 10 | 真人口播改成线稿动画讲解 | Axton (@AxtonLiu) | 中文 · 改编已有视频 | [打开](../oneshotted-index/recipes/turn-a-talking-head-video-into-a-line-art-explainer.md) |
 | 11 | 奥斯特里茨战役历史电影（4 到 5 分钟） | Winter (@WinterArc2125) | 长提示词 · 参考图 | [打开](prompts/11-austerlitz-film.md) |
 | 12 | App 宣传片（Remotion，第 1 支） | Danny Stuart | Remotion | [打开](prompts/12-remotion-app-promo-1.md) |
 | 13 | App 宣传片（Remotion，第 2 支） | Danny Stuart | Remotion | [打开](prompts/13-remotion-app-promo-2.md) |
 | 14 | SaaS 发布片（抓真实素材） | Joe Davies（LinkedIn） | 品牌 · 网络素材 | [打开](prompts/14-saas-launch-real-assets.md) |
-| 15 | UI 形态变换循环（1440×1440） | zero (@twoclipping) | 专业模板 | [打开](prompts/15-ui-morph-loop.md) |
+| 15 | UI 形态变换循环（1440×1440） | zero (@twoclipping) | 专业模板 | [打开](../oneshotted-index/recipes/one-shape-a-seamless-ui-morph-loop.md) |
 | 16 | 高端极简产品片（1920×1080，接入真实素材） | zero (@twoclipping) | 专业模板 · 真实素材 | [打开](prompts/16-high-end-product-video.md) |
 | 17 | 像素巫师施法动画 | Majid Manzarpour | 规格型 | [打开](prompts/17-pixel-wizard.md) |
 | 18 | 交互式史前岛屿（Three.js） | Vib3Coded | 规格型 · 3D | [打开](prompts/18-prehistoric-island-threejs.md) |
@@ -132,7 +132,7 @@ create a 30 second ad for Opus 5
 
 #### 07. 30 秒企业讲解片模板
 
-作者：Alex Prompter (@alex_prompter) · [原帖](https://x.com/alex_prompter/status/2103499977632997524) · [单独文件](prompts/07-business-explainer-30s.md)
+作者：Alex Prompter (@alex_prompter) · [原帖](https://x.com/alex_prompter/status/2103499977632997524) · [单独文件](../oneshotted-index/recipes/explain-a-business-in-five-scenes.md)
 
 作者建议：Claude 会在对话里直接播放，录屏即得视频；之后一次只提一条修改意见，例如“慢一点”“更有活力”“加一个讲价格的场景”。
 
@@ -142,7 +142,7 @@ Adopt the role of an expert motion designer. Build a 30-second animated explaine
 
 #### 08. 鸡尾酒配方动态图解（Negroni）
 
-作者：Rory Flynn (@Ror_Fly) · [原帖](https://x.com/Ror_Fly/status/2102853258582880547) · [单独文件](prompts/08-negroni-recipe-explainer.md)
+作者：Rory Flynn (@Ror_Fly) · [原帖](https://x.com/Ror_Fly/status/2102853258582880547) · [单独文件](../oneshotted-index/recipes/an-animated-cocktail-recipe.md)
 
 只给了 1 张参考图。成片有步骤计数器、ml/oz 用量、进度条，最后以“THAT'S A NEGRONI / 1:1:1”收尾。
 
@@ -152,7 +152,7 @@ We're going to try a little test. Do you think you could render a recipe motion 
 
 #### 09. 大气环流科普（带 TTS 旁白与双语字幕）
 
-作者：WY (@akokoi1) · [原帖](https://x.com/akokoi1/status/2102606609574941028) · [单独文件](prompts/09-atmospheric-circulation-tts.md)
+作者：WY (@akokoi1) · [原帖](https://x.com/akokoi1/status/2102606609574941028) · [单独文件](../oneshotted-index/recipes/atmospheric-circulation-explained.md)
 
 用时 26 分钟，生成近 5 分钟视频。准备步骤：把 TTS 厂商（豆包、智谱、海螺、千问等均可）的文本转语音文档存为 TTS.md，在 .env 里写 API KEY 和音色。安全提示：在 .claude/settings.json 加 `"deny": ["Read(./.env)"]`，Claude 就读不到 key。同一提示词把知识点换成具体题目，就能做成物理竞赛题讲解。
 
@@ -162,7 +162,7 @@ We're going to try a little test. Do you think you could render a recipe motion 
 
 #### 10. 真人口播改成线稿动画讲解
 
-作者：Axton (@AxtonLiu) · [原帖](https://x.com/AxtonLiu/status/2102827887732932956) · [单独文件](prompts/10-talking-head-to-lineart.md)
+作者：Axton (@AxtonLiu) · [原帖](https://x.com/AxtonLiu/status/2102827887732932956) · [单独文件](../oneshotted-index/recipes/turn-a-talking-head-video-into-a-line-art-explainer.md)
 
 条件：干净的 Claude Code、safe mode、effort high，不加载任何 Skill，也不给外部素材。按字幕切了约 30 个镜头，用时 28 分 53 秒，全程没有人工介入。
 
@@ -231,7 +231,7 @@ I want you to create a highly professional SaaS style product launch video for f
 
 #### 15. UI 形态变换循环（1440×1440）
 
-作者：zero (@twoclipping) · [原帖](https://x.com/twoclipping/status/2103273003555402193) · [单独文件](prompts/15-ui-morph-loop.md)
+作者：zero (@twoclipping) · [原帖](https://x.com/twoclipping/status/2103273003555402193) · [单独文件](../oneshotted-index/recipes/one-shape-a-seamless-ui-morph-loop.md)
 
 <details>
 <summary>展开提示词（2711 字符）</summary>
@@ -429,54 +429,35 @@ Build a complete scene, not a mockup. Test the final HTML directly in a desktop 
 | 类别 | 案例 | 作者 | 实现方式 / 要点 | 耗时成本 |
 |---|---|---|---|---|
 | 产品广告 | [推理创业公司发布视频](https://x.com/deedydas/status/2102787937482252537) | Deedy | 一句话提示，模型自选工具 | 1 分钟，约 2 美元 |
-| 产品广告 | [网站改版汇成预告片](https://x.com/trq212/status/2102477340920152162) | trq212 | 先迭代评审多个网站改版方案，再汇成预告片 | — |
 | 产品广告 | [Shotbase 产品发布视频](https://x.com/Miguel07Code/status/2102441708395041170) | Miguel07Code | Opus 5.5 + HyperFrames | — |
 | 产品广告 | [可继续编辑的 AE 发布广告](https://x.com/seiiiiiiiiiiru/status/2102636308707287201) | SEIIIRU | Claude 操作 Higgsfield 与 After Effects，工程可在 AE 内继续改 | Pro 套餐 5% 用量，约 150 日元 |
 | 产品广告 | [旁白驱动的 AE 广告](https://x.com/seiiiiiiiiiiru/status/2103227982592831846) | SEIIIRU | Gemini 3.8 Flash TTS 生成旁白，Claude 在 AE 中配画面、音乐、音效 | — |
 | 产品广告 | [BLVCKOUT 非官方广告](https://x.com/ystknsh/status/2102766871007436993) | ystknsh | MulmoCast 出片，Opus 写脚本和动画，Gemini 出图和配音，ElevenLabs 配乐 | — |
 | 产品广告 | [Mole 产品宣传片](https://x.com/berryxia/status/2103419787565216023) | Berryxia | 把“输入产品，产出宣传片”封装成可复用 Skill | — |
 | 产品广告 | [App 宣传片两支](https://dannystuart.substack.com/p/claude-code-opus-remotion-agentic-promo-video) | Danny Stuart | Remotion，先出分镜再写代码 | 每支约 10 分钟 |
-| 产品广告 | [润唇膏广告（对比 GPT-6 Astra）](https://x.com/higgsfield_ai/status/2102913101926731879) | Higgsfield AI | 同一套品牌素材，在 AE 里做 20 秒卡点产品片 | — |
-| 产品广告 | [30 秒企业讲解片模板](https://x.com/alex_prompter/status/2103499977632997524) | Alex Prompter | 单 HTML，5 个场景，对话内播放后录屏 | — |
 | 动态图形 | [15 秒动态设计作品集](https://x.com/stephanlivera/status/2103315922098470926) | Stephan Livera | Max effort，一句话 | — |
-| 动态图形 | [无缝 UI 形态变换循环](https://x.com/twoclipping/status/2103273003555402193) | zero | 完整模板，Playwright + FFmpeg tmix 动态模糊 | — |
-| 科普讲解 | [交互式相机镜头实验室](https://x.com/RyanSael/status/2102591147927654847) | Ryan Sael | 一次成型的可交互镜头模拟 | 1 小时 26 分钟，API 费用 25.66 美元 |
 | 科普讲解 | [研究论文动画讲解](https://x.com/deedydas/status/2103141339651350646) | Deedy | Claude 自选 Manim、Kokoro-82M 和 FFmpeg，在网页对话里完成 | — |
-| 科普讲解 | [AI 发展史 3 分钟短片](https://x.com/kimmonismus/status/2102844654169575547) | Chubby (kimmonismus) | 约 7400 行 React/TS（Remotion），SVG/Canvas 绘制，开源 TTS，Python 配乐 | 约 1 小时，周额度 7% |
-| 科普讲解 | [中华五千年历史速览](https://x.com/akokoi1/status/2102583898865873225) | WY | 一句话，线稿 + 音乐 | — |
-| 科普讲解 | [大气环流讲解（近 5 分钟）](https://x.com/akokoi1/status/2102606609574941028) | WY | 线稿 + TTS 旁白 + 中英字幕 | 26 分钟，token 消耗很低 |
 | 科普讲解 | [物理竞赛压轴题讲解](https://x.com/akokoi1/status/2102680453912449223) | WY | 复用大气环流提示词，换成具体题目 | — |
-| 科普讲解 | [Negroni 鸡尾酒动态图解](https://x.com/Ror_Fly/status/2102853258582880547) | Rory Flynn | 1 张参考图，30 秒 HTML 动画 | — |
-| 科普讲解 | [46 秒讲特殊相对论（日文）](https://x.com/masahirochaen/status/2102722719502704941) | チャエン | 参考推文 + 简短指令，Canvas 画 1395 帧，BGM 和音效都由 JS 生成 | 渲染约 2 分钟 |
-| 科普讲解 | [奥斯特里茨战役电影](https://x.com/WinterArc2125/status/2103116235009347650) | Winter | WebGL + Kokoro 旁白，代码开源 | — |
-| 科普讲解 | [口播改线稿动画讲解](https://x.com/AxtonLiu/status/2102827887732932956) | Axton | Python 逐帧画线稿，约 30 个镜头，保留原声和字幕 | 28 分 53 秒，人工介入 0 次 |
 | 科普讲解 | [Transformer 讲解视频](https://youmind.com/opus-5-5-prompts) | 宝玉 | 用 JS 做视频 | — |
 | 科普讲解 | [从房间放大到夸克](https://youmind.com/opus-5-5-prompts) | Taelin | 多尺度连续推镜 | — |
 | 叙事动画 | [你热爱什么？](https://x.com/kevin_t_ngo/status/2102437977435893771) | Kevin Ngo | JS 逐帧手绘风动画 | — |
-| 叙事动画 | [像素巫师](https://x.com/majidmanzarpour/status/2102476258948927543) | Majid Manzarpour | 原生 JS + Canvas 2D，单 HTML | — |
 | 叙事动画 | [火星探测器短片](https://x.com/AndrewOnXYZ/status/2102512879258009818) | AndrewOnXYZ | 代码渲染短片 | — |
-| 叙事动画 | [Opus 的一生](https://x.com/shfred0/status/2102495989194236158) | shfred0 | 让 Claude 讲自己从诞生到现在的一生，JS 笔触逐帧绘制 | — |
 | 叙事动画 | [想象如何解决难题](https://x.com/chetaslua/status/2102478640428773861) | chetaslua | 代码动画 | — |
 | 叙事动画 | [Small Print（字里行间）](https://x.com/Voxyz_ai/status/2102531681450119426) | Vox | 单个 index.html，HyperFrames 渲染，Python 合成音乐，逐秒复查打磨 | — |
 | 叙事动画 | [啤酒节 30 秒动画](https://x.com/cherry_mx_reds/status/2102493303388475855) | Tak | 角色截图 + 本地音频采样 | — |
-| 叙事动画 | [一滴雨的故事](https://x.com/aollivier82/status/2102498589259821559) | aollivier82 | 代码动画 | — |
 | 叙事动画 | [小蝌蚪找妈妈（水墨）](https://x.com/akokoi1/status/2102699703309898026) | WY | 水墨风代码动画 | — |
 | 叙事动画 | [Rain Station 30 秒 2D 分镜短片](https://youmind.com/opus-5-5-prompts) | Feicai | 2D 动画故事板预览片 | — |
 | 艺术/3D | [轨道中的世界](https://x.com/devteamdrew/status/2102436464323661880) | devteamdrew | 纯 JS 动画 | — |
-| 艺术/3D | [安提基特拉机械海底探索](https://x.com/edwinarbus/status/2102463453176979794) | edwin | Three.js：2047 条鱼、2.5 万片草叶、4.7 万个粒子、30 个齿轮 | — |
 | 艺术/3D | [投石机草图转交互模拟](https://x.com/poolio/status/2102445641205248145) | poolio | 从草图生成物理模拟 | — |
 | 艺术/3D | [彩虹路像素跑酷](https://x.com/riku720720/status/2102515055116063144) | Rikuo | 超长规格型日文提示词 | — |
 | 艺术/3D | [会动的海岸画](https://x.com/strawhatsu4/status/2102457111787745405) | strawhatsu4 | 代码绘画动画 | — |
 | 艺术/3D | [丙烯画风新西兰游记](https://x.com/ann_nnng/status/2102573127192727704) | Ann Nguyen | 旅行照片转丙烯画风，JS 绘制 | — |
 | 艺术/3D | [Blender 外骨骼 / 风车 / 眼球解剖](https://x.com/higgsfield_ai/status/2102449278283313303) | Higgsfield AI | Claude 操作 Blender 建模和做动画 | — |
-| 艺术/3D | [Blender 程序化 10 秒镜头](https://x.com/Stefan_3D_AI/status/2102471841046786153) | Stefan 3D AI | 只用 Blender、全程序化，外加录制搭建延时 | 35 分钟，19.96 万输出 token，约 13.3 美元 |
 | 艺术/3D | [史前岛屿交互场景](https://x.com/vib3coded/status/2102450842070569099) | Vib3Coded | Three.js，单 HTML | — |
 | 音乐 MV | [I'm Upping My P(doom)](https://github.com/JohnHeibel/PDoomVideo) | NotinReality / JohnHeibel | p5.js + p5.brush，无头 Chrome 截帧，FFmpeg 合成；156.6 秒，约 3760 帧；跑了两轮 | 10% Max 5x 周额度 |
 | 音乐 MV | [《Let Me Go》动画 MV](https://linux.do/t/topic/2943096) | Linux.do 网友 | 上传歌词和音频，effort xhigh，p5.js 逐帧绘制，人工反馈改角色 | 初版 45 分钟，约 200 美元 |
-| 音乐 MV | [Claude Pop 混合流程 MV](https://x.com/donaldjewkes/status/2102801274173587569) | donald | fal 角色图 + Seedance 2.5 底片 + JS 逐帧重绘 | fal 预算约 2000 美元 |
 | 音乐 MV | [Suno 作曲 + Opus 作词做 MV](https://www.bilibili.com/video/BV1qihf6rE6f/) | B 站 UP 主 | Suno 编曲演唱，Opus 5.5 作词并制作 MV | — |
 | 音乐 MV | [EVA 风竖屏歌词视频](https://youmind.com/opus-5-5-prompts) | kurahu | 歌词本身作为主角的竖屏 MV | — |
-| 纪录/剪辑 | [5 分钟超级智能纪录片](https://x.com/gavinpurcell/status/2103304514329854102) | Gavin Purcell | 接 Runway MCP，“面向普通人的 Netflix 风纪录片” | — |
 | 纪录/剪辑 | [13 条原始素材剪成发布视频](https://x.com/gregpr07/status/2102984873351037161) | gregpr07 | video-use 挑片段，剪辑、调色、字幕 | — |
 | B 站合集 | [地球 46 亿年进化史](https://www.bilibili.com/video/BV1Vfau6iE9Q/) | B 站 UP 主 | 代码动画 | — |
 | B 站合集 | [群论之美宣传片](https://www.bilibili.com/video/BV12Zhm6oE6m/) | B 站 UP 主 | 代码动画 | — |

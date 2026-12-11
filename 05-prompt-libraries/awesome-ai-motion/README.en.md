@@ -33,7 +33,6 @@ Ranked by bookmarks and publication date, giving popular recent work more weight
 <td width="33%" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106426962738880879"><img src="assets/readme-covers/2106426962738880879.svg" width="260" alt="Wareflow: a strategy-game-style warehouse interface"></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><strong>One shape, a seamle&#8203;ss UI morph loop</strong><br><sub><a href="https://x.com/twoclipping">@twocli&#8203;pping</a></sub><br><sub>Bookmarks 19,303 · 2026-09-24</sub><br><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103273003555402193">Watch ↗</a> · <a href="https://x.com/twoclipping/status/2103273003555402193">Original</a></td>
 <td width="33%" valign="top"><strong>A Graphi&#8203;c Fable about AI's Future</strong><br><sub><a href="https://x.com/Skoorbkaz">@Skoorb&#8203;kaz</a></sub><br><sub>Bookmarks 4,325 · 2026-10-22</sub><br><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2113392757548941441">Watch ↗</a> · <a href="https://x.com/Skoorbkaz/status/2113392757548941441">Original</a></td>
 <td width="33%" valign="top"><strong>Warefl&#8203;ow: a strate&#8203;gy-game-style wareho&#8203;use interf&#8203;ace</strong><br><sub><a href="https://x.com/DilumSanjaya">@DilumS&#8203;anjaya</a></sub><br><sub>Bookmarks 10,714 · 2026-10-03</sub><br><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106426962738880879">Watch ↗</a> · <a href="https://x.com/DilumSanjaya/status/2106426962738880879">Original</a></td>
 </tr>
@@ -71,8 +70,6 @@ Ranked by bookmarks and publication date, giving popular recent work more weight
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103315922098470926"><img src="assets/covers/2103315922098470926.jpg" width="400" alt="A 15-second motion design showreel"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>One shape, a seamless UI morph loop</strong><br><sub><a href="https://x.com/twoclipping">@twoclipping</a> · Motion design</sub><br><sub>0:14 · Bookmarks 19,303</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103273003555402193">▶ Play</a> · <a href="https://x.com/twoclipping/status/2103273003555402193">Original post</a></td>
-<td width="50%" valign="top"><strong>A 15-second motion design showreel</strong><br><sub><a href="https://x.com/stephanlivera">@stephanlivera</a> · Motion design</sub><br><sub>0:15 · Bookmarks 11,692</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103315922098470926">▶ Play</a> · <a href="https://x.com/stephanlivera/status/2103315922098470926">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -123,8 +120,6 @@ Ranked by bookmarks and publication date, giving popular recent work more weight
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102583898865873225"><img src="assets/covers/2102583898865873225.jpg" width="400" alt="Five thousand years of Chinese history"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A 15-second motion design showreel</strong><br><sub><a href="https://x.com/stephanlivera">@stephanlivera</a> · Motion design</sub><br><sub>0:15 · Bookmarks 11,692</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103315922098470926">▶ Play</a> · <a href="https://x.com/stephanlivera/status/2103315922098470926">Original post</a></td>
-<td width="50%" valign="top"><strong>Five thousand years of Chinese history</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · Education &amp; explainers</sub><br><sub>2:38 · Bookmarks 762</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102583898865873225">▶ Play</a> · <a href="https://x.com/akokoi1/status/2102583898865873225">Original post</a></td>
 </tr>
 </tbody>
 <tbody>

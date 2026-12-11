@@ -11,8 +11,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104257855142474136"><img src="../assets/covers/2104257855142474136.jpg" width="388" alt="夜间钢琴与黑猫的 Canvas 动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>爵士唱片卡：唱针、节拍与频谱</strong><br><sub><a href="https://x.com/tkz_aiart">@tkz_aiart</a> · 音乐与歌词</sub><br><sub>0:15 · 收藏 58 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107799962037911786">▶ 播放</a> · <a href="https://x.com/tkz_aiart/status/2107799962037911786">原帖</a></td>
-<td width="50%" valign="top"><strong>夜间钢琴与黑猫的 Canvas 动画</strong><br><sub><a href="https://x.com/0xCodez">@0xCodez</a> · 音乐与歌词</sub><br><sub>1:25 · 收藏 35 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104257855142474136">▶ 播放</a> · <a href="https://x.com/0xCodez/status/2104257855142474136">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -21,7 +19,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102852546620744010"><img src="../assets/covers/2102852546620744010.jpg" width="400" alt="Jev 模型的图形歌曲"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Turn It Up Now 动态歌词</strong><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · 音乐与歌词</sub><br><sub>1:50 · 收藏 34 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109087249572749553">▶ 播放</a> · <a href="https://x.com/kloss_xyz/status/2109087249572749553">原帖</a></td>
 <td width="50%" valign="top"><strong>Jev 模型的图形歌曲</strong><br><sub><a href="https://x.com/goodside">@goodside</a> · 音乐与歌词</sub><br><sub>2:20 · 收藏 29 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102852546620744010">▶ 播放</a> · <a href="https://x.com/goodside/status/2102852546620744010">原帖</a></td>
 </tr>
 </tbody>
@@ -31,7 +28,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107093105992417482"><img src="../assets/covers/2107093105992417482.jpg" width="400" alt="Suno 歌曲的动态视觉 MV"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>二十秒音乐短片</strong><br><sub><a href="https://x.com/anjmaxx">@anjmaxx</a> · 音乐与歌词</sub><br><sub>0:20 · 收藏 7 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103173729656459455">▶ 播放</a> · <a href="https://x.com/anjmaxx/status/2103173729656459455">原帖</a></td>
 <td width="50%" valign="top"><strong>Suno 歌曲的动态视觉 MV</strong><br><sub><a href="https://x.com/hungryturbo">@hungryturbo</a> · 音乐与歌词</sub><br><sub>2:37 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107093105992417482">▶ 播放</a> · <a href="https://x.com/hungryturbo/status/2107093105992417482">原帖</a></td>
 </tr>
 </tbody>
@@ -41,8 +37,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103741636635496583"><img src="../assets/covers/2103741636635496583.jpg" width="127" alt="让歌词成为竖屏视频主角"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>霓虹分形的 VJ 视觉实验</strong><br><sub><a href="https://x.com/yama_kiyo">@yama_kiyo</a> · 音乐与歌词</sub><br><sub>0:30 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103740786177134910">▶ 播放</a> · <a href="https://x.com/yama_kiyo/status/2103740786177134910">原帖</a></td>
-<td width="50%" valign="top"><strong>让歌词成为竖屏视频主角</strong><br><sub><a href="https://x.com/kurahu_capten">@kurahu_capten</a> · 音乐与歌词</sub><br><sub>0:48 · 收藏 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103741636635496583">▶ 播放</a> · <a href="https://x.com/kurahu_capten/status/2103741636635496583">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -52,7 +46,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>AI 接管世界：歌曲视觉试验</strong><br><sub><a href="https://x.com/Dheepanratnam">@Dheepanratnam</a> · 音乐与歌词</sub><br><sub>1:00 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107455787823952091">▶ 播放</a> · <a href="https://x.com/Dheepanratnam/status/2107455787823952091">原帖</a></td>
-<td width="50%" valign="top"><strong>碰撞触发音符的机械装置</strong><br><sub><a href="https://x.com/KamStudioLabs">@KamStudioLabs</a> · 音乐与歌词</sub><br><sub>0:47 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102899866762440893">▶ 播放</a> · <a href="https://x.com/KamStudioLabs/status/2102899866762440893">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -61,7 +54,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104254444603076730"><img src="../assets/covers/2104254444603076730.jpg" width="400" alt="逐帧代码生成的音乐视频"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>写给创业者的手绘歌词短片</strong><br><sub><a href="https://x.com/YanivM79">@YanivM79</a> · 音乐与歌词</sub><br><sub>3:50 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106720729265795579">▶ 播放</a> · <a href="https://x.com/YanivM79/status/2106720729265795579">原帖</a></td>
 <td width="50%" valign="top"><strong>逐帧代码生成的音乐视频</strong><br><sub><a href="https://x.com/linus5x">@linus5x</a> · 音乐与歌词</sub><br><sub>1:45 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104254444603076730">▶ 播放</a> · <a href="https://x.com/linus5x/status/2104254444603076730">原帖</a></td>
 </tr>
 </tbody>
@@ -72,7 +64,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>One Prompt：p5.js 音乐视频</strong><br><sub><a href="https://x.com/ppop123">@ppop123</a> · 音乐与歌词</sub><br><sub>2:10 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105230653457650116">▶ 播放</a> · <a href="https://x.com/ppop123/status/2105230653457650116">原帖</a></td>
-<td width="50%" valign="top"><strong>纸片角色与拒绝恶评的音乐动画</strong><br><sub><a href="https://x.com/thewevr">@thewevr</a> · 音乐与歌词</sub><br><sub>3:20 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106772719614234885">▶ 播放</a> · <a href="https://x.com/thewevr/status/2106772719614234885">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -91,8 +82,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103722556918464968"><img src="../assets/covers/2103722556918464968.jpg" width="400" alt="和风角色的迷幻故障音乐短片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>日文文字与节拍变化的竖屏 MV</strong><br><sub><a href="https://x.com/itnavi2022">@itnavi2022</a> · 音乐与歌词</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103416250743574988">▶ 播放</a> · <a href="https://x.com/itnavi2022/status/2103416250743574988">原帖</a></td>
-<td width="50%" valign="top"><strong>和风角色的迷幻故障音乐短片</strong><br><sub><a href="https://x.com/pound75423">@pound75423</a> · 音乐与歌词</sub><br><sub>1:04 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103722556918464968">▶ 播放</a> · <a href="https://x.com/pound75423/status/2103722556918464968">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -102,7 +91,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>八位 RPG 音乐与图形节拍</strong><br><sub><a href="https://x.com/gigabit_million">@gigabit_million</a> · 音乐与歌词</sub><br><sub>1:00 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104048491295318358">▶ 播放</a> · <a href="https://x.com/gigabit_million/status/2104048491295318358">原帖</a></td>
-<td width="50%" valign="top"><strong>拼豆角色的歌词音乐短片</strong><br><sub><a href="https://x.com/hahazwei">@hahazwei</a> · 音乐与歌词</sub><br><sub>1:05 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104809910152425483">▶ 播放</a> · <a href="https://x.com/hahazwei/status/2104809910152425483">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -151,7 +139,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103108967194833310"><img src="../assets/covers/2103108967194833310.jpg" width="127" alt="货币史主题音乐影像"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>音轨频谱变成熔岩峡谷与眼睛</strong><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · 音乐与歌词</sub><br><sub>0:21 · 收藏 658 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107696042053431360">▶ 播放</a> · <a href="https://x.com/kloss_xyz/status/2107696042053431360">原帖</a></td>
 <td width="50%" valign="top"><strong>货币史主题音乐影像</strong><br><sub><a href="https://x.com/bradmillscan">@bradmillscan</a> · 音乐与歌词</sub><br><sub>3:23 · 收藏 358 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103108967194833310">▶ 播放</a> · <a href="https://x.com/bradmillscan/status/2103108967194833310">原帖</a></td>
 </tr>
 </tbody>
@@ -191,7 +178,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110989121682559063"><img src="../assets/covers/2110989121682559063.jpg" width="400" alt="用卡通角色唱出 AI Agent 的困境"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>线性代数与神经网络的卡通歌曲</strong><br><sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · 音乐与歌词</sub><br><sub>4:22 · 收藏 169 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103697580421181894">▶ 播放</a> · <a href="https://x.com/doubleunplussed/status/2103697580421181894">原帖</a></td>
 <td width="50%" valign="top"><strong>用卡通角色唱出 AI Agent 的困境</strong><br><sub><a href="https://x.com/AIMevzulari">@AIMevzulari</a> · 音乐与歌词</sub><br><sub>2:43 · 收藏 156 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110989121682559063">▶ 播放</a> · <a href="https://x.com/AIMevzulari/status/2110989121682559063">原帖</a></td>
 </tr>
 </tbody>
@@ -392,7 +378,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>GenMotion 制作的 P(doom) 音乐视频</strong><br><sub><a href="https://x.com/haxzie_">@haxzie_</a> · 音乐与歌词</sub><br><sub>2:37 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105282502726484258">▶ 播放</a> · <a href="https://x.com/haxzie_/status/2105282502726484258">原帖</a></td>
-<td width="50%" valign="top"><strong>鸽子音乐开场与逐字歌词同步</strong><br><sub><a href="https://x.com/aijipusi75693">@aijipusi75693</a> · 音乐与歌词</sub><br><sub>0:40 · 收藏 1</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106201281199284735">▶ 播放</a> · <a href="https://x.com/aijipusi75693/status/2106201281199284735">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -401,7 +386,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105926129567879524"><img src="../assets/covers/2105926129567879524.jpg" width="400" alt="EUDoom：欧洲版 P(doom) 音乐动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>会听音乐的机械魔眼</strong><br><sub><a href="https://x.com/Acoramaa">@Acoramaa</a> · 音乐与歌词</sub><br><sub>0:28 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104145227573248467">▶ 播放</a> · <a href="https://x.com/Acoramaa/status/2104145227573248467">原帖</a></td>
 <td width="50%" valign="top"><strong>EUDoom：欧洲版 P(doom) 音乐动画</strong><br><sub><a href="https://x.com/JSalmisaari">@JSalmisaari</a> · 音乐与歌词</sub><br><sub>2:37 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105926129567879524">▶ 播放</a> · <a href="https://x.com/JSalmisaari/status/2105926129567879524">原帖</a></td>
 </tr>
 </tbody>
@@ -451,7 +435,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106883204762185728"><img src="../assets/covers/2106883204762185728.jpg" width="400" alt="Word Is Bond：威尼斯商人音乐改编"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>弦、笛与水泡：代码物理合成音效</strong><br><sub><a href="https://x.com/Rakhsh_Tech">@Rakhsh_Tech</a> · 音乐与歌词</sub><br><sub>0:26 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104144532644544921">▶ 播放</a> · <a href="https://x.com/Rakhsh_Tech/status/2104144532644544921">原帖</a></td>
 <td width="50%" valign="top"><strong>Word Is Bond：威尼斯商人音乐改编</strong><br><sub><a href="https://x.com/DFakkeldy">@DFakkeldy</a> · 音乐与歌词</sub><br><sub>6:30 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106883204762185728">▶ 播放</a> · <a href="https://x.com/DFakkeldy/status/2106883204762185728">原帖</a></td>
 </tr>
 </tbody>
@@ -492,7 +475,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>动画乐队的音乐片段</strong><br><sub><a href="https://x.com/Kyle_Coghlan">@Kyle_Coghlan</a> · 音乐与歌词</sub><br><sub>0:22 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106877108693913741">▶ 播放</a> · <a href="https://x.com/Kyle_Coghlan/status/2106877108693913741">原帖</a></td>
-<td width="50%" valign="top"><strong>铜色线条串起 AI 代理之歌</strong><br><sub><a href="https://x.com/IvySparkleAI">@IvySparkleAI</a> · 音乐与歌词</sub><br><sub>2:31 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107065771658543294">▶ 播放</a> · <a href="https://x.com/IvySparkleAI/status/2107065771658543294">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -512,7 +494,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>歌词动效的迭代实验</strong><br><sub><a href="https://x.com/NEMUNFT">@NEMUNFT</a> · 音乐与歌词</sub><br><sub>0:35 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108505253738058209">▶ 播放</a> · <a href="https://x.com/NEMUNFT/status/2108505253738058209">原帖</a></td>
-<td width="50%" valign="top"><strong>轨道休息室的星空循环</strong><br><sub><a href="https://x.com/_drishtantk">@_drishtantk</a> · 音乐与歌词</sub><br><sub>10:00 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103448068423356656">▶ 播放</a> · <a href="https://x.com/_drishtantk/status/2103448068423356656">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -602,7 +583,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>《束缚 Refrain》的日文歌词动效</strong><br><sub><a href="https://x.com/owata_aiart">@owata_aiart</a> · 音乐与歌词</sub><br><sub>3:53 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103363872212258860">▶ 播放</a> · <a href="https://x.com/owata_aiart/status/2103363872212258860">原帖</a></td>
-<td width="50%" valign="top"><strong>从安静到节拍落点的歌词动效</strong><br><sub><a href="https://x.com/Kisalay_">@Kisalay_</a> · 音乐与歌词</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103479649728921896">▶ 播放</a> · <a href="https://x.com/Kisalay_/status/2103479649728921896">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -611,7 +591,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103535326325055843"><img src="../assets/covers/2103535326325055843.jpg" width="251" alt="小提琴与季节树影的动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>歌词、纸张与光环的节拍 MV</strong><br><sub><a href="https://x.com/samaote">@samaote</a> · 音乐与歌词</sub><br><sub>0:30 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103510974796124569">▶ 播放</a> · <a href="https://x.com/samaote/status/2103510974796124569">原帖</a></td>
 <td width="50%" valign="top"><strong>小提琴与季节树影的动画</strong><br><sub><a href="https://x.com/Hesamation">@Hesamation</a> · 音乐与歌词</sub><br><sub>1:02 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103535326325055843">▶ 播放</a> · <a href="https://x.com/Hesamation/status/2103535326325055843">原帖</a></td>
 </tr>
 </tbody>
@@ -651,7 +630,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109282512824565884"><img src="../assets/covers/2109282512824565884.jpg" width="126" alt="Jelly in Motion 的猫咪果冻 MV"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>铜版画线条构成的竖屏歌词 MV</strong><br><sub><a href="https://x.com/okazaky">@okazaky</a> · 音乐与歌词</sub><br><sub>0:51 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107826563786084783">▶ 播放</a> · <a href="https://x.com/okazaky/status/2107826563786084783">原帖</a></td>
 <td width="50%" valign="top"><strong>Jelly in Motion 的猫咪果冻 MV</strong><br><sub><a href="https://x.com/karou2rikon">@karou2rikon</a> · 音乐与歌词</sub><br><sub>1:20 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109282512824565884">▶ 播放</a> · <a href="https://x.com/karou2rikon/status/2109282512824565884">原帖</a></td>
 </tr>
 </tbody>
@@ -672,7 +650,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>一个音符穿过贝斯的旅程</strong><br><sub><a href="https://x.com/akiyoshisan">@akiyoshisan</a> · 音乐与歌词</sub><br><sub>0:33 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2117077271823691935">▶ 播放</a> · <a href="https://x.com/akiyoshisan/status/2117077271823691935">原帖</a></td>
-<td width="50%" valign="top"><strong>口袋合成器：琴键与旋钮的近景节奏</strong><br><sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · 音乐与歌词</sub><br><sub>0:10 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119903338078564844">▶ 播放</a> · <a href="https://x.com/AmirMushich/status/2119903338078564844">原帖</a></td>
 </tr>
 </tbody>
 <tbody>

@@ -9,14 +9,6 @@
   },
   {
     "category": "产品广告",
-    "title": "网站改版汇成预告片",
-    "author": "trq212",
-    "how": "先迭代评审多个网站改版方案，再汇成预告片",
-    "cost": "—",
-    "url": "https://x.com/trq212/status/2102477340920152162"
-  },
-  {
-    "category": "产品广告",
     "title": "Shotbase 产品发布视频",
     "author": "Miguel07Code",
     "how": "Opus 5.5 + HyperFrames",
@@ -64,44 +56,12 @@
     "url": "https://dannystuart.substack.com/p/claude-code-opus-remotion-agentic-promo-video"
   },
   {
-    "category": "产品广告",
-    "title": "润唇膏广告（对比 GPT-6 Astra）",
-    "author": "Higgsfield AI",
-    "how": "同一套品牌素材，在 AE 里做 20 秒卡点产品片",
-    "cost": "—",
-    "url": "https://x.com/higgsfield_ai/status/2102913101926731879"
-  },
-  {
-    "category": "产品广告",
-    "title": "30 秒企业讲解片模板",
-    "author": "Alex Prompter",
-    "how": "单 HTML，5 个场景，对话内播放后录屏",
-    "cost": "—",
-    "url": "https://x.com/alex_prompter/status/2103499977632997524"
-  },
-  {
     "category": "动态图形",
     "title": "15 秒动态设计作品集",
     "author": "Stephan Livera",
     "how": "Max effort，一句话",
     "cost": "—",
     "url": "https://x.com/stephanlivera/status/2103315922098470926"
-  },
-  {
-    "category": "动态图形",
-    "title": "无缝 UI 形态变换循环",
-    "author": "zero",
-    "how": "完整模板，Playwright + FFmpeg tmix 动态模糊",
-    "cost": "—",
-    "url": "https://x.com/twoclipping/status/2103273003555402193"
-  },
-  {
-    "category": "科普讲解",
-    "title": "交互式相机镜头实验室",
-    "author": "Ryan Sael",
-    "how": "一次成型的可交互镜头模拟",
-    "cost": "1 小时 26 分钟，API 费用 25.66 美元",
-    "url": "https://x.com/RyanSael/status/2102591147927654847"
   },
   {
     "category": "科普讲解",
@@ -113,67 +73,11 @@
   },
   {
     "category": "科普讲解",
-    "title": "AI 发展史 3 分钟短片",
-    "author": "Chubby (kimmonismus)",
-    "how": "约 7400 行 React/TS（Remotion），SVG/Canvas 绘制，开源 TTS，Python 配乐",
-    "cost": "约 1 小时，周额度 7%",
-    "url": "https://x.com/kimmonismus/status/2102844654169575547"
-  },
-  {
-    "category": "科普讲解",
-    "title": "中华五千年历史速览",
-    "author": "WY",
-    "how": "一句话，线稿 + 音乐",
-    "cost": "—",
-    "url": "https://x.com/akokoi1/status/2102583898865873225"
-  },
-  {
-    "category": "科普讲解",
-    "title": "大气环流讲解（近 5 分钟）",
-    "author": "WY",
-    "how": "线稿 + TTS 旁白 + 中英字幕",
-    "cost": "26 分钟，token 消耗很低",
-    "url": "https://x.com/akokoi1/status/2102606609574941028"
-  },
-  {
-    "category": "科普讲解",
     "title": "物理竞赛压轴题讲解",
     "author": "WY",
     "how": "复用大气环流提示词，换成具体题目",
     "cost": "—",
     "url": "https://x.com/akokoi1/status/2102680453912449223"
-  },
-  {
-    "category": "科普讲解",
-    "title": "Negroni 鸡尾酒动态图解",
-    "author": "Rory Flynn",
-    "how": "1 张参考图，30 秒 HTML 动画",
-    "cost": "—",
-    "url": "https://x.com/Ror_Fly/status/2102853258582880547"
-  },
-  {
-    "category": "科普讲解",
-    "title": "46 秒讲特殊相对论（日文）",
-    "author": "チャエン",
-    "how": "参考推文 + 简短指令，Canvas 画 1395 帧，BGM 和音效都由 JS 生成",
-    "cost": "渲染约 2 分钟",
-    "url": "https://x.com/masahirochaen/status/2102722719502704941"
-  },
-  {
-    "category": "科普讲解",
-    "title": "奥斯特里茨战役电影",
-    "author": "Winter",
-    "how": "WebGL + Kokoro 旁白，代码开源",
-    "cost": "—",
-    "url": "https://x.com/WinterArc2125/status/2103116235009347650"
-  },
-  {
-    "category": "科普讲解",
-    "title": "口播改线稿动画讲解",
-    "author": "Axton",
-    "how": "Python 逐帧画线稿，约 30 个镜头，保留原声和字幕",
-    "cost": "28 分 53 秒，人工介入 0 次",
-    "url": "https://x.com/AxtonLiu/status/2102827887732932956"
   },
   {
     "category": "科普讲解",
@@ -201,27 +105,11 @@
   },
   {
     "category": "叙事动画",
-    "title": "像素巫师",
-    "author": "Majid Manzarpour",
-    "how": "原生 JS + Canvas 2D，单 HTML",
-    "cost": "—",
-    "url": "https://x.com/majidmanzarpour/status/2102476258948927543"
-  },
-  {
-    "category": "叙事动画",
     "title": "火星探测器短片",
     "author": "AndrewOnXYZ",
     "how": "代码渲染短片",
     "cost": "—",
     "url": "https://x.com/AndrewOnXYZ/status/2102512879258009818"
-  },
-  {
-    "category": "叙事动画",
-    "title": "Opus 的一生",
-    "author": "shfred0",
-    "how": "让 Claude 讲自己从诞生到现在的一生，JS 笔触逐帧绘制",
-    "cost": "—",
-    "url": "https://x.com/shfred0/status/2102495989194236158"
   },
   {
     "category": "叙事动画",
@@ -249,14 +137,6 @@
   },
   {
     "category": "叙事动画",
-    "title": "一滴雨的故事",
-    "author": "aollivier82",
-    "how": "代码动画",
-    "cost": "—",
-    "url": "https://x.com/aollivier82/status/2102498589259821559"
-  },
-  {
-    "category": "叙事动画",
     "title": "小蝌蚪找妈妈（水墨）",
     "author": "WY",
     "how": "水墨风代码动画",
@@ -278,14 +158,6 @@
     "how": "纯 JS 动画",
     "cost": "—",
     "url": "https://x.com/devteamdrew/status/2102436464323661880"
-  },
-  {
-    "category": "艺术/3D",
-    "title": "安提基特拉机械海底探索",
-    "author": "edwin",
-    "how": "Three.js：2047 条鱼、2.5 万片草叶、4.7 万个粒子、30 个齿轮",
-    "cost": "—",
-    "url": "https://x.com/edwinarbus/status/2102463453176979794"
   },
   {
     "category": "艺术/3D",
@@ -329,14 +201,6 @@
   },
   {
     "category": "艺术/3D",
-    "title": "Blender 程序化 10 秒镜头",
-    "author": "Stefan 3D AI",
-    "how": "只用 Blender、全程序化，外加录制搭建延时",
-    "cost": "35 分钟，19.96 万输出 token，约 13.3 美元",
-    "url": "https://x.com/Stefan_3D_AI/status/2102471841046786153"
-  },
-  {
-    "category": "艺术/3D",
     "title": "史前岛屿交互场景",
     "author": "Vib3Coded",
     "how": "Three.js，单 HTML",
@@ -361,14 +225,6 @@
   },
   {
     "category": "音乐 MV",
-    "title": "Claude Pop 混合流程 MV",
-    "author": "donald",
-    "how": "fal 角色图 + Seedance 2.5 底片 + JS 逐帧重绘",
-    "cost": "fal 预算约 2000 美元",
-    "url": "https://x.com/donaldjewkes/status/2102801274173587569"
-  },
-  {
-    "category": "音乐 MV",
     "title": "Suno 作曲 + Opus 作词做 MV",
     "author": "B 站 UP 主",
     "how": "Suno 编曲演唱，Opus 5.5 作词并制作 MV",
@@ -382,14 +238,6 @@
     "how": "歌词本身作为主角的竖屏 MV",
     "cost": "—",
     "url": "https://youmind.com/opus-5-5-prompts"
-  },
-  {
-    "category": "纪录/剪辑",
-    "title": "5 分钟超级智能纪录片",
-    "author": "Gavin Purcell",
-    "how": "接 Runway MCP，“面向普通人的 Netflix 风纪录片”",
-    "cost": "—",
-    "url": "https://x.com/gavinpurcell/status/2103304514329854102"
   },
   {
     "category": "纪录/剪辑",

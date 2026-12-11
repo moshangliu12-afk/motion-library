@@ -11,8 +11,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103683057689522564"><img src="../assets/covers/2103683057689522564.jpg" width="400" alt="从直觉到数学解释 Transformer"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>用线稿回顾中华五千年</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · 知识讲解</sub><br><sub>2:38 · 收藏 762</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102583898865873225">▶ 播放</a> · <a href="https://x.com/akokoi1/status/2102583898865873225">原帖</a></td>
-<td width="50%" valign="top"><strong>从直觉到数学解释 Transformer</strong><br><sub><a href="https://x.com/dotey">@dotey</a> · 知识讲解</sub><br><sub>12:12 · 收藏 1,457</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103683057689522564">▶ 播放</a> · <a href="https://x.com/dotey/status/2103683057689522564">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -21,7 +19,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103738204411379949"><img src="../assets/covers/2103738204411379949.jpg" width="400" alt="美国历史的纸面时间轴"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>让鸡尾酒配方动起来</strong><br><sub><a href="https://x.com/Ror_Fly">@Ror_Fly</a> · 知识讲解</sub><br><sub>0:30 · 收藏 1,442</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102853258582880547">▶ 播放</a> · <a href="https://x.com/Ror_Fly/status/2102853258582880547">原帖</a></td>
 <td width="50%" valign="top"><strong>美国历史的纸面时间轴</strong><br><sub><a href="https://x.com/frontierism">@frontierism</a> · 知识讲解</sub><br><sub>1:59 · 收藏 877 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103738204411379949">▶ 播放</a> · <a href="https://x.com/frontierism/status/2103738204411379949">原帖</a></td>
 </tr>
 </tbody>
@@ -31,7 +28,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109943963536998694"><img src="../assets/covers/2109943963536998694.jpg" width="271" alt="自动扶梯的内部结构与循环"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>把大气环流讲成动画</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · 知识讲解</sub><br><sub>4:48 · 收藏 810</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102606609574941028">▶ 播放</a> · <a href="https://x.com/akokoi1/status/2102606609574941028">原帖</a></td>
 <td width="50%" valign="top"><strong>自动扶梯的内部结构与循环</strong><br><sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · 知识讲解</sub><br><sub>0:34 · 收藏 467 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109943963536998694">▶ 播放</a> · <a href="https://x.com/numaausaumon/status/2109943963536998694">原帖</a></td>
 </tr>
 </tbody>
@@ -41,8 +37,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102838830285898214"><img src="../assets/covers/2102838830285898214.jpg" width="400" alt="密码与通行密钥的区别"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>漂流的小船与社会脚本</strong><br><sub><a href="https://x.com/bitfish">@bitfish</a> · 知识讲解</sub><br><sub>2:55 · 收藏 429 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103647787795824856">▶ 播放</a> · <a href="https://x.com/bitfish/status/2103647787795824856">原帖</a></td>
-<td width="50%" valign="top"><strong>密码与通行密钥的区别</strong><br><sub><a href="https://x.com/Tz_2022">@Tz_2022</a> · 知识讲解</sub><br><sub>4:09 · 收藏 376 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102838830285898214">▶ 播放</a> · <a href="https://x.com/Tz_2022/status/2102838830285898214">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -51,7 +45,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2112214425910595901"><img src="../assets/covers/2112214425910595901.jpg" width="303" alt="宜家家具的逐步装配"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>导数概念的 Manim 动画课</strong><br><sub><a href="https://x.com/LinearUncle">@LinearUncle</a> · 知识讲解</sub><br><sub>7:37 · 收藏 360 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103128559174971663">▶ 播放</a> · <a href="https://x.com/LinearUncle/status/2103128559174971663">原帖</a></td>
 <td width="50%" valign="top"><strong>宜家家具的逐步装配</strong><br><sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · 知识讲解</sub><br><sub>1:15 · 收藏 339 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2112214425910595901">▶ 播放</a> · <a href="https://x.com/numaausaumon/status/2112214425910595901">原帖</a></td>
 </tr>
 </tbody>
@@ -61,8 +54,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103964025683927166"><img src="../assets/covers/2103964025683927166.jpg" width="400" alt="中华文明史：白描与泥金的时间长卷"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>九种画风解释递归</strong><br><sub><a href="https://x.com/emollick">@emollick</a> · 知识讲解</sub><br><sub>1:15 · 收藏 292 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103688362960019567">▶ 播放</a> · <a href="https://x.com/emollick/status/2103688362960019567">原帖</a></td>
-<td width="50%" valign="top"><strong>中华文明史：白描与泥金的时间长卷</strong><br><sub><a href="https://x.com/dotey">@dotey</a> · 知识讲解</sub><br><sub>3:37 · 收藏 253 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103964025683927166">▶ 播放</a> · <a href="https://x.com/dotey/status/2103964025683927166">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -71,7 +62,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102805376466891137"><img src="../assets/covers/2102805376466891137.jpg" width="274" alt="上下文窗口的动画解释"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Gmail 五个功能的短视频制作</strong><br><sub><a href="https://x.com/ClaudeCode_UT">@ClaudeCode_UT</a> · 知识讲解</sub><br><sub>0:32 · 收藏 186 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106958663525314769">▶ 播放</a> · <a href="https://x.com/ClaudeCode_UT/status/2106958663525314769">原帖</a></td>
 <td width="50%" valign="top"><strong>上下文窗口的动画解释</strong><br><sub><a href="https://x.com/joaoli13">@joaoli13</a> · 知识讲解</sub><br><sub>1:41 · 收藏 179 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102805376466891137">▶ 播放</a> · <a href="https://x.com/joaoli13/status/2102805376466891137">原帖</a></td>
 </tr>
 </tbody>
@@ -82,7 +72,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>骑独轮车的鹈鹕讲 Shell</strong><br><sub><a href="https://x.com/goodside">@goodside</a> · 知识讲解</sub><br><sub>0:30 · 收藏 162 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103149526244618682">▶ 播放</a> · <a href="https://x.com/goodside/status/2103149526244618682">原帖</a></td>
-<td width="50%" valign="top"><strong>泥石流的三维堆积示意</strong><br><sub><a href="https://x.com/kisaka_ki">@kisaka_ki</a> · 知识讲解</sub><br><sub>0:56 · 收藏 154 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107054815255859326">▶ 播放</a> · <a href="https://x.com/kisaka_ki/status/2107054815255859326">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -131,7 +120,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102731669853573582"><img src="../assets/covers/2102731669853573582.jpg" width="400" alt="SEO 与 GEO 的差异动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>旋转色轮中的八种配色关系</strong><br><sub><a href="https://x.com/koldo2k">@koldo2k</a> · 知识讲解</sub><br><sub>0:22 · 收藏 22 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104114329322704965">▶ 播放</a> · <a href="https://x.com/koldo2k/status/2104114329322704965">原帖</a></td>
 <td width="50%" valign="top"><strong>SEO 与 GEO 的差异动画</strong><br><sub><a href="https://x.com/oscarmartin">@oscarmartin</a> · 知识讲解</sub><br><sub>0:33 · 收藏 22 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102731669853573582">▶ 播放</a> · <a href="https://x.com/oscarmartin/status/2102731669853573582">原帖</a></td>
 </tr>
 </tbody>
@@ -141,8 +129,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103667481139441895"><img src="../assets/covers/2103667481139441895.jpg" width="400" alt="白板上的副本对称性破缺"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>地震发生的构造沙盒</strong><br><sub><a href="https://x.com/egeberkina">@egeberkina</a> · 知识讲解</sub><br><sub>1:00 · 收藏 20 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105029713445949521">▶ 播放</a> · <a href="https://x.com/egeberkina/status/2105029713445949521">原帖</a></td>
-<td width="50%" valign="top"><strong>白板上的副本对称性破缺</strong><br><sub><a href="https://x.com/tak3sh8">@tak3sh8</a> · 知识讲解</sub><br><sub>5:08 · 收藏 10 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103667481139441895">▶ 播放</a> · <a href="https://x.com/tak3sh8/status/2103667481139441895">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -151,8 +137,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103801351993975279"><img src="../assets/covers/2103801351993975279.jpg" width="400" alt="手机上一条指令把文章变成教程"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Context Tax：上下文成本讲解</strong><br><sub><a href="https://x.com/mablesjoseph">@mablesjoseph</a> · 知识讲解</sub><br><sub>5:13 · 收藏 9 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105472483054735781">▶ 播放</a> · <a href="https://x.com/mablesjoseph/status/2105472483054735781">原帖</a></td>
-<td width="50%" valign="top"><strong>手机上一条指令把文章变成教程</strong><br><sub><a href="https://x.com/henkvaness">@henkvaness</a> · 知识讲解</sub><br><sub>5:37 · 收藏 9</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103801351993975279">▶ 播放</a> · <a href="https://x.com/henkvaness/status/2103801351993975279">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -161,8 +145,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104068536041959719"><img src="../assets/covers/2104068536041959719.jpg" width="400" alt="Steam 新游的动态图文新闻"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>喷气发动机的轴向拆解</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 知识讲解</sub><br><sub>0:16 · 收藏 7 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106535528149479847">▶ 播放</a> · <a href="https://x.com/aichrislee/status/2106535528149479847">原帖</a></td>
-<td width="50%" valign="top"><strong>Steam 新游的动态图文新闻</strong><br><sub><a href="https://x.com/gigabit_million">@gigabit_million</a> · 知识讲解</sub><br><sub>1:00 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104068536041959719">▶ 播放</a> · <a href="https://x.com/gigabit_million/status/2104068536041959719">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -171,7 +153,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102605736002150408"><img src="../assets/covers/2102605736002150408.jpg" width="400" alt="光合作用动画课程"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>从电网进入 AI 数据中心的三维影片</strong><br><sub><a href="https://x.com/mdaman010">@mdaman010</a> · 知识讲解</sub><br><sub>1:38 · 收藏 5</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103845689713111079">▶ 播放</a> · <a href="https://x.com/mdaman010/status/2103845689713111079">原帖</a></td>
 <td width="50%" valign="top"><strong>光合作用动画课程</strong><br><sub><a href="https://x.com/rainwishyt">@rainwishyt</a> · 知识讲解</sub><br><sub>1:42 · 收藏 5 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102605736002150408">▶ 播放</a> · <a href="https://x.com/rainwishyt/status/2102605736002150408">原帖</a></td>
 </tr>
 </tbody>
@@ -181,7 +162,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107584181941502428"><img src="../assets/covers/2107584181941502428.jpg" width="400" alt="双角色讲解视频的初次练习"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>从藻类光感蛋白到神经信号</strong><br><sub><a href="https://x.com/RashadMirza404">@RashadMirza404</a> · 知识讲解</sub><br><sub>1:11 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107310549188984983">▶ 播放</a> · <a href="https://x.com/RashadMirza404/status/2107310549188984983">原帖</a></td>
 <td width="50%" valign="top"><strong>双角色讲解视频的初次练习</strong><br><sub><a href="https://x.com/Naonekozamurai">@Naonekozamurai</a> · 知识讲解</sub><br><sub>0:27 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107584181941502428">▶ 播放</a> · <a href="https://x.com/Naonekozamurai/status/2107584181941502428">原帖</a></td>
 </tr>
 </tbody>
@@ -191,8 +171,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107054188836393073"><img src="../assets/covers/2107054188836393073.jpg" width="225" alt="没有最后一个素数：机械式动态证明"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>用大字时间轴回顾 AI 历史</strong><br><sub><a href="https://x.com/jdverolme">@jdverolme</a> · 知识讲解</sub><br><sub>1:00 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105012857993576738">▶ 播放</a> · <a href="https://x.com/jdverolme/status/2105012857993576738">原帖</a></td>
-<td width="50%" valign="top"><strong>没有最后一个素数：机械式动态证明</strong><br><sub><a href="https://x.com/Gdgtify">@Gdgtify</a> · 知识讲解</sub><br><sub>0:20 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107054188836393073">▶ 播放</a> · <a href="https://x.com/Gdgtify/status/2107054188836393073">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -201,8 +179,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105116391439270222"><img src="../assets/covers/2105116391439270222.jpg" width="400" alt="转播中的首攻黄线如何出现"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>面向零基础的 Git 视频</strong><br><sub><a href="https://x.com/Yunn260414">@Yunn260414</a> · 知识讲解</sub><br><sub>6:48 · 收藏 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104044910769016888">▶ 播放</a> · <a href="https://x.com/Yunn260414/status/2104044910769016888">原帖</a></td>
-<td width="50%" valign="top"><strong>转播中的首攻黄线如何出现</strong><br><sub><a href="https://x.com/blueoctopusai">@blueoctopusai</a> · 知识讲解</sub><br><sub>2:48 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105116391439270222">▶ 播放</a> · <a href="https://x.com/blueoctopusai/status/2105116391439270222">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -211,8 +187,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105012737218617555"><img src="../assets/covers/2105012737218617555.jpg" width="400" alt="星舰两次飞行的三维并行讲解"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>鸡尾酒制作过程动效</strong><br><sub><a href="https://x.com/Sarut0biSasuke">@Sarut0biSasuke</a> · 知识讲解</sub><br><sub>0:30 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103418429248069973">▶ 播放</a> · <a href="https://x.com/Sarut0biSasuke/status/2103418429248069973">原帖</a></td>
-<td width="50%" valign="top"><strong>星舰两次飞行的三维并行讲解</strong><br><sub><a href="https://x.com/ViC305">@ViC305</a> · 知识讲解</sub><br><sub>2:41 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105012737218617555">▶ 播放</a> · <a href="https://x.com/ViC305/status/2105012737218617555">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -222,7 +196,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>涡轮增压发动机互动教学</strong><br><sub><a href="https://x.com/yyyole">@yyyole</a> · 知识讲解</sub><br><sub>0:45 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107653001959833860">▶ 播放</a> · <a href="https://x.com/yyyole/status/2107653001959833860">原帖</a></td>
-<td width="50%" valign="top"><strong>跳动心脏的血流与部件拆解</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 知识讲解</sub><br><sub>0:16 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107985027254378670">▶ 播放</a> · <a href="https://x.com/aichrislee/status/2107985027254378670">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -231,8 +204,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105033204319277506"><img src="../assets/covers/2105033204319277506.jpg" width="400" alt="文章开场片：模板复用与文字检查"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>循环 Transformer 的动态图解</strong><br><sub><a href="https://x.com/michaelraspuzzi">@michaelraspuzzi</a> · 知识讲解</sub><br><sub>2:11 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106083592820740595">▶ 播放</a> · <a href="https://x.com/michaelraspuzzi/status/2106083592820740595">原帖</a></td>
-<td width="50%" valign="top"><strong>文章开场片：模板复用与文字检查</strong><br><sub><a href="https://x.com/FalconG_J">@FalconG_J</a> · 知识讲解</sub><br><sub>0:30 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105033204319277506">▶ 播放</a> · <a href="https://x.com/FalconG_J/status/2105033204319277506">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -241,8 +212,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107260223907922082"><img src="../assets/covers/2107260223907922082.jpg" width="400" alt="V8 发动机的运转与爆炸图"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>印度文明的图形编年片</strong><br><sub><a href="https://x.com/BuildFastWithAI">@BuildFastWithAI</a> · 知识讲解</sub><br><sub>1:27 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104451249269780900">▶ 播放</a> · <a href="https://x.com/BuildFastWithAI/status/2104451249269780900">原帖</a></td>
-<td width="50%" valign="top"><strong>V8 发动机的运转与爆炸图</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 知识讲解</sub><br><sub>0:16 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107260223907922082">▶ 播放</a> · <a href="https://x.com/aichrislee/status/2107260223907922082">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -251,7 +220,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102954743442399395"><img src="../assets/covers/2102954743442399395.jpg" width="400" alt="通行密钥入门动画长片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>镜头里的光路与十五个部件</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 知识讲解</sub><br><sub>0:20 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108709764817408244">▶ 播放</a> · <a href="https://x.com/aichrislee/status/2108709764817408244">原帖</a></td>
 <td width="50%" valign="top"><strong>通行密钥入门动画长片</strong><br><sub><a href="https://x.com/imShiWen">@imShiWen</a> · 知识讲解</sub><br><sub>6:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102954743442399395">▶ 播放</a> · <a href="https://x.com/imShiWen/status/2102954743442399395">原帖</a></td>
 </tr>
 </tbody>
@@ -262,7 +230,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>网页设计文章改编视频</strong><br><sub><a href="https://x.com/Oscar_sanmillan">@Oscar_sanmillan</a> · 知识讲解</sub><br><sub>0:46 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103114698610683964">▶ 播放</a> · <a href="https://x.com/Oscar_sanmillan/status/2103114698610683964">原帖</a></td>
-<td width="50%" valign="top"><strong>从数据曲线到神经网络</strong><br><sub><a href="https://x.com/howlemont">@howlemont</a> · 知识讲解</sub><br><sub>8:27 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104023028481077357">▶ 播放</a> · <a href="https://x.com/howlemont/status/2104023028481077357">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -271,8 +238,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105180179836576206"><img src="../assets/covers/2105180179836576206.jpg" width="400" alt="从太阳系行星到银河系"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>从图灵机到围棋的 AI 历史短片</strong><br><sub><a href="https://x.com/linke1427832">@linke1427832</a> · 知识讲解</sub><br><sub>2:00 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104099543839343079">▶ 播放</a> · <a href="https://x.com/linke1427832/status/2104099543839343079">原帖</a></td>
-<td width="50%" valign="top"><strong>从太阳系行星到银河系</strong><br><sub><a href="https://x.com/Grace_sunnyy">@Grace_sunnyy</a> · 知识讲解</sub><br><sub>3:21 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105180179836576206">▶ 播放</a> · <a href="https://x.com/Grace_sunnyy/status/2105180179836576206">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -281,7 +246,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107443821630107654"><img src="../assets/covers/2107443821630107654.jpg" width="127" alt="《临江仙》古诗词学习动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>蒸汽机如何把往复变为旋转</strong><br><sub><a href="https://x.com/testlandblog">@testlandblog</a> · 知识讲解</sub><br><sub>2:05 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105991032571617500">▶ 播放</a> · <a href="https://x.com/testlandblog/status/2105991032571617500">原帖</a></td>
 <td width="50%" valign="top"><strong>《临江仙》古诗词学习动画</strong><br><sub><a href="https://x.com/7998l201">@7998l201</a> · 知识讲解</sub><br><sub>3:45 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107443821630107654">▶ 播放</a> · <a href="https://x.com/7998l201/status/2107443821630107654">原帖</a></td>
 </tr>
 </tbody>
@@ -291,8 +255,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108143447496679553"><img src="../assets/covers/2108143447496679553.jpg" width="400" alt="十三分钟的诺贝尔奖讲解试片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>可拆解的三维机械表</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 知识讲解</sub><br><sub>0:16 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107622585307476025">▶ 播放</a> · <a href="https://x.com/aichrislee/status/2107622585307476025">原帖</a></td>
-<td width="50%" valign="top"><strong>十三分钟的诺贝尔奖讲解试片</strong><br><sub><a href="https://x.com/KeWai386772">@KeWai386772</a> · 知识讲解</sub><br><sub>13:00 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108143447496679553">▶ 播放</a> · <a href="https://x.com/KeWai386772/status/2108143447496679553">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -301,7 +263,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104516217679814864"><img src="../assets/covers/2104516217679814864.jpg" width="180" alt="从静态图解到十五秒动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>脑死亡主题的手绘器官图解</strong><br><sub><a href="https://x.com/tonka1981jp">@tonka1981jp</a> · 知识讲解</sub><br><sub>1:00 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103442781096288376">▶ 播放</a> · <a href="https://x.com/tonka1981jp/status/2103442781096288376">原帖</a></td>
 <td width="50%" valign="top"><strong>从静态图解到十五秒动画</strong><br><sub><a href="https://x.com/FalconG_J">@FalconG_J</a> · 知识讲解</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104516217679814864">▶ 播放</a> · <a href="https://x.com/FalconG_J/status/2104516217679814864">原帖</a></td>
 </tr>
 </tbody>
@@ -311,7 +272,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110127563238785480"><img src="../assets/covers/2110127563238785480.jpg" width="251" alt="Shazam 声音指纹的三维图解"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>用动态图解讲解代码动画制作</strong><br><sub><a href="https://x.com/king1818888">@king1818888</a> · 知识讲解</sub><br><sub>3:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104763985849717091">▶ 播放</a> · <a href="https://x.com/king1818888/status/2104763985849717091">原帖</a></td>
 <td width="50%" valign="top"><strong>Shazam 声音指纹的三维图解</strong><br><sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · 知识讲解</sub><br><sub>0:40 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110127563238785480">▶ 播放</a> · <a href="https://x.com/numaausaumon/status/2110127563238785480">原帖</a></td>
 </tr>
 </tbody>
@@ -331,8 +291,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104094723887501736"><img src="../assets/covers/2104094723887501736.jpg" width="400" alt="可拆解的 Raptor 3 火箭发动机"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>研究论文八分钟动画讲解</strong><br><sub><a href="https://x.com/deedydas">@deedydas</a> · 知识讲解</sub><br><sub>8:39 · 收藏 5,419 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103141339651350646">▶ 播放</a> · <a href="https://x.com/deedydas/status/2103141339651350646">原帖</a></td>
-<td width="50%" valign="top"><strong>可拆解的 Raptor 3 火箭发动机</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · 知识讲解</sub><br><sub>0:35 · 收藏 4,758 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104094723887501736">▶ 播放</a> · <a href="https://x.com/konstantinsaifo/status/2104094723887501736">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -361,7 +319,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103522230957420843"><img src="../assets/covers/2103522230957420843.jpg" width="220" alt="高架菜床的装配图解"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>用动画解释 UX 设计决策</strong><br><sub><a href="https://x.com/moguzbulbul">@moguzbulbul</a> · 知识讲解</sub><br><sub>0:42 · 收藏 2,728 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104206095313215591">▶ 播放</a> · <a href="https://x.com/moguzbulbul/status/2104206095313215591">原帖</a></td>
 <td width="50%" valign="top"><strong>高架菜床的装配图解</strong><br><sub><a href="https://x.com/Skylartkitchen">@Skylartkitchen</a> · 知识讲解</sub><br><sub>0:41 · 收藏 2,251 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103522230957420843">▶ 播放</a> · <a href="https://x.com/Skylartkitchen/status/2103522230957420843">原帖</a></td>
 </tr>
 </tbody>
@@ -381,7 +338,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105276821214532096"><img src="../assets/covers/2105276821214532096.jpg" width="400" alt="学习如何学习"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>SQLite：一条查询如何穿过代码库</strong><br><sub><a href="https://x.com/deedydas">@deedydas</a> · 知识讲解</sub><br><sub>7:30 · 收藏 2,031 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104391577091407965">▶ 播放</a> · <a href="https://x.com/deedydas/status/2104391577091407965">原帖</a></td>
 <td width="50%" valign="top"><strong>学习如何学习</strong><br><sub><a href="https://x.com/momoflilbit">@momoflilbit</a> · 知识讲解</sub><br><sub>10:40 · 收藏 1,792 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105276821214532096">▶ 播放</a> · <a href="https://x.com/momoflilbit/status/2105276821214532096">原帖</a></td>
 </tr>
 </tbody>
@@ -471,7 +427,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106829942206173497"><img src="../assets/covers/2106829942206173497.jpg" width="331" alt="用 HTML 解释缓存 PR"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>哪条路径下落最快？</strong><br><sub><a href="https://x.com/AIMevzulari">@AIMevzulari</a> · 知识讲解</sub><br><sub>2:08 · 收藏 831 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106052083040256293">▶ 播放</a> · <a href="https://x.com/AIMevzulari/status/2106052083040256293">原帖</a></td>
 <td width="50%" valign="top"><strong>用 HTML 解释缓存 PR</strong><br><sub><a href="https://x.com/BHolmesDev">@BHolmesDev</a> · 知识讲解</sub><br><sub>0:19 · 收藏 798 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106829942206173497">▶ 播放</a> · <a href="https://x.com/BHolmesDev/status/2106829942206173497">原帖</a></td>
 </tr>
 </tbody>
@@ -612,7 +567,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>九种 KV Cache 讲解风格</strong><br><sub><a href="https://x.com/LufzzLiz">@LufzzLiz</a> · 知识讲解</sub><br><sub>0:45 · 收藏 246 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107408409859359211">▶ 播放</a> · <a href="https://x.com/LufzzLiz/status/2107408409859359211">原帖</a></td>
-<td width="50%" valign="top"><strong>拿破仑野战炮的结构可视化</strong><br><sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · 知识讲解</sub><br><sub>0:51 · 收藏 242 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107449104926482912">▶ 播放</a> · <a href="https://x.com/thebuggeddev/status/2107449104926482912">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -662,7 +616,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>键盘的分层拆解与轴体结构</strong><br><sub><a href="https://x.com/quantapar">@quantapar</a> · 知识讲解</sub><br><sub>0:17 · 收藏 208 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109748221459546529">▶ 播放</a> · <a href="https://x.com/quantapar/status/2109748221459546529">原帖</a></td>
-<td width="50%" valign="top"><strong>物理竞赛题动画讲解</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · 知识讲解</sub><br><sub>3:09 · 收藏 201 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102680453912449223">▶ 播放</a> · <a href="https://x.com/akokoi1/status/2102680453912449223">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -752,7 +705,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>人工智能突破的图形短片</strong><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · 知识讲解</sub><br><sub>1:05 · 收藏 130 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2113761947325702324">▶ 播放</a> · <a href="https://x.com/devteamdrew/status/2113761947325702324">原帖</a></td>
-<td width="50%" valign="top"><strong>AI 时间线中的字形与关系</strong><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · 知识讲解</sub><br><sub>2:52 · 收藏 129 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103652674336067876">▶ 播放</a> · <a href="https://x.com/kloss_xyz/status/2103652674336067876">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -761,7 +713,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102897123037761640"><img src="../assets/covers/2102897123037761640.jpg" width="127" alt="播客音频自动剪成短视频"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Hoeffding's D 的动态图解</strong><br><sub><a href="https://x.com/doodlestein">@doodlestein</a> · 知识讲解</sub><br><sub>8:27 · 收藏 127 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107806362621149433">▶ 播放</a> · <a href="https://x.com/doodlestein/status/2107806362621149433">原帖</a></td>
 <td width="50%" valign="top"><strong>播客音频自动剪成短视频</strong><br><sub><a href="https://x.com/Fujin_Metaverse">@Fujin_Metaverse</a> · 知识讲解</sub><br><sub>0:53 · 收藏 125 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102897123037761640">▶ 播放</a> · <a href="https://x.com/Fujin_Metaverse/status/2102897123037761640">原帖</a></td>
 </tr>
 </tbody>
@@ -882,7 +833,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>3D 细胞教学视频</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · 知识讲解</sub><br><sub>3:50 · 收藏 72 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104105016235860050">▶ 播放</a> · <a href="https://x.com/akokoi1/status/2104105016235860050">原帖</a></td>
-<td width="50%" valign="top"><strong>阿拉伯文档的剪贴讲解</strong><br><sub><a href="https://x.com/X7mdNet">@X7mdNet</a> · 知识讲解</sub><br><sub>1:31 · 收藏 70 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105177788043157811">▶ 播放</a> · <a href="https://x.com/X7mdNet/status/2105177788043157811">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -922,7 +872,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>股票主题的像素 RPG 讲解</strong><br><sub><a href="https://x.com/RtSubPozrT8wmsN">@RtSubPozrT8wmsN</a> · 知识讲解</sub><br><sub>0:59 · 收藏 56 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102763227629375648">▶ 播放</a> · <a href="https://x.com/RtSubPozrT8wmsN/status/2102763227629375648">原帖</a></td>
-<td width="50%" valign="top"><strong>眼睛的演化：光线与视网膜图解</strong><br><sub><a href="https://x.com/cagrimbakirci">@cagrimbakirci</a> · 知识讲解</sub><br><sub>1:10 · 收藏 52 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104011756397842869">▶ 播放</a> · <a href="https://x.com/cagrimbakirci/status/2104011756397842869">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -931,7 +880,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105580875299836388"><img src="../assets/covers/2105580875299836388.jpg" width="397" alt="品牌标志趋同的动效讲解"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>触发器为何重复执行</strong><br><sub><a href="https://x.com/0xnfrith">@0xnfrith</a> · 知识讲解</sub><br><sub>0:53 · 收藏 50 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103358957050068999">▶ 播放</a> · <a href="https://x.com/0xnfrith/status/2103358957050068999">原帖</a></td>
 <td width="50%" valign="top"><strong>品牌标志趋同的动效讲解</strong><br><sub><a href="https://x.com/charliejhills">@charliejhills</a> · 知识讲解</sub><br><sub>0:57 · 收藏 48 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105580875299836388">▶ 播放</a> · <a href="https://x.com/charliejhills/status/2105580875299836388">原帖</a></td>
 </tr>
 </tbody>
@@ -971,7 +919,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107888306633752881"><img src="../assets/covers/2107888306633752881.jpg" width="400" alt="磁约束与激光聚变的三维示意"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>手绘风技术讲解片</strong><br><sub><a href="https://x.com/so_ainsight">@so_ainsight</a> · 知识讲解</sub><br><sub>0:15 · 收藏 38 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103117547776163845">▶ 播放</a> · <a href="https://x.com/so_ainsight/status/2103117547776163845">原帖</a></td>
 <td width="50%" valign="top"><strong>磁约束与激光聚变的三维示意</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 知识讲解</sub><br><sub>0:27 · 收藏 33 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107888306633752881">▶ 播放</a> · <a href="https://x.com/techartist_/status/2107888306633752881">原帖</a></td>
 </tr>
 </tbody>
@@ -992,7 +939,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>秦帝国主题的历史解释动画</strong><br><sub><a href="https://x.com/aiRobertDaily">@aiRobertDaily</a> · 知识讲解</sub><br><sub>1:13 · 收藏 29 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107815114745487588">▶ 播放</a> · <a href="https://x.com/aiRobertDaily/status/2107815114745487588">原帖</a></td>
-<td width="50%" valign="top"><strong>高难概念播客的可视化片段</strong><br><sub><a href="https://x.com/theviclaw">@theviclaw</a> · 知识讲解</sub><br><sub>0:16 · 收藏 23</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103896101120356793">▶ 播放</a> · <a href="https://x.com/theviclaw/status/2103896101120356793">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1022,7 +968,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>差速器如何让两侧车轮不同速</strong><br><sub><a href="https://x.com/RyanSael">@RyanSael</a> · 知识讲解</sub><br><sub>0:32 · 收藏 17 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2113481843119198558">▶ 播放</a> · <a href="https://x.com/RyanSael/status/2113481843119198558">原帖</a></td>
-<td width="50%" valign="top"><strong>西雅图的线描时间轴</strong><br><sub><a href="https://x.com/yanliudesign">@yanliudesign</a> · 知识讲解</sub><br><sub>0:15 · 收藏 17 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104393313935839698">▶ 播放</a> · <a href="https://x.com/yanliudesign/status/2104393313935839698">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1032,7 +977,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Singularity：30秒恒星演化</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 知识讲解</sub><br><sub>0:30 · 收藏 16 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104352888793477147">▶ 播放</a> · <a href="https://x.com/techartist_/status/2104352888793477147">原帖</a></td>
-<td width="50%" valign="top"><strong>Lemo-Opuscar：白板风格创作教学片</strong><br><sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 知识讲解</sub><br><sub>1:11 · 收藏 16 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104070024575242622">▶ 播放</a> · <a href="https://x.com/lemomo_ai/status/2104070024575242622">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1072,7 +1016,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>夜间无人机竞速的轨迹与受力</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · 知识讲解</sub><br><sub>0:34 · 收藏 12 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111379526404186306">▶ 播放</a> · <a href="https://x.com/konstantinsaifo/status/2111379526404186306">原帖</a></td>
-<td width="50%" valign="top"><strong>太阳里的粒子如何走向太空</strong><br><sub><a href="https://x.com/AstroTheWizard">@AstroTheWizard</a> · 知识讲解</sub><br><sub>1:00 · 收藏 12 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103629247751618782">▶ 播放</a> · <a href="https://x.com/AstroTheWizard/status/2103629247751618782">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1101,7 +1044,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109219079928385747"><img src="../assets/covers/2109219079928385747.jpg" width="400" alt="SVG 相机的结构拆解"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>纸张、日志与卡通机器人的讲解片</strong><br><sub><a href="https://x.com/garmdotcom">@garmdotcom</a> · 知识讲解</sub><br><sub>0:51 · 收藏 9 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103516101518987439">▶ 播放</a> · <a href="https://x.com/garmdotcom/status/2103516101518987439">原帖</a></td>
 <td width="50%" valign="top"><strong>SVG 相机的结构拆解</strong><br><sub><a href="https://x.com/quantapar">@quantapar</a> · 知识讲解</sub><br><sub>0:14 · 收藏 8 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109219079928385747">▶ 播放</a> · <a href="https://x.com/quantapar/status/2109219079928385747">原帖</a></td>
 </tr>
 </tbody>
@@ -1112,7 +1054,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>按一下圆珠笔：卡槽与弹簧</strong><br><sub><a href="https://x.com/elliscrosby">@elliscrosby</a> · 知识讲解</sub><br><sub>0:20 · 收藏 8 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109701103835341174">▶ 播放</a> · <a href="https://x.com/elliscrosby/status/2109701103835341174">原帖</a></td>
-<td width="50%" valign="top"><strong>Seeing the Unseen：放射学文章手绘讲解</strong><br><sub><a href="https://x.com/woojinrad">@woojinrad</a> · 知识讲解</sub><br><sub>1:05 · 收藏 8 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106083299462455731">▶ 播放</a> · <a href="https://x.com/woojinrad/status/2106083299462455731">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1122,7 +1063,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Ship 40：桌面上的完整飞行</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · 知识讲解</sub><br><sub>0:42 · 收藏 8 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110800680407757141">▶ 播放</a> · <a href="https://x.com/konstantinsaifo/status/2110800680407757141">原帖</a></td>
-<td width="50%" valign="top"><strong>机械键盘：三维拆解与开关录音节拍</strong><br><sub><a href="https://x.com/iniyanai">@iniyanai</a> · 知识讲解</sub><br><sub>0:35 · 收藏 8</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103814603100856596">▶ 播放</a> · <a href="https://x.com/iniyanai/status/2103814603100856596">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1132,7 +1072,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>变分自编码器数学讲解</strong><br><sub><a href="https://x.com/ng169onX">@ng169onX</a> · 知识讲解</sub><br><sub>5:34 · 收藏 8 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103183904563998809">▶ 播放</a> · <a href="https://x.com/ng169onX/status/2103183904563998809">原帖</a></td>
-<td width="50%" valign="top"><strong>用手绘箭头拆解 AI 文章</strong><br><sub><a href="https://x.com/0xlangeai">@0xlangeai</a> · 知识讲解</sub><br><sub>0:56 · 收藏 8 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104119716533178533">▶ 播放</a> · <a href="https://x.com/0xlangeai/status/2104119716533178533">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1151,7 +1090,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111129290464964764"><img src="../assets/covers/2111129290464964764.jpg" width="127" alt="电子轨道中的概率流可视化"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>旋转圆如何拼出傅里叶图形</strong><br><sub><a href="https://x.com/Miguel07Code">@Miguel07Code</a> · 知识讲解</sub><br><sub>0:42 · 收藏 7 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103626582896091611">▶ 播放</a> · <a href="https://x.com/Miguel07Code/status/2103626582896091611">原帖</a></td>
 <td width="50%" valign="top"><strong>电子轨道中的概率流可视化</strong><br><sub><a href="https://x.com/ottollm">@ottollm</a> · 知识讲解</sub><br><sub>0:57 · 收藏 7 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111129290464964764">▶ 播放</a> · <a href="https://x.com/ottollm/status/2111129290464964764">原帖</a></td>
 </tr>
 </tbody>
@@ -1171,7 +1109,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107629480714076484"><img src="../assets/covers/2107629480714076484.jpg" width="400" alt="星系碰撞的粒子可视化"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>CLIProxyAPI 文章的视频讲解</strong><br><sub><a href="https://x.com/0xlangeai">@0xlangeai</a> · 知识讲解</sub><br><sub>0:57 · 收藏 7</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106391068367597929">▶ 播放</a> · <a href="https://x.com/0xlangeai/status/2106391068367597929">原帖</a></td>
 <td width="50%" valign="top"><strong>星系碰撞的粒子可视化</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 知识讲解</sub><br><sub>0:29 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107629480714076484">▶ 播放</a> · <a href="https://x.com/techartist_/status/2107629480714076484">原帖</a></td>
 </tr>
 </tbody>
@@ -1181,7 +1118,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111119619461153190"><img src="../assets/covers/2111119619461153190.jpg" width="400" alt="倒挂 Roadster 的运动与受力"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>文字与几何图形的心理学讲解</strong><br><sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · 知识讲解</sub><br><sub>0:32 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107715000227831964">▶ 播放</a> · <a href="https://x.com/nakazakifam/status/2107715000227831964">原帖</a></td>
 <td width="50%" valign="top"><strong>倒挂 Roadster 的运动与受力</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · 知识讲解</sub><br><sub>0:44 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111119619461153190">▶ 播放</a> · <a href="https://x.com/konstantinsaifo/status/2111119619461153190">原帖</a></td>
 </tr>
 </tbody>
@@ -1201,7 +1137,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105830269551079691"><img src="../assets/covers/2105830269551079691.jpg" width="127" alt="闪电：天空为什么突然漏电"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>从洗芋到蒸馏的日文工艺动效</strong><br><sub><a href="https://x.com/iTakahashikun">@iTakahashikun</a> · 知识讲解</sub><br><sub>0:30 · 收藏 5 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103731575661990109">▶ 播放</a> · <a href="https://x.com/iTakahashikun/status/2103731575661990109">原帖</a></td>
 <td width="50%" valign="top"><strong>闪电：天空为什么突然漏电</strong><br><sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · 知识讲解</sub><br><sub>2:02 · 收藏 5 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105830269551079691">▶ 播放</a> · <a href="https://x.com/nicekate8888/status/2105830269551079691">原帖</a></td>
 </tr>
 </tbody>
@@ -1222,7 +1157,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>跨越楼顶间隙的跑酷机器人</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · 知识讲解</sub><br><sub>0:37 · 收藏 4 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111756400472822039">▶ 播放</a> · <a href="https://x.com/konstantinsaifo/status/2111756400472822039">原帖</a></td>
-<td width="50%" valign="top"><strong>从桌面深入 CPU 与原子的连续镜头</strong><br><sub><a href="https://x.com/Acoramaa">@Acoramaa</a> · 知识讲解</sub><br><sub>0:44 · 收藏 4</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103833991879053577">▶ 播放</a> · <a href="https://x.com/Acoramaa/status/2103833991879053577">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1242,7 +1176,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>手绘睡眠科普的代码复刻实验</strong><br><sub><a href="https://x.com/wadezone">@wadezone</a> · 知识讲解</sub><br><sub>5:04 · 收藏 4 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2112042940172570637">▶ 播放</a> · <a href="https://x.com/wadezone/status/2112042940172570637">原帖</a></td>
-<td width="50%" valign="top"><strong>英国庇护申请动态条形图</strong><br><sub><a href="https://x.com/AylmerTH">@AylmerTH</a> · 知识讲解</sub><br><sub>0:50 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105346401878356252">▶ 播放</a> · <a href="https://x.com/AylmerTH/status/2105346401878356252">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1262,7 +1195,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>无规则赛车的结构与赛道可视化</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · 知识讲解</sub><br><sub>0:44 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111463485359972696">▶ 播放</a> · <a href="https://x.com/konstantinsaifo/status/2111463485359972696">原帖</a></td>
-<td width="50%" valign="top"><strong>从手机玻璃到原子尺度的三维穿越</strong><br><sub><a href="https://x.com/irinatoxi">@irinatoxi</a> · 知识讲解</sub><br><sub>0:22 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104212841657962937">▶ 播放</a> · <a href="https://x.com/irinatoxi/status/2104212841657962937">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1271,7 +1203,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108954095407251849"><img src="../assets/covers/2108954095407251849.jpg" width="400" alt="Noise：自然的语法"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>日本夏季天气的手绘数据讲解</strong><br><sub><a href="https://x.com/GroundControl">@GroundControl</a> · 知识讲解</sub><br><sub>3:00 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103678647777230877">▶ 播放</a> · <a href="https://x.com/GroundControl/status/2103678647777230877">原帖</a></td>
 <td width="50%" valign="top"><strong>Noise：自然的语法</strong><br><sub><a href="https://x.com/ChildhoodAndy">@ChildhoodAndy</a> · 知识讲解</sub><br><sub>5:00 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108954095407251849">▶ 播放</a> · <a href="https://x.com/ChildhoodAndy/status/2108954095407251849">原帖</a></td>
 </tr>
 </tbody>
@@ -1282,7 +1213,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>汽车刹车工作原理讲解</strong><br><sub><a href="https://x.com/ZeroZ_JQ">@ZeroZ_JQ</a> · 知识讲解</sub><br><sub>6:25 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108167157393838191">▶ 播放</a> · <a href="https://x.com/ZeroZ_JQ/status/2108167157393838191">原帖</a></td>
-<td width="50%" valign="top"><strong>货币符号到移动支付的时间短片</strong><br><sub><a href="https://x.com/salmanr2d2">@salmanr2d2</a> · 知识讲解</sub><br><sub>0:47 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103608284825661615">▶ 播放</a> · <a href="https://x.com/salmanr2d2/status/2103608284825661615">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1301,7 +1231,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108926559264379318"><img src="../assets/covers/2108926559264379318.jpg" width="400" alt="Pup 小狗的量子分身叙事"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>一次 AI 提问穿过怎样的空间</strong><br><sub><a href="https://x.com/adomicael">@adomicael</a> · 知识讲解</sub><br><sub>0:44 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104977482818707503">▶ 播放</a> · <a href="https://x.com/adomicael/status/2104977482818707503">原帖</a></td>
 <td width="50%" valign="top"><strong>Pup 小狗的量子分身叙事</strong><br><sub><a href="https://x.com/rgk_degen">@rgk_degen</a> · 知识讲解</sub><br><sub>0:25 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108926559264379318">▶ 播放</a> · <a href="https://x.com/rgk_degen/status/2108926559264379318">原帖</a></td>
 </tr>
 </tbody>
@@ -1312,7 +1241,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>以真实硬件关系讲解装机</strong><br><sub><a href="https://x.com/baoweiheihei">@baoweiheihei</a> · 知识讲解</sub><br><sub>1:42 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107505590151020548">▶ 播放</a> · <a href="https://x.com/baoweiheihei/status/2107505590151020548">原帖</a></td>
-<td width="50%" valign="top"><strong>“树作为生态系统”的带声动画</strong><br><sub><a href="https://x.com/hunzai">@hunzai</a> · 知识讲解</sub><br><sub>0:32 · 收藏 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103904436141842605">▶ 播放</a> · <a href="https://x.com/hunzai/status/2103904436141842605">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1322,7 +1250,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>选用动效样例的日语讲解</strong><br><sub><a href="https://x.com/tenbin_ai">@tenbin_ai</a> · 知识讲解</sub><br><sub>0:58 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107667480034562167">▶ 播放</a> · <a href="https://x.com/tenbin_ai/status/2107667480034562167">原帖</a></td>
-<td width="50%" valign="top"><strong>价格标签如何影响选择</strong><br><sub><a href="https://x.com/ninjaswebcom">@ninjaswebcom</a> · 知识讲解</sub><br><sub>0:29 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103537378283684126">▶ 播放</a> · <a href="https://x.com/ninjaswebcom/status/2103537378283684126">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1331,7 +1258,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110638812934385925"><img src="../assets/covers/2110638812934385925.jpg" width="400" alt="大规模代码检出的架构解说动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>从板块移动到地震波的动态图解</strong><br><sub><a href="https://x.com/kureshirfan">@kureshirfan</a> · 知识讲解</sub><br><sub>0:35 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103788564840386691">▶ 播放</a> · <a href="https://x.com/kureshirfan/status/2103788564840386691">原帖</a></td>
 <td width="50%" valign="top"><strong>大规模代码检出的架构解说动画</strong><br><sub><a href="https://x.com/brunolemos">@brunolemos</a> · 知识讲解</sub><br><sub>1:04 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110638812934385925">▶ 播放</a> · <a href="https://x.com/brunolemos/status/2110638812934385925">原帖</a></td>
 </tr>
 </tbody>
@@ -1361,8 +1287,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103793821012345137"><img src="../assets/covers/2103793821012345137.jpg" width="400" alt="中秋：月光与山水的动画讲解"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>青霉素发现的卡通讲解</strong><br><sub><a href="https://x.com/samissudo">@samissudo</a> · 知识讲解</sub><br><sub>0:33 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102860811219927179">▶ 播放</a> · <a href="https://x.com/samissudo/status/2102860811219927179">原帖</a></td>
-<td width="50%" valign="top"><strong>中秋：月光与山水的动画讲解</strong><br><sub><a href="https://x.com/AmberPromptai">@AmberPromptai</a> · 知识讲解</sub><br><sub>0:47 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103793821012345137">▶ 播放</a> · <a href="https://x.com/AmberPromptai/status/2103793821012345137">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1401,8 +1325,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103945508972823010"><img src="../assets/covers/2103945508972823010.jpg" width="400" alt="P(doom)：把风险估计画成动态图解"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>分子轨道与化学键的三维可视化</strong><br><sub><a href="https://x.com/explorations_iq">@explorations_iq</a> · 知识讲解</sub><br><sub>0:36 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103317768669921682">▶ 播放</a> · <a href="https://x.com/explorations_iq/status/2103317768669921682">原帖</a></td>
-<td width="50%" valign="top"><strong>P(doom)：把风险估计画成动态图解</strong><br><sub><a href="https://x.com/Ldataengineer">@Ldataengineer</a> · 知识讲解</sub><br><sub>1:34 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103945508972823010">▶ 播放</a> · <a href="https://x.com/Ldataengineer/status/2103945508972823010">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1411,7 +1333,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108505866626560200"><img src="../assets/covers/2108505866626560200.jpg" width="400" alt="先口播再动画的ReAct科普"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>网络连接的 HTML 交互讲解</strong><br><sub><a href="https://x.com/Drake5112">@Drake5112</a> · 知识讲解</sub><br><sub>0:10 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108391993609216508">▶ 播放</a> · <a href="https://x.com/Drake5112/status/2108391993609216508">原帖</a></td>
 <td width="50%" valign="top"><strong>先口播再动画的ReAct科普</strong><br><sub><a href="https://x.com/BX33666">@BX33666</a> · 知识讲解</sub><br><sub>4:52 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108505866626560200">▶ 播放</a> · <a href="https://x.com/BX33666/status/2108505866626560200">原帖</a></td>
 </tr>
 </tbody>
@@ -1432,7 +1353,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>MED13 综合征分层讲解</strong><br><sub><a href="https://x.com/eztati">@eztati</a> · 知识讲解</sub><br><sub>2:42 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103202431224119500">▶ 播放</a> · <a href="https://x.com/eztati/status/2103202431224119500">原帖</a></td>
-<td width="50%" valign="top"><strong>用弹珠呈现人口比例</strong><br><sub><a href="https://x.com/rneayan">@rneayan</a> · 知识讲解</sub><br><sub>0:59 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103400657856417829">▶ 播放</a> · <a href="https://x.com/rneayan/status/2103400657856417829">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1441,7 +1361,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107715610121760984"><img src="../assets/covers/2107715610121760984.jpg" width="127" alt="四分钟的大语言模型 Token 讲解"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>何为引导：卡通课堂图解</strong><br><sub><a href="https://x.com/HenrygSing">@HenrygSing</a> · 知识讲解</sub><br><sub>3:00 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106206696146382891">▶ 播放</a> · <a href="https://x.com/HenrygSing/status/2106206696146382891">原帖</a></td>
 <td width="50%" valign="top"><strong>四分钟的大语言模型 Token 讲解</strong><br><sub><a href="https://x.com/linxiaobei888">@linxiaobei888</a> · 知识讲解</sub><br><sub>4:21 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107715610121760984">▶ 播放</a> · <a href="https://x.com/linxiaobei888/status/2107715610121760984">原帖</a></td>
 </tr>
 </tbody>
@@ -1462,7 +1381,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>把 Agent 开发日志画成轨道</strong><br><sub><a href="https://x.com/LotusDecoder">@LotusDecoder</a> · 知识讲解</sub><br><sub>1:12 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103347517173985354">▶ 播放</a> · <a href="https://x.com/LotusDecoder/status/2103347517173985354">原帖</a></td>
-<td width="50%" valign="top"><strong>十五秒搜索发展时间线</strong><br><sub><a href="https://x.com/aigame_lab">@aigame_lab</a> · 知识讲解</sub><br><sub>0:15 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104466394859593915">▶ 播放</a> · <a href="https://x.com/aigame_lab/status/2104466394859593915">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1472,7 +1390,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>把一条模型速度讨论变成动态图表</strong><br><sub><a href="https://x.com/SimonasLTU1">@SimonasLTU1</a> · 知识讲解</sub><br><sub>0:45 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111203055693893912">▶ 播放</a> · <a href="https://x.com/SimonasLTU1/status/2111203055693893912">原帖</a></td>
-<td width="50%" valign="top"><strong>从地球山坡拉远到可观测宇宙</strong><br><sub><a href="https://x.com/kgonia7">@kgonia7</a> · 知识讲解</sub><br><sub>1:00 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103835848575746268">▶ 播放</a> · <a href="https://x.com/kgonia7/status/2103835848575746268">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1492,7 +1409,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>五个冷知识：卡通图形解说</strong><br><sub><a href="https://x.com/LukeElin">@LukeElin</a> · 知识讲解</sub><br><sub>0:41 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109979155467305044">▶ 播放</a> · <a href="https://x.com/LukeElin/status/2109979155467305044">原帖</a></td>
-<td width="50%" valign="top"><strong>球形建筑演进时间线</strong><br><sub><a href="https://x.com/RetropunkAI">@RetropunkAI</a> · 知识讲解</sub><br><sub>1:00 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103237989065277590">▶ 播放</a> · <a href="https://x.com/RetropunkAI/status/2103237989065277590">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1502,7 +1418,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>三分钟 AI 史</strong><br><sub><a href="https://x.com/shreyanshbuilds">@shreyanshbuilds</a> · 知识讲解</sub><br><sub>2:57 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104196382404084075">▶ 播放</a> · <a href="https://x.com/shreyanshbuilds/status/2104196382404084075">原帖</a></td>
-<td width="50%" valign="top"><strong>40秒解释 Coding Agent 如何工作</strong><br><sub><a href="https://x.com/arthurkatcher">@arthurkatcher</a> · 知识讲解</sub><br><sub>0:40 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104198927549604161">▶ 播放</a> · <a href="https://x.com/arthurkatcher/status/2104198927549604161">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1531,7 +1446,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105558561602560448"><img src="../assets/covers/2105558561602560448.jpg" width="400" alt="Three Sacrifices：国际象棋解题动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>单个光子从太阳走向地球</strong><br><sub><a href="https://x.com/apoorvjain25">@apoorvjain25</a> · 知识讲解</sub><br><sub>0:20 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104818940467945542">▶ 播放</a> · <a href="https://x.com/apoorvjain25/status/2104818940467945542">原帖</a></td>
 <td width="50%" valign="top"><strong>Three Sacrifices：国际象棋解题动画</strong><br><sub><a href="https://x.com/TheAIObserverX">@TheAIObserverX</a> · 知识讲解</sub><br><sub>0:30 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105558561602560448">▶ 播放</a> · <a href="https://x.com/TheAIObserverX/status/2105558561602560448">原帖</a></td>
 </tr>
 </tbody>
@@ -1622,7 +1536,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>克苏鲁神话 TRPG 入门讲解</strong><br><sub><a href="https://x.com/gigabit_million">@gigabit_million</a> · 知识讲解</sub><br><sub>1:16 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108183474968654242">▶ 播放</a> · <a href="https://x.com/gigabit_million/status/2108183474968654242">原帖</a></td>
-<td width="50%" valign="top"><strong>二维码的浏览器三维讲解</strong><br><sub><a href="https://x.com/eyadnour">@eyadnour</a> · 知识讲解</sub><br><sub>1:46 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108314868189172216">▶ 播放</a> · <a href="https://x.com/eyadnour/status/2108314868189172216">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1631,7 +1544,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108506248341856721"><img src="../assets/covers/2108506248341856721.jpg" width="400" alt="AI 发展史：四分钟几何叙事"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>刹车踏板断裂的3D讲解</strong><br><sub><a href="https://x.com/chang_">@chang_</a> · 知识讲解</sub><br><sub>5:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108458503367200908">▶ 播放</a> · <a href="https://x.com/chang_/status/2108458503367200908">原帖</a></td>
 <td width="50%" valign="top"><strong>AI 发展史：四分钟几何叙事</strong><br><sub><a href="https://x.com/Nuseti5">@Nuseti5</a> · 知识讲解</sub><br><sub>4:20 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108506248341856721">▶ 播放</a> · <a href="https://x.com/Nuseti5/status/2108506248341856721">原帖</a></td>
 </tr>
 </tbody>
@@ -1692,7 +1604,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>动画赛艇入门教程</strong><br><sub><a href="https://x.com/Bishal_Ramdam1">@Bishal_Ramdam1</a> · 知识讲解</sub><br><sub>1:00 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103192634395361596">▶ 播放</a> · <a href="https://x.com/Bishal_Ramdam1/status/2103192634395361596">原帖</a></td>
-<td width="50%" valign="top"><strong>令牌桶限流的动态示意</strong><br><sub><a href="https://x.com/ParkerRex">@ParkerRex</a> · 知识讲解</sub><br><sub>0:18 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103206747846701462">▶ 播放</a> · <a href="https://x.com/ParkerRex/status/2103206747846701462">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1732,7 +1643,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>用视频理解 Karpathy 的表达</strong><br><sub><a href="https://x.com/fun000001">@fun000001</a> · 知识讲解</sub><br><sub>3:42 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106220406382432518">▶ 播放</a> · <a href="https://x.com/fun000001/status/2106220406382432518">原帖</a></td>
-<td width="50%" valign="top"><strong>尼莫点：地球最孤独地点的数据动画</strong><br><sub><a href="https://x.com/hariBuilds_">@hariBuilds_</a> · 知识讲解</sub><br><sub>1:11 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106440528435007643">▶ 播放</a> · <a href="https://x.com/hariBuilds_/status/2106440528435007643">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1781,7 +1691,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108194840899174633"><img src="../assets/covers/2108194840899174633.jpg" width="127" alt="从 Blender 动态预演到水彩影像"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>HyperFrames 与 Three.js 讲 AI 发展史</strong><br><sub><a href="https://x.com/btcup99">@btcup99</a> · 知识讲解</sub><br><sub>2:03 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108152460523311469">▶ 播放</a> · <a href="https://x.com/btcup99/status/2108152460523311469">原帖</a></td>
 <td width="50%" valign="top"><strong>从 Blender 动态预演到水彩影像</strong><br><sub><a href="https://x.com/Okibaru_youtube">@Okibaru_youtube</a> · 知识讲解</sub><br><sub>0:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108194840899174633">▶ 播放</a> · <a href="https://x.com/Okibaru_youtube/status/2108194840899174633">原帖</a></td>
 </tr>
 </tbody>
@@ -1882,7 +1791,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>以太坊基差主题的信息图动画</strong><br><sub><a href="https://x.com/Dan_Kostecki">@Dan_Kostecki</a> · 知识讲解</sub><br><sub>2:43 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103761581871964592">▶ 播放</a> · <a href="https://x.com/Dan_Kostecki/status/2103761581871964592">原帖</a></td>
-<td width="50%" valign="top"><strong>从指纹纹路到微观结构</strong><br><sub><a href="https://x.com/CurieuxExplorer">@CurieuxExplorer</a> · 知识讲解</sub><br><sub>2:31 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104108154506408141">▶ 播放</a> · <a href="https://x.com/CurieuxExplorer/status/2104108154506408141">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1902,7 +1810,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>交通工具沿时间线变形</strong><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 知识讲解</sub><br><sub>1:52 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102732988262068440">▶ 播放</a> · <a href="https://x.com/HarshithLucky3/status/2102732988262068440">原帖</a></td>
-<td width="50%" valign="top"><strong>从早期人类到橙色吉祥物的动画史</strong><br><sub><a href="https://x.com/songkeys">@songkeys</a> · 知识讲解</sub><br><sub>1:48 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102743212922384673">▶ 播放</a> · <a href="https://x.com/songkeys/status/2102743212922384673">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1932,7 +1839,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>意识与载体关系的线描动画</strong><br><sub><a href="https://x.com/RifeWithKaiju">@RifeWithKaiju</a> · 知识讲解</sub><br><sub>2:20 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103170102107500792">▶ 播放</a> · <a href="https://x.com/RifeWithKaiju/status/2103170102107500792">原帖</a></td>
-<td width="50%" valign="top"><strong>小球穿越损失地形的讲解</strong><br><sub><a href="https://x.com/anirockshady">@anirockshady</a> · 知识讲解</sub><br><sub>0:57 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103195903012032809">▶ 播放</a> · <a href="https://x.com/anirockshady/status/2103195903012032809">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -2022,7 +1928,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>两个半分钟的人类简史动画</strong><br><sub><a href="https://x.com/Yelvlv930">@Yelvlv930</a> · 知识讲解</sub><br><sub>2:26 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104691126129348710">▶ 播放</a> · <a href="https://x.com/Yelvlv930/status/2104691126129348710">原帖</a></td>
-<td width="50%" valign="top"><strong>大脑反应与友谊的图解</strong><br><sub><a href="https://x.com/CurieuxExplorer">@CurieuxExplorer</a> · 知识讲解</sub><br><sub>1:01 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104801713840590917">▶ 播放</a> · <a href="https://x.com/CurieuxExplorer/status/2104801713840590917">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -2031,7 +1936,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105941630885016018"><img src="../assets/covers/2105941630885016018.jpg" width="400" alt="人工创造力的长篇程序化图解"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>人类机器的代码世界短片</strong><br><sub><a href="https://x.com/CurieuxExplorer">@CurieuxExplorer</a> · 知识讲解</sub><br><sub>1:01 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104900418174320803">▶ 播放</a> · <a href="https://x.com/CurieuxExplorer/status/2104900418174320803">原帖</a></td>
 <td width="50%" valign="top"><strong>人工创造力的长篇程序化图解</strong><br><sub><a href="https://x.com/IntuitMachine">@IntuitMachine</a> · 知识讲解</sub><br><sub>34:19 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105941630885016018">▶ 播放</a> · <a href="https://x.com/IntuitMachine/status/2105941630885016018">原帖</a></td>
 </tr>
 </tbody>

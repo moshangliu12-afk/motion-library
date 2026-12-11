@@ -11,8 +11,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103683057689522564"><img src="../assets/covers/2103683057689522564.jpg" width="400" alt="Transformers: from intuition to mathematics"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Five thousand years of Chinese history</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · Education &amp; explainers</sub><br><sub>2:38 · Bookmarks 762</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102583898865873225">▶ Play</a> · <a href="https://x.com/akokoi1/status/2102583898865873225">Original post</a></td>
-<td width="50%" valign="top"><strong>Transformers: from intuition to mathematics</strong><br><sub><a href="https://x.com/dotey">@dotey</a> · Education &amp; explainers</sub><br><sub>12:12 · Bookmarks 1,457</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103683057689522564">▶ Play</a> · <a href="https://x.com/dotey/status/2103683057689522564">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -21,7 +19,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103738204411379949"><img src="../assets/covers/2103738204411379949.jpg" width="400" alt="A Paper Timeline of American History"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An animated cocktail recipe</strong><br><sub><a href="https://x.com/Ror_Fly">@Ror_Fly</a> · Education &amp; explainers</sub><br><sub>0:30 · Bookmarks 1,442</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102853258582880547">▶ Play</a> · <a href="https://x.com/Ror_Fly/status/2102853258582880547">Original post</a></td>
 <td width="50%" valign="top"><strong>A Paper Timeline of American History</strong><br><sub><a href="https://x.com/frontierism">@frontierism</a> · Education &amp; explainers</sub><br><sub>1:59 · Bookmarks 877 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103738204411379949">▶ Play</a> · <a href="https://x.com/frontierism/status/2103738204411379949">Original post</a></td>
 </tr>
 </tbody>
@@ -31,7 +28,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109943963536998694"><img src="../assets/covers/2109943963536998694.jpg" width="271" alt="Inside an Escalator's Moving Mechanism"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Atmospheric circulation explained</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · Education &amp; explainers</sub><br><sub>4:48 · Bookmarks 810</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102606609574941028">▶ Play</a> · <a href="https://x.com/akokoi1/status/2102606609574941028">Original post</a></td>
 <td width="50%" valign="top"><strong>Inside an Escalator's Moving Mechanism</strong><br><sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · Education &amp; explainers</sub><br><sub>0:34 · Bookmarks 467 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109943963536998694">▶ Play</a> · <a href="https://x.com/numaausaumon/status/2109943963536998694">Original post</a></td>
 </tr>
 </tbody>
@@ -41,8 +37,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102838830285898214"><img src="../assets/covers/2102838830285898214.jpg" width="400" alt="Passwords and Passkeys Explained"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Drifting Boat and Social Scripts</strong><br><sub><a href="https://x.com/bitfish">@bitfish</a> · Education &amp; explainers</sub><br><sub>2:55 · Bookmarks 429 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103647787795824856">▶ Play</a> · <a href="https://x.com/bitfish/status/2103647787795824856">Original post</a></td>
-<td width="50%" valign="top"><strong>Passwords and Passkeys Explained</strong><br><sub><a href="https://x.com/Tz_2022">@Tz_2022</a> · Education &amp; explainers</sub><br><sub>4:09 · Bookmarks 376 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102838830285898214">▶ Play</a> · <a href="https://x.com/Tz_2022/status/2102838830285898214">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -51,7 +45,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2112214425910595901"><img src="../assets/covers/2112214425910595901.jpg" width="303" alt="Step-by-Step Assembly of IKEA Furniture"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Manim Lesson on Derivatives</strong><br><sub><a href="https://x.com/LinearUncle">@LinearUncle</a> · Education &amp; explainers</sub><br><sub>7:37 · Bookmarks 360 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103128559174971663">▶ Play</a> · <a href="https://x.com/LinearUncle/status/2103128559174971663">Original post</a></td>
 <td width="50%" valign="top"><strong>Step-by-Step Assembly of IKEA Furniture</strong><br><sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · Education &amp; explainers</sub><br><sub>1:15 · Bookmarks 339 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2112214425910595901">▶ Play</a> · <a href="https://x.com/numaausaumon/status/2112214425910595901">Original post</a></td>
 </tr>
 </tbody>
@@ -61,8 +54,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103964025683927166"><img src="../assets/covers/2103964025683927166.jpg" width="400" alt="Chinese Civilization: A Timeline in Ink and Gold"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Recursion Explained in Nine Visual Styles</strong><br><sub><a href="https://x.com/emollick">@emollick</a> · Education &amp; explainers</sub><br><sub>1:15 · Bookmarks 292 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103688362960019567">▶ Play</a> · <a href="https://x.com/emollick/status/2103688362960019567">Original post</a></td>
-<td width="50%" valign="top"><strong>Chinese Civilization: A Timeline in Ink and Gold</strong><br><sub><a href="https://x.com/dotey">@dotey</a> · Education &amp; explainers</sub><br><sub>3:37 · Bookmarks 253 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103964025683927166">▶ Play</a> · <a href="https://x.com/dotey/status/2103964025683927166">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -71,7 +62,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102805376466891137"><img src="../assets/covers/2102805376466891137.jpg" width="274" alt="Animated Explanation of Context Windows"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A short video about five Gmail features</strong><br><sub><a href="https://x.com/ClaudeCode_UT">@ClaudeCode_UT</a> · Education &amp; explainers</sub><br><sub>0:32 · Bookmarks 186 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106958663525314769">▶ Play</a> · <a href="https://x.com/ClaudeCode_UT/status/2106958663525314769">Original post</a></td>
 <td width="50%" valign="top"><strong>Animated Explanation of Context Windows</strong><br><sub><a href="https://x.com/joaoli13">@joaoli13</a> · Education &amp; explainers</sub><br><sub>1:41 · Bookmarks 179 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102805376466891137">▶ Play</a> · <a href="https://x.com/joaoli13/status/2102805376466891137">Original post</a></td>
 </tr>
 </tbody>
@@ -82,7 +72,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Unicycling Pelican Explains a Shell Pipeline</strong><br><sub><a href="https://x.com/goodside">@goodside</a> · Education &amp; explainers</sub><br><sub>0:30 · Bookmarks 162 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103149526244618682">▶ Play</a> · <a href="https://x.com/goodside/status/2103149526244618682">Original post</a></td>
-<td width="50%" valign="top"><strong>A Three-Dimensional Debris Flow Illustration</strong><br><sub><a href="https://x.com/kisaka_ki">@kisaka_ki</a> · Education &amp; explainers</sub><br><sub>0:56 · Bookmarks 154 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107054815255859326">▶ Play</a> · <a href="https://x.com/kisaka_ki/status/2107054815255859326">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -131,7 +120,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102731669853573582"><img src="../assets/covers/2102731669853573582.jpg" width="400" alt="SEO and GEO in Animation"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Eight Color Harmonies in a Spinning Wheel</strong><br><sub><a href="https://x.com/koldo2k">@koldo2k</a> · Education &amp; explainers</sub><br><sub>0:22 · Bookmarks 22 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104114329322704965">▶ Play</a> · <a href="https://x.com/koldo2k/status/2104114329322704965">Original post</a></td>
 <td width="50%" valign="top"><strong>SEO and GEO in Animation</strong><br><sub><a href="https://x.com/oscarmartin">@oscarmartin</a> · Education &amp; explainers</sub><br><sub>0:33 · Bookmarks 22 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102731669853573582">▶ Play</a> · <a href="https://x.com/oscarmartin/status/2102731669853573582">Original post</a></td>
 </tr>
 </tbody>
@@ -141,8 +129,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103667481139441895"><img src="../assets/covers/2103667481139441895.jpg" width="400" alt="Replica Symmetry Breaking on a Whiteboard"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Interactive Tectonic Sandbox</strong><br><sub><a href="https://x.com/egeberkina">@egeberkina</a> · Education &amp; explainers</sub><br><sub>1:00 · Bookmarks 20 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105029713445949521">▶ Play</a> · <a href="https://x.com/egeberkina/status/2105029713445949521">Original post</a></td>
-<td width="50%" valign="top"><strong>Replica Symmetry Breaking on a Whiteboard</strong><br><sub><a href="https://x.com/tak3sh8">@tak3sh8</a> · Education &amp; explainers</sub><br><sub>5:08 · Bookmarks 10 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103667481139441895">▶ Play</a> · <a href="https://x.com/tak3sh8/status/2103667481139441895">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -151,8 +137,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103801351993975279"><img src="../assets/covers/2103801351993975279.jpg" width="400" alt="Turning an article into a tutorial from a phone"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Context Tax: Explaining Context Costs</strong><br><sub><a href="https://x.com/mablesjoseph">@mablesjoseph</a> · Education &amp; explainers</sub><br><sub>5:13 · Bookmarks 9 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105472483054735781">▶ Play</a> · <a href="https://x.com/mablesjoseph/status/2105472483054735781">Original post</a></td>
-<td width="50%" valign="top"><strong>Turning an article into a tutorial from a phone</strong><br><sub><a href="https://x.com/henkvaness">@henkvaness</a> · Education &amp; explainers</sub><br><sub>5:37 · Bookmarks 9</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103801351993975279">▶ Play</a> · <a href="https://x.com/henkvaness/status/2103801351993975279">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -161,8 +145,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104068536041959719"><img src="../assets/covers/2104068536041959719.jpg" width="400" alt="Steam Releases as Motion News"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Exploded Jet Engine</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · Education &amp; explainers</sub><br><sub>0:16 · Bookmarks 7 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106535528149479847">▶ Play</a> · <a href="https://x.com/aichrislee/status/2106535528149479847">Original post</a></td>
-<td width="50%" valign="top"><strong>Steam Releases as Motion News</strong><br><sub><a href="https://x.com/gigabit_million">@gigabit_million</a> · Education &amp; explainers</sub><br><sub>1:00 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104068536041959719">▶ Play</a> · <a href="https://x.com/gigabit_million/status/2104068536041959719">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -171,7 +153,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102605736002150408"><img src="../assets/covers/2102605736002150408.jpg" width="400" alt="Animated Photosynthesis Lesson"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A 3D journey from the grid into an AI data center</strong><br><sub><a href="https://x.com/mdaman010">@mdaman010</a> · Education &amp; explainers</sub><br><sub>1:38 · Bookmarks 5</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103845689713111079">▶ Play</a> · <a href="https://x.com/mdaman010/status/2103845689713111079">Original post</a></td>
 <td width="50%" valign="top"><strong>Animated Photosynthesis Lesson</strong><br><sub><a href="https://x.com/rainwishyt">@rainwishyt</a> · Education &amp; explainers</sub><br><sub>1:42 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102605736002150408">▶ Play</a> · <a href="https://x.com/rainwishyt/status/2102605736002150408">Original post</a></td>
 </tr>
 </tbody>
@@ -181,7 +162,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107584181941502428"><img src="../assets/covers/2107584181941502428.jpg" width="400" alt="A first two-character explainer experiment"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>From Algal Light Sensors to Neural Signals</strong><br><sub><a href="https://x.com/RashadMirza404">@RashadMirza404</a> · Education &amp; explainers</sub><br><sub>1:11 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107310549188984983">▶ Play</a> · <a href="https://x.com/RashadMirza404/status/2107310549188984983">Original post</a></td>
 <td width="50%" valign="top"><strong>A first two-character explainer experiment</strong><br><sub><a href="https://x.com/Naonekozamurai">@Naonekozamurai</a> · Education &amp; explainers</sub><br><sub>0:27 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107584181941502428">▶ Play</a> · <a href="https://x.com/Naonekozamurai/status/2107584181941502428">Original post</a></td>
 </tr>
 </tbody>
@@ -191,8 +171,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107054188836393073"><img src="../assets/covers/2107054188836393073.jpg" width="225" alt="There Is No Last Prime: A Mechanical Proof in Motion"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>AI History as a Bold Typographic Timeline</strong><br><sub><a href="https://x.com/jdverolme">@jdverolme</a> · Education &amp; explainers</sub><br><sub>1:00 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105012857993576738">▶ Play</a> · <a href="https://x.com/jdverolme/status/2105012857993576738">Original post</a></td>
-<td width="50%" valign="top"><strong>There Is No Last Prime: A Mechanical Proof in Motion</strong><br><sub><a href="https://x.com/Gdgtify">@Gdgtify</a> · Education &amp; explainers</sub><br><sub>0:20 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107054188836393073">▶ Play</a> · <a href="https://x.com/Gdgtify/status/2107054188836393073">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -201,8 +179,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105116391439270222"><img src="../assets/covers/2105116391439270222.jpg" width="400" alt="How the First-Down Yellow Line Appears in a Broadcast"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Git explained for beginners</strong><br><sub><a href="https://x.com/Yunn260414">@Yunn260414</a> · Education &amp; explainers</sub><br><sub>6:48 · Bookmarks 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104044910769016888">▶ Play</a> · <a href="https://x.com/Yunn260414/status/2104044910769016888">Original post</a></td>
-<td width="50%" valign="top"><strong>How the First-Down Yellow Line Appears in a Broadcast</strong><br><sub><a href="https://x.com/blueoctopusai">@blueoctopusai</a> · Education &amp; explainers</sub><br><sub>2:48 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105116391439270222">▶ Play</a> · <a href="https://x.com/blueoctopusai/status/2105116391439270222">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -211,8 +187,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105012737218617555"><img src="../assets/covers/2105012737218617555.jpg" width="400" alt="A Parallel 3D Explainer of Two Starship Flights"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Motion Graphic of a Cocktail Recipe</strong><br><sub><a href="https://x.com/Sarut0biSasuke">@Sarut0biSasuke</a> · Education &amp; explainers</sub><br><sub>0:30 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103418429248069973">▶ Play</a> · <a href="https://x.com/Sarut0biSasuke/status/2103418429248069973">Original post</a></td>
-<td width="50%" valign="top"><strong>A Parallel 3D Explainer of Two Starship Flights</strong><br><sub><a href="https://x.com/ViC305">@ViC305</a> · Education &amp; explainers</sub><br><sub>2:41 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105012737218617555">▶ Play</a> · <a href="https://x.com/ViC305/status/2105012737218617555">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -222,7 +196,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Interactive turbocharger lesson</strong><br><sub><a href="https://x.com/yyyole">@yyyole</a> · Education &amp; explainers</sub><br><sub>0:45 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107653001959833860">▶ Play</a> · <a href="https://x.com/yyyole/status/2107653001959833860">Original post</a></td>
-<td width="50%" valign="top"><strong>Blood Flow and an Exploded Beating Heart</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · Education &amp; explainers</sub><br><sub>0:16 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107985027254378670">▶ Play</a> · <a href="https://x.com/aichrislee/status/2107985027254378670">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -231,8 +204,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105033204319277506"><img src="../assets/covers/2105033204319277506.jpg" width="400" alt="An article intro: template reuse and text checks"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Animated Explanation of Loop Transformers</strong><br><sub><a href="https://x.com/michaelraspuzzi">@michaelraspuzzi</a> · Education &amp; explainers</sub><br><sub>2:11 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106083592820740595">▶ Play</a> · <a href="https://x.com/michaelraspuzzi/status/2106083592820740595">Original post</a></td>
-<td width="50%" valign="top"><strong>An article intro: template reuse and text checks</strong><br><sub><a href="https://x.com/FalconG_J">@FalconG_J</a> · Education &amp; explainers</sub><br><sub>0:30 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105033204319277506">▶ Play</a> · <a href="https://x.com/FalconG_J/status/2105033204319277506">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -241,8 +212,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107260223907922082"><img src="../assets/covers/2107260223907922082.jpg" width="400" alt="A Running V8 Engine and Its Exploded View"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Graphic Chronicle of Indian Civilization</strong><br><sub><a href="https://x.com/BuildFastWithAI">@BuildFastWithAI</a> · Education &amp; explainers</sub><br><sub>1:27 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104451249269780900">▶ Play</a> · <a href="https://x.com/BuildFastWithAI/status/2104451249269780900">Original post</a></td>
-<td width="50%" valign="top"><strong>A Running V8 Engine and Its Exploded View</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · Education &amp; explainers</sub><br><sub>0:16 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107260223907922082">▶ Play</a> · <a href="https://x.com/aichrislee/status/2107260223907922082">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -251,7 +220,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102954743442399395"><img src="../assets/covers/2102954743442399395.jpg" width="400" alt="Long-Form Passkey Explainer"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Light Paths and Fifteen Parts inside a Camera Lens</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · Education &amp; explainers</sub><br><sub>0:20 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108709764817408244">▶ Play</a> · <a href="https://x.com/aichrislee/status/2108709764817408244">Original post</a></td>
 <td width="50%" valign="top"><strong>Long-Form Passkey Explainer</strong><br><sub><a href="https://x.com/imShiWen">@imShiWen</a> · Education &amp; explainers</sub><br><sub>6:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102954743442399395">▶ Play</a> · <a href="https://x.com/imShiWen/status/2102954743442399395">Original post</a></td>
 </tr>
 </tbody>
@@ -262,7 +230,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Web Design Article Turned into Video</strong><br><sub><a href="https://x.com/Oscar_sanmillan">@Oscar_sanmillan</a> · Education &amp; explainers</sub><br><sub>0:46 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103114698610683964">▶ Play</a> · <a href="https://x.com/Oscar_sanmillan/status/2103114698610683964">Original post</a></td>
-<td width="50%" valign="top"><strong>From Data Curves to Neural Networks</strong><br><sub><a href="https://x.com/howlemont">@howlemont</a> · Education &amp; explainers</sub><br><sub>8:27 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104023028481077357">▶ Play</a> · <a href="https://x.com/howlemont/status/2104023028481077357">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -271,8 +238,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105180179836576206"><img src="../assets/covers/2105180179836576206.jpg" width="400" alt="From the Solar System to the Milky Way"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An AI History Film from Turing Machines to Go</strong><br><sub><a href="https://x.com/linke1427832">@linke1427832</a> · Education &amp; explainers</sub><br><sub>2:00 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104099543839343079">▶ Play</a> · <a href="https://x.com/linke1427832/status/2104099543839343079">Original post</a></td>
-<td width="50%" valign="top"><strong>From the Solar System to the Milky Way</strong><br><sub><a href="https://x.com/Grace_sunnyy">@Grace_sunnyy</a> · Education &amp; explainers</sub><br><sub>3:21 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105180179836576206">▶ Play</a> · <a href="https://x.com/Grace_sunnyy/status/2105180179836576206">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -281,7 +246,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107443821630107654"><img src="../assets/covers/2107443821630107654.jpg" width="127" alt="Learning Linjiangxian through animation"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>How a Steam Engine Turns Motion into Rotation</strong><br><sub><a href="https://x.com/testlandblog">@testlandblog</a> · Education &amp; explainers</sub><br><sub>2:05 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105991032571617500">▶ Play</a> · <a href="https://x.com/testlandblog/status/2105991032571617500">Original post</a></td>
 <td width="50%" valign="top"><strong>Learning Linjiangxian through animation</strong><br><sub><a href="https://x.com/7998l201">@7998l201</a> · Education &amp; explainers</sub><br><sub>3:45 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107443821630107654">▶ Play</a> · <a href="https://x.com/7998l201/status/2107443821630107654">Original post</a></td>
 </tr>
 </tbody>
@@ -291,8 +255,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108143447496679553"><img src="../assets/covers/2108143447496679553.jpg" width="400" alt="A Thirteen-minute Nobel Prize Explainer"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Exploded 3D Mechanical Watch</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · Education &amp; explainers</sub><br><sub>0:16 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107622585307476025">▶ Play</a> · <a href="https://x.com/aichrislee/status/2107622585307476025">Original post</a></td>
-<td width="50%" valign="top"><strong>A Thirteen-minute Nobel Prize Explainer</strong><br><sub><a href="https://x.com/KeWai386772">@KeWai386772</a> · Education &amp; explainers</sub><br><sub>13:00 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108143447496679553">▶ Play</a> · <a href="https://x.com/KeWai386772/status/2108143447496679553">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -301,7 +263,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104516217679814864"><img src="../assets/covers/2104516217679814864.jpg" width="180" alt="A Static Diagram Becomes a Fifteen-Second Animation"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Hand-Drawn Organ Graphics about Brain Death</strong><br><sub><a href="https://x.com/tonka1981jp">@tonka1981jp</a> · Education &amp; explainers</sub><br><sub>1:00 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103442781096288376">▶ Play</a> · <a href="https://x.com/tonka1981jp/status/2103442781096288376">Original post</a></td>
 <td width="50%" valign="top"><strong>A Static Diagram Becomes a Fifteen-Second Animation</strong><br><sub><a href="https://x.com/FalconG_J">@FalconG_J</a> · Education &amp; explainers</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104516217679814864">▶ Play</a> · <a href="https://x.com/FalconG_J/status/2104516217679814864">Original post</a></td>
 </tr>
 </tbody>
@@ -311,7 +272,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110127563238785480"><img src="../assets/covers/2110127563238785480.jpg" width="251" alt="A 3D Explainer of Shazam Sound Fingerprints"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Animated Diagrams Explain Coded Animation</strong><br><sub><a href="https://x.com/king1818888">@king1818888</a> · Education &amp; explainers</sub><br><sub>3:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104763985849717091">▶ Play</a> · <a href="https://x.com/king1818888/status/2104763985849717091">Original post</a></td>
 <td width="50%" valign="top"><strong>A 3D Explainer of Shazam Sound Fingerprints</strong><br><sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · Education &amp; explainers</sub><br><sub>0:40 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110127563238785480">▶ Play</a> · <a href="https://x.com/numaausaumon/status/2110127563238785480">Original post</a></td>
 </tr>
 </tbody>
@@ -331,8 +291,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104094723887501736"><img src="../assets/covers/2104094723887501736.jpg" width="400" alt="An Explorable Raptor 3 Rocket Engine"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Eight minute research paper explainer</strong><br><sub><a href="https://x.com/deedydas">@deedydas</a> · Education &amp; explainers</sub><br><sub>8:39 · Bookmarks 5,419 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103141339651350646">▶ Play</a> · <a href="https://x.com/deedydas/status/2103141339651350646">Original post</a></td>
-<td width="50%" valign="top"><strong>An Explorable Raptor 3 Rocket Engine</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · Education &amp; explainers</sub><br><sub>0:35 · Bookmarks 4,758 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104094723887501736">▶ Play</a> · <a href="https://x.com/konstantinsaifo/status/2104094723887501736">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -361,7 +319,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103522230957420843"><img src="../assets/covers/2103522230957420843.jpg" width="220" alt="An Assembly Guide for Raised Garden Beds"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Explaining UX Decisions Through Animation</strong><br><sub><a href="https://x.com/moguzbulbul">@moguzbulbul</a> · Education &amp; explainers</sub><br><sub>0:42 · Bookmarks 2,728 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104206095313215591">▶ Play</a> · <a href="https://x.com/moguzbulbul/status/2104206095313215591">Original post</a></td>
 <td width="50%" valign="top"><strong>An Assembly Guide for Raised Garden Beds</strong><br><sub><a href="https://x.com/Skylartkitchen">@Skylartkitchen</a> · Education &amp; explainers</sub><br><sub>0:41 · Bookmarks 2,251 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103522230957420843">▶ Play</a> · <a href="https://x.com/Skylartkitchen/status/2103522230957420843">Original post</a></td>
 </tr>
 </tbody>
@@ -381,7 +338,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105276821214532096"><img src="../assets/covers/2105276821214532096.jpg" width="400" alt="Learning How to Learn"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>SQLite: The Life of a Query</strong><br><sub><a href="https://x.com/deedydas">@deedydas</a> · Education &amp; explainers</sub><br><sub>7:30 · Bookmarks 2,031 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104391577091407965">▶ Play</a> · <a href="https://x.com/deedydas/status/2104391577091407965">Original post</a></td>
 <td width="50%" valign="top"><strong>Learning How to Learn</strong><br><sub><a href="https://x.com/momoflilbit">@momoflilbit</a> · Education &amp; explainers</sub><br><sub>10:40 · Bookmarks 1,792 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105276821214532096">▶ Play</a> · <a href="https://x.com/momoflilbit/status/2105276821214532096">Original post</a></td>
 </tr>
 </tbody>
@@ -471,7 +427,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106829942206173497"><img src="../assets/covers/2106829942206173497.jpg" width="331" alt="Explaining a caching PR with HTML"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Which Path Falls Fastest?</strong><br><sub><a href="https://x.com/AIMevzulari">@AIMevzulari</a> · Education &amp; explainers</sub><br><sub>2:08 · Bookmarks 831 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106052083040256293">▶ Play</a> · <a href="https://x.com/AIMevzulari/status/2106052083040256293">Original post</a></td>
 <td width="50%" valign="top"><strong>Explaining a caching PR with HTML</strong><br><sub><a href="https://x.com/BHolmesDev">@BHolmesDev</a> · Education &amp; explainers</sub><br><sub>0:19 · Bookmarks 798 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106829942206173497">▶ Play</a> · <a href="https://x.com/BHolmesDev/status/2106829942206173497">Original post</a></td>
 </tr>
 </tbody>
@@ -612,7 +567,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Nine styles for explaining KV Cache</strong><br><sub><a href="https://x.com/LufzzLiz">@LufzzLiz</a> · Education &amp; explainers</sub><br><sub>0:45 · Bookmarks 246 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107408409859359211">▶ Play</a> · <a href="https://x.com/LufzzLiz/status/2107408409859359211">Original post</a></td>
-<td width="50%" valign="top"><strong>A Napoleon Field Cannon Visualization</strong><br><sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · Education &amp; explainers</sub><br><sub>0:51 · Bookmarks 242 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107449104926482912">▶ Play</a> · <a href="https://x.com/thebuggeddev/status/2107449104926482912">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -662,7 +616,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Keyboard Layers and Switch Anatomy</strong><br><sub><a href="https://x.com/quantapar">@quantapar</a> · Education &amp; explainers</sub><br><sub>0:17 · Bookmarks 208 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109748221459546529">▶ Play</a> · <a href="https://x.com/quantapar/status/2109748221459546529">Original post</a></td>
-<td width="50%" valign="top"><strong>Physics contest problem explainer</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · Education &amp; explainers</sub><br><sub>3:09 · Bookmarks 201 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102680453912449223">▶ Play</a> · <a href="https://x.com/akokoi1/status/2102680453912449223">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -752,7 +705,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Graphic Film about AI Breakthroughs</strong><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · Education &amp; explainers</sub><br><sub>1:05 · Bookmarks 130 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2113761947325702324">▶ Play</a> · <a href="https://x.com/devteamdrew/status/2113761947325702324">Original post</a></td>
-<td width="50%" valign="top"><strong>Type and Connections across an AI Timeline</strong><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · Education &amp; explainers</sub><br><sub>2:52 · Bookmarks 129 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103652674336067876">▶ Play</a> · <a href="https://x.com/kloss_xyz/status/2103652674336067876">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -761,7 +713,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102897123037761640"><img src="../assets/covers/2102897123037761640.jpg" width="127" alt="Podcast Audio Becomes Short Video"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Animated Explanation of Hoeffding's D</strong><br><sub><a href="https://x.com/doodlestein">@doodlestein</a> · Education &amp; explainers</sub><br><sub>8:27 · Bookmarks 127 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107806362621149433">▶ Play</a> · <a href="https://x.com/doodlestein/status/2107806362621149433">Original post</a></td>
 <td width="50%" valign="top"><strong>Podcast Audio Becomes Short Video</strong><br><sub><a href="https://x.com/Fujin_Metaverse">@Fujin_Metaverse</a> · Education &amp; explainers</sub><br><sub>0:53 · Bookmarks 125 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102897123037761640">▶ Play</a> · <a href="https://x.com/Fujin_Metaverse/status/2102897123037761640">Original post</a></td>
 </tr>
 </tbody>
@@ -882,7 +833,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>3D cell teaching video</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · Education &amp; explainers</sub><br><sub>3:50 · Bookmarks 72 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104105016235860050">▶ Play</a> · <a href="https://x.com/akokoi1/status/2104105016235860050">Original post</a></td>
-<td width="50%" valign="top"><strong>A Collage Explanation with Arabic Documents</strong><br><sub><a href="https://x.com/X7mdNet">@X7mdNet</a> · Education &amp; explainers</sub><br><sub>1:31 · Bookmarks 70 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105177788043157811">▶ Play</a> · <a href="https://x.com/X7mdNet/status/2105177788043157811">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -922,7 +872,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Pixel RPG Explanation of Stocks</strong><br><sub><a href="https://x.com/RtSubPozrT8wmsN">@RtSubPozrT8wmsN</a> · Education &amp; explainers</sub><br><sub>0:59 · Bookmarks 56 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102763227629375648">▶ Play</a> · <a href="https://x.com/RtSubPozrT8wmsN/status/2102763227629375648">Original post</a></td>
-<td width="50%" valign="top"><strong>How Eyes Evolved</strong><br><sub><a href="https://x.com/cagrimbakirci">@cagrimbakirci</a> · Education &amp; explainers</sub><br><sub>1:10 · Bookmarks 52 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104011756397842869">▶ Play</a> · <a href="https://x.com/cagrimbakirci/status/2104011756397842869">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -931,7 +880,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105580875299836388"><img src="../assets/covers/2105580875299836388.jpg" width="397" alt="A motion explainer on similar-looking brand logos"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Why a Trigger Fires Twice</strong><br><sub><a href="https://x.com/0xnfrith">@0xnfrith</a> · Education &amp; explainers</sub><br><sub>0:53 · Bookmarks 50 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103358957050068999">▶ Play</a> · <a href="https://x.com/0xnfrith/status/2103358957050068999">Original post</a></td>
 <td width="50%" valign="top"><strong>A motion explainer on similar-looking brand logos</strong><br><sub><a href="https://x.com/charliejhills">@charliejhills</a> · Education &amp; explainers</sub><br><sub>0:57 · Bookmarks 48 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105580875299836388">▶ Play</a> · <a href="https://x.com/charliejhills/status/2105580875299836388">Original post</a></td>
 </tr>
 </tbody>
@@ -971,7 +919,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107888306633752881"><img src="../assets/covers/2107888306633752881.jpg" width="400" alt="3D Illustrations of Magnetic and Laser Fusion"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Hand-Drawn Technology Explainer</strong><br><sub><a href="https://x.com/so_ainsight">@so_ainsight</a> · Education &amp; explainers</sub><br><sub>0:15 · Bookmarks 38 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103117547776163845">▶ Play</a> · <a href="https://x.com/so_ainsight/status/2103117547776163845">Original post</a></td>
 <td width="50%" valign="top"><strong>3D Illustrations of Magnetic and Laser Fusion</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · Education &amp; explainers</sub><br><sub>0:27 · Bookmarks 33 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107888306633752881">▶ Play</a> · <a href="https://x.com/techartist_/status/2107888306633752881">Original post</a></td>
 </tr>
 </tbody>
@@ -992,7 +939,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Historical Explainer about the Qin Empire</strong><br><sub><a href="https://x.com/aiRobertDaily">@aiRobertDaily</a> · Education &amp; explainers</sub><br><sub>1:13 · Bookmarks 29 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107815114745487588">▶ Play</a> · <a href="https://x.com/aiRobertDaily/status/2107815114745487588">Original post</a></td>
-<td width="50%" valign="top"><strong>A visual-podcast concept animation</strong><br><sub><a href="https://x.com/theviclaw">@theviclaw</a> · Education &amp; explainers</sub><br><sub>0:16 · Bookmarks 23</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103896101120356793">▶ Play</a> · <a href="https://x.com/theviclaw/status/2103896101120356793">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1022,7 +968,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>How a Differential Lets Wheels Turn at Different Speeds</strong><br><sub><a href="https://x.com/RyanSael">@RyanSael</a> · Education &amp; explainers</sub><br><sub>0:32 · Bookmarks 17 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2113481843119198558">▶ Play</a> · <a href="https://x.com/RyanSael/status/2113481843119198558">Original post</a></td>
-<td width="50%" valign="top"><strong>Seattle as an Animated Line-Drawn Timeline</strong><br><sub><a href="https://x.com/yanliudesign">@yanliudesign</a> · Education &amp; explainers</sub><br><sub>0:15 · Bookmarks 17 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104393313935839698">▶ Play</a> · <a href="https://x.com/yanliudesign/status/2104393313935839698">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1032,7 +977,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Singularity: A Star’s Life in 30 Seconds</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · Education &amp; explainers</sub><br><sub>0:30 · Bookmarks 16 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104352888793477147">▶ Play</a> · <a href="https://x.com/techartist_/status/2104352888793477147">Original post</a></td>
-<td width="50%" valign="top"><strong>Lemo-Opuscar: A Whiteboard-Style Creation Tutorial</strong><br><sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · Education &amp; explainers</sub><br><sub>1:11 · Bookmarks 16 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104070024575242622">▶ Play</a> · <a href="https://x.com/lemomo_ai/status/2104070024575242622">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1072,7 +1016,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Night Drone Race in Code</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · Education &amp; explainers</sub><br><sub>0:34 · Bookmarks 12 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111379526404186306">▶ Play</a> · <a href="https://x.com/konstantinsaifo/status/2111379526404186306">Original post</a></td>
-<td width="50%" valign="top"><strong>How Particles in the Sun Reach Space</strong><br><sub><a href="https://x.com/AstroTheWizard">@AstroTheWizard</a> · Education &amp; explainers</sub><br><sub>1:00 · Bookmarks 12 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103629247751618782">▶ Play</a> · <a href="https://x.com/AstroTheWizard/status/2103629247751618782">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1101,7 +1044,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109219079928385747"><img src="../assets/covers/2109219079928385747.jpg" width="400" alt="An Exploded SVG Camera"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Explainer with Papers, Logs and a Cartoon Robot</strong><br><sub><a href="https://x.com/garmdotcom">@garmdotcom</a> · Education &amp; explainers</sub><br><sub>0:51 · Bookmarks 9 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103516101518987439">▶ Play</a> · <a href="https://x.com/garmdotcom/status/2103516101518987439">Original post</a></td>
 <td width="50%" valign="top"><strong>An Exploded SVG Camera</strong><br><sub><a href="https://x.com/quantapar">@quantapar</a> · Education &amp; explainers</sub><br><sub>0:14 · Bookmarks 8 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109219079928385747">▶ Play</a> · <a href="https://x.com/quantapar/status/2109219079928385747">Original post</a></td>
 </tr>
 </tbody>
@@ -1112,7 +1054,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Inside a Click Pen: Cam and Spring</strong><br><sub><a href="https://x.com/elliscrosby">@elliscrosby</a> · Education &amp; explainers</sub><br><sub>0:20 · Bookmarks 8 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109701103835341174">▶ Play</a> · <a href="https://x.com/elliscrosby/status/2109701103835341174">Original post</a></td>
-<td width="50%" valign="top"><strong>Seeing the Unseen: A Drawn Radiology Explainer</strong><br><sub><a href="https://x.com/woojinrad">@woojinrad</a> · Education &amp; explainers</sub><br><sub>1:05 · Bookmarks 8 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106083299462455731">▶ Play</a> · <a href="https://x.com/woojinrad/status/2106083299462455731">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1122,7 +1063,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Ship 40: A Flight on a Desktop</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · Education &amp; explainers</sub><br><sub>0:42 · Bookmarks 8 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110800680407757141">▶ Play</a> · <a href="https://x.com/konstantinsaifo/status/2110800680407757141">Original post</a></td>
-<td width="50%" valign="top"><strong>Mechanical keyboards: 3D and switch-recording beats</strong><br><sub><a href="https://x.com/iniyanai">@iniyanai</a> · Education &amp; explainers</sub><br><sub>0:35 · Bookmarks 8</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103814603100856596">▶ Play</a> · <a href="https://x.com/iniyanai/status/2103814603100856596">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1132,7 +1072,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Variational Autoencoders Explained with Math</strong><br><sub><a href="https://x.com/ng169onX">@ng169onX</a> · Education &amp; explainers</sub><br><sub>5:34 · Bookmarks 8 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103183904563998809">▶ Play</a> · <a href="https://x.com/ng169onX/status/2103183904563998809">Original post</a></td>
-<td width="50%" valign="top"><strong>An AI Article Explained with Hand-Drawn Arrows</strong><br><sub><a href="https://x.com/0xlangeai">@0xlangeai</a> · Education &amp; explainers</sub><br><sub>0:56 · Bookmarks 8 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104119716533178533">▶ Play</a> · <a href="https://x.com/0xlangeai/status/2104119716533178533">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1151,7 +1090,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111129290464964764"><img src="../assets/covers/2111129290464964764.jpg" width="127" alt="Visualizing Probability Currents in Atomic Orbitals"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>How Rotating Circles Form Fourier Shapes</strong><br><sub><a href="https://x.com/Miguel07Code">@Miguel07Code</a> · Education &amp; explainers</sub><br><sub>0:42 · Bookmarks 7 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103626582896091611">▶ Play</a> · <a href="https://x.com/Miguel07Code/status/2103626582896091611">Original post</a></td>
 <td width="50%" valign="top"><strong>Visualizing Probability Currents in Atomic Orbitals</strong><br><sub><a href="https://x.com/ottollm">@ottollm</a> · Education &amp; explainers</sub><br><sub>0:57 · Bookmarks 7 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111129290464964764">▶ Play</a> · <a href="https://x.com/ottollm/status/2111129290464964764">Original post</a></td>
 </tr>
 </tbody>
@@ -1171,7 +1109,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107629480714076484"><img src="../assets/covers/2107629480714076484.jpg" width="400" alt="Particle visualization of colliding galaxies"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A video explainer for a CLIProxyAPI article</strong><br><sub><a href="https://x.com/0xlangeai">@0xlangeai</a> · Education &amp; explainers</sub><br><sub>0:57 · Bookmarks 7</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106391068367597929">▶ Play</a> · <a href="https://x.com/0xlangeai/status/2106391068367597929">Original post</a></td>
 <td width="50%" valign="top"><strong>Particle visualization of colliding galaxies</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · Education &amp; explainers</sub><br><sub>0:29 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107629480714076484">▶ Play</a> · <a href="https://x.com/techartist_/status/2107629480714076484">Original post</a></td>
 </tr>
 </tbody>
@@ -1181,7 +1118,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111119619461153190"><img src="../assets/covers/2111119619461153190.jpg" width="400" alt="An Upside-Down Roadster: Motion and Forces"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Psychology Explained with Type and Geometry</strong><br><sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · Education &amp; explainers</sub><br><sub>0:32 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107715000227831964">▶ Play</a> · <a href="https://x.com/nakazakifam/status/2107715000227831964">Original post</a></td>
 <td width="50%" valign="top"><strong>An Upside-Down Roadster: Motion and Forces</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · Education &amp; explainers</sub><br><sub>0:44 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111119619461153190">▶ Play</a> · <a href="https://x.com/konstantinsaifo/status/2111119619461153190">Original post</a></td>
 </tr>
 </tbody>
@@ -1201,7 +1137,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105830269551079691"><img src="../assets/covers/2105830269551079691.jpg" width="127" alt="Lightning: Why Does the Sky Discharge"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Japanese Process Animation from Washing to Distillation</strong><br><sub><a href="https://x.com/iTakahashikun">@iTakahashikun</a> · Education &amp; explainers</sub><br><sub>0:30 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103731575661990109">▶ Play</a> · <a href="https://x.com/iTakahashikun/status/2103731575661990109">Original post</a></td>
 <td width="50%" valign="top"><strong>Lightning: Why Does the Sky Discharge</strong><br><sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · Education &amp; explainers</sub><br><sub>2:02 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105830269551079691">▶ Play</a> · <a href="https://x.com/nicekate8888/status/2105830269551079691">Original post</a></td>
 </tr>
 </tbody>
@@ -1222,7 +1157,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Parkour Robot Crossing Rooftop Gaps</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · Education &amp; explainers</sub><br><sub>0:37 · Bookmarks 4 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111756400472822039">▶ Play</a> · <a href="https://x.com/konstantinsaifo/status/2111756400472822039">Original post</a></td>
-<td width="50%" valign="top"><strong>A continuous shot from a desk into the CPU and an atom</strong><br><sub><a href="https://x.com/Acoramaa">@Acoramaa</a> · Education &amp; explainers</sub><br><sub>0:44 · Bookmarks 4</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103833991879053577">▶ Play</a> · <a href="https://x.com/Acoramaa/status/2103833991879053577">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1242,7 +1176,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Coded Recreation of a Hand-Drawn Sleep Explainer</strong><br><sub><a href="https://x.com/wadezone">@wadezone</a> · Education &amp; explainers</sub><br><sub>5:04 · Bookmarks 4 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2112042940172570637">▶ Play</a> · <a href="https://x.com/wadezone/status/2112042940172570637">Original post</a></td>
-<td width="50%" valign="top"><strong>An animated bar chart of UK asylum claims</strong><br><sub><a href="https://x.com/AylmerTH">@AylmerTH</a> · Education &amp; explainers</sub><br><sub>0:50 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105346401878356252">▶ Play</a> · <a href="https://x.com/AylmerTH/status/2105346401878356252">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1262,7 +1195,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A No-Rules Race Car, Visualized</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · Education &amp; explainers</sub><br><sub>0:44 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111463485359972696">▶ Play</a> · <a href="https://x.com/konstantinsaifo/status/2111463485359972696">Original post</a></td>
-<td width="50%" valign="top"><strong>From Smartphone Glass to the Atomic Scale</strong><br><sub><a href="https://x.com/irinatoxi">@irinatoxi</a> · Education &amp; explainers</sub><br><sub>0:22 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104212841657962937">▶ Play</a> · <a href="https://x.com/irinatoxi/status/2104212841657962937">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1271,7 +1203,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108954095407251849"><img src="../assets/covers/2108954095407251849.jpg" width="400" alt="Noise: The Grammar of Nature"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Hand-Drawn Explainer of Japan’s Summer Weather</strong><br><sub><a href="https://x.com/GroundControl">@GroundControl</a> · Education &amp; explainers</sub><br><sub>3:00 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103678647777230877">▶ Play</a> · <a href="https://x.com/GroundControl/status/2103678647777230877">Original post</a></td>
 <td width="50%" valign="top"><strong>Noise: The Grammar of Nature</strong><br><sub><a href="https://x.com/ChildhoodAndy">@ChildhoodAndy</a> · Education &amp; explainers</sub><br><sub>5:00 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108954095407251849">▶ Play</a> · <a href="https://x.com/ChildhoodAndy/status/2108954095407251849">Original post</a></td>
 </tr>
 </tbody>
@@ -1282,7 +1213,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>An Explainer about Car Braking</strong><br><sub><a href="https://x.com/ZeroZ_JQ">@ZeroZ_JQ</a> · Education &amp; explainers</sub><br><sub>6:25 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108167157393838191">▶ Play</a> · <a href="https://x.com/ZeroZ_JQ/status/2108167157393838191">Original post</a></td>
-<td width="50%" valign="top"><strong>A Timeline from Currency Symbols to Mobile Payments</strong><br><sub><a href="https://x.com/salmanr2d2">@salmanr2d2</a> · Education &amp; explainers</sub><br><sub>0:47 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103608284825661615">▶ Play</a> · <a href="https://x.com/salmanr2d2/status/2103608284825661615">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1301,7 +1231,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108926559264379318"><img src="../assets/covers/2108926559264379318.jpg" width="400" alt="Pup’s Quantum Fetch Story"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>The Physical Journey of an AI Question</strong><br><sub><a href="https://x.com/adomicael">@adomicael</a> · Education &amp; explainers</sub><br><sub>0:44 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104977482818707503">▶ Play</a> · <a href="https://x.com/adomicael/status/2104977482818707503">Original post</a></td>
 <td width="50%" valign="top"><strong>Pup’s Quantum Fetch Story</strong><br><sub><a href="https://x.com/rgk_degen">@rgk_degen</a> · Education &amp; explainers</sub><br><sub>0:25 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108926559264379318">▶ Play</a> · <a href="https://x.com/rgk_degen/status/2108926559264379318">Original post</a></td>
 </tr>
 </tbody>
@@ -1312,7 +1241,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A PC assembly explainer based on hardware references</strong><br><sub><a href="https://x.com/baoweiheihei">@baoweiheihei</a> · Education &amp; explainers</sub><br><sub>1:42 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107505590151020548">▶ Play</a> · <a href="https://x.com/baoweiheihei/status/2107505590151020548">Original post</a></td>
-<td width="50%" valign="top"><strong>A narrated animation of a tree as an ecosystem</strong><br><sub><a href="https://x.com/hunzai">@hunzai</a> · Education &amp; explainers</sub><br><sub>0:32 · Bookmarks 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103904436141842605">▶ Play</a> · <a href="https://x.com/hunzai/status/2103904436141842605">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1322,7 +1250,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Japanese Guide to Selecting Motion Examples</strong><br><sub><a href="https://x.com/tenbin_ai">@tenbin_ai</a> · Education &amp; explainers</sub><br><sub>0:58 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107667480034562167">▶ Play</a> · <a href="https://x.com/tenbin_ai/status/2107667480034562167">Original post</a></td>
-<td width="50%" valign="top"><strong>How Price Tags Shape Choices</strong><br><sub><a href="https://x.com/ninjaswebcom">@ninjaswebcom</a> · Education &amp; explainers</sub><br><sub>0:29 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103537378283684126">▶ Play</a> · <a href="https://x.com/ninjaswebcom/status/2103537378283684126">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1331,7 +1258,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110638812934385925"><img src="../assets/covers/2110638812934385925.jpg" width="400" alt="A Code Checkout at Scale"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>From Plate Motion to Seismic Waves</strong><br><sub><a href="https://x.com/kureshirfan">@kureshirfan</a> · Education &amp; explainers</sub><br><sub>0:35 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103788564840386691">▶ Play</a> · <a href="https://x.com/kureshirfan/status/2103788564840386691">Original post</a></td>
 <td width="50%" valign="top"><strong>A Code Checkout at Scale</strong><br><sub><a href="https://x.com/brunolemos">@brunolemos</a> · Education &amp; explainers</sub><br><sub>1:04 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110638812934385925">▶ Play</a> · <a href="https://x.com/brunolemos/status/2110638812934385925">Original post</a></td>
 </tr>
 </tbody>
@@ -1361,8 +1287,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103793821012345137"><img src="../assets/covers/2103793821012345137.jpg" width="400" alt="Mid-Autumn: An Animated Story in Moonlight and Mountains"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Cartoon Explanation of Penicillin's Discovery</strong><br><sub><a href="https://x.com/samissudo">@samissudo</a> · Education &amp; explainers</sub><br><sub>0:33 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102860811219927179">▶ Play</a> · <a href="https://x.com/samissudo/status/2102860811219927179">Original post</a></td>
-<td width="50%" valign="top"><strong>Mid-Autumn: An Animated Story in Moonlight and Mountains</strong><br><sub><a href="https://x.com/AmberPromptai">@AmberPromptai</a> · Education &amp; explainers</sub><br><sub>0:47 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103793821012345137">▶ Play</a> · <a href="https://x.com/AmberPromptai/status/2103793821012345137">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1401,8 +1325,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103945508972823010"><img src="../assets/covers/2103945508972823010.jpg" width="400" alt="P(doom): Animating Estimates of Risk"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Molecular Orbitals and Chemical Bonds in 3D</strong><br><sub><a href="https://x.com/explorations_iq">@explorations_iq</a> · Education &amp; explainers</sub><br><sub>0:36 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103317768669921682">▶ Play</a> · <a href="https://x.com/explorations_iq/status/2103317768669921682">Original post</a></td>
-<td width="50%" valign="top"><strong>P(doom): Animating Estimates of Risk</strong><br><sub><a href="https://x.com/Ldataengineer">@Ldataengineer</a> · Education &amp; explainers</sub><br><sub>1:34 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103945508972823010">▶ Play</a> · <a href="https://x.com/Ldataengineer/status/2103945508972823010">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1411,7 +1333,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108505866626560200"><img src="../assets/covers/2108505866626560200.jpg" width="400" alt="A Narration-first ReAct Explainer"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An HTML Interactive Explainer about Connections</strong><br><sub><a href="https://x.com/Drake5112">@Drake5112</a> · Education &amp; explainers</sub><br><sub>0:10 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108391993609216508">▶ Play</a> · <a href="https://x.com/Drake5112/status/2108391993609216508">Original post</a></td>
 <td width="50%" valign="top"><strong>A Narration-first ReAct Explainer</strong><br><sub><a href="https://x.com/BX33666">@BX33666</a> · Education &amp; explainers</sub><br><sub>4:52 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108505866626560200">▶ Play</a> · <a href="https://x.com/BX33666/status/2108505866626560200">Original post</a></td>
 </tr>
 </tbody>
@@ -1432,7 +1353,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>MED13 Syndrome Explained in Layers</strong><br><sub><a href="https://x.com/eztati">@eztati</a> · Education &amp; explainers</sub><br><sub>2:42 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103202431224119500">▶ Play</a> · <a href="https://x.com/eztati/status/2103202431224119500">Original post</a></td>
-<td width="50%" valign="top"><strong>Population Proportions as Marbles</strong><br><sub><a href="https://x.com/rneayan">@rneayan</a> · Education &amp; explainers</sub><br><sub>0:59 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103400657856417829">▶ Play</a> · <a href="https://x.com/rneayan/status/2103400657856417829">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1441,7 +1361,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107715610121760984"><img src="../assets/covers/2107715610121760984.jpg" width="127" alt="A Four-minute Explainer about LLM Tokens"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>What Is Facilitation?</strong><br><sub><a href="https://x.com/HenrygSing">@HenrygSing</a> · Education &amp; explainers</sub><br><sub>3:00 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106206696146382891">▶ Play</a> · <a href="https://x.com/HenrygSing/status/2106206696146382891">Original post</a></td>
 <td width="50%" valign="top"><strong>A Four-minute Explainer about LLM Tokens</strong><br><sub><a href="https://x.com/linxiaobei888">@linxiaobei888</a> · Education &amp; explainers</sub><br><sub>4:21 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107715610121760984">▶ Play</a> · <a href="https://x.com/linxiaobei888/status/2107715610121760984">Original post</a></td>
 </tr>
 </tbody>
@@ -1462,7 +1381,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Agent Development Logs as Orbital Motion</strong><br><sub><a href="https://x.com/LotusDecoder">@LotusDecoder</a> · Education &amp; explainers</sub><br><sub>1:12 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103347517173985354">▶ Play</a> · <a href="https://x.com/LotusDecoder/status/2103347517173985354">Original post</a></td>
-<td width="50%" valign="top"><strong>A fifteen-second search-history timeline</strong><br><sub><a href="https://x.com/aigame_lab">@aigame_lab</a> · Education &amp; explainers</sub><br><sub>0:15 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104466394859593915">▶ Play</a> · <a href="https://x.com/aigame_lab/status/2104466394859593915">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1472,7 +1390,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Turning a Model-Speed Post into Motion Charts</strong><br><sub><a href="https://x.com/SimonasLTU1">@SimonasLTU1</a> · Education &amp; explainers</sub><br><sub>0:45 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111203055693893912">▶ Play</a> · <a href="https://x.com/SimonasLTU1/status/2111203055693893912">Original post</a></td>
-<td width="50%" valign="top"><strong>Zooming from an Earth hillside to the observable universe</strong><br><sub><a href="https://x.com/kgonia7">@kgonia7</a> · Education &amp; explainers</sub><br><sub>1:00 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103835848575746268">▶ Play</a> · <a href="https://x.com/kgonia7/status/2103835848575746268">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1492,7 +1409,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Five Facts in Animated Cards</strong><br><sub><a href="https://x.com/LukeElin">@LukeElin</a> · Education &amp; explainers</sub><br><sub>0:41 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109979155467305044">▶ Play</a> · <a href="https://x.com/LukeElin/status/2109979155467305044">Original post</a></td>
-<td width="50%" valign="top"><strong>Sphere Building Evolution Timeline</strong><br><sub><a href="https://x.com/RetropunkAI">@RetropunkAI</a> · Education &amp; explainers</sub><br><sub>1:00 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103237989065277590">▶ Play</a> · <a href="https://x.com/RetropunkAI/status/2103237989065277590">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1502,7 +1418,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Three minute history of AI</strong><br><sub><a href="https://x.com/shreyanshbuilds">@shreyanshbuilds</a> · Education &amp; explainers</sub><br><sub>2:57 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104196382404084075">▶ Play</a> · <a href="https://x.com/shreyanshbuilds/status/2104196382404084075">Original post</a></td>
-<td width="50%" valign="top"><strong>How a Coding Agent Works in 40 Seconds</strong><br><sub><a href="https://x.com/arthurkatcher">@arthurkatcher</a> · Education &amp; explainers</sub><br><sub>0:40 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104198927549604161">▶ Play</a> · <a href="https://x.com/arthurkatcher/status/2104198927549604161">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1531,7 +1446,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105558561602560448"><img src="../assets/covers/2105558561602560448.jpg" width="400" alt="Three Sacrifices: an animated chess puzzle"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Single Photon's Journey from Sun to Earth</strong><br><sub><a href="https://x.com/apoorvjain25">@apoorvjain25</a> · Education &amp; explainers</sub><br><sub>0:20 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104818940467945542">▶ Play</a> · <a href="https://x.com/apoorvjain25/status/2104818940467945542">Original post</a></td>
 <td width="50%" valign="top"><strong>Three Sacrifices: an animated chess puzzle</strong><br><sub><a href="https://x.com/TheAIObserverX">@TheAIObserverX</a> · Education &amp; explainers</sub><br><sub>0:30 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105558561602560448">▶ Play</a> · <a href="https://x.com/TheAIObserverX/status/2105558561602560448">Original post</a></td>
 </tr>
 </tbody>
@@ -1622,7 +1536,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>An Introduction to Cthulhu Mythos TRPGs</strong><br><sub><a href="https://x.com/gigabit_million">@gigabit_million</a> · Education &amp; explainers</sub><br><sub>1:16 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108183474968654242">▶ Play</a> · <a href="https://x.com/gigabit_million/status/2108183474968654242">Original post</a></td>
-<td width="50%" valign="top"><strong>A Browser 3D Explainer about QR Codes</strong><br><sub><a href="https://x.com/eyadnour">@eyadnour</a> · Education &amp; explainers</sub><br><sub>1:46 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108314868189172216">▶ Play</a> · <a href="https://x.com/eyadnour/status/2108314868189172216">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1631,7 +1544,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108506248341856721"><img src="../assets/covers/2108506248341856721.jpg" width="400" alt="Four Minutes of AI History"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A 3D Brake-pedal Fracture Explainer</strong><br><sub><a href="https://x.com/chang_">@chang_</a> · Education &amp; explainers</sub><br><sub>5:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108458503367200908">▶ Play</a> · <a href="https://x.com/chang_/status/2108458503367200908">Original post</a></td>
 <td width="50%" valign="top"><strong>Four Minutes of AI History</strong><br><sub><a href="https://x.com/Nuseti5">@Nuseti5</a> · Education &amp; explainers</sub><br><sub>4:20 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108506248341856721">▶ Play</a> · <a href="https://x.com/Nuseti5/status/2108506248341856721">Original post</a></td>
 </tr>
 </tbody>
@@ -1692,7 +1604,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Animated Rowing Lesson</strong><br><sub><a href="https://x.com/Bishal_Ramdam1">@Bishal_Ramdam1</a> · Education &amp; explainers</sub><br><sub>1:00 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103192634395361596">▶ Play</a> · <a href="https://x.com/Bishal_Ramdam1/status/2103192634395361596">Original post</a></td>
-<td width="50%" valign="top"><strong>A Token Bucket Rate Limiter in Motion</strong><br><sub><a href="https://x.com/ParkerRex">@ParkerRex</a> · Education &amp; explainers</sub><br><sub>0:18 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103206747846701462">▶ Play</a> · <a href="https://x.com/ParkerRex/status/2103206747846701462">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1732,7 +1643,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Visualizing a Karpathy Post</strong><br><sub><a href="https://x.com/fun000001">@fun000001</a> · Education &amp; explainers</sub><br><sub>3:42 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106220406382432518">▶ Play</a> · <a href="https://x.com/fun000001/status/2106220406382432518">Original post</a></td>
-<td width="50%" valign="top"><strong>Point Nemo: Data Animation about Earth's Most Isolated Location</strong><br><sub><a href="https://x.com/hariBuilds_">@hariBuilds_</a> · Education &amp; explainers</sub><br><sub>1:11 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106440528435007643">▶ Play</a> · <a href="https://x.com/hariBuilds_/status/2106440528435007643">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1781,7 +1691,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108194840899174633"><img src="../assets/covers/2108194840899174633.jpg" width="127" alt="From Blender Blocking to Watercolor Footage"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>AI History with HyperFrames and Three.js</strong><br><sub><a href="https://x.com/btcup99">@btcup99</a> · Education &amp; explainers</sub><br><sub>2:03 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108152460523311469">▶ Play</a> · <a href="https://x.com/btcup99/status/2108152460523311469">Original post</a></td>
 <td width="50%" valign="top"><strong>From Blender Blocking to Watercolor Footage</strong><br><sub><a href="https://x.com/Okibaru_youtube">@Okibaru_youtube</a> · Education &amp; explainers</sub><br><sub>0:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108194840899174633">▶ Play</a> · <a href="https://x.com/Okibaru_youtube/status/2108194840899174633">Original post</a></td>
 </tr>
 </tbody>
@@ -1882,7 +1791,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Animated Infographics about an Ethereum Basis Trade</strong><br><sub><a href="https://x.com/Dan_Kostecki">@Dan_Kostecki</a> · Education &amp; explainers</sub><br><sub>2:43 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103761581871964592">▶ Play</a> · <a href="https://x.com/Dan_Kostecki/status/2103761581871964592">Original post</a></td>
-<td width="50%" valign="top"><strong>From Fingerprint Ridges to Microscopic Structures</strong><br><sub><a href="https://x.com/CurieuxExplorer">@CurieuxExplorer</a> · Education &amp; explainers</sub><br><sub>2:31 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104108154506408141">▶ Play</a> · <a href="https://x.com/CurieuxExplorer/status/2104108154506408141">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1902,7 +1810,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Vehicles Morph along a Transportation Timeline</strong><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · Education &amp; explainers</sub><br><sub>1:52 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102732988262068440">▶ Play</a> · <a href="https://x.com/HarshithLucky3/status/2102732988262068440">Original post</a></td>
-<td width="50%" valign="top"><strong>From Early Humans to an Orange Mascot</strong><br><sub><a href="https://x.com/songkeys">@songkeys</a> · Education &amp; explainers</sub><br><sub>1:48 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102743212922384673">▶ Play</a> · <a href="https://x.com/songkeys/status/2102743212922384673">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1932,7 +1839,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Line-Drawn Film on Consciousness and Substrate</strong><br><sub><a href="https://x.com/RifeWithKaiju">@RifeWithKaiju</a> · Education &amp; explainers</sub><br><sub>2:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103170102107500792">▶ Play</a> · <a href="https://x.com/RifeWithKaiju/status/2103170102107500792">Original post</a></td>
-<td width="50%" valign="top"><strong>A Ball Through the Loss Landscape</strong><br><sub><a href="https://x.com/anirockshady">@anirockshady</a> · Education &amp; explainers</sub><br><sub>0:57 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103195903012032809">▶ Play</a> · <a href="https://x.com/anirockshady/status/2103195903012032809">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -2022,7 +1928,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>An Animated Brief History of Humankind</strong><br><sub><a href="https://x.com/Yelvlv930">@Yelvlv930</a> · Education &amp; explainers</sub><br><sub>2:26 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104691126129348710">▶ Play</a> · <a href="https://x.com/Yelvlv930/status/2104691126129348710">Original post</a></td>
-<td width="50%" valign="top"><strong>Brain Responses and Friendship Explainer</strong><br><sub><a href="https://x.com/CurieuxExplorer">@CurieuxExplorer</a> · Education &amp; explainers</sub><br><sub>1:01 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104801713840590917">▶ Play</a> · <a href="https://x.com/CurieuxExplorer/status/2104801713840590917">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -2031,7 +1936,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105941630885016018"><img src="../assets/covers/2105941630885016018.jpg" width="400" alt="Artificial Creativity in Long-Form Procedural Graphics"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>The Humanity Machine Coded World</strong><br><sub><a href="https://x.com/CurieuxExplorer">@CurieuxExplorer</a> · Education &amp; explainers</sub><br><sub>1:01 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104900418174320803">▶ Play</a> · <a href="https://x.com/CurieuxExplorer/status/2104900418174320803">Original post</a></td>
 <td width="50%" valign="top"><strong>Artificial Creativity in Long-Form Procedural Graphics</strong><br><sub><a href="https://x.com/IntuitMachine">@IntuitMachine</a> · Education &amp; explainers</sub><br><sub>34:19 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105941630885016018">▶ Play</a> · <a href="https://x.com/IntuitMachine/status/2105941630885016018">Original post</a></td>
 </tr>
 </tbody>

@@ -157,7 +157,7 @@
   },
   {
     "path": "05-prompt-libraries/awesome-ai-motion",
-    "summary": "2,129 个 AI 动效作品与提示词",
+    "summary": "去重后 1,634 个 AI 动效作品，70 条带提示词",
     "用途": "提示词库",
     "技术": "—",
     "licence": "脚本 MIT；提示词归作者",
@@ -170,7 +170,7 @@
   },
   {
     "path": "05-prompt-libraries/awesome-opus5-5-videos",
-    "summary": "703 条 Opus 视频提示词",
+    "summary": "去重后 118 条 Opus 视频提示词",
     "用途": "提示词库",
     "技术": "—",
     "licence": "MIT",
@@ -182,7 +182,7 @@
   },
   {
     "path": "05-prompt-libraries/awesome-claude-motion-graphics",
-    "summary": "304 个 Claude 动态图形案例",
+    "summary": "去重后 28 个 Claude 动态图形案例",
     "用途": "提示词库",
     "技术": "—",
     "licence": "MIT",
@@ -236,7 +236,7 @@
   },
   {
     "path": "05-prompt-libraries/motiongit-956",
-    "summary": "MotionGit 956 条待认领社区作品的完整提示词，带作者与原帖",
+    "summary": "MotionGit 912 条社区作品完整提示词，带作者与原帖（全库主提示词库）",
     "用途": "提示词库",
     "技术": "Three.js/Canvas/GSAP/Remotion 等",
     "licence": "提示词归原作者，仅私用",
@@ -346,7 +346,7 @@
   },
   {
     "path": "05-prompt-libraries/awesome-opus-5.5-video",
-    "summary": "Opus 5.5 视频作品合集，自报 2,489 作品 + 592 条双语提示词",
+    "summary": "Opus 5.5 视频作品索引，去重后 2,537 个作品，496 个链到外部提示词页",
     "用途": "提示词库",
     "技术": "—",
     "licence": "未声明（仅参考）",
@@ -360,7 +360,7 @@
   },
   {
     "path": "05-prompt-libraries/awesome-opus-5-5-motion-design",
-    "summary": "468 个动效视频，463 个带完整提示词（prompts/）",
+    "summary": "去重后 16 个动效视频带完整提示词（其余并入 motiongit-956）",
     "用途": "提示词库",
     "技术": "—",
     "licence": "NOASSERTION（仅参考）",
@@ -387,7 +387,7 @@
   },
   {
     "path": "05-prompt-libraries/opus-video-prompts",
-    "summary": "54 个代码渲染视频案例，提示词可直接复制",
+    "summary": "中文导读 + 35 个案例，13 份独立提示词",
     "用途": "提示词库",
     "技术": "—",
     "licence": "未声明（仅参考）",

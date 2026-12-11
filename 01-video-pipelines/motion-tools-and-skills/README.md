@@ -1,3 +1,5 @@
+> 去重说明（2026-12-11）：本合集里的 video-shotcraft、painted-animation、mg-styles-15 副本已删除，统一用本库独立文件夹：03-editing-recipes/video-shotcraft、02-effects/claude-animation-base、04-styles/mg-styles-15。
+
 # motion-tools-and-skills
 
 Tools, agent skills, prompts and starters for making motion graphics with AI agents (Claude Code).
@@ -35,7 +37,7 @@ Everything copied here keeps its upstream licence. Every folder has a `NOTES.md`
 | [`cinetic`](skills/cinetic/NOTES.md) | Launch, update and feature films from code (Remotion or HyperFrames): copy first, 466 devices, templates, licensed no-credit music, gates |
 | [`product-launch-motion`](skills/product-launch-motion/NOTES.md) | UI launch films in one morphing shape, never cut: springs, blur swaps, a cursor driving everything, music first, sub-frame blur; our tested spring kit |
 | [`saas-motion-video`](skills/saas-motion-video/NOTES.md) | Software promos with a gated playbook, 101 themes, 24 narrative transitions and a variety audit so no two films look alike |
-| [`video-shotcraft`](skills/video-shotcraft/NOTES.md) | Promo films in Remotion from 124 shot recipe cards with tuned components; the cards also work as timing specs for GSAP and HyperFrames (Remotion Company Licence needed for organisational use) |
+| [`video-shotcraft`](../../03-editing-recipes/video-shotcraft/) | Promo films in Remotion from 124 shot recipe cards with tuned components; the cards also work as timing specs for GSAP and HyperFrames (Remotion Company Licence needed for organisational use) |
 | [`motionmaxxing`](skills/motionmaxxing/NOTES.md) | Measured eases and ~150 rules from pro work, gates G0–G5; use G5 only on films without broadcast furniture |
 | [`html-demo`](skills/html-demo/NOTES.md) | A live app window that plays a product working, drawn in HTML from one clock; a crisp replacement for screen recordings |
 | [`kinetic-reel`](skills/kinetic-reel/NOTES.md) | Kinetic-typography reels and promos with three.js layers, a WebGL post pass and a synthesised beat-locked score |
@@ -62,7 +64,7 @@ Everything copied here keeps its upstream licence. Every folder has a `NOTES.md`
 
 | Skill | Makes |
 |---|---|
-| [`painted-animation`](skills/painted-animation/NOTES.md) | Hand-painted watercolour cartoons, music and lyric videos (p5.brush); includes the best animation guide in the survey |
+| [`painted-animation`](../../02-effects/claude-animation-base/) | Hand-painted watercolour cartoons, music and lyric videos (p5.brush); includes the best animation guide in the survey |
 | [`motion-graphics-music-video`](skills/motion-graphics-music-video/NOTES.md) | Full music videos from a song: plan, generated characters on green, p5 motion graphics, SFX and VFX (Fal.ai key; VFX on macOS) |
 | [`lemo-opuscar`](skills/lemo-opuscar/NOTES.md) | Short films in any of 51 film styles, made entirely in code, including Evidence Films from real data; turn a style into a house style |
 
@@ -186,7 +188,7 @@ Beat detection, cut detection, green-screen keying, SFX mixing and a synth score
 
 - [`tidewater-webgpu-fx/`](starters/tidewater-webgpu-fx/NOTES.md): FFT ocean, physical sky, caustics, lens flare, motion blur and a full post chain in raw WebGPU/WGSL, with headless capture.
 - [`pdoom-video-engine/`](starters/pdoom-video-engine/NOTES.md): a three.js engine for audio-driven films with adaptive per-tile motion blur, true 4K from a 1080p layout and an HDR post chain.
-- [`mg-styles-15/`](starters/mg-styles-15/NOTES.md): 15 motion-design films with full source, a `renderAt(t)` render harness and the mgaudio soundtrack toolkit.
+- [`mg-styles-15/`](../../04-styles/mg-styles-15/): 15 motion-design films with full source, a `renderAt(t)` render harness and the mgaudio soundtrack toolkit.
 - [`papermotion/`](starters/papermotion/NOTES.md): a paper-cutout film engine with rigs, physics and simulation-driven sound, plus its skill.
 - [`dioramas/`](starters/dioramas/NOTES.md): cinematic 3D pages with volumetric light, reflections and an AgX post stack.
   - Image → 3D assets through fal (Nano Banana 2 → Meshy 7.1).
@@ -203,7 +205,7 @@ Beat detection, cut detection, green-screen keying, SFX mixing and a synth score
 ## [`prompts/`](prompts/README.md) — prompts and briefs
 
 - [`film-styles/`](prompts/film-styles/README.md): 51 film-style prompts in one reusable 11-section schema (satellite briefing, archive light table, Swiss motion, data storytelling, isometric infographic, dark keynote, spy titles, glass product, ukiyo-e…).
-- [`starters/mg-styles-15/prompts/`](starters/mg-styles-15/prompts/): 15 motion-design style prompts with the source of every film they made, a template for new styles and an AI-jury review rubric.
+- [`starters/mg-styles-15/prompts/`](../../04-styles/mg-styles-15/): 15 motion-design style prompts with the source of every film they made, a template for new styles and an AI-jury review rubric.
 - [`video-prompts/`](prompts/video-prompts/): 64 + 40 curated motion-design prompts and cases from two large collections of Opus 5.5 videos.
 
 ## [`docs/`](docs/README.md) — guides and research

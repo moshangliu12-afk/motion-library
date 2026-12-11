@@ -11,8 +11,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103273003555402193"><img src="../assets/covers/2103273003555402193.jpg" width="225" alt="One shape, a seamless UI morph loop"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A 15-second motion design showreel</strong><br><sub><a href="https://x.com/stephanlivera">@stephanlivera</a> · Motion design</sub><br><sub>0:15 · Bookmarks 11,692</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103315922098470926">▶ Play</a> · <a href="https://x.com/stephanlivera/status/2103315922098470926">Original post</a></td>
-<td width="50%" valign="top"><strong>One shape, a seamless UI morph loop</strong><br><sub><a href="https://x.com/twoclipping">@twoclipping</a> · Motion design</sub><br><sub>0:14 · Bookmarks 19,303</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103273003555402193">▶ Play</a> · <a href="https://x.com/twoclipping/status/2103273003555402193">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -21,8 +19,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104674464868762046"><img src="../assets/covers/2104674464868762046.jpg" width="225" alt="A Product-Motion Template in One Continuous Take"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Fifteen-Second Motion Design Reel</strong><br><sub><a href="https://x.com/ajith_io">@ajith_io</a> · Motion design</sub><br><sub>0:15 · Bookmarks 4,403 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103449416325890146">▶ Play</a> · <a href="https://x.com/ajith_io/status/2103449416325890146">Original post</a></td>
-<td width="50%" valign="top"><strong>A Product-Motion Template in One Continuous Take</strong><br><sub><a href="https://x.com/twoclipping">@twoclipping</a> · Motion design</sub><br><sub>0:22 · Bookmarks 1,019 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104674464868762046">▶ Play</a> · <a href="https://x.com/twoclipping/status/2104674464868762046">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -32,7 +28,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>What Day Is It?</strong><br><sub><a href="https://x.com/nokonoko_1203">@nokonoko_1203</a> · Motion design</sub><br><sub>0:30 · Bookmarks 902 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105922366190784915">▶ Play</a> · <a href="https://x.com/nokonoko_1203/status/2105922366190784915">Original post</a></td>
-<td width="50%" valign="top"><strong>Leon’s 15-second motion design reel</strong><br><sub><a href="https://x.com/leonabboud">@leonabboud</a> · Motion design</sub><br><sub>0:15 · Bookmarks 642</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103576084499358051">▶ Play</a> · <a href="https://x.com/leonabboud/status/2103576084499358051">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -41,7 +36,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2113248976984068329"><img src="../assets/covers/2113248976984068329.jpg" width="400" alt="A Minecraft Treasure Route Map"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>What it feels like to be you</strong><br><sub><a href="https://x.com/goodside">@goodside</a> · Motion design</sub><br><sub>0:30 · Bookmarks 638</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102876925102555526">▶ Play</a> · <a href="https://x.com/goodside/status/2102876925102555526">Original post</a></td>
 <td width="50%" valign="top"><strong>A Minecraft Treasure Route Map</strong><br><sub><a href="https://x.com/sethfowIer">@sethfowIer</a> · Motion design</sub><br><sub>0:19 · Bookmarks 325 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2113248976984068329">▶ Play</a> · <a href="https://x.com/sethfowIer/status/2113248976984068329">Original post</a></td>
 </tr>
 </tbody>
@@ -71,8 +65,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105302007896797351"><img src="../assets/covers/2105302007896797351.jpg" width="400" alt="Bouncing Spheres Light Up a 3D Music Machine"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Unbranded and branded motion design variants</strong><br><sub><a href="https://x.com/lukasersil">@lukasersil</a> · Motion design</sub><br><sub>0:15 · Bookmarks 98</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103742861971726495">▶ Play</a> · <a href="https://x.com/lukasersil/status/2103742861971726495">Original post</a></td>
-<td width="50%" valign="top"><strong>Bouncing Spheres Light Up a 3D Music Machine</strong><br><sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · Motion design</sub><br><sub>0:59 · Bookmarks 75 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105302007896797351">▶ Play</a> · <a href="https://x.com/Gorden_Sun/status/2105302007896797351">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -82,7 +74,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>90 seconds of motion design and original piano</strong><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · Motion design</sub><br><sub>1:30 · Bookmarks 70</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103557735086428547">▶ Play</a> · <a href="https://x.com/kloss_xyz/status/2103557735086428547">Original post</a></td>
-<td width="50%" valign="top"><strong>A Type Film from Colorful Requests to IS IT SAFE</strong><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · Motion design</sub><br><sub>2:34 · Bookmarks 39 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103664956482941143">▶ Play</a> · <a href="https://x.com/kloss_xyz/status/2103664956482941143">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -91,8 +82,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105917770907156748"><img src="../assets/covers/2105917770907156748.jpg" width="400" alt="A thirty-second motion answer to the day of the week"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A poster breaks out of its own frame</strong><br><sub><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · Motion design</sub><br><sub>0:30 · Bookmarks 16</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103502614134718609">▶ Play</a> · <a href="https://x.com/pankajkumar_dev/status/2103502614134718609">Original post</a></td>
-<td width="50%" valign="top"><strong>A thirty-second motion answer to the day of the week</strong><br><sub><a href="https://x.com/tankazunori0914">@tankazunori0914</a> · Motion design</sub><br><sub>0:30 · Bookmarks 16</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105917770907156748">▶ Play</a> · <a href="https://x.com/tankazunori0914/status/2105917770907156748">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -101,8 +90,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105671467962950000"><img src="../assets/covers/2105671467962950000.jpg" width="400" alt="The Future Is Here: High-Contrast Type in Motion"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>One Shape, a Fourteen-Second UI Loop</strong><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · Motion design</sub><br><sub>0:14 · Bookmarks 15 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108242454105251921">▶ Play</a> · <a href="https://x.com/flxrnc/status/2108242454105251921">Original post</a></td>
-<td width="50%" valign="top"><strong>The Future Is Here: High-Contrast Type in Motion</strong><br><sub><a href="https://x.com/renmu2017">@renmu2017</a> · Motion design</sub><br><sub>1:02 · Bookmarks 15 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105671467962950000">▶ Play</a> · <a href="https://x.com/renmu2017/status/2105671467962950000">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -111,8 +98,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104191375809954126"><img src="../assets/covers/2104191375809954126.jpg" width="180" alt="One Beat Track Connecting Eight UI States"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>One Line Becomes a Motion Design Reel</strong><br><sub><a href="https://x.com/heyiamnick">@heyiamnick</a> · Motion design</sub><br><sub>0:30 · Bookmarks 15 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109174851412119558">▶ Play</a> · <a href="https://x.com/heyiamnick/status/2109174851412119558">Original post</a></td>
-<td width="50%" valign="top"><strong>One Beat Track Connecting Eight UI States</strong><br><sub><a href="https://x.com/diamai_">@diamai_</a> · Motion design</sub><br><sub>0:30 · Bookmarks 14 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104191375809954126">▶ Play</a> · <a href="https://x.com/diamai_/status/2104191375809954126">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -132,7 +117,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Market Themes in Fifteen Seconds of Motion</strong><br><sub><a href="https://x.com/thomasrice_au">@thomasrice_au</a> · Motion design</sub><br><sub>0:15 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103779928932257876">▶ Play</a> · <a href="https://x.com/thomasrice_au/status/2103779928932257876">Original post</a></td>
-<td width="50%" valign="top"><strong>A Vertical Reel of Liquid Type and Reflective Materials</strong><br><sub><a href="https://x.com/ndhabarde11">@ndhabarde11</a> · Motion design</sub><br><sub>0:15 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103832593355686104">▶ Play</a> · <a href="https://x.com/ndhabarde11/status/2103832593355686104">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -141,8 +125,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103456358125457691"><img src="../assets/covers/2103456358125457691.jpg" width="225" alt="One Control Morphs between a Player and Tabs"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Fifteen second motion design demo</strong><br><sub><a href="https://x.com/TheViableEdge">@TheViableEdge</a> · Motion design</sub><br><sub>0:15 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104207707980869918">▶ Play</a> · <a href="https://x.com/TheViableEdge/status/2104207707980869918">Original post</a></td>
-<td width="50%" valign="top"><strong>One Control Morphs between a Player and Tabs</strong><br><sub><a href="https://x.com/sanjeevn72">@sanjeevn72</a> · Motion design</sub><br><sub>0:14 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103456358125457691">▶ Play</a> · <a href="https://x.com/sanjeevn72/status/2103456358125457691">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -152,7 +134,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Serif Typeface in Motion</strong><br><sub><a href="https://x.com/maxescu">@maxescu</a> · Motion design</sub><br><sub>0:30 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2112190348982190390">▶ Play</a> · <a href="https://x.com/maxescu/status/2112190348982190390">Original post</a></td>
-<td width="50%" valign="top"><strong>Words Build a Stage</strong><br><sub><a href="https://x.com/Gdgtify">@Gdgtify</a> · Motion design</sub><br><sub>0:20 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103458245213929495">▶ Play</a> · <a href="https://x.com/Gdgtify/status/2103458245213929495">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -161,8 +142,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103424960211644662"><img src="../assets/covers/2103424960211644662.jpg" width="400" alt="Motion Graphics Unfolding from a Point"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Typography in a Magnetic Field</strong><br><sub><a href="https://x.com/Gdgtify">@Gdgtify</a> · Motion design</sub><br><sub>0:20 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105570411870130294">▶ Play</a> · <a href="https://x.com/Gdgtify/status/2105570411870130294">Original post</a></td>
-<td width="50%" valign="top"><strong>Motion Graphics Unfolding from a Point</strong><br><sub><a href="https://x.com/enhanced_jp">@enhanced_jp</a> · Motion design</sub><br><sub>0:15 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103424960211644662">▶ Play</a> · <a href="https://x.com/enhanced_jp/status/2103424960211644662">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -171,8 +150,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105921281673904308"><img src="../assets/covers/2105921281673904308.jpg" width="400" alt="Fractals, Geometry and Cartoon Drummers"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Escape the Orbit</strong><br><sub><a href="https://x.com/Gdgtify">@Gdgtify</a> · Motion design</sub><br><sub>0:20 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105669567036989608">▶ Play</a> · <a href="https://x.com/Gdgtify/status/2105669567036989608">Original post</a></td>
-<td width="50%" valign="top"><strong>Fractals, Geometry and Cartoon Drummers</strong><br><sub><a href="https://x.com/generussai">@generussai</a> · Motion design</sub><br><sub>1:03 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105921281673904308">▶ Play</a> · <a href="https://x.com/generussai/status/2105921281673904308">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -181,8 +158,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104912803786375645"><img src="../assets/covers/2104912803786375645.jpg" width="400" alt="A Showreel of Dots, Grids and Bilingual Type"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Thirty-Second Reel of Type, Geometry and Camera Moves</strong><br><sub><a href="https://x.com/essjaykay755">@essjaykay755</a> · Motion design</sub><br><sub>0:30 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103446726245847163">▶ Play</a> · <a href="https://x.com/essjaykay755/status/2103446726245847163">Original post</a></td>
-<td width="50%" valign="top"><strong>A Showreel of Dots, Grids and Bilingual Type</strong><br><sub><a href="https://x.com/Ai9app">@Ai9app</a> · Motion design</sub><br><sub>0:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104912803786375645">▶ Play</a> · <a href="https://x.com/Ai9app/status/2104912803786375645">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -191,8 +166,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107906341243081068"><img src="../assets/covers/2107906341243081068.jpg" width="400" alt="A Bouncing Dot Becomes a Search Bar"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Metallic Fractal Growing to the Beat</strong><br><sub><a href="https://x.com/Xanares">@Xanares</a> · Motion design</sub><br><sub>0:37 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105770390924738984">▶ Play</a> · <a href="https://x.com/Xanares/status/2105770390924738984">Original post</a></td>
-<td width="50%" valign="top"><strong>A Bouncing Dot Becomes a Search Bar</strong><br><sub><a href="https://x.com/cgclick">@cgclick</a> · Motion design</sub><br><sub>0:06 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107906341243081068">▶ Play</a> · <a href="https://x.com/cgclick/status/2107906341243081068">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -221,7 +194,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107367735466573937"><img src="../assets/covers/2107367735466573937.jpg" width="400" alt="Showtime: a motion-design skill sample"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Show Me Your Mind</strong><br><sub><a href="https://x.com/argbeknwn">@argbeknwn</a> · Motion design</sub><br><sub>0:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106734468715466818">▶ Play</a> · <a href="https://x.com/argbeknwn/status/2106734468715466818">Original post</a></td>
 <td width="50%" valign="top"><strong>Showtime: a motion-design skill sample</strong><br><sub><a href="https://x.com/FavioVaz">@FavioVaz</a> · Motion design</sub><br><sub>0:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107367735466573937">▶ Play</a> · <a href="https://x.com/FavioVaz/status/2107367735466573937">Original post</a></td>
 </tr>
 </tbody>
@@ -252,7 +224,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Dot Becomes a Glitch-Type Showreel</strong><br><sub><a href="https://x.com/ravenblaze99">@ravenblaze99</a> · Motion design</sub><br><sub>0:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111129754254680272">▶ Play</a> · <a href="https://x.com/ravenblaze99/status/2111129754254680272">Original post</a></td>
-<td width="50%" valign="top"><strong>A Fifteen-Second Showreel of Easing Type and Charts</strong><br><sub><a href="https://x.com/jasonzhou1993">@jasonzhou1993</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103663364958515541">▶ Play</a> · <a href="https://x.com/jasonzhou1993/status/2103663364958515541">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -261,8 +232,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103677865439232174"><img src="../assets/covers/2103677865439232174.jpg" width="400" alt="Introducing a Deer Scarer through Type and Color Fields"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Type and Particles in Claude's Self-Introduction</strong><br><sub><a href="https://x.com/tanabe_fragm">@tanabe_fragm</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103802156675706979">▶ Play</a> · <a href="https://x.com/tanabe_fragm/status/2103802156675706979">Original post</a></td>
-<td width="50%" valign="top"><strong>Introducing a Deer Scarer through Type and Color Fields</strong><br><sub><a href="https://x.com/mizugame_22">@mizugame_22</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103677865439232174">▶ Play</a> · <a href="https://x.com/mizugame_22/status/2103677865439232174">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -271,8 +240,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103878567540961335"><img src="../assets/covers/2103878567540961335.jpg" width="400" alt="A Black, White, Pink and Yellow Motion Showreel"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Introducing Opus with Dimensional Bold Type</strong><br><sub><a href="https://x.com/souravbhar871">@souravbhar871</a> · Motion design</sub><br><sub>0:10 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103711849703477361">▶ Play</a> · <a href="https://x.com/souravbhar871/status/2103711849703477361">Original post</a></td>
-<td width="50%" valign="top"><strong>A Black, White, Pink and Yellow Motion Showreel</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · Motion design</sub><br><sub>0:19 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103878567540961335">▶ Play</a> · <a href="https://x.com/aichrislee/status/2103878567540961335">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -281,8 +248,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103418664854622583"><img src="../assets/covers/2103418664854622583.jpg" width="225" alt="A Motion Study in Split and Offset Letterforms"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Korean Studio Intro in Oscilloscope Graphics</strong><br><sub><a href="https://x.com/rneayan">@rneayan</a> · Motion design</sub><br><sub>0:40 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103401461837406275">▶ Play</a> · <a href="https://x.com/rneayan/status/2103401461837406275">Original post</a></td>
-<td width="50%" valign="top"><strong>A Motion Study in Split and Offset Letterforms</strong><br><sub><a href="https://x.com/zheke">@zheke</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103418664854622583">▶ Play</a> · <a href="https://x.com/zheke/status/2103418664854622583">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -291,7 +256,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103484692997804334"><img src="../assets/covers/2103484692997804334.jpg" width="400" alt="MOTION Titles and Animated Data"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Eighty-Second Mosaic Film of Flying Tiles</strong><br><sub><a href="https://x.com/nischalsharma_">@nischalsharma_</a> · Motion design</sub><br><sub>1:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103481227005341943">▶ Play</a> · <a href="https://x.com/nischalsharma_/status/2103481227005341943">Original post</a></td>
 <td width="50%" valign="top"><strong>MOTION Titles and Animated Data</strong><br><sub><a href="https://x.com/MatoToushi">@MatoToushi</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103484692997804334">▶ Play</a> · <a href="https://x.com/MatoToushi/status/2103484692997804334">Original post</a></td>
 </tr>
 </tbody>
@@ -302,7 +266,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Résumé Reel in Kinetic Type and Data</strong><br><sub><a href="https://x.com/vedolos">@vedolos</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103520155640938565">▶ Play</a> · <a href="https://x.com/vedolos/status/2103520155640938565">Original post</a></td>
-<td width="50%" valign="top"><strong>THINGS and Flowing Letterforms</strong><br><sub><a href="https://x.com/ghinaiya_nirmal">@ghinaiya_nirmal</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103540656182308943">▶ Play</a> · <a href="https://x.com/ghinaiya_nirmal/status/2103540656182308943">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -311,8 +274,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103569170075975986"><img src="../assets/covers/2103569170075975986.jpg" width="400" alt="A Personal Promo in Pages and Bold Type"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Psychedelic Motion in Iridescent Forms and Rings</strong><br><sub><a href="https://x.com/monokern">@monokern</a> · Motion design</sub><br><sub>0:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103563538828832979">▶ Play</a> · <a href="https://x.com/monokern/status/2103563538828832979">Original post</a></td>
-<td width="50%" valign="top"><strong>A Personal Promo in Pages and Bold Type</strong><br><sub><a href="https://x.com/slvDev">@slvDev</a> · Motion design</sub><br><sub>0:18 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103569170075975986">▶ Play</a> · <a href="https://x.com/slvDev/status/2103569170075975986">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -321,7 +282,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103627106240602357"><img src="../assets/covers/2103627106240602357.jpg" width="126" alt="Vertical Keyframe and Geometry Reel"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Opus Introduces Itself in Type and Curves</strong><br><sub><a href="https://x.com/1littlecoder">@1littlecoder</a> · Motion design</sub><br><sub>0:10 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103587706999914649">▶ Play</a> · <a href="https://x.com/1littlecoder/status/2103587706999914649">Original post</a></td>
 <td width="50%" valign="top"><strong>Vertical Keyframe and Geometry Reel</strong><br><sub><a href="https://x.com/lemcosmos">@lemcosmos</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103627106240602357">▶ Play</a> · <a href="https://x.com/lemcosmos/status/2103627106240602357">Original post</a></td>
 </tr>
 </tbody>
@@ -331,7 +291,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104473700800069805"><img src="../assets/covers/2104473700800069805.jpg" width="400" alt="Thirty Seconds of Shapes and Bold Type"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Intent and Curves Motion Reel</strong><br><sub><a href="https://x.com/codeSTACKr">@codeSTACKr</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103656229717328129">▶ Play</a> · <a href="https://x.com/codeSTACKr/status/2103656229717328129">Original post</a></td>
 <td width="50%" valign="top"><strong>Thirty Seconds of Shapes and Bold Type</strong><br><sub><a href="https://x.com/penny777">@penny777</a> · Motion design</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104473700800069805">▶ Play</a> · <a href="https://x.com/penny777/status/2104473700800069805">Original post</a></td>
 </tr>
 </tbody>
@@ -342,7 +301,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Rainy Halloween Pixel-Art Loop</strong><br><sub><a href="https://x.com/zer0point_eth">@zer0point_eth</a> · Motion design</sub><br><sub>0:13 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2116832762912973220">▶ Play</a> · <a href="https://x.com/zer0point_eth/status/2116832762912973220">Original post</a></td>
-<td width="50%" valign="top"><strong>MAKE IT MOVE: Fifteen Seconds from Type to Depth</strong><br><sub><a href="https://x.com/heypearlai">@heypearlai</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119903760529113116">▶ Play</a> · <a href="https://x.com/heypearlai/status/2119903760529113116">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -362,7 +320,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>An Orange Dot Connects the Film</strong><br><sub><a href="https://x.com/uxmiles">@uxmiles</a> · Motion design</sub><br><sub>0:15 · Bookmarks 4,720 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104618175803609305">▶ Play</a> · <a href="https://x.com/uxmiles/status/2104618175803609305">Original post</a></td>
-<td width="50%" valign="top"><strong>Opus visual design test</strong><br><sub><a href="https://x.com/other__reality">@other__reality</a> · Motion design</sub><br><sub>2:37 · Bookmarks 4,192 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102514581684052169">▶ Play</a> · <a href="https://x.com/other__reality/status/2102514581684052169">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -371,7 +328,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103403361022419005"><img src="../assets/covers/2103403361022419005.jpg" width="400" alt="A Fifteen-Second Motion Reel Organized by Beats"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Opus 5.5 animation demo</strong><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · Motion design</sub><br><sub>0:32 · Bookmarks 4,153 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102436464323661880">▶ Play</a> · <a href="https://x.com/devteamdrew/status/2102436464323661880">Original post</a></td>
 <td width="50%" valign="top"><strong>A Fifteen-Second Motion Reel Organized by Beats</strong><br><sub><a href="https://x.com/aiehon_aya">@aiehon_aya</a> · Motion design</sub><br><sub>0:15 · Bookmarks 3,729 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103403361022419005">▶ Play</a> · <a href="https://x.com/aiehon_aya/status/2103403361022419005">Original post</a></td>
 </tr>
 </tbody>
@@ -411,7 +367,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102572941699354900"><img src="../assets/covers/2102572941699354900.jpg" width="127" alt="An Imagined Short-Video Feed"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Game Card-Draw Animation</strong><br><sub><a href="https://x.com/op7418">@op7418</a> · Motion design</sub><br><sub>0:18 · Bookmarks 1,621 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104085484347818226">▶ Play</a> · <a href="https://x.com/op7418/status/2104085484347818226">Original post</a></td>
 <td width="50%" valign="top"><strong>An Imagined Short-Video Feed</strong><br><sub><a href="https://x.com/pleometric">@pleometric</a> · Motion design</sub><br><sub>0:47 · Bookmarks 1,318 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102572941699354900">▶ Play</a> · <a href="https://x.com/pleometric/status/2102572941699354900">Original post</a></td>
 </tr>
 </tbody>
@@ -451,7 +406,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110010240825737683"><img src="../assets/covers/2110010240825737683.jpg" width="400" alt="A Blue Ball, Rings and Hot-Air Balloons"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Frame drawn JavaScript animation</strong><br><sub><a href="https://x.com/strawhatsu4">@strawhatsu4</a> · Motion design</sub><br><sub>0:14 · Bookmarks 695 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102457111787745405">▶ Play</a> · <a href="https://x.com/strawhatsu4/status/2102457111787745405">Original post</a></td>
 <td width="50%" valign="top"><strong>A Blue Ball, Rings and Hot-Air Balloons</strong><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · Motion design</sub><br><sub>0:28 · Bookmarks 663 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110010240825737683">▶ Play</a> · <a href="https://x.com/kevin_t_ngo/status/2110010240825737683">Original post</a></td>
 </tr>
 </tbody>
@@ -512,7 +466,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>3D Recap of a Coding Session</strong><br><sub><a href="https://x.com/shneural">@shneural</a> · Motion design</sub><br><sub>0:56 · Bookmarks 391 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103472385563459833">▶ Play</a> · <a href="https://x.com/shneural/status/2103472385563459833">Original post</a></td>
-<td width="50%" valign="top"><strong>1990s-Style Audiovisual Demo</strong><br><sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · Motion design</sub><br><sub>6:23 · Bookmarks 358 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102919394775220530">▶ Play</a> · <a href="https://x.com/gandamu_ml/status/2102919394775220530">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -521,8 +474,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103288413969621231"><img src="../assets/covers/2103288413969621231.jpg" width="400" alt="Ink Painting Unfolding on Rice Paper"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>One-Prompt Sand Animation</strong><br><sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · Motion design</sub><br><sub>2:00 · Bookmarks 355 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102592355165782312">▶ Play</a> · <a href="https://x.com/Michaelzsguo/status/2102592355165782312">Original post</a></td>
-<td width="50%" valign="top"><strong>Ink Painting Unfolding on Rice Paper</strong><br><sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · Motion design</sub><br><sub>0:39 · Bookmarks 347 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103288413969621231">▶ Play</a> · <a href="https://x.com/AxtonLiu/status/2103288413969621231">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -532,7 +483,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>AndrewOnXYZ: Pending Work</strong><br><sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · Motion design</sub><br><sub>1:58 · Bookmarks 339 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102128068693266453">▶ Play</a> · <a href="https://x.com/AndrewOnXYZ/status/2102128068693266453">Original post</a></td>
-<td width="50%" valign="top"><strong>From Circles to a Flock</strong><br><sub><a href="https://x.com/HBCoop_">@HBCoop_</a> · Motion design</sub><br><sub>0:29 · Bookmarks 278 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107139305324122491">▶ Play</a> · <a href="https://x.com/HBCoop_/status/2107139305324122491">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -581,8 +531,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102788371114246177"><img src="../assets/covers/2102788371114246177.jpg" width="400" alt="Training Montage of an AI Model"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>From a Prompt to an Orange Filmstrip</strong><br><sub><a href="https://x.com/notdwd">@notdwd</a> · Motion design</sub><br><sub>0:12 · Bookmarks 217 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105031774904766641">▶ Play</a> · <a href="https://x.com/notdwd/status/2105031774904766641">Original post</a></td>
-<td width="50%" valign="top"><strong>Training Montage of an AI Model</strong><br><sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · Motion design</sub><br><sub>0:30 · Bookmarks 195 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102788371114246177">▶ Play</a> · <a href="https://x.com/ishuagra02/status/2102788371114246177">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -632,7 +580,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Code Recreation of a Reference Film's Rhythm</strong><br><sub><a href="https://x.com/leo_xiaolei">@leo_xiaolei</a> · Motion design</sub><br><sub>0:28 · Bookmarks 140 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102724347446305104">▶ Play</a> · <a href="https://x.com/leo_xiaolei/status/2102724347446305104">Original post</a></td>
-<td width="50%" valign="top"><strong>Design / Weight</strong><br><sub><a href="https://x.com/tequilafunks">@tequilafunks</a> · Motion design</sub><br><sub>0:15 · Bookmarks 108 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103528644828127728">▶ Play</a> · <a href="https://x.com/tequilafunks/status/2103528644828127728">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -692,7 +639,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Stop-Motion from Excel Shapes</strong><br><sub><a href="https://x.com/aicreataro">@aicreataro</a> · Motion design</sub><br><sub>1:01 · Bookmarks 61 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109892378383540394">▶ Play</a> · <a href="https://x.com/aicreataro/status/2109892378383540394">Original post</a></td>
-<td width="50%" valign="top"><strong>A Single-Prompt HyperFrames Motion Test</strong><br><sub><a href="https://x.com/leandroriviello">@leandroriviello</a> · Motion design</sub><br><sub>0:14 · Bookmarks 52 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104728379798827135">▶ Play</a> · <a href="https://x.com/leandroriviello/status/2104728379798827135">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -732,7 +678,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Teaser of Pixel Type and Luminous Marks</strong><br><sub><a href="https://x.com/jgarcelan">@jgarcelan</a> · Motion design</sub><br><sub>0:08 · Bookmarks 38 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103797521612996910">▶ Play</a> · <a href="https://x.com/jgarcelan/status/2103797521612996910">Original post</a></td>
-<td width="50%" valign="top"><strong>Motion: Geometry, Particles and Type</strong><br><sub><a href="https://x.com/RaphaelAubryy">@RaphaelAubryy</a> · Motion design</sub><br><sub>0:15 · Bookmarks 35 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103416909857190360">▶ Play</a> · <a href="https://x.com/RaphaelAubryy/status/2103416909857190360">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -751,8 +696,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103247490237825416"><img src="../assets/covers/2103247490237825416.jpg" width="400" alt="Local Session History Becomes Animation"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Code Animation of an Ant Colony</strong><br><sub><a href="https://x.com/hanifproduktif">@hanifproduktif</a> · Motion design</sub><br><sub>0:32 · Bookmarks 31 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102742924148830211">▶ Play</a> · <a href="https://x.com/hanifproduktif/status/2102742924148830211">Original post</a></td>
-<td width="50%" valign="top"><strong>Local Session History Becomes Animation</strong><br><sub><a href="https://x.com/jake11moran">@jake11moran</a> · Motion design</sub><br><sub>0:53 · Bookmarks 29 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103247490237825416">▶ Play</a> · <a href="https://x.com/jake11moran/status/2103247490237825416">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -761,7 +704,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109056620831649927"><img src="../assets/covers/2109056620831649927.jpg" width="400" alt="SwiftUI Thinking-Text Animations"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Fifteen-Second Typography Film about Purchasing Power</strong><br><sub><a href="https://x.com/cboyack">@cboyack</a> · Motion design</sub><br><sub>0:15 · Bookmarks 27 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103617085402407181">▶ Play</a> · <a href="https://x.com/cboyack/status/2103617085402407181">Original post</a></td>
 <td width="50%" valign="top"><strong>SwiftUI Thinking-Text Animations</strong><br><sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · Motion design</sub><br><sub>2:16 · Bookmarks 26 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109056620831649927">▶ Play</a> · <a href="https://x.com/amos_gyamfi/status/2109056620831649927">Original post</a></td>
 </tr>
 </tbody>
@@ -771,7 +713,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105711844090429564"><img src="../assets/covers/2105711844090429564.jpg" width="400" alt="A Mosaic Portrait of the Claude Family"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Rust Frames on a Beat Grid</strong><br><sub><a href="https://x.com/BuildFastWithAI">@BuildFastWithAI</a> · Motion design</sub><br><sub>0:30 · Bookmarks 22 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108403445304844291">▶ Play</a> · <a href="https://x.com/BuildFastWithAI/status/2108403445304844291">Original post</a></td>
 <td width="50%" valign="top"><strong>A Mosaic Portrait of the Claude Family</strong><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · Motion design</sub><br><sub>0:17 · Bookmarks 19 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105711844090429564">▶ Play</a> · <a href="https://x.com/devteamdrew/status/2105711844090429564">Original post</a></td>
 </tr>
 </tbody>
@@ -811,7 +752,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107484860717973791"><img src="../assets/covers/2107484860717973791.jpg" width="400" alt="A Roblox magical-effects refinement"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Python cubes, variable type and synchronized notes</strong><br><sub><a href="https://x.com/Dannnnnok">@Dannnnnok</a> · Motion design</sub><br><sub>0:20 · Bookmarks 9</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103846630088716687">▶ Play</a> · <a href="https://x.com/Dannnnnok/status/2103846630088716687">Original post</a></td>
 <td width="50%" valign="top"><strong>A Roblox magical-effects refinement</strong><br><sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · Motion design</sub><br><sub>0:06 · Bookmarks 9 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107484860717973791">▶ Play</a> · <a href="https://x.com/JohnKlerAI/status/2107484860717973791">Original post</a></td>
 </tr>
 </tbody>
@@ -862,7 +802,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Liquid Glass and Kinetic Web Type</strong><br><sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · Motion design</sub><br><sub>0:50 · Bookmarks 4 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105367456025874553">▶ Play</a> · <a href="https://x.com/Aurelien_Gz/status/2105367456025874553">Original post</a></td>
-<td width="50%" valign="top"><strong>A one-pass HyperFrames remake with voice</strong><br><sub><a href="https://x.com/justinbuilds">@justinbuilds</a> · Motion design</sub><br><sub>0:22 · Bookmarks 4</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107655437969412401">▶ Play</a> · <a href="https://x.com/justinbuilds/status/2107655437969412401">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -871,7 +810,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109232824838467652"><img src="../assets/covers/2109232824838467652.jpg" width="180" alt="Card Entrance Animation and Easing Corrections"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A DesignLoop, HyperFrames and voice experiment</strong><br><sub><a href="https://x.com/vince_builds">@vince_builds</a> · Motion design</sub><br><sub>0:56 · Bookmarks 4</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104257989100355650">▶ Play</a> · <a href="https://x.com/vince_builds/status/2104257989100355650">Original post</a></td>
 <td width="50%" valign="top"><strong>Card Entrance Animation and Easing Corrections</strong><br><sub><a href="https://x.com/genuenci">@genuenci</a> · Motion design</sub><br><sub>0:25 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109232824838467652">▶ Play</a> · <a href="https://x.com/genuenci/status/2109232824838467652">Original post</a></td>
 </tr>
 </tbody>
@@ -891,7 +829,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107641558073803075"><img src="../assets/covers/2107641558073803075.jpg" width="400" alt="One Character across Comics, Pixels and Vaporwave"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Remotion motion and sound revision experiment</strong><br><sub><a href="https://x.com/saxxyweb3">@saxxyweb3</a> · Motion design</sub><br><sub>0:40 · Bookmarks 3</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104961677963690124">▶ Play</a> · <a href="https://x.com/saxxyweb3/status/2104961677963690124">Original post</a></td>
 <td width="50%" valign="top"><strong>One Character across Comics, Pixels and Vaporwave</strong><br><sub><a href="https://x.com/AlchainHust">@AlchainHust</a> · Motion design</sub><br><sub>0:20 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107641558073803075">▶ Play</a> · <a href="https://x.com/AlchainHust/status/2107641558073803075">Original post</a></td>
 </tr>
 </tbody>
@@ -921,7 +858,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108920438244143547"><img src="../assets/covers/2108920438244143547.jpg" width="360" alt="Portfolio Work Section Transition"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Dark Graphic and Data Motion Study</strong><br><sub><a href="https://x.com/0xRapzz">@0xRapzz</a> · Motion design</sub><br><sub>0:45 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106062139920433554">▶ Play</a> · <a href="https://x.com/0xRapzz/status/2106062139920433554">Original post</a></td>
 <td width="50%" valign="top"><strong>Portfolio Work Section Transition</strong><br><sub><a href="https://x.com/adamhmwn">@adamhmwn</a> · Motion design</sub><br><sub>0:05 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108920438244143547">▶ Play</a> · <a href="https://x.com/adamhmwn/status/2108920438244143547">Original post</a></td>
 </tr>
 </tbody>
@@ -932,7 +868,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Chrome Knot: Bloom, Break and Reassemble</strong><br><sub><a href="https://x.com/gogu_name">@gogu_name</a> · Motion design</sub><br><sub>0:15 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104347638883873255">▶ Play</a> · <a href="https://x.com/gogu_name/status/2104347638883873255">Original post</a></td>
-<td width="50%" valign="top"><strong>A half-hour HyperFrames Studio experiment</strong><br><sub><a href="https://x.com/joaquimcassano">@joaquimcassano</a> · Motion design</sub><br><sub>0:30 · Bookmarks 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107237736121778239">▶ Play</a> · <a href="https://x.com/joaquimcassano/status/2107237736121778239">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -941,7 +876,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110639818845966569"><img src="../assets/covers/2110639818845966569.jpg" width="400" alt="Opus Rocks: Type Transformations"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Fictional Company 3D End Logo</strong><br><sub><a href="https://x.com/arumii_movie">@arumii_movie</a> · Motion design</sub><br><sub>0:15 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107737607908249613">▶ Play</a> · <a href="https://x.com/arumii_movie/status/2107737607908249613">Original post</a></td>
 <td width="50%" valign="top"><strong>Opus Rocks: Type Transformations</strong><br><sub><a href="https://x.com/neha_d4">@neha_d4</a> · Motion design</sub><br><sub>0:12 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110639818845966569">▶ Play</a> · <a href="https://x.com/neha_d4/status/2110639818845966569">Original post</a></td>
 </tr>
 </tbody>
@@ -951,7 +885,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102548178646016377"><img src="../assets/covers/2102548178646016377.jpg" width="180" alt="Animated Overlay on a Spinning Cup"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>HyperFrames motion with code-composed audio</strong><br><sub><a href="https://x.com/Dheepanratnam">@Dheepanratnam</a> · Motion design</sub><br><sub>0:58 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107568904075706454">▶ Play</a> · <a href="https://x.com/Dheepanratnam/status/2107568904075706454">Original post</a></td>
 <td width="50%" valign="top"><strong>Animated Overlay on a Spinning Cup</strong><br><sub><a href="https://x.com/AnduArtist">@AnduArtist</a> · Motion design</sub><br><sub>0:15 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102548178646016377">▶ Play</a> · <a href="https://x.com/AnduArtist/status/2102548178646016377">Original post</a></td>
 </tr>
 </tbody>
@@ -971,7 +904,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107863174095769958"><img src="../assets/covers/2107863174095769958.jpg" width="225" alt="One Shape through Five UI States"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A single-prompt HyperFrames screen recording</strong><br><sub><a href="https://x.com/TimGuignard">@TimGuignard</a> · Motion design</sub><br><sub>0:25 · Bookmarks 1</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104515756159623571">▶ Play</a> · <a href="https://x.com/TimGuignard/status/2104515756159623571">Original post</a></td>
 <td width="50%" valign="top"><strong>One Shape through Five UI States</strong><br><sub><a href="https://x.com/zheng_qili666">@zheng_qili666</a> · Motion design</sub><br><sub>0:14 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107863174095769958">▶ Play</a> · <a href="https://x.com/zheng_qili666/status/2107863174095769958">Original post</a></td>
 </tr>
 </tbody>
@@ -991,7 +923,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108970903048790440"><img src="../assets/covers/2108970903048790440.jpg" width="400" alt="The Jagged Frontier"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Fictional Game-console Startup Logo</strong><br><sub><a href="https://x.com/arumii_movie">@arumii_movie</a> · Motion design</sub><br><sub>0:25 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107790132061622720">▶ Play</a> · <a href="https://x.com/arumii_movie/status/2107790132061622720">Original post</a></td>
 <td width="50%" valign="top"><strong>The Jagged Frontier</strong><br><sub><a href="https://x.com/LinXule">@LinXule</a> · Motion design</sub><br><sub>5:04 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108970903048790440">▶ Play</a> · <a href="https://x.com/LinXule/status/2108970903048790440">Original post</a></td>
 </tr>
 </tbody>
@@ -1001,7 +932,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109195278913880455"><img src="../assets/covers/2109195278913880455.jpg" width="346" alt="A Celebrating Cartoon Character in Rive"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A London Snow Globe in Swift</strong><br><sub><a href="https://x.com/eigeorguy">@eigeorguy</a> · Motion design</sub><br><sub>0:06 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103992442072813651">▶ Play</a> · <a href="https://x.com/eigeorguy/status/2103992442072813651">Original post</a></td>
 <td width="50%" valign="top"><strong>A Celebrating Cartoon Character in Rive</strong><br><sub><a href="https://x.com/osmatrixcode">@osmatrixcode</a> · Motion design</sub><br><sub>0:02 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109195278913880455">▶ Play</a> · <a href="https://x.com/osmatrixcode/status/2109195278913880455">Original post</a></td>
 </tr>
 </tbody>
@@ -1021,8 +951,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107019496078843957"><img src="../assets/covers/2107019496078843957.jpg" width="400" alt="An Opus and Remotion motion experiment"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An intro with open-source TTS and layered sound</strong><br><sub><a href="https://x.com/itsahmedharoon">@itsahmedharoon</a> · Motion design</sub><br><sub>0:41 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103986344414544194">▶ Play</a> · <a href="https://x.com/itsahmedharoon/status/2103986344414544194">Original post</a></td>
-<td width="50%" valign="top"><strong>An Opus and Remotion motion experiment</strong><br><sub><a href="https://x.com/SmitJainEditor">@SmitJainEditor</a> · Motion design</sub><br><sub>0:40 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107019496078843957">▶ Play</a> · <a href="https://x.com/SmitJainEditor/status/2107019496078843957">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1031,7 +959,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107649731229094304"><img src="../assets/covers/2107649731229094304.jpg" width="127" alt="Nailong in a 2.5D beat edit"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A single-prompt HyperFrames motion experiment</strong><br><sub><a href="https://x.com/kzmucx">@kzmucx</a> · Motion design</sub><br><sub>0:24 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107225121123402052">▶ Play</a> · <a href="https://x.com/kzmucx/status/2107225121123402052">Original post</a></td>
 <td width="50%" valign="top"><strong>Nailong in a 2.5D beat edit</strong><br><sub><a href="https://x.com/tirtaVEX">@tirtaVEX</a> · Motion design</sub><br><sub>0:28 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107649731229094304">▶ Play</a> · <a href="https://x.com/tirtaVEX/status/2107649731229094304">Original post</a></td>
 </tr>
 </tbody>
@@ -1041,7 +968,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106040056616239235"><img src="../assets/covers/2106040056616239235.jpg" width="374" alt="Particle typography: Opus animation and Fable text"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Painting the Night: From a Blank Canvas to the Sky</strong><br><sub><a href="https://x.com/obydulme">@obydulme</a> · Motion design</sub><br><sub>1:14 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104802322518052905">▶ Play</a> · <a href="https://x.com/obydulme/status/2104802322518052905">Original post</a></td>
 <td width="50%" valign="top"><strong>Particle typography: Opus animation and Fable text</strong><br><sub><a href="https://x.com/mszzz0011">@mszzz0011</a> · Motion design</sub><br><sub>0:20 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106040056616239235">▶ Play</a> · <a href="https://x.com/mszzz0011/status/2106040056616239235">Original post</a></td>
 </tr>
 </tbody>
@@ -1051,7 +977,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107499130536763520"><img src="../assets/covers/2107499130536763520.jpg" width="180" alt="A 365-brushstroke painting replay"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Endless Mandelbrot Zoom</strong><br><sub><a href="https://x.com/AiDinzeo">@AiDinzeo</a> · Motion design</sub><br><sub>0:55 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107126979841708182">▶ Play</a> · <a href="https://x.com/AiDinzeo/status/2107126979841708182">Original post</a></td>
 <td width="50%" valign="top"><strong>A 365-brushstroke painting replay</strong><br><sub><a href="https://x.com/redp314">@redp314</a> · Motion design</sub><br><sub>0:32 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107499130536763520">▶ Play</a> · <a href="https://x.com/redp314/status/2107499130536763520">Original post</a></td>
 </tr>
 </tbody>
@@ -1092,7 +1017,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Multi-Round After Effects Production Test</strong><br><sub><a href="https://x.com/throughiris_">@throughiris_</a> · Motion design</sub><br><sub>0:12 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102911234526048706">▶ Play</a> · <a href="https://x.com/throughiris_/status/2102911234526048706">Original post</a></td>
-<td width="50%" valign="top"><strong>I Make Pixels</strong><br><sub><a href="https://x.com/karanb192">@karanb192</a> · Motion design</sub><br><sub>0:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103690266633032177">▶ Play</a> · <a href="https://x.com/karanb192/status/2103690266633032177">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1112,7 +1036,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Design Builder Introduction</strong><br><sub><a href="https://x.com/Prathamesh_812">@Prathamesh_812</a> · Motion design</sub><br><sub>0:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104776177609293975">▶ Play</a> · <a href="https://x.com/Prathamesh_812/status/2104776177609293975">Original post</a></td>
-<td width="50%" valign="top"><strong>A Paper-Folding Launch Film in One HTML Page</strong><br><sub><a href="https://x.com/Vignesh_rav">@Vignesh_rav</a> · Motion design</sub><br><sub>0:13 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104837895773417649">▶ Play</a> · <a href="https://x.com/Vignesh_rav/status/2104837895773417649">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1152,7 +1075,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>An Isometric Animation about Design and Code</strong><br><sub><a href="https://x.com/Arnaud34Web">@Arnaud34Web</a> · Motion design</sub><br><sub>1:16 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108183084847841636">▶ Play</a> · <a href="https://x.com/Arnaud34Web/status/2108183084847841636">Original post</a></td>
-<td width="50%" valign="top"><strong>Drawing the Temple of Heaven</strong><br><sub><a href="https://x.com/shunshu32385143">@shunshu32385143</a> · Motion design</sub><br><sub>0:45 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108480534254944719">▶ Play</a> · <a href="https://x.com/shunshu32385143/status/2108480534254944719">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1192,7 +1114,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Minimal Type Cards about Copies and Original Work</strong><br><sub><a href="https://x.com/2irl4u">@2irl4u</a> · Motion design</sub><br><sub>0:45 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103650989849055268">▶ Play</a> · <a href="https://x.com/2irl4u/status/2103650989849055268">Original post</a></td>
-<td width="50%" valign="top"><strong>A Ten-Second Showreel of Particle Numbers and Light</strong><br><sub><a href="https://x.com/mattiapomelli">@mattiapomelli</a> · Motion design</sub><br><sub>0:10 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103757371357229129">▶ Play</a> · <a href="https://x.com/mattiapomelli/status/2103757371357229129">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1222,7 +1143,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Dimensional Type Falling toward the Camera</strong><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · Motion design</sub><br><sub>0:12 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106383855464615963">▶ Play</a> · <a href="https://x.com/flxrnc/status/2106383855464615963">Original post</a></td>
-<td width="50%" valign="top"><strong>Clawd in 3D Rotation and Scattering Particles</strong><br><sub><a href="https://x.com/FriskyGGG">@FriskyGGG</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103766565389054427">▶ Play</a> · <a href="https://x.com/FriskyGGG/status/2103766565389054427">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1231,8 +1151,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103763542432505873"><img src="../assets/covers/2103763542432505873.jpg" width="400" alt="Bold Letterforms in Geometric Spaces"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Geometry and French Type Cards for Lumio</strong><br><sub><a href="https://x.com/mousszy_baby">@mousszy_baby</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103966434280014197">▶ Play</a> · <a href="https://x.com/mousszy_baby/status/2103966434280014197">Original post</a></td>
-<td width="50%" valign="top"><strong>Bold Letterforms in Geometric Spaces</strong><br><sub><a href="https://x.com/ambiguous_ai">@ambiguous_ai</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103763542432505873">▶ Play</a> · <a href="https://x.com/ambiguous_ai/status/2103763542432505873">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1241,8 +1159,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103837917538107563"><img src="../assets/covers/2103837917538107563.jpg" width="225" alt="A Blue Showreel with Comment Cards and Particles"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Japanese Letterforms and Manga Speed Lines</strong><br><sub><a href="https://x.com/ambiguous_ai">@ambiguous_ai</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103813886684389509">▶ Play</a> · <a href="https://x.com/ambiguous_ai/status/2103813886684389509">Original post</a></td>
-<td width="50%" valign="top"><strong>A Blue Showreel with Comment Cards and Particles</strong><br><sub><a href="https://x.com/Ishaaqahamed">@Ishaaqahamed</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103837917538107563">▶ Play</a> · <a href="https://x.com/Ishaaqahamed/status/2103837917538107563">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1251,7 +1167,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103195160435691990"><img src="../assets/covers/2103195160435691990.jpg" width="397" alt="Procedural Shore Waves from Above"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Coded Car-to-Robot Transformation</strong><br><sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · Motion design</sub><br><sub>1:21 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103056276188238147">▶ Play</a> · <a href="https://x.com/pradeepXkapoor/status/2103056276188238147">Original post</a></td>
 <td width="50%" valign="top"><strong>Procedural Shore Waves from Above</strong><br><sub><a href="https://x.com/gruberbuilds">@gruberbuilds</a> · Motion design</sub><br><sub>0:40 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103195160435691990">▶ Play</a> · <a href="https://x.com/gruberbuilds/status/2103195160435691990">Original post</a></td>
 </tr>
 </tbody>
@@ -1262,7 +1177,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Embroidered Koi Pattern Animation</strong><br><sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · Motion design</sub><br><sub>1:00 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103308087319007283">▶ Play</a> · <a href="https://x.com/nicekate8888/status/2103308087319007283">Original post</a></td>
-<td width="50%" valign="top"><strong>A Short Reel of Type and Iridescent Soft Forms</strong><br><sub><a href="https://x.com/kenn">@kenn</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103337314021937232">▶ Play</a> · <a href="https://x.com/kenn/status/2103337314021937232">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1271,8 +1185,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103411244468498547"><img src="../assets/covers/2103411244468498547.jpg" width="225" alt="A High-Contrast Type-and-Shape Motion Piece"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Opus Mascot and Type Introduction</strong><br><sub><a href="https://x.com/mtvneo_">@mtvneo_</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103407629880148436">▶ Play</a> · <a href="https://x.com/mtvneo_/status/2103407629880148436">Original post</a></td>
-<td width="50%" valign="top"><strong>A High-Contrast Type-and-Shape Motion Piece</strong><br><sub><a href="https://x.com/techhalla">@techhalla</a> · Motion design</sub><br><sub>0:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103411244468498547">▶ Play</a> · <a href="https://x.com/techhalla/status/2103411244468498547">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1282,7 +1194,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Short Motion Study in Type and Mechanical Parts</strong><br><sub><a href="https://x.com/DentalAkimoto">@DentalAkimoto</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103417432757166200">▶ Play</a> · <a href="https://x.com/DentalAkimoto/status/2103417432757166200">Original post</a></td>
-<td width="50%" valign="top"><strong>Morphing Type and a Particle Spiral Reel</strong><br><sub><a href="https://x.com/darel023">@darel023</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103424524297420829">▶ Play</a> · <a href="https://x.com/darel023/status/2103424524297420829">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1301,8 +1212,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103499771206156628"><img src="../assets/covers/2103499771206156628.jpg" width="250" alt="Fishbowl Refraction and Caustics"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Colorful Button and Capsule Motion</strong><br><sub><a href="https://x.com/__morse">@__morse</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103485566570369333">▶ Play</a> · <a href="https://x.com/__morse/status/2103485566570369333">Original post</a></td>
-<td width="50%" valign="top"><strong>Fishbowl Refraction and Caustics</strong><br><sub><a href="https://x.com/NicolaManzini">@NicolaManzini</a> · Motion design</sub><br><sub>0:35 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103499771206156628">▶ Play</a> · <a href="https://x.com/NicolaManzini/status/2103499771206156628">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1311,8 +1220,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103505435802341449"><img src="../assets/covers/2103505435802341449.jpg" width="126" alt="Arabic Type and Geometric Motion"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Interface Motion Driven by Time Functions</strong><br><sub><a href="https://x.com/yankis0x">@yankis0x</a> · Motion design</sub><br><sub>0:14 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103502194578174321">▶ Play</a> · <a href="https://x.com/yankis0x/status/2103502194578174321">Original post</a></td>
-<td width="50%" valign="top"><strong>Arabic Type and Geometric Motion</strong><br><sub><a href="https://x.com/YarHmm">@YarHmm</a> · Motion design</sub><br><sub>0:56 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103505435802341449">▶ Play</a> · <a href="https://x.com/YarHmm/status/2103505435802341449">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1321,8 +1228,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103544855276503053"><img src="../assets/covers/2103544855276503053.jpg" width="400" alt="Geometric Collage and Bold-Type Beats"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Glowing Forms and BEAT Typography</strong><br><sub><a href="https://x.com/prasenx">@prasenx</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103538744695693512">▶ Play</a> · <a href="https://x.com/prasenx/status/2103538744695693512">Original post</a></td>
-<td width="50%" valign="top"><strong>Geometric Collage and Bold-Type Beats</strong><br><sub><a href="https://x.com/samuel_spitz">@samuel_spitz</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103544855276503053">▶ Play</a> · <a href="https://x.com/samuel_spitz/status/2103544855276503053">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1351,7 +1256,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103620708601639016"><img src="../assets/covers/2103620708601639016.jpg" width="400" alt="An Extended Thirty-Second Type-and-Point Reel"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Sixty Seconds of Quotes, Stars and Lines</strong><br><sub><a href="https://x.com/chrisjdimarco">@chrisjdimarco</a> · Motion design</sub><br><sub>1:00 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103606498928808196">▶ Play</a> · <a href="https://x.com/chrisjdimarco/status/2103606498928808196">Original post</a></td>
 <td width="50%" valign="top"><strong>An Extended Thirty-Second Type-and-Point Reel</strong><br><sub><a href="https://x.com/himanshutwtxs">@himanshutwtxs</a> · Motion design</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103620708601639016">▶ Play</a> · <a href="https://x.com/himanshutwtxs/status/2103620708601639016">Original post</a></td>
 </tr>
 </tbody>
@@ -1371,7 +1275,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103967858455933221"><img src="../assets/covers/2103967858455933221.jpg" width="400" alt="UNFOLD: A Poem in Moving Type"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>MOVE: Bold Type and Deforming Point Grids</strong><br><sub><a href="https://x.com/ChatGptAstra">@ChatGptAstra</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103834787647807540">▶ Play</a> · <a href="https://x.com/ChatGptAstra/status/2103834787647807540">Original post</a></td>
 <td width="50%" valign="top"><strong>UNFOLD: A Poem in Moving Type</strong><br><sub><a href="https://x.com/aiehon_aya">@aiehon_aya</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103967858455933221">▶ Play</a> · <a href="https://x.com/aiehon_aya/status/2103967858455933221">Original post</a></td>
 </tr>
 </tbody>
@@ -1381,7 +1284,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104172104015048751"><img src="../assets/covers/2104172104015048751.jpg" width="400" alt="Nostalgic Motion of Heisei-Era Electronics"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>From Letterforms to Spring Trajectories</strong><br><sub><a href="https://x.com/geneLab_999">@geneLab_999</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104163377560088672">▶ Play</a> · <a href="https://x.com/geneLab_999/status/2104163377560088672">Original post</a></td>
 <td width="50%" valign="top"><strong>Nostalgic Motion of Heisei-Era Electronics</strong><br><sub><a href="https://x.com/__su888">@__su888</a> · Motion design</sub><br><sub>1:27 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104172104015048751">▶ Play</a> · <a href="https://x.com/__su888/status/2104172104015048751">Original post</a></td>
 </tr>
 </tbody>
@@ -1511,8 +1413,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119878952588329192"><img src="../assets/covers/2119878952588329192.jpg" width="400" alt="Express Yourself: A Line Grows into a Letter Tree"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>amani/studio: From Blueprint to Chrome Mark</strong><br><sub><a href="https://x.com/hello_amani">@hello_amani</a> · Motion design</sub><br><sub>0:36 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119873980786237842">▶ Play</a> · <a href="https://x.com/hello_amani/status/2119873980786237842">Original post</a></td>
-<td width="50%" valign="top"><strong>Express Yourself: A Line Grows into a Letter Tree</strong><br><sub><a href="https://x.com/dariuusnv">@dariuusnv</a> · Motion design</sub><br><sub>0:10 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119878952588329192">▶ Play</a> · <a href="https://x.com/dariuusnv/status/2119878952588329192">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1521,8 +1421,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119902325460590834"><img src="../assets/covers/2119902325460590834.jpg" width="400" alt="An Unofficial Motion Tribute to ChatGPT's Fourth Anniversary"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Spark Writes Fable's Introduction</strong><br><sub><a href="https://x.com/itssotsot">@itssotsot</a> · Motion design</sub><br><sub>0:29 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119888070283845716">▶ Play</a> · <a href="https://x.com/itssotsot/status/2119888070283845716">Original post</a></td>
-<td width="50%" valign="top"><strong>An Unofficial Motion Tribute to ChatGPT's Fourth Anniversary</strong><br><sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · Motion design</sub><br><sub>0:58 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119902325460590834">▶ Play</a> · <a href="https://x.com/Khazix0918/status/2119902325460590834">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1532,7 +1430,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>From a Model Menu to a Kinetic Type Reel</strong><br><sub><a href="https://x.com/kaif9998">@kaif9998</a> · Motion design</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119903824848761287">▶ Play</a> · <a href="https://x.com/kaif9998/status/2119903824848761287">Original post</a></td>
-<td width="50%" valign="top"><strong>A Torchlit Dungeon Drawn in ASCII</strong><br><sub><a href="https://x.com/josendev">@josendev</a> · Motion design</sub><br><sub>0:08 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119906280118845704">▶ Play</a> · <a href="https://x.com/josendev/status/2119906280118845704">Original post</a></td>
 </tr>
 </tbody>
 <tbody>

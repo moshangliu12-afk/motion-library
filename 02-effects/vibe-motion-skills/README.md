@@ -1,3 +1,5 @@
+> 去重说明（2026-12-11）：colorize、fisheye-motion 副本已删除，统一用 02-effects/colorize 和 02-effects/fisheye-motion。
+
 <p align="right">
   简体中文 | <a href="./README.en.md">English</a>
 </p>
@@ -34,7 +36,7 @@ npx skills add vibe-motion/skills
 
 制作屏摄风格的鱼眼畸变效果：桶形畸变 + 摩尔纹 + 暗角，可对任意图片做「推镜聚焦 + 黄色标注滑入」的 Remotion 视频。Skill 指引 clone [fisheye-motion](https://github.com/vibe-motion/fisheye-motion) 项目并按需改参数渲染。
 
-<img src="fisheye-motion/assets/fisheye-demo.gif" alt="fisheye focus effect" width="440" />
+<img src="../fisheye-motion/assets/fisheye-demo.gif" alt="fisheye focus effect" width="440" />
 
 ### procedural-fish-render
 
@@ -130,7 +132,7 @@ npx skills add vibe-motion/skills
 
 黑白 → 彩色的上色转场：单彩渐变 + 动感模糊 + 丁达尔旋焦。画面先是黑白并带旋转模糊，彩色从左向右扫入，旋焦从中心向外回正，最后留下柔和光晕。支持图片、视频、iPhone 实况照片（HEIC/JPG + MOV）和安卓动态照片，多个素材可拼成一条短片。独立仓库：[vibe-motion/colorize](https://github.com/vibe-motion/colorize)。
 
-<img src="colorize/assets/demo.gif" alt="colorize black-and-white to color reveal" width="440" />
+<img src="../colorize/assets/demo.gif" alt="colorize black-and-white to color reveal" width="440" />
 
 ## 提交贡献
 

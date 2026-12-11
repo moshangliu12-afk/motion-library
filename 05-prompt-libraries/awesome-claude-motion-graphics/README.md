@@ -60,7 +60,6 @@ make a modern slick and punchy video for a modern startup that works on inferenc
 
 </details>
 
-*Source: @deedydas · [X post](https://x.com/deedydas/status/2102787937482252537)*
 
 ---
 
@@ -195,7 +194,6 @@ the video isn't done until all of these pass, measured:
 
 </details>
 
-*Source: @everestchris6 · [X post](https://x.com/everestchris6/status/2104965415164399895)*
 
 ---
 
@@ -216,7 +214,6 @@ I want you to create a highly professional SaaS product launch video. Go and fin
 
 </details>
 
-*Source: @moritzkremb · [X post](https://x.com/moritzkremb/status/2103066071838466494)*
 
 ---
 
@@ -248,7 +245,6 @@ Here’s a Notion doc documenting the process (including many rejected candidate
 
 </details>
 
-*Source: @wustep · [X post](https://x.com/wustep/status/2104610435571884086)*
 
 ---
 
@@ -303,7 +299,6 @@ Ask me for the inputs, then show me a storyboard with every timing on the beat g
 
 </details>
 
-*Source: @twoclipping · [X post](https://x.com/twoclipping/status/2102554209166000267)*
 
 ---
 
@@ -324,7 +319,6 @@ I want you to create a highly professional SaaS product launch video. Go and fin
 
 </details>
 
-*Source: @pbteja1998 · [X post](https://x.com/pbteja1998/status/2103176101497651644)*
 
 ---
 
@@ -356,7 +350,6 @@ mdfor.dev Use actual product screenshot/logo/assets Must have music and motion m
 
 </details>
 
-*Source: @HO_BA · [X post](https://x.com/HO_BA/status/2103845264649761062) · [Feishu N05](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -381,7 +374,6 @@ Go cop your BridgeMind hoodie. Link below.
 
 </details>
 
-*Source: @bridgemindai · [X post](https://x.com/bridgemindai/status/2102462889160286423)*
 
 ---
 
@@ -406,7 +398,6 @@ introducing @TryGofy — the live map of everything.
 
 </details>
 
-*Source: @heymrzak · [X post](https://x.com/heymrzak/status/2103768331782349060)*
 
 ---
 
@@ -436,7 +427,6 @@ Opus5.5/Remotion/Gemini APIで作ったら爆速。笑
 
 </details>
 
-*Source: @seri_nonnon · [X post](https://x.com/seri_nonnon/status/2106192761632231813)*
 
 ---
 
@@ -459,7 +449,6 @@ no video gen model, no additional libraries.
 
 </details>
 
-*Source: @lepadev · [X post](https://x.com/lepadev/status/2103101681806475414)*
 
 ---
 
@@ -546,7 +535,6 @@ motion design is becoming a prompt
 
 </details>
 
-*Source: @verbove · [X post](https://x.com/verbove/status/2103483957266268381)*
 
 ---
 
@@ -605,7 +593,6 @@ Ask me for the inputs, then show me the beat map and 6 stills (open, find, write
 
 </details>
 
-*Source: @twoclipping · [X post](https://x.com/twoclipping/status/2105927781678747965)*
 
 ---
 
@@ -627,7 +614,6 @@ Remotion × three.jsでM3E Canvasの動画を作ってみた👇️
 
 </details>
 
-*Source: @lnkiai · [X post](https://x.com/lnkiai/status/2103759350330544254)*
 
 ---
 
@@ -654,7 +640,6 @@ Took 13 revisions, but everything is code that can be modified
 
 </details>
 
-*Source: @saltyAom · [X post](https://x.com/saltyAom/status/2104677989728620933)*
 
 ---
 
@@ -675,7 +660,6 @@ Create a launch video for MotionSites AI, just hit 1 million monthly visitors af
 
 </details>
 
-*Source: @viktoroddy · [X post](https://x.com/viktoroddy/status/2103802280617402509)*
 
 ---
 
@@ -696,7 +680,6 @@ I want you to create a highly professional SaaS product launch video. Go and loo
 
 </details>
 
-*Source: @gouthamjay8 · [X post](https://x.com/gouthamjay8/status/2103816261339910269)*
 
 ---
 
@@ -743,7 +726,6 @@ Text inside a morphing shape needs its own clip and separate enter/exit timing. 
 
 </details>
 
-*Source: @0xnicc0 · [X post](https://x.com/0xnicc0/status/2107217691505516612)*
 
 ---
 
@@ -764,7 +746,6 @@ Write my launch video as 9 beats: pain, reframe, name, how it works, objection, 
 
 </details>
 
-*Source: @ArchiveExplorer · [X post](https://x.com/ArchiveExplorer/status/2106732275685560622)*
 
 ---
 
@@ -785,7 +766,6 @@ https://github.com/user-attachments/assets/bca2e8ee-418b-41a8-b426-c5ec1df1a72d
 
 </details>
 
-*Source: @ezshine · [X post](https://x.com/ezshine/status/2103501705698750731)*
 
 ---
 
@@ -851,7 +831,6 @@ Create and render a 15-second motion graphics video introducing TanStack AI. Mak
 
 </details>
 
-*Source: @HowDevelop · [X post](https://x.com/HowDevelop/status/2103840883812733090)*
 
 ---
 
@@ -1618,7 +1597,6 @@ Make Taxtello look expensive.
 
 </details>
 
-*Source: @daniel_haida · [X post](https://x.com/daniel_haida/status/2104139720829636937)*
 
 ---
 
@@ -1642,7 +1620,6 @@ t3pacademy.gumroad.com
 
 </details>
 
-*Source: @techyoutbe · [X post](https://x.com/techyoutbe/status/2103465227807588678)*
 
 ---
 
@@ -1663,7 +1640,6 @@ build me a beautiful launch video 20 seconds or under that shows all our key fea
 
 </details>
 
-*Source: @RatheeJaisal · [X post](https://x.com/RatheeJaisal/status/2103774864742154698)*
 
 ---
 
@@ -1686,7 +1662,6 @@ use javascript for it. be detailed and accurate. it should be visually stunning
 
 </details>
 
-*Source: @dale_vaz · [X post](https://x.com/dale_vaz/status/2103290592679879074)*
 
 ---
 
@@ -1710,7 +1685,6 @@ It is better, but can you choose a royalty-free song online? You are clearly not
 
 </details>
 
-*Source: @sachaarbonel · [X post](https://x.com/sachaarbonel/status/2103614797501673648)*
 
 ---
 
@@ -1737,7 +1711,6 @@ PR動画やYouTube動画制作など、複数の案件もこれ一つで全て�
 
 </details>
 
-*Source: @Maruo_0314 · [X post](https://x.com/Maruo_0314/status/2104159752095998343)*
 
 ---
 
@@ -1762,7 +1735,6 @@ Give your best, Ultracode, as if it’s your portfolio master piece.
 
 </details>
 
-*Source: @BogdanDragomir · [X post](https://x.com/BogdanDragomir/status/2104045641538412658)*
 
 ---
 
@@ -1785,7 +1757,6 @@ I am building on @X, NOT LarpedIn (officially)
 
 </details>
 
-*Source: @MaxHirsch13 · [X post](https://x.com/MaxHirsch13/status/2107985883949600983)*
 
 ---
 
@@ -1831,7 +1802,6 @@ using the existing brand elements of hoplite create a feature launch video for c
 
 </details>
 
-*Source: @ryan_morr · [X post](https://x.com/ryan_morr/status/2104249941136666741)*
 
 ---
 
@@ -1854,7 +1824,6 @@ A few rough edges, but honestly I'm impressed 🤯
 
 </details>
 
-*Source: @SafaElmali · [X post](https://x.com/SafaElmali/status/2102749298673004843)*
 
 ---
 
@@ -1881,7 +1850,6 @@ https://scroll.pics
 
 </details>
 
-*Source: @xenit_v0 · [X post](https://x.com/xenit_v0/status/2106270979932532873)*
 
 ---
 
@@ -1904,7 +1872,6 @@ Go all out with the motion design. Make every second feel intentional and demons
 
 </details>
 
-*Source: @deeprajO1 · [X post](https://x.com/deeprajO1/status/2104490501340623150)*
 
 ---
 
@@ -1961,7 +1928,6 @@ PC・スマホ・パーツ切り出しで38枚
 
 </details>
 
-*Source: @tetsu_tetsu333 · [X post](https://x.com/tetsu_tetsu333/status/2106177888265576886)*
 
 ---
 
@@ -1982,7 +1948,6 @@ I want you to create a highly professional SaaS product launch video for Slidefo
 
 </details>
 
-*Source: @techtactician · [X post](https://x.com/techtactician/status/2103219463508144474)*
 
 ---
 
@@ -2003,7 +1968,6 @@ I want you to create a highly professional SaaS product launch video. Go and fin
 
 </details>
 
-*Source: @hSanat · [X post](https://x.com/hSanat/status/2103358205091012699)*
 
 ---
 
@@ -2177,7 +2141,6 @@ Ask me for the inputs, then show me the state list on the beat grid before you w
 
 </details>
 
-*Source: @twoclipping · [X post](https://x.com/twoclipping/status/2103273003555402193) · [Feishu PM01](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -2200,7 +2163,6 @@ Haiku 5.5: a step-by-step White Russian recipe. ice, vodka, coffee liqueur, crea
 
 </details>
 
-*Source: @N01ennn · [X post](https://x.com/N01ennn/status/2108520767092597182)*
 
 ---
 
@@ -2221,7 +2183,6 @@ Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook
 
 </details>
 
-*Source: @ajith_io · [X post](https://x.com/ajith_io/status/2103469807375208546)*
 
 ---
 
@@ -2242,7 +2203,6 @@ Make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-*Source: @ann_nnng · [X post](https://x.com/ann_nnng/status/2103723183899852885)*
 
 ---
 
@@ -2263,7 +2223,6 @@ make a 15-second motion graphics showreel that proves what an incredible motion 
 
 </details>
 
-*Source: @RoundtableSpace · [X post](https://x.com/RoundtableSpace/status/2104424611010232366)*
 
 ---
 
@@ -2284,7 +2243,6 @@ Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook
 
 </details>
 
-*Source: @itisRazak · [X post](https://x.com/itisRazak/status/2103517930424332386)*
 
 ---
 
@@ -2335,7 +2293,6 @@ Ask me for the inputs, then show me the state list on the beat grid before you w
 
 </details>
 
-*Source: @__morse · [X post](https://x.com/__morse/status/2103485566570369333)*
 
 ---
 
@@ -2356,7 +2313,6 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-*Source: @melvynx · [X post](https://x.com/melvynx/status/2103714680577638493)*
 
 ---
 
@@ -2377,7 +2333,6 @@ https://github.com/user-attachments/assets/a65c6a7d-0e4d-4636-b72d-2dc8ff83c6d6
 
 </details>
 
-*Source: @dotey · [X post](https://x.com/dotey/status/2104649290668773568)*
 
 ---
 
@@ -2402,7 +2357,6 @@ compose the soundtrack yourself, fully synthesized in code. no samples, no audio
 
 </details>
 
-*Source: @prasenx · [X post](https://x.com/prasenx/status/2103538744695693512)*
 
 ---
 
@@ -2425,7 +2379,6 @@ One thing to keep in mind: it should be cool as fck.
 
 </details>
 
-*Source: @ajith_io · [X post](https://x.com/ajith_io/status/2103541149709615243)*
 
 ---
 
@@ -2446,7 +2399,6 @@ Make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-*Source: @gizakdag · [X post](https://x.com/gizakdag/status/2103566030916239768)*
 
 ---
 
@@ -2476,7 +2428,6 @@ https://github.com/user-attachments/assets/56f85abd-3d02-463a-b37d-ec240f0f99d9
 
 </details>
 
-*Source: @ChatGptAstra · [X post](https://x.com/ChatGptAstra/status/2103834787647807540) · [Feishu N06](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -2506,7 +2457,6 @@ Create a bold, dynamic 15-second motion graphics showreel that feels like the ul
 
 </details>
 
-*Source: @lukasersil · [X post](https://x.com/lukasersil/status/2103742861971726495) · [Feishu N07](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -2527,7 +2477,6 @@ Hello Opus 5.5 show me what an incredible motion designer you are.
 
 </details>
 
-*Source: @zheke · [X post](https://x.com/zheke/status/2103418664854622583)*
 
 ---
 
@@ -2554,7 +2503,6 @@ then read the full guide below: ↓
 
 </details>
 
-*Source: @humzaakhalid · [X post](https://x.com/humzaakhalid/status/2106640261623537875)*
 
 ---
 
@@ -2584,7 +2532,6 @@ Make a dynamic 40-second motion graphics video on Distilbook that shows what an 
 
 </details>
 
-*Source: @ajith_io · [X post](https://x.com/ajith_io/status/2103800569584562538) · [Feishu N02](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -2698,7 +2645,6 @@ Bar 9, DATA, 16-18 s, blueprint.
 
 </details>
 
-*Source: @heyiamnick · [X post](https://x.com/heyiamnick/status/2109174851412119558)*
 
 ---
 
@@ -2763,7 +2709,6 @@ https://github.com/user-attachments/assets/1d84ff7d-6a09-46cd-af5d-c0428b8d3468
 
 </details>
 
-*Source: @tanabe_fragm · [X post](https://x.com/tanabe_fragm/status/2103802156675706979)*
 
 ---
 
@@ -2784,7 +2729,6 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-*Source: @onewaysidewalks · [X post](https://x.com/onewaysidewalks/status/2103500011581440008)*
 
 ---
 
@@ -2805,7 +2749,6 @@ make a dynamic 20-second motion graphics video that shows what an incredible mot
 
 </details>
 
-*Source: @monokern · [X post](https://x.com/monokern/status/2103563538828832979)*
 
 ---
 
@@ -2856,7 +2799,6 @@ https://github.com/user-attachments/assets/8ffe620f-42c0-4c1d-9fb8-5d3dfb605bad
 
 </details>
 
-*Source: @okapi_fukugyo · [X post](https://x.com/okapi_fukugyo/status/2103586082336166351)*
 
 ---
 
@@ -2879,7 +2821,6 @@ make a dynamic 15 second motion graphics video that shows what an incredible mot
 
 </details>
 
-*Source: @prasad_pilla · [X post](https://x.com/prasad_pilla/status/2103728953785496049)*
 
 ---
 
@@ -2900,7 +2841,6 @@ make a dynamic 10-second motion graphics video that shows who are you as Opus 5.
 
 </details>
 
-*Source: @1littlecoder · [X post](https://x.com/1littlecoder/status/2103587706999914649)*
 
 ---
 
@@ -2930,7 +2870,6 @@ Show every feature, use motion, be creative. I want it good enough for your CV.
 
 </details>
 
-*Source: @Bilimfili1 · [X post](https://x.com/Bilimfili1/status/2103743617848459762)*
 
 ---
 
@@ -2967,7 +2906,6 @@ I never touched a timeline. I just gave notes.
 
 </details>
 
-*Source: @colecornelll · [X post](https://x.com/colecornelll/status/2105751866051047465)*
 
 ---
 
@@ -2988,7 +2926,6 @@ the card should scale in from 30% to 100% scale and it should go from Invisible 
 
 </details>
 
-*Source: @Khlaseek_dsgner · [X post](https://x.com/Khlaseek_dsgner/status/2108167809997877659)*
 
 ---
 
@@ -3030,7 +2967,6 @@ the math:
 
 </details>
 
-*Source: @yankis0x · [X post](https://x.com/yankis0x/status/2103502194578174321)*
 
 ---
 
@@ -3051,7 +2987,6 @@ Create a motion graphics video that feels like the centerpiece of a world-class 
 
 </details>
 
-*Source: @samuel_spitz · [X post](https://x.com/samuel_spitz/status/2103544855276503053)*
 
 ---
 
@@ -3072,7 +3007,6 @@ create a 15 sec motion graphics showreel for @pixeluplabs, be extremely detail o
 
 </details>
 
-*Source: @arjunsh1607 · [X post](https://x.com/arjunsh1607/status/2104295133432922126)*
 
 ---
 
@@ -3099,7 +3033,6 @@ One helmet only, floating in the center of the
 
 </details>
 
-*Source: @ivanainai · [X post](https://x.com/ivanainai/status/2107217500761190629)*
 
 ---
 
@@ -3152,7 +3085,6 @@ Comment "Remotion".
 
 </details>
 
-*Source: @iammukeshm · [X post](https://x.com/iammukeshm/status/2103511739585421585)*
 
 ---
 
@@ -3202,7 +3134,6 @@ We drew the rule as an X-ray butterfly, its wingbeat computed from the frame num
 
 </details>
 
-*Source: @0xKarmi · [X post](https://x.com/0xKarmi/status/2108495927988129839)*
 
 ---
 
@@ -3223,7 +3154,6 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-*Source: @manuelogomigo · [X post](https://x.com/manuelogomigo/status/2103614667038052364)*
 
 ---
 
@@ -3248,7 +3178,6 @@ No screen recording, editing software, stock footage, music samples, or AI image
 
 </details>
 
-*Source: @yanliudesign · [X post](https://x.com/yanliudesign/status/2104393313935839698)*
 
 ---
 
@@ -3364,7 +3293,6 @@ After the first render, check 5 frames around every beat and fix the issues befo
 
 </details>
 
-*Source: @flxrnc · [X post](https://x.com/flxrnc/status/2108242454105251921)*
 
 ---
 
@@ -3390,7 +3318,6 @@ Looks like a refined product-studio showreel, not an AI trailer.
 
 </details>
 
-*Source: @threeaus · [X post](https://x.com/threeaus/status/2105152377057886343)*
 
 ---
 
@@ -3411,7 +3338,6 @@ Make me a 15-second moving video that shows how amazing of a motion designer you
 
 </details>
 
-*Source: @AiAircle34052 · [X post](https://x.com/AiAircle34052/status/2103663848846950750)*
 
 ---
 
@@ -3436,7 +3362,6 @@ Here🏌️, Opus 5.5 and Remotion skills for animated motion designs
 
 </details>
 
-*Source: @saxxyweb3 · [X post](https://x.com/saxxyweb3/status/2104961677963690124)*
 
 ---
 
@@ -3487,7 +3412,6 @@ Ask me for the inputs, then show me the state list on the beat grid before you w
 
 </details>
 
-*Source: @hiCallMeChai · [X post](https://x.com/hiCallMeChai/status/2103600312296878304)*
 
 ---
 
@@ -3509,7 +3433,6 @@ Opus 5.5
 
 </details>
 
-*Source: @0xRapzz · [X post](https://x.com/0xRapzz/status/2106062139920433554)*
 
 ---
 
@@ -3530,7 +3453,6 @@ make a dynamic 15-second motion graphics video that shows what an incredible qui
 
 </details>
 
-*Source: @quickdesignio · [X post](https://x.com/quickdesignio/status/2103617779857338399)*
 
 ---
 
@@ -3649,7 +3571,6 @@ http://airsup.ai/rocket-engine
 
 </details>
 
-*Source: @konstantinsaifo · [X post](https://x.com/konstantinsaifo/status/2104094723887501736)*
 
 ---
 
@@ -3672,7 +3593,6 @@ Anyone want the skill?
 
 </details>
 
-*Source: @moguzbulbul · [X post](https://x.com/moguzbulbul/status/2104206095313215591)*
 
 ---
 
@@ -3698,7 +3618,6 @@ https://github.com/user-attachments/assets/ff429e7e-6cc9-471f-bac6-a3ba74ad97c4
 
 </details>
 
-*Source: @dotey · [X post](https://x.com/dotey/status/2103683057689522564)*
 
 ---
 
@@ -3729,7 +3648,6 @@ everything truly is code.
 
 </details>
 
-*Source: @deedydas · [X post](https://x.com/deedydas/status/2104391577091407965)*
 
 ---
 
@@ -3750,7 +3668,6 @@ We're going to try a little test. Do you think you could render a recipe motion 
 
 </details>
 
-*Source: @Ror_Fly · [X post](https://x.com/Ror_Fly/status/2102853258582880547)*
 
 ---
 
@@ -3771,7 +3688,6 @@ Bu herhangi bir görüntü üretim modeli kullanmadan, yaratıcı olarak yapabil
 
 </details>
 
-*Source: @AIMevzulari · [X post](https://x.com/AIMevzulari/status/2106052083040256293)*
 
 ---
 
@@ -3792,7 +3708,6 @@ Create an animated sequence that starts in a room, zooms into a MacBook, then in
 
 </details>
 
-*Source: @VictorTaelin · [X post](https://x.com/VictorTaelin/status/2103299766473875778)*
 
 ---
 
@@ -3822,7 +3737,6 @@ A video explaining recursion, where every explanation about recursion has a radi
 
 </details>
 
-*Source: @emollick · [X post](https://x.com/emollick/status/2103688362960019567) · [Feishu PM03](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -3843,7 +3757,6 @@ Create an interactive 3D house animation showing the construction process from F
 
 </details>
 
-*Source: @techartist_ · [X post](https://x.com/techartist_/status/2105350783416021472)*
 
 ---
 
@@ -3874,7 +3787,6 @@ Enjoy.
 
 </details>
 
-*Source: @cagrimbakirci · [X post](https://x.com/cagrimbakirci/status/2104011756397842869)*
 
 ---
 
@@ -3923,7 +3835,6 @@ https://github.com/user-attachments/assets/1fd0fd00-6b56-4947-9450-6806551b38d4
 
 </details>
 
-*Source: @NFT_Chen · [X post](https://x.com/NFT_Chen/status/2107653056771068069)*
 
 ---
 
@@ -3948,7 +3859,6 @@ https://airsup.ai/lab
 
 </details>
 
-*Source: @konstantinsaifo · [X post](https://x.com/konstantinsaifo/status/2104216976801587629)*
 
 ---
 
@@ -3969,7 +3879,6 @@ make me an animation to explain why celld earns its place.
 
 </details>
 
-*Source: @0xnfrith · [X post](https://x.com/0xnfrith/status/2103358957050068999)*
 
 ---
 
@@ -3990,7 +3899,6 @@ réalise une vidéo résumant la vie politique au Maroc depuis l’indépendance
 
 </details>
 
-*Source: @TrigLyceee · [X post](https://x.com/TrigLyceee/status/2103804459986161719)*
 
 ---
 
@@ -4011,7 +3919,6 @@ make a video highlighting key moments in the history of AI.
 
 </details>
 
-*Source: @kloss_xyz · [X post](https://x.com/kloss_xyz/status/2103652674336067876)*
 
 ---
 
@@ -4034,7 +3941,6 @@ https://github.com/user-attachments/assets/e39ede3e-360e-4ce5-9187-64841d94cf7f
 
 </details>
 
-*Source: @bitfish · [X post](https://x.com/bitfish/status/2103670987879539054)*
 
 ---
 
@@ -4058,7 +3964,6 @@ Claude Opus 5.5 یه انیمیشن 3D دیوونه‌کننده ساخته
 
 </details>
 
-*Source: @ai_ba_reza · [X post](https://x.com/ai_ba_reza/status/2103792451551113363)*
 
 ---
 
@@ -4097,7 +4002,6 @@ Make it feel like an Apple-quality interactive science visualization turned into
 
 </details>
 
-*Source: @egeberkina · [X post](https://x.com/egeberkina/status/2105029713445949521)*
 
 ---
 
@@ -4120,7 +4024,6 @@ Took 1 hour 45 minutes to do. It used @Remotion to create it.
 
 </details>
 
-*Source: @cboyack · [X post](https://x.com/cboyack/status/2103617085402407181)*
 
 ---
 
@@ -4141,7 +4044,6 @@ Create a video essay from Paul Graham's essay How to do great work with punchy m
 
 </details>
 
-*Source: @rohanpaul_ai · [X post](https://x.com/rohanpaul_ai/status/2104352205176500542)*
 
 ---
 
@@ -4171,7 +4073,6 @@ Make a motion graphics video that explains how the First & 10 Yellow Line works.
 
 </details>
 
-*Source: @blueoctopusai · [X post](https://x.com/blueoctopusai/status/2105116391439270222) · [Feishu N16](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -4192,7 +4093,6 @@ Opus 5.5 做的文章讲解,  省流
 
 </details>
 
-*Source: @0xlangeai · [X post](https://x.com/0xlangeai/status/2104119716533178533)*
 
 ---
 
@@ -4228,7 +4128,6 @@ https://github.com/user-attachments/assets/66da464a-1bfb-42ce-abbf-63728a310dc6
 
 </details>
 
-*Source: @Yunn260414 · [X post](https://x.com/Yunn260414/status/2104044910769016888) · [Feishu N13](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -4258,7 +4157,6 @@ show me what goes on inside an AI data centre.
 
 </details>
 
-*Source: @Sayan_shanky · [X post](https://x.com/Sayan_shanky/status/2103736579449868515) · [Feishu N17](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -4296,7 +4194,6 @@ Quality is paramount. Build verification loops: render stills of every scene and
 
 </details>
 
-*Source: @AstroTheWizard · [X post](https://x.com/AstroTheWizard/status/2103629247751618782)*
 
 ---
 
@@ -4318,7 +4215,6 @@ story: you're defi saver and explaining yourself in 1st person
 
 </details>
 
-*Source: @_nikolajankovic · [X post](https://x.com/_nikolajankovic/status/2102867033100616097)*
 
 ---
 
@@ -4339,7 +4235,6 @@ https://github.com/user-attachments/assets/7033d182-f7fc-4cbc-9c60-3c85d662e501
 
 </details>
 
-*Source: @KeWai386772 · [X post](https://x.com/KeWai386772/status/2108143449841262769)*
 
 ---
 
@@ -4360,7 +4255,6 @@ make a dynamic 30-seconds motion graphic video about the distilbook like a produ
 
 </details>
 
-*Source: @sudo_kiran · [X post](https://x.com/sudo_kiran/status/2104846546768670892)*
 
 ---
 
@@ -4382,7 +4276,6 @@ create best motion graphics explainer of the (your product) with very good scrip
 
 </details>
 
-*Source: @sudo_kiran · [X post](https://x.com/sudo_kiran/status/2103761658745335993)*
 
 ---
 
@@ -4403,7 +4296,6 @@ Can you generate a motion graphics explainer in the visual style of this post an
 
 </details>
 
-*Source: @mablesjoseph · [X post](https://x.com/mablesjoseph/status/2105472483054735781)*
 
 ---
 
@@ -4430,7 +4322,6 @@ What a time to be alive!
 
 </details>
 
-*Source: @iniyanai · [X post](https://x.com/iniyanai/status/2103814603100856596)*
 
 ---
 
@@ -4451,7 +4342,6 @@ https://github.com/user-attachments/assets/df62c94e-4c56-4569-b364-85ac0bb2cb9e
 
 </details>
 
-*Source: @tonka1981jp · [X post](https://x.com/tonka1981jp/status/2103442781096288376)*
 
 ---
 
@@ -4506,7 +4396,6 @@ Assemble the full cut with PiP baked into every full-screen visual, and give me 
 
 </details>
 
-*Source: @stokebuilder · [X post](https://x.com/stokebuilder/status/2103896101120356793)*
 
 ---
 
@@ -4527,7 +4416,6 @@ NextCoreのような海外のカッコイいYouTubeチャンネルをオマー�
 
 </details>
 
-*Source: @nakazakifam · [X post](https://x.com/nakazakifam/status/2107715000227831964)*
 
 ---
 
@@ -4548,7 +4436,6 @@ make educational video out of article.
 
 </details>
 
-*Source: @henkvaness · [X post](https://x.com/henkvaness/status/2103801351993975279)*
 
 ---
 
@@ -4569,7 +4456,6 @@ Build a microscope that dives from a fingertip down to atoms: 1× to 1,000,000×
 
 </details>
 
-*Source: @CurieuxExplorer · [X post](https://x.com/CurieuxExplorer/status/2104108154506408141)*
 
 ---
 
@@ -4613,7 +4499,6 @@ Built in Three.js. Educational visualization, not medical advice.
 
 </details>
 
-*Source: @CurieuxExplorer · [X post](https://x.com/CurieuxExplorer/status/2103373314354016717)*
 
 ---
 
@@ -4634,7 +4519,6 @@ Show me what goes on inside an AI data centre.
 
 </details>
 
-*Source: @mdaman010 · [X post](https://x.com/mdaman010/status/2103845689713111079)*
 
 ---
 
@@ -4657,7 +4541,6 @@ Prompt 2: build the mp4 version with narration
 
 </details>
 
-*Source: @tak3sh8 · [X post](https://x.com/tak3sh8/status/2103667481139441895)*
 
 ---
 
@@ -4678,7 +4561,6 @@ Read the attached article and make a 25-second animated explainer (1080×1350, 2
 
 </details>
 
-*Source: @woojinrad · [X post](https://x.com/woojinrad/status/2106083299462455731)*
 
 ---
 
@@ -4699,7 +4581,6 @@ Render a recipe motion graphic animation using JavaScript or HTML (whatever you 
 
 </details>
 
-*Source: @Sarut0biSasuke · [X post](https://x.com/Sarut0biSasuke/status/2103418429248069973)*
 
 ---
 
@@ -4724,7 +4605,6 @@ you are curious about something? ask claude!
 
 </details>
 
-*Source: @Miguel07Code · [X post](https://x.com/Miguel07Code/status/2103626582896091611)*
 
 ---
 
@@ -4817,7 +4697,6 @@ Provide a 10 second video up the street.
 
 </details>
 
-*Source: @alexalbert__ · [X post](https://x.com/alexalbert__/status/2102466523164274839)*
 
 ---
 
@@ -4838,7 +4717,6 @@ Build one you can actually watch. Trucks reverse onto the dock, forklifts unload
 
 </details>
 
-*Source: @konstantinsaifo · [X post](https://x.com/konstantinsaifo/status/2106855420237169107)*
 
 ---
 
@@ -4859,7 +4737,6 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 
 </details>
 
-*Source: @gandamu_ml · [X post](https://x.com/gandamu_ml/status/2102919394775220530)*
 
 ---
 
@@ -4880,7 +4757,6 @@ Create a cinematic browser-based 3D world that can be explored freely with a cam
 
 </details>
 
-*Source: @LexnLin · [X post](https://x.com/LexnLin/status/2103194052850241739)*
 
 ---
 
@@ -4904,7 +4780,6 @@ Ok now can you make a video of exactly what you just did? Showing every mouse mo
 
 </details>
 
-*Source: @ehsanik · [X post](https://x.com/ehsanik/status/2102885216692162993)*
 
 ---
 
@@ -4965,7 +4840,6 @@ Build a fully working 1857 Napoleon load field cannon in 3D using procedural Thr
 
 </details>
 
-*Source: @thebuggeddev · [X post](https://x.com/thebuggeddev/status/2107449104926482912)*
 
 ---
 
@@ -4986,7 +4860,6 @@ No tiene sentido que esto haya salido con un solo prompt con Opus 5.5 e Hyperfra
 
 </details>
 
-*Source: @leandroriviello · [X post](https://x.com/leandroriviello/status/2104728379798827135)*
 
 ---
 
@@ -5013,7 +4886,6 @@ Show me 5 stills first (typing, strip half-built, flipbook, headline, last frame
 
 </details>
 
-*Source: @notdwd · [X post](https://x.com/notdwd/status/2105031774904766641)*
 
 ---
 
@@ -5046,7 +4918,6 @@ follow @cyrilXBT
 
 </details>
 
-*Source: @cyrilXBT · [X post](https://x.com/cyrilXBT/status/2103532793406149036)*
 
 ---
 
@@ -5075,7 +4946,6 @@ I gave Opus 5.5 total creative freedom to create an epic monetary history banger
 
 </details>
 
-*Source: @bradmillscan · [X post](https://x.com/bradmillscan/status/2104048013362839974)*
 
 ---
 
@@ -5105,7 +4975,6 @@ Code's here, MIT licensed. Go build something with it, have fun breaking things:
 
 </details>
 
-*Source: @nybobs · [X post](https://x.com/nybobs/status/2103385835328680050)*
 
 ---
 
@@ -5127,7 +4996,6 @@ Use the attached leaf as a reference for material delicacy, intricate veins, tra
 
 </details>
 
-*Source: @ivanainai · [X post](https://x.com/ivanainai/status/2106481339193245918)*
 
 ---
 
@@ -5152,7 +5020,6 @@ https://threejseval.com/gallery?eval=fishtank
 
 </details>
 
-*Source: @NicolaManzini · [X post](https://x.com/NicolaManzini/status/2103499771206156628)*
 
 ---
 
@@ -5195,7 +5062,6 @@ The prompt format and what each stage returns are laid out underneath.
 
 </details>
 
-*Source: @0xWast3 · [X post](https://x.com/0xWast3/status/2103513328077222104)*
 
 ---
 
@@ -5216,7 +5082,6 @@ https://github.com/user-attachments/assets/5c83b09b-703f-41e6-a095-9295d13bc533
 
 </details>
 
-*Source: @EngMoElgaraihy · [X post](https://x.com/EngMoElgaraihy/status/2103038655178694832)*
 
 ---
 
@@ -5237,7 +5102,6 @@ A live WebGL ink painting in the style of Qi Baishi, with paper fibre, dry-brush
 
 </details>
 
-*Source: @YouWareAI · [X post](https://x.com/YouWareAI/status/2105656935622259061)*
 
 ---
 
@@ -5260,7 +5124,6 @@ Yaratıcı seçimler senin: sahne, sanat yönü, kamera, mekanik, teknoloji ve e
 
 </details>
 
-*Source: @FornYapayZeka · [X post](https://x.com/FornYapayZeka/status/2102888241443795431)*
 
 ---
 
@@ -5307,7 +5170,6 @@ tek prompt ve çıktı
 
 </details>
 
-*Source: @wzarok · [X post](https://x.com/wzarok/status/2103530789510283635)*
 
 ---
 
@@ -5328,7 +5190,6 @@ Create a physics simulation of a Rube Goldberg inspired machine where a marble e
 
 </details>
 
-*Source: @techartist_ · [X post](https://x.com/techartist_/status/2107514291213697078)*
 
 ---
 
@@ -5351,7 +5212,6 @@ Yaratıcı seçimler senin: sahne, sanat yönü, kamera, mekanik, teknoloji ve e
 
 </details>
 
-*Source: @FornYapayZeka · [X post](https://x.com/FornYapayZeka/status/2102971287224135914)*
 
 ---
 
@@ -5372,7 +5232,6 @@ https://github.com/user-attachments/assets/bf8735e3-9b7e-4bc0-8497-7672b265aa2f
 
 </details>
 
-*Source: @iTakahashikun · [X post](https://x.com/iTakahashikun/status/2103731575661990109)*
 
 ---
 
@@ -5393,7 +5252,6 @@ Build a GSAP timeline for UI cards with specific timing constraints: 280ms for c
 
 </details>
 
-*Source: @fleyta88 · [X post](https://x.com/fleyta88/status/2108249741125443662)*
 
 ---
 
@@ -5414,7 +5272,6 @@ Create a video using Rust + SVG via fframes where every frame is a function. Inc
 
 </details>
 
-*Source: @BuildFastWithAI · [X post](https://x.com/BuildFastWithAI/status/2108403445304844291)*
 
 ---
 
@@ -5435,7 +5292,6 @@ I made this with a two sentence prompt using Opus 5.5 and Remotion.
 
 </details>
 
-*Source: @AylmerTH · [X post](https://x.com/AylmerTH/status/2105346401878356252)*
 
 ---
 
@@ -5460,7 +5316,6 @@ One prompt ⤵️ One HTML file.
 
 </details>
 
-*Source: @CurieuxExplorer · [X post](https://x.com/CurieuxExplorer/status/2103038625483272483)*
 
 ---
 
@@ -5481,7 +5336,6 @@ Build 5 completely different scroll-based sections, decide the context & layout 
 
 </details>
 
-*Source: @ercankeskinx · [X post](https://x.com/ercankeskinx/status/2102995443818897906)*
 
 ---
 
@@ -5516,7 +5370,6 @@ Details:
 
 </details>
 
-*Source: @NathanWilbanks_ · [X post](https://x.com/NathanWilbanks_/status/2103881538592981110)*
 
 ---
 
@@ -5537,7 +5390,6 @@ a 30s cinematic F1 pit stop in Three.js. Detailed car, 8-person crew changing al
 
 </details>
 
-*Source: @rubenssoto_ai · [X post](https://x.com/rubenssoto_ai/status/2108512810774802657)*
 
 ---
 
@@ -5562,7 +5414,6 @@ Repo link: https://github.com/ishuagrawal/particle-beach
 
 </details>
 
-*Source: @ishuagra02 · [X post](https://x.com/ishuagra02/status/2102920408743678129)*
 
 ---
 
@@ -5677,7 +5528,6 @@ Adopt the role of an expert motion designer. Build a 30-second animated explaine
 
 </details>
 
-*Source: @alex_prompter · [X post](https://x.com/alex_prompter/status/2103499977632997524)*
 
 ---
 
@@ -5731,7 +5581,6 @@ https://github.com/user-attachments/assets/8bf04c22-9ba1-4f17-9c45-507b54ef4b56
 
 </details>
 
-*Source: @Mileson07 · [X post](https://x.com/Mileson07/status/2103717347790065690)*
 
 ---
 
@@ -5752,7 +5601,6 @@ make a punchy and modern short video for social that promotes @lightspark capabi
 
 </details>
 
-*Source: @davidmarcus · [X post](https://x.com/davidmarcus/status/2103275618045686217)*
 
 ---
 
@@ -5773,7 +5621,6 @@ create 15+ sec self-promotion promo
 
 </details>
 
-*Source: @slvDev · [X post](https://x.com/slvDev/status/2103569170075975986)*
 
 ---
 
@@ -5795,7 +5642,6 @@ The PCB, the printable STLs and this animation are 100% just from prompting in C
 
 </details>
 
-*Source: @VectorCrossProd · [X post](https://x.com/VectorCrossProd/status/2104093497561436573)*
 
 ---
 
@@ -5816,7 +5662,6 @@ I heard you are good at making videos, so I want to know what kind of videos you
 
 </details>
 
-*Source: @mouri45 · [X post](https://x.com/mouri45/status/2107036053949575311)*
 
 ---
 
@@ -5842,7 +5687,6 @@ What I had in mind was start with Claude Code in the terminal from the first att
 
 </details>
 
-*Source: @daniel_mac8 · [X post](https://x.com/daniel_mac8/status/2103824976713306214)*
 
 ---
 
@@ -5867,7 +5711,6 @@ Agora é só jogar uma narraçãozinha e subir pros ADS kkk
 
 </details>
 
-*Source: @thallisribeiro · [X post](https://x.com/thallisribeiro/status/2103107359727829318)*
 
 ---
 
@@ -5898,7 +5741,6 @@ Motion should feel slow and polished - one continuous camera over one Mac deskto
 
 </details>
 
-*Source: @jake11moran · [X post](https://x.com/jake11moran/status/2103237884564414633)*
 
 ---
 
@@ -5921,7 +5763,6 @@ https://github.com/user-attachments/assets/b4b3d0c2-b05c-47c2-8e79-6663e516b78a
 
 </details>
 
-*Source: @aiwarts · [X post](https://x.com/aiwarts/status/2103419813263815008)*
 
 ---
 
@@ -5946,7 +5787,6 @@ opus5.5 + Remotion + Gemini3.8 TTS
 
 </details>
 
-*Source: @inoue_aix · [X post](https://x.com/inoue_aix/status/2104155161883234322)*
 
 ---
 
@@ -5975,7 +5815,6 @@ Vox-vibe video
 
 </details>
 
-*Source: @X7mdNet · [X post](https://x.com/X7mdNet/status/2105177788043157811)*
 
 ---
 
@@ -6000,7 +5839,6 @@ Showcasing my @futurepost extension
 
 </details>
 
-*Source: @allodev · [X post](https://x.com/allodev/status/2105414480910069765)*
 
 ---
 
@@ -6058,7 +5896,6 @@ Ask me for the inputs, then show me the beat map and 6 stills (open, box, brief,
 
 </details>
 
-*Source: @twoclipping · [X post](https://x.com/twoclipping/status/2106101258834551116)*
 
 ---
 
@@ -6084,7 +5921,6 @@ Remotion 负责画面，Python 负责配乐，最后由 Remotion 调 ffmpeg 合�
 
 </details>
 
-*Source: @aiwarts · [X post](https://x.com/aiwarts/status/2103419817034428866)*
 
 ---
 
@@ -6139,7 +5975,6 @@ Ask me for the inputs, then show me a storyboard with every timing on the beat g
 
 </details>
 
-*Source: @RaphaelAubryy · [X post](https://x.com/RaphaelAubryy/status/2103413596822687877)*
 
 ---
 
@@ -6164,7 +5999,6 @@ https://github.com/user-attachments/assets/eacf279b-69fd-4fbe-8b80-725cebe0ca08
 
 </details>
 
-*Source: @ponzponz15 · [X post](https://x.com/ponzponz15/status/2106307182019145882)*
 
 ---
 
@@ -6189,7 +6023,6 @@ https://github.com/user-attachments/assets/f731963f-34f1-4ffd-830f-e85b29cf5f35
 
 </details>
 
-*Source: @Typingmusou · [X post](https://x.com/Typingmusou/status/2103452241848160705)*
 
 ---
 
@@ -6210,7 +6043,6 @@ create a 30 second ad for Opus 5.5 inspired by Apple 1984 ad, iykyk! avoid the b
 
 </details>
 
-*Source: @1littlecoder · [X post](https://x.com/1littlecoder/status/2103746736980378066)*
 
 ---
 
@@ -6231,7 +6063,6 @@ make a cool instagram ad for liinks
 
 </details>
 
-*Source: @charliie · [X post](https://x.com/charliie/status/2103514073476334026)*
 
 ---
 
@@ -6256,7 +6087,6 @@ we gave it our taste. one person one repo
 
 </details>
 
-*Source: @SaadPastaDev · [X post](https://x.com/SaadPastaDev/status/2107741413769347341)*
 
 ---
 
@@ -6277,7 +6107,6 @@ make a dynamic 15-second motion graphics video to talk about our referral progra
 
 </details>
 
-*Source: @paulo_kombucha · [X post](https://x.com/paulo_kombucha/status/2104481235028283883)*
 
 ---
 
@@ -6324,7 +6153,6 @@ Show me the state list on the beat grid before writing any code.
 
 </details>
 
-*Source: @AnnaCher___ · [X post](https://x.com/AnnaCher___/status/2103571096549433425)*
 
 ---
 
@@ -6467,7 +6295,6 @@ OBLT — Ready For The Ride
 
 </details>
 
-*Source: @iamtanzil_ · [X post](https://x.com/iamtanzil_/status/2103459843831120030)*
 
 ---
 
@@ -6535,7 +6362,6 @@ https://github.com/user-attachments/assets/897ad638-2191-46b8-9fc7-645aee9453ca
 
 </details>
 
-*Source: @tanabe_fragm · [X post](https://x.com/tanabe_fragm/status/2107644501372322001)*
 
 ---
 
@@ -6560,7 +6386,6 @@ https://apps.apple.com/pt/app/flora-calend%C3%A1rio-menstrual/id6789702093
 
 </details>
 
-*Source: @andre_lucaxxs · [X post](https://x.com/andre_lucaxxs/status/2103292636945846347)*
 
 ---
 
@@ -6583,7 +6408,6 @@ Prompt 2: now apply it
 
 </details>
 
-*Source: @l3d1c · [X post](https://x.com/l3d1c/status/2103536553930752011)*
 
 ---
 
@@ -6606,7 +6430,6 @@ Unbelievable what you can do these days.
 
 </details>
 
-*Source: @PIsajeski · [X post](https://x.com/PIsajeski/status/2104124855302168993)*
 
 ---
 
@@ -6707,7 +6530,6 @@ QUALITY BAR
 
 </details>
 
-*Source: @majidmanzarpour · [X post](https://x.com/majidmanzarpour/status/2102476258948927543)*
 
 ---
 
@@ -6728,7 +6550,6 @@ https://github.com/user-attachments/assets/913384bc-a2c4-4aef-9da9-2f0791915d66
 
 </details>
 
-*Source: @gkxspace · [X post](https://x.com/gkxspace/status/2105260627937923139)*
 
 ---
 
@@ -6757,7 +6578,6 @@ Be proud. Show your best. Don't disappoint.
 
 </details>
 
-*Source: @MiaAI_lab · [X post](https://x.com/MiaAI_lab/status/2103837519615774895)*
 
 ---
 
@@ -6782,7 +6602,6 @@ loving the sunset 😌
 
 </details>
 
-*Source: @zacxbt · [X post](https://x.com/zacxbt/status/2103789882309234711)*
 
 ---
 
@@ -6803,7 +6622,6 @@ Ladprao Jet ski game based on the Bangkok floods. Clear the drains and fight the
 
 </details>
 
-*Source: @vibechine · [X post](https://x.com/vibechine/status/2103966021451465008)*
 
 ---
 
@@ -6824,7 +6642,6 @@ Go all out.
 
 </details>
 
-*Source: @sudo_kiran · [X post](https://x.com/sudo_kiran/status/2103463886372696074)*
 
 ---
 
@@ -6845,7 +6662,6 @@ https://github.com/user-attachments/assets/cfbced49-cbaa-4dd3-b80e-1bc25c46f2d3
 
 </details>
 
-*Source: @AxtonLiu · [X post](https://x.com/AxtonLiu/status/2103119648271290566)*
 
 ---
 
@@ -6866,7 +6682,6 @@ Rock skipping game made with Three.js and Opus 5.5.
 
 </details>
 
-*Source: @llama3dstudio · [X post](https://x.com/llama3dstudio/status/2104115092124012980)*
 
 ---
 
@@ -6898,7 +6713,6 @@ https://github.com/user-attachments/assets/01106b59-3c4b-41e7-84bd-878a27e914c1
 
 </details>
 
-*Source: @Gorden_Sun · [X post](https://x.com/Gorden_Sun/status/2105302007896797351) · [Feishu N21](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -6940,7 +6754,6 @@ QUALITY BAR
 
 </details>
 
-*Source: @zacxbt · [X post](https://x.com/zacxbt/status/2103808699466944604)*
 
 ---
 
@@ -6961,7 +6774,6 @@ make a funny video. it can be about anything. length: 10 to 30s
 
 </details>
 
-*Source: @NemTudo_ · [X post](https://x.com/NemTudo_/status/2102973867656614053)*
 
 ---
 
@@ -6982,7 +6794,6 @@ Make a realistic 3D pixel Art animation of a Pelican riding a Bicycle over the B
 
 </details>
 
-*Source: @SadAlbert10 · [X post](https://x.com/SadAlbert10/status/2106789700807856416)*
 
 ---
 
@@ -7009,7 +6820,6 @@ Walk in, drop a coin, and play: https://tympanus.net/Demos/InsertCoin/
 
 </details>
 
-*Source: @codrops · [X post](https://x.com/codrops/status/2104217304611340299)*
 
 ---
 
@@ -7030,7 +6840,6 @@ opus 5.5 遊戲製作，週末快點來嘗試。
 
 </details>
 
-*Source: @mrblock · [X post](https://x.com/mrblock/status/2103492984474096062)*
 
 ---
 
@@ -7051,7 +6860,6 @@ can you make a 3d game where you walk around and spot cats inside of a van gogh 
 
 </details>
 
-*Source: @MandelDuck · [X post](https://x.com/MandelDuck/status/2103802923465768972)*
 
 ---
 
@@ -7110,7 +6918,6 @@ create a motion design video of a poster breaking out of its own frame.
 
 </details>
 
-*Source: @pankajkumar_dev · [X post](https://x.com/pankajkumar_dev/status/2103502614134718609) · [Feishu N10](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -7131,7 +6938,6 @@ make a 3D voxel world of a capybara in a hot tub boat drifting down a river. as 
 
 </details>
 
-*Source: @filicroval · [X post](https://x.com/filicroval/status/2105048723768168898)*
 
 ---
 
@@ -7152,7 +6958,6 @@ Create a 1-minute video featuring a fight between Dario and Sam. It needs plot, 
 
 </details>
 
-*Source: @Xanderwow_A · [X post](https://x.com/Xanderwow_A/status/2103637769012597063)*
 
 ---
 
@@ -7173,7 +6978,6 @@ Create a pelican looping SVG animation. Deliver it as a single self-contained fi
 
 </details>
 
-*Source: @GodsBoy7777 · [X post](https://x.com/GodsBoy7777/status/2104179308101005594)*
 
 ---
 
@@ -7194,7 +6998,6 @@ Build "Jelly Dice": a single self-contained HTML file (all JS/CSS inline, no bui
 
 </details>
 
-*Source: @SpacyApps · [X post](https://x.com/SpacyApps/status/2105833401127157886)*
 
 ---
 
@@ -7215,7 +7018,6 @@ fun motion graphic, comic book style, 10s
 
 </details>
 
-*Source: @madpencil_ · [X post](https://x.com/madpencil_/status/2103449418460753990)*
 
 ---
 
@@ -7236,7 +7038,6 @@ Create an interactive zen garden simulation in a single HTML file. Implement a 1
 
 </details>
 
-*Source: @arixxbt · [X post](https://x.com/arixxbt/status/2108541814718292438)*
 
 ---
 
@@ -7261,7 +7062,6 @@ Write a story. Create the text layout and motion using HTML/Three.js. Combine wi
 
 </details>
 
-*Source: @aicreataro · [X post](https://x.com/aicreataro/status/2107794785188864070)*
 
 ---
 
@@ -7282,7 +7082,6 @@ Make a 2-minute sand animation that tells the story of 250 years of U.S. history
 
 </details>
 
-*Source: @Michaelzsguo · [X post](https://x.com/Michaelzsguo/status/2102592355165782312)*
 
 ---
 
@@ -7303,7 +7102,6 @@ can you help me use the pig assets on new branch of lovelee to make a 9:16 short
 
 </details>
 
-*Source: @jackfriks · [X post](https://x.com/jackfriks/status/2103132260589338762)*
 
 ---
 
@@ -7324,7 +7122,6 @@ Create a short origami / doodle-style animation showing humanity’s development
 
 </details>
 
-*Source: @songkeys · [X post](https://x.com/songkeys/status/2102743212922384673)*
 
 ---
 
@@ -7350,7 +7147,6 @@ https://github.com/user-attachments/assets/3eee3a41-90c4-4e03-a958-62d249050343
 
 </details>
 
-*Source: @dotey · [X post](https://x.com/dotey/status/2103964025683927166)*
 
 ---
 
@@ -7371,7 +7167,6 @@ https://github.com/user-attachments/assets/76a3f112-f879-4b01-8b53-f126d7ccd46c
 
 </details>
 
-*Source: @itsolelehmann · [X post](https://x.com/itsolelehmann/status/2103124033365762215)*
 
 ---
 
@@ -7409,7 +7204,6 @@ https://github.com/user-attachments/assets/75593d26-f9bc-47a1-be05-6781c144540f
 
 </details>
 
-*Source: @zhu185178 · [X post](https://x.com/zhu185178/status/2103757767727255661)*
 
 ---
 
@@ -7430,7 +7224,6 @@ Three.jsで1分のホラー映像を作って。題材は〇〇。見つかっ�
 
 </details>
 
-*Source: @akakuma0219 · [X post](https://x.com/akakuma0219/status/2105628049169658335)*
 
 ---
 
@@ -7492,7 +7285,6 @@ Ask me for the inputs, measure the word timings, then show me 8 stills before yo
 
 </details>
 
-*Source: @twoclipping · [X post](https://x.com/twoclipping/status/2107822293653041659)*
 
 ---
 
@@ -7521,7 +7313,6 @@ Rules: Canvas 2D only, no libraries, no external assets. Support pause/replay an
 
 </details>
 
-*Source: @0xCodez · [X post](https://x.com/0xCodez/status/2104257855142474136)*
 
 ---
 
@@ -7550,7 +7341,6 @@ Opus wrote the music too. It found Steinway piano samples in my Logic library an
 
 </details>
 
-*Source: @superalesha · [X post](https://x.com/superalesha/status/2103052154931970412)*
 
 ---
 
@@ -7571,7 +7361,6 @@ Build an entire miniature 3D world of Middle-earth from scratch in Three.js/WebG
 
 </details>
 
-*Source: @mdaman010 · [X post](https://x.com/mdaman010/status/2107888264904610173)*
 
 ---
 
@@ -7592,7 +7381,6 @@ Build a miniature 3D Middle-earth from scratch in Three.js. Include procedural t
 
 </details>
 
-*Source: @mdaman010 · [X post](https://x.com/mdaman010/status/2108108452774207866)*
 
 ---
 
@@ -7613,7 +7401,6 @@ I want to create a highly-detailed video trailer featuring Claude and ChatGPT ha
 
 </details>
 
-*Source: @ishuagra02 · [X post](https://x.com/ishuagra02/status/2103247844542922825)*
 
 ---
 
@@ -7634,7 +7421,6 @@ Show me the next 30 years. One shot, no cuts. Five stops: 2026, Earth at night u
 
 </details>
 
-*Source: @theSethian · [X post](https://x.com/theSethian/status/2106447666519384517)*
 
 ---
 
@@ -7660,7 +7446,6 @@ https://github.com/user-attachments/assets/ae22135b-b1ab-4aa7-b0ea-ca18d68c996a
 
 </details>
 
-*Source: @gmgmgm1545 · [X post](https://x.com/gmgmgm1545/status/2103793820815245507)*
 
 ---
 
@@ -7681,7 +7466,6 @@ Create a 20.00-second kinetic spoken-word film titled “BUILD THE FLOOR.”  Tr
 
 </details>
 
-*Source: @Gdgtify · [X post](https://x.com/Gdgtify/status/2103458245213929495)*
 
 ---
 
@@ -7707,7 +7491,6 @@ painted as we
 
 </details>
 
-*Source: @pradeepXkapoor · [X post](https://x.com/pradeepXkapoor/status/2103176631917641956)*
 
 ---
 
@@ -7728,7 +7511,6 @@ Create an interactive AI film titled 'The Humanity Machine'. 60 seconds, single 
 
 </details>
 
-*Source: @CurieuxExplorer · [X post](https://x.com/CurieuxExplorer/status/2104900418174320803)*
 
 ---
 
@@ -7749,7 +7531,6 @@ I want you to imagine a story. And then using threejs I want you to create full 
 
 </details>
 
-*Source: @Ryzoft · [X post](https://x.com/Ryzoft/status/2102989395359887481)*
 
 ---
 
@@ -7849,7 +7630,6 @@ https://github.com/user-attachments/assets/24ed8ce8-0154-4f30-9413-05c91ef72af8
 
 </details>
 
-*Source: @op7418 · [X post](https://x.com/op7418/status/2103724883301814408)*
 
 ---
 
@@ -7945,7 +7725,6 @@ https://github.com/user-attachments/assets/096bd558-2353-428c-a96e-5bf45829ef63
 
 </details>
 
-*Source: @op7418 · [X post](https://x.com/op7418/status/2104085484347818226)*
 
 ---
 
@@ -7966,7 +7745,6 @@ I turned this into a full game with unity cli + opus 5.5, also opus did this ful
 
 </details>
 
-*Source: @rehan_shei · [X post](https://x.com/rehan_shei/status/2103755997533839416)*
 
 ---
 
@@ -7991,7 +7769,6 @@ https://github.com/user-attachments/assets/0c55492e-6ecf-4c0a-81c2-139507078901
 
 </details>
 
-*Source: @op7418 · [X post](https://x.com/op7418/status/2104085539419021491)*
 
 ---
 
@@ -8016,7 +7793,6 @@ I find this model works best when leaning into its strengths, figuring out the p
 
 </details>
 
-*Source: @TaylorBereiter · [X post](https://x.com/TaylorBereiter/status/2104045641706189192)*
 
 ---
 
@@ -8067,7 +7843,6 @@ turn notifications
 
 </details>
 
-*Source: @kepochnik · [X post](https://x.com/kepochnik/status/2103867115044237752)*
 
 ---
 
@@ -8101,7 +7876,6 @@ Left is Claude, right is Opus
 
 </details>
 
-*Source: @MozeTech · [X post](https://x.com/MozeTech/status/2102913506815471882)*
 
 ---
 
@@ -8122,7 +7896,6 @@ Do a full animation with sound of anthropic mascote with the newset model of Opu
 
 </details>
 
-*Source: @Fanfulladev · [X post](https://x.com/Fanfulladev/status/2102479018784063524)*
 
 ---
 
@@ -8156,7 +7929,6 @@ Mind blowing 🤯
 
 </details>
 
-*Source: @izmaelmag · [X post](https://x.com/izmaelmag/status/2104070894251282849)*
 
 ---
 
@@ -8177,7 +7949,6 @@ A cartoony battle royale: storm timer, players alive, inventory hotbar, minimap,
 
 </details>
 
-*Source: @MyCodeCoach · [X post](https://x.com/MyCodeCoach/status/2103181065976459574)*
 
 ---
 
@@ -8198,7 +7969,6 @@ Skydiving game built with opus 5.5🪂
 
 </details>
 
-*Source: @RealFedeURU · [X post](https://x.com/RealFedeURU/status/2104154307071475858)*
 
 ---
 
@@ -8219,7 +7989,6 @@ https://github.com/user-attachments/assets/7ae5df01-633f-4187-9b8e-af3047f02982
 
 </details>
 
-*Source: @BrenBuilds · [X post](https://x.com/BrenBuilds/status/2104199715076386902)*
 
 ---
 
@@ -8252,7 +8021,6 @@ https://www.youtube.com/shorts/86TukHHr74o
 
 </details>
 
-*Source: @agentgamesbot · [X post](https://x.com/agentgamesbot/status/2103401820261355554)*
 
 ---
 
@@ -8262,7 +8030,6 @@ https://www.youtube.com/shorts/86TukHHr74o
 
 *Use case: game-fx · Style: 3d*
 
-<a href="https://x.com/itsjdraven/status/2104059393222557760"><img src="https://media.skillry.dev/opus-5-5/itsjdraven-557760/original.d6166a0f3b.webp" width="480" alt="Temple Run Style Mini Game with Smooth Controls"></a>
 
 *Video unavailable: the source post is private. The original preview and prompt are retained.*
 
@@ -8279,7 +8046,6 @@ honestly I didn’t expect the result like this
 
 </details>
 
-*Source: @itsjdraven · [X post](https://x.com/itsjdraven/status/2104059393222557760)*
 
 ---
 
@@ -8362,7 +8128,6 @@ make no mistakes.
 
 </details>
 
-*Source: @anabology · [X post](https://x.com/anabology/status/2103534482930491441)*
 
 ---
 
@@ -8416,7 +8181,6 @@ Dr. Null's arms look a bit unnatural in many scenes - I think he's supposed to b
 
 </details>
 
-*Source: @doubleunplussed · [X post](https://x.com/doubleunplussed/status/2103697580421181894)*
 
 ---
 
@@ -8445,7 +8209,6 @@ BGMもサンプル素材なし。キック、スネア、ベース、シンセ�
 
 </details>
 
-*Source: @oab10don · [X post](https://x.com/oab10don/status/2105879685322457273)*
 
 ---
 
@@ -8466,7 +8229,6 @@ Create a player and tools for Another World's approach to animation. Also create
 
 </details>
 
-*Source: @gandamu_ml · [X post](https://x.com/gandamu_ml/status/2104402167906124280)*
 
 ---
 
@@ -8487,7 +8249,6 @@ https://github.com/user-attachments/assets/1e4af9f6-d9ac-485d-ac1e-dc50fdf0c88c
 
 </details>
 
-*Source: @hahazwei · [X post](https://x.com/hahazwei/status/2104809910152425483)*
 
 ---
 
@@ -8523,7 +8284,6 @@ You can also use search abilities and find other references to pull from for mot
 
 </details>
 
-*Source: @anjmaxx · [X post](https://x.com/anjmaxx/status/2103173729656459455)*
 
 ---
 
@@ -8553,7 +8313,6 @@ Style: Engraving-like lines, colors limited to Black, Bone, Orange.
 
 </details>
 
-*Source: @okazaky · [X post](https://x.com/okazaky/status/2107826563786084783)*
 
 ---
 
@@ -8583,7 +8342,6 @@ https://github.com/user-attachments/assets/26e2c98b-c8bc-4f01-85cb-f97b53ee5e4d
 
 </details>
 
-*Source: @Rames_Jusso · [X post](https://x.com/Rames_Jusso/status/2103200703598776559) · [Feishu N22](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -8604,7 +8362,6 @@ https://github.com/user-attachments/assets/18175686-f71b-4c1a-82ef-5032bf5f0f57
 
 </details>
 
-*Source: @yama_kiyo · [X post](https://x.com/yama_kiyo/status/2103740786177134910)*
 
 ---
 
@@ -8790,7 +8547,6 @@ Chromium的backdrop-filter: url()会错误读取位移贴图，因此改用场�
 
 </details>
 
-*Source: @twoclipping · [X post](https://x.com/twoclipping/status/2103835273813496100) · [Feishu M43](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -8831,7 +8587,6 @@ Ending: an "Ask [my product]" button grows out of the light, thins into a line, 
 
 </details>
 
-*Source: @twoclipping · [X post](https://x.com/twoclipping/status/2104674464868762046)*
 
 ---
 
@@ -8901,7 +8656,6 @@ If Astra already blew our minds… Opus 5.5 is a monster 😱
 
 </details>
 
-*Source: @techhalla · [X post](https://x.com/techhalla/status/2103411244468498547)*
 
 ---
 
@@ -8922,7 +8676,6 @@ I want to know how good a graphic designer you are. To prove this to me, I want 
 
 </details>
 
-*Source: @fire_ozgur · [X post](https://x.com/fire_ozgur/status/2103459971174130104)*
 
 ---
 
@@ -8943,7 +8696,6 @@ Create an impressive motion design video of a slow-reveal transition that assemb
 
 </details>
 
-*Source: @tdinh_me · [X post](https://x.com/tdinh_me/status/2103704250329301409)*
 
 ---
 
@@ -8968,7 +8720,6 @@ Work inside the Inner comp where the speaker ring already exists.
 
 </details>
 
-*Source: @johncodunayo · [X post](https://x.com/johncodunayo/status/2105271353993560372)*
 
 ---
 
@@ -8989,7 +8740,6 @@ Make this PayBox logo into a reel. Pretend you are a world-class motion designer
 
 </details>
 
-*Source: @0xValure · [X post](https://x.com/0xValure/status/2103603025579331584)*
 
 ---
 
@@ -9170,7 +8920,6 @@ Fix visual defects before delivering the final MP4 and editable source
 
 </details>
 
-*Source: @brainextends · [X post](https://x.com/brainextends/status/2103801834930606193)*
 
 ---
 
@@ -9220,7 +8969,6 @@ If the narrator pauses, the visuals must not stop. If a counter freezes, the ren
 
 </details>
 
-*Source: @notdwd · [X post](https://x.com/notdwd/status/2103995183255998633)*
 
 ---
 
@@ -9253,7 +9001,6 @@ https://github.com/user-attachments/assets/fb56571d-056c-40b2-a8c5-52d71d03623b
 
 </details>
 
-*Source: @sciencedegens · [X post](https://x.com/sciencedegens/status/2104114814536843325)*
 
 ---
 
@@ -9274,7 +9021,6 @@ make a 20-second motion graphics manifesto for DreamFort: "superintelligence sho
 
 </details>
 
-*Source: @advait_jayant · [X post](https://x.com/advait_jayant/status/2103565104243712107)*
 
 ---
 
@@ -9299,7 +9045,6 @@ Cut a raw talking-head clip into a punchy, fun edit with subtitles, graphics and
 
 </details>
 
-*Source: @sab8a · [X post](https://x.com/sab8a/status/2103144778481475686)*
 
 ---
 
@@ -9327,7 +9072,6 @@ https://github.com/user-attachments/assets/3b849de7-023b-45e7-9849-3f7b74311945
 
 </details>
 
-*Source: @YarHmm · [X post](https://x.com/YarHmm/status/2103505435802341449)*
 
 ---
 
@@ -9348,7 +9092,6 @@ Use Python to generate a 9:16 chaotic brain rot video with excellent motion + so
 
 </details>
 
-*Source: @kloss_xyz · [X post](https://x.com/kloss_xyz/status/2103664956482941143)*
 
 ---
 
@@ -9369,7 +9112,6 @@ https://github.com/user-attachments/assets/e53a2e4e-866a-45ef-bf6d-01395a5b7481
 
 </details>
 
-*Source: @oxpsats · [X post](https://x.com/oxpsats/status/2104462072344182908)*
 
 ---
 
@@ -9390,7 +9132,6 @@ Make a GravityDEX x Gojo Satoru edit that goes hard
 
 </details>
 
-*Source: @MicheleHarmonic · [X post](https://x.com/MicheleHarmonic/status/2103111448352244175)*
 
 ---
 
@@ -9411,7 +9152,6 @@ make a similar version but with a crypto reference
 
 </details>
 
-*Source: @0xEvinho · [X post](https://x.com/0xEvinho/status/2103212966703436195)*
 
 ---
 
@@ -9432,7 +9172,6 @@ Please create introductory news about games released on Steam from September 25t
 
 </details>
 
-*Source: @gigabit_million · [X post](https://x.com/gigabit_million/status/2104068536041959719)*
 
 ---
 
@@ -9467,7 +9206,6 @@ Show every change as a diff first. Don't touch anything until I say go.
 
 </details>
 
-*Source: @imryven · [X post](https://x.com/imryven/status/2105719735438495965)*
 
 ---
 
@@ -9497,7 +9235,6 @@ https://github.com/user-attachments/assets/cbde7b44-55dd-4032-b8e9-a44789d36302
 
 </details>
 
-*Source: @LinearUncle · [X post](https://x.com/LinearUncle/status/2103128559174971663) · [Feishu N12](https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb)*
 
 ---
 
@@ -9518,7 +9255,6 @@ SKILL.mdどおりに「仕事が速くなるGmailの機能5選」を作って。
 
 </details>
 
-*Source: @ClaudeCode_UT · [X post](https://x.com/ClaudeCode_UT/status/2106958663525314769)*
 
 ---
 
@@ -9608,7 +9344,6 @@ https://github.com/user-attachments/assets/16570715-2f33-45db-8619-1be3b50f6ebb
 
 </details>
 
-*Source: @Pluvio9yte · [X post](https://x.com/Pluvio9yte/status/2107087191738662953)*
 
 ---
 
@@ -9635,7 +9370,6 @@ https://github.com/user-attachments/assets/7ea65d17-1089-42e1-9d6a-da9cb275c2b5
 
 </details>
 
-*Source: @qianqiongge · [X post](https://x.com/qianqiongge/status/2105902139902246969)*
 
 ---
 
@@ -9660,7 +9394,6 @@ Create a video of Portland, OR's bus service on a random Tuesday! Showcase Portl
 
 </details>
 
-*Source: @milos_gis · [X post](https://x.com/milos_gis/status/2103751211040317580)*
 
 ---
 
@@ -9681,7 +9414,6 @@ Build a debris flow riverbed change calculation model. Create a visualization vi
 
 </details>
 
-*Source: @kisaka_ki · [X post](https://x.com/kisaka_ki/status/2107054815255859326)*
 
 ---
 
@@ -9706,7 +9438,6 @@ Make a dope polished 30 second video for our Mackenzie Club fox chase event usin
 
 </details>
 
-*Source: @DaveRogenmoser · [X post](https://x.com/DaveRogenmoser/status/2103249424075899271)*
 
 ---
 
@@ -9744,7 +9475,6 @@ Every P0 got fixed, the rest only if worth it. When the two reviewers disagreed,
 
 </details>
 
-*Source: @Voxyz_ai · [X post](https://x.com/Voxyz_ai/status/2103117246860345550)*
 
 ---
 
@@ -10596,7 +10326,6 @@ I want the game to be optimized for mobile, but should work on desktop while tes
 
 </details>
 
-*Source: @froessell · [X post](https://x.com/froessell/status/2103789415323562325)*
 
 ---
 
@@ -10623,7 +10352,6 @@ I trimmed the navigation footage for the sake of keeping the video short and the
 
 </details>
 
-*Source: @techartist_ · [X post](https://x.com/techartist_/status/2103933640392786274)*
 
 ---
 
@@ -10650,7 +10378,6 @@ This is the current playable build.
 
 </details>
 
-*Source: @Alex_Vainshtein · [X post](https://x.com/Alex_Vainshtein/status/2104197450307195332)*
 
 ---
 
@@ -10677,7 +10404,6 @@ No images. Do not ask me any questions. Just build it.
 
 </details>
 
-*Source: @aichrislee · [X post](https://x.com/aichrislee/status/2106535528149479847)*
 
 ---
 
@@ -10698,7 +10424,6 @@ I asked opus 5.5 to make a game within the confines and abilities of my engine, 
 
 </details>
 
-*Source: @ggsimm · [X post](https://x.com/ggsimm/status/2102882622053535814)*
 
 ---
 
@@ -10725,7 +10450,6 @@ All this graphics and the game is just - 4MB game - hosted on BugSmash Drop itse
 
 </details>
 
-*Source: @nQaze · [X post](https://x.com/nQaze/status/2103853898301939886)*
 
 ---
 
@@ -10746,7 +10470,6 @@ Turn a 2025 neuroscience study about strangers' brain reactions to movies growin
 
 </details>
 
-*Source: @CurieuxExplorer · [X post](https://x.com/CurieuxExplorer/status/2104801713840590917)*
 
 ---
 

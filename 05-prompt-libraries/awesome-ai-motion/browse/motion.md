@@ -11,8 +11,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103273003555402193"><img src="../assets/covers/2103273003555402193.jpg" width="225" alt="一个形状串起整套 UI"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>15 秒动态设计自由发挥</strong><br><sub><a href="https://x.com/stephanlivera">@stephanlivera</a> · 短动效</sub><br><sub>0:15 · 收藏 11,692</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103315922098470926">▶ 播放</a> · <a href="https://x.com/stephanlivera/status/2103315922098470926">原帖</a></td>
-<td width="50%" valign="top"><strong>一个形状串起整套 UI</strong><br><sub><a href="https://x.com/twoclipping">@twoclipping</a> · 短动效</sub><br><sub>0:14 · 收藏 19,303</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103273003555402193">▶ 播放</a> · <a href="https://x.com/twoclipping/status/2103273003555402193">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -21,8 +19,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104674464868762046"><img src="../assets/covers/2104674464868762046.jpg" width="225" alt="一个连续镜头的产品动效模板"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>十五秒动态图形作品集</strong><br><sub><a href="https://x.com/ajith_io">@ajith_io</a> · 短动效</sub><br><sub>0:15 · 收藏 4,403 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103449416325890146">▶ 播放</a> · <a href="https://x.com/ajith_io/status/2103449416325890146">原帖</a></td>
-<td width="50%" valign="top"><strong>一个连续镜头的产品动效模板</strong><br><sub><a href="https://x.com/twoclipping">@twoclipping</a> · 短动效</sub><br><sub>0:22 · 收藏 1,019 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104674464868762046">▶ 播放</a> · <a href="https://x.com/twoclipping/status/2104674464868762046">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -32,7 +28,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>今天是星期几？</strong><br><sub><a href="https://x.com/nokonoko_1203">@nokonoko_1203</a> · 短动效</sub><br><sub>0:30 · 收藏 902 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105922366190784915">▶ 播放</a> · <a href="https://x.com/nokonoko_1203/status/2105922366190784915">原帖</a></td>
-<td width="50%" valign="top"><strong>Leon 的 15 秒动效作品集</strong><br><sub><a href="https://x.com/leonabboud">@leonabboud</a> · 短动效</sub><br><sub>0:15 · 收藏 642</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103576084499358051">▶ 播放</a> · <a href="https://x.com/leonabboud/status/2103576084499358051">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -41,7 +36,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2113248976984068329"><img src="../assets/covers/2113248976984068329.jpg" width="400" alt="我的世界的藏宝路线图"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>把“成为自己”的感觉画成短片</strong><br><sub><a href="https://x.com/goodside">@goodside</a> · 短动效</sub><br><sub>0:30 · 收藏 638</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102876925102555526">▶ 播放</a> · <a href="https://x.com/goodside/status/2102876925102555526">原帖</a></td>
 <td width="50%" valign="top"><strong>我的世界的藏宝路线图</strong><br><sub><a href="https://x.com/sethfowIer">@sethfowIer</a> · 短动效</sub><br><sub>0:19 · 收藏 325 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2113248976984068329">▶ 播放</a> · <a href="https://x.com/sethfowIer/status/2113248976984068329">原帖</a></td>
 </tr>
 </tbody>
@@ -71,8 +65,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105302007896797351"><img src="../assets/covers/2105302007896797351.jpg" width="400" alt="弹跳球体点亮三维音乐机关"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>同一动效任务的无品牌与品牌版</strong><br><sub><a href="https://x.com/lukasersil">@lukasersil</a> · 短动效</sub><br><sub>0:15 · 收藏 98</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103742861971726495">▶ 播放</a> · <a href="https://x.com/lukasersil/status/2103742861971726495">原帖</a></td>
-<td width="50%" valign="top"><strong>弹跳球体点亮三维音乐机关</strong><br><sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · 短动效</sub><br><sub>0:59 · 收藏 75 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105302007896797351">▶ 播放</a> · <a href="https://x.com/Gorden_Sun/status/2105302007896797351">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -82,7 +74,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>90 秒动效与原创钢琴</strong><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · 短动效</sub><br><sub>1:30 · 收藏 70</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103557735086428547">▶ 播放</a> · <a href="https://x.com/kloss_xyz/status/2103557735086428547">原帖</a></td>
-<td width="50%" valign="top"><strong>从彩色请求到 IS IT SAFE 的字体短片</strong><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · 短动效</sub><br><sub>2:34 · 收藏 39 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103664956482941143">▶ 播放</a> · <a href="https://x.com/kloss_xyz/status/2103664956482941143">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -91,8 +82,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105917770907156748"><img src="../assets/covers/2105917770907156748.jpg" width="400" alt="“今天星期几”三十秒动效回答"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>让海报冲破自己的边框</strong><br><sub><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · 短动效</sub><br><sub>0:30 · 收藏 16</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103502614134718609">▶ 播放</a> · <a href="https://x.com/pankajkumar_dev/status/2103502614134718609">原帖</a></td>
-<td width="50%" valign="top"><strong>“今天星期几”三十秒动效回答</strong><br><sub><a href="https://x.com/tankazunori0914">@tankazunori0914</a> · 短动效</sub><br><sub>0:30 · 收藏 16</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105917770907156748">▶ 播放</a> · <a href="https://x.com/tankazunori0914/status/2105917770907156748">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -101,8 +90,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105671467962950000"><img src="../assets/covers/2105671467962950000.jpg" width="400" alt="未来已来：高对比字体动效"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>一个形状的 14 秒 UI 循环</strong><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · 短动效</sub><br><sub>0:14 · 收藏 15 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108242454105251921">▶ 播放</a> · <a href="https://x.com/flxrnc/status/2108242454105251921">原帖</a></td>
-<td width="50%" valign="top"><strong>未来已来：高对比字体动效</strong><br><sub><a href="https://x.com/renmu2017">@renmu2017</a> · 短动效</sub><br><sub>1:02 · 收藏 15 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105671467962950000">▶ 播放</a> · <a href="https://x.com/renmu2017/status/2105671467962950000">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -111,8 +98,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104191375809954126"><img src="../assets/covers/2104191375809954126.jpg" width="180" alt="一首节拍串起八种界面状态"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>一条线变成整支动效</strong><br><sub><a href="https://x.com/heyiamnick">@heyiamnick</a> · 短动效</sub><br><sub>0:30 · 收藏 15 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109174851412119558">▶ 播放</a> · <a href="https://x.com/heyiamnick/status/2109174851412119558">原帖</a></td>
-<td width="50%" valign="top"><strong>一首节拍串起八种界面状态</strong><br><sub><a href="https://x.com/diamai_">@diamai_</a> · 短动效</sub><br><sub>0:30 · 收藏 14 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104191375809954126">▶ 播放</a> · <a href="https://x.com/diamai_/status/2104191375809954126">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -132,7 +117,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>把市场话题做成十五秒动态图形</strong><br><sub><a href="https://x.com/thomasrice_au">@thomasrice_au</a> · 短动效</sub><br><sub>0:15 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103779928932257876">▶ 播放</a> · <a href="https://x.com/thomasrice_au/status/2103779928932257876">原帖</a></td>
-<td width="50%" valign="top"><strong>液态字形与反射材质的竖屏作品集</strong><br><sub><a href="https://x.com/ndhabarde11">@ndhabarde11</a> · 短动效</sub><br><sub>0:15 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103832593355686104">▶ 播放</a> · <a href="https://x.com/ndhabarde11/status/2103832593355686104">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -141,8 +125,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103456358125457691"><img src="../assets/covers/2103456358125457691.jpg" width="225" alt="一个控件在播放器与标签间变形"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>十五秒动态设计演示</strong><br><sub><a href="https://x.com/TheViableEdge">@TheViableEdge</a> · 短动效</sub><br><sub>0:15 · 收藏 5 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104207707980869918">▶ 播放</a> · <a href="https://x.com/TheViableEdge/status/2104207707980869918">原帖</a></td>
-<td width="50%" valign="top"><strong>一个控件在播放器与标签间变形</strong><br><sub><a href="https://x.com/sanjeevn72">@sanjeevn72</a> · 短动效</sub><br><sub>0:14 · 收藏 5 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103456358125457691">▶ 播放</a> · <a href="https://x.com/sanjeevn72/status/2103456358125457691">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -152,7 +134,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>衬线字体的动态标本展示</strong><br><sub><a href="https://x.com/maxescu">@maxescu</a> · 短动效</sub><br><sub>0:30 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2112190348982190390">▶ 播放</a> · <a href="https://x.com/maxescu/status/2112190348982190390">原帖</a></td>
-<td width="50%" valign="top"><strong>用文字搭起一座舞台</strong><br><sub><a href="https://x.com/Gdgtify">@Gdgtify</a> · 短动效</sub><br><sub>0:20 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103458245213929495">▶ 播放</a> · <a href="https://x.com/Gdgtify/status/2103458245213929495">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -161,8 +142,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103424960211644662"><img src="../assets/covers/2103424960211644662.jpg" width="400" alt="从一个点展开的动态图形"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>文字与磁场一起变形</strong><br><sub><a href="https://x.com/Gdgtify">@Gdgtify</a> · 短动效</sub><br><sub>0:20 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105570411870130294">▶ 播放</a> · <a href="https://x.com/Gdgtify/status/2105570411870130294">原帖</a></td>
-<td width="50%" valign="top"><strong>从一个点展开的动态图形</strong><br><sub><a href="https://x.com/enhanced_jp">@enhanced_jp</a> · 短动效</sub><br><sub>0:15 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103424960211644662">▶ 播放</a> · <a href="https://x.com/enhanced_jp/status/2103424960211644662">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -171,8 +150,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105921281673904308"><img src="../assets/covers/2105921281673904308.jpg" width="400" alt="分形、几何与卡通鼓手"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>让登月演讲脱离轨道</strong><br><sub><a href="https://x.com/Gdgtify">@Gdgtify</a> · 短动效</sub><br><sub>0:20 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105669567036989608">▶ 播放</a> · <a href="https://x.com/Gdgtify/status/2105669567036989608">原帖</a></td>
-<td width="50%" valign="top"><strong>分形、几何与卡通鼓手</strong><br><sub><a href="https://x.com/generussai">@generussai</a> · 短动效</sub><br><sub>1:03 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105921281673904308">▶ 播放</a> · <a href="https://x.com/generussai/status/2105921281673904308">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -181,8 +158,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104912803786375645"><img src="../assets/covers/2104912803786375645.jpg" width="400" alt="红点、网格与双语字体的作品集"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>字形、几何与镜头的三十秒作品集</strong><br><sub><a href="https://x.com/essjaykay755">@essjaykay755</a> · 短动效</sub><br><sub>0:30 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103446726245847163">▶ 播放</a> · <a href="https://x.com/essjaykay755/status/2103446726245847163">原帖</a></td>
-<td width="50%" valign="top"><strong>红点、网格与双语字体的作品集</strong><br><sub><a href="https://x.com/Ai9app">@Ai9app</a> · 短动效</sub><br><sub>0:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104912803786375645">▶ 播放</a> · <a href="https://x.com/Ai9app/status/2104912803786375645">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -191,8 +166,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107906341243081068"><img src="../assets/covers/2107906341243081068.jpg" width="400" alt="弹跳圆点变成搜索框"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>随节拍生长的金属分形</strong><br><sub><a href="https://x.com/Xanares">@Xanares</a> · 短动效</sub><br><sub>0:37 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105770390924738984">▶ 播放</a> · <a href="https://x.com/Xanares/status/2105770390924738984">原帖</a></td>
-<td width="50%" valign="top"><strong>弹跳圆点变成搜索框</strong><br><sub><a href="https://x.com/cgclick">@cgclick</a> · 短动效</sub><br><sub>0:06 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107906341243081068">▶ 播放</a> · <a href="https://x.com/cgclick/status/2107906341243081068">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -221,7 +194,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107367735466573937"><img src="../assets/covers/2107367735466573937.jpg" width="400" alt="Showtime：动态设计技能样片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Show Me Your Mind：抽象动画</strong><br><sub><a href="https://x.com/argbeknwn">@argbeknwn</a> · 短动效</sub><br><sub>0:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106734468715466818">▶ 播放</a> · <a href="https://x.com/argbeknwn/status/2106734468715466818">原帖</a></td>
 <td width="50%" valign="top"><strong>Showtime：动态设计技能样片</strong><br><sub><a href="https://x.com/FavioVaz">@FavioVaz</a> · 短动效</sub><br><sub>0:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107367735466573937">▶ 播放</a> · <a href="https://x.com/FavioVaz/status/2107367735466573937">原帖</a></td>
 </tr>
 </tbody>
@@ -252,7 +224,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>黑白圆点与错色字形的十五秒动效</strong><br><sub><a href="https://x.com/ravenblaze99">@ravenblaze99</a> · 短动效</sub><br><sub>0:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111129754254680272">▶ 播放</a> · <a href="https://x.com/ravenblaze99/status/2111129754254680272">原帖</a></td>
-<td width="50%" valign="top"><strong>Easing 字卡与图表的十五秒作品集</strong><br><sub><a href="https://x.com/jasonzhou1993">@jasonzhou1993</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103663364958515541">▶ 播放</a> · <a href="https://x.com/jasonzhou1993/status/2103663364958515541">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -261,8 +232,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103677865439232174"><img src="../assets/covers/2103677865439232174.jpg" width="400" alt="用字卡与色面介绍鹿威し"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Claude 自我介绍的文字与粒子</strong><br><sub><a href="https://x.com/tanabe_fragm">@tanabe_fragm</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103802156675706979">▶ 播放</a> · <a href="https://x.com/tanabe_fragm/status/2103802156675706979">原帖</a></td>
-<td width="50%" valign="top"><strong>用字卡与色面介绍鹿威し</strong><br><sub><a href="https://x.com/mizugame_22">@mizugame_22</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103677865439232174">▶ 播放</a> · <a href="https://x.com/mizugame_22/status/2103677865439232174">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -271,8 +240,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103878567540961335"><img src="../assets/covers/2103878567540961335.jpg" width="400" alt="黑白粉黄的动态图形作品集"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>用立体大字介绍 Opus</strong><br><sub><a href="https://x.com/souravbhar871">@souravbhar871</a> · 短动效</sub><br><sub>0:10 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103711849703477361">▶ 播放</a> · <a href="https://x.com/souravbhar871/status/2103711849703477361">原帖</a></td>
-<td width="50%" valign="top"><strong>黑白粉黄的动态图形作品集</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 短动效</sub><br><sub>0:19 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103878567540961335">▶ 播放</a> · <a href="https://x.com/aichrislee/status/2103878567540961335">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -281,8 +248,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103418664854622583"><img src="../assets/covers/2103418664854622583.jpg" width="225" alt="字形拆分与错位拼接的动效实验"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>示波器风格的韩文工作室片头</strong><br><sub><a href="https://x.com/rneayan">@rneayan</a> · 短动效</sub><br><sub>0:40 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103401461837406275">▶ 播放</a> · <a href="https://x.com/rneayan/status/2103401461837406275">原帖</a></td>
-<td width="50%" valign="top"><strong>字形拆分与错位拼接的动效实验</strong><br><sub><a href="https://x.com/zheke">@zheke</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103418664854622583">▶ 播放</a> · <a href="https://x.com/zheke/status/2103418664854622583">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -291,7 +256,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103484692997804334"><img src="../assets/covers/2103484692997804334.jpg" width="400" alt="MOTION 标题与数据图形的作品集"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>飞散瓷砖组成的八十秒马赛克电影</strong><br><sub><a href="https://x.com/nischalsharma_">@nischalsharma_</a> · 短动效</sub><br><sub>1:20 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103481227005341943">▶ 播放</a> · <a href="https://x.com/nischalsharma_/status/2103481227005341943">原帖</a></td>
 <td width="50%" valign="top"><strong>MOTION 标题与数据图形的作品集</strong><br><sub><a href="https://x.com/MatoToushi">@MatoToushi</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103484692997804334">▶ 播放</a> · <a href="https://x.com/MatoToushi/status/2103484692997804334">原帖</a></td>
 </tr>
 </tbody>
@@ -302,7 +266,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>个人简历的字形与数据作品集</strong><br><sub><a href="https://x.com/vedolos">@vedolos</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103520155640938565">▶ 播放</a> · <a href="https://x.com/vedolos/status/2103520155640938565">原帖</a></td>
-<td width="50%" valign="top"><strong>THINGS 与流动字形的作品集</strong><br><sub><a href="https://x.com/ghinaiya_nirmal">@ghinaiya_nirmal</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103540656182308943">▶ 播放</a> · <a href="https://x.com/ghinaiya_nirmal/status/2103540656182308943">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -311,8 +274,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103569170075975986"><img src="../assets/covers/2103569170075975986.jpg" width="400" alt="书页与大字的个人宣传动效"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>虹彩形体与环形空间的迷幻动效</strong><br><sub><a href="https://x.com/monokern">@monokern</a> · 短动效</sub><br><sub>0:20 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103563538828832979">▶ 播放</a> · <a href="https://x.com/monokern/status/2103563538828832979">原帖</a></td>
-<td width="50%" valign="top"><strong>书页与大字的个人宣传动效</strong><br><sub><a href="https://x.com/slvDev">@slvDev</a> · 短动效</sub><br><sub>0:18 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103569170075975986">▶ 播放</a> · <a href="https://x.com/slvDev/status/2103569170075975986">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -321,7 +282,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103627106240602357"><img src="../assets/covers/2103627106240602357.jpg" width="126" alt="关键帧与几何图案的竖屏短片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Opus 的十秒文字与曲线自我介绍</strong><br><sub><a href="https://x.com/1littlecoder">@1littlecoder</a> · 短动效</sub><br><sub>0:10 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103587706999914649">▶ 播放</a> · <a href="https://x.com/1littlecoder/status/2103587706999914649">原帖</a></td>
 <td width="50%" valign="top"><strong>关键帧与几何图案的竖屏短片</strong><br><sub><a href="https://x.com/lemcosmos">@lemcosmos</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103627106240602357">▶ 播放</a> · <a href="https://x.com/lemcosmos/status/2103627106240602357">原帖</a></td>
 </tr>
 </tbody>
@@ -331,7 +291,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104473700800069805"><img src="../assets/covers/2104473700800069805.jpg" width="400" alt="几何拼贴与大字的三十秒短片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>意图与曲线的动态图形短片</strong><br><sub><a href="https://x.com/codeSTACKr">@codeSTACKr</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103656229717328129">▶ 播放</a> · <a href="https://x.com/codeSTACKr/status/2103656229717328129">原帖</a></td>
 <td width="50%" valign="top"><strong>几何拼贴与大字的三十秒短片</strong><br><sub><a href="https://x.com/penny777">@penny777</a> · 短动效</sub><br><sub>0:30 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104473700800069805">▶ 播放</a> · <a href="https://x.com/penny777/status/2104473700800069805">原帖</a></td>
 </tr>
 </tbody>
@@ -342,7 +301,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>雨夜万圣节像素场景循环</strong><br><sub><a href="https://x.com/zer0point_eth">@zer0point_eth</a> · 短动效</sub><br><sub>0:13 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2116832762912973220">▶ 播放</a> · <a href="https://x.com/zer0point_eth/status/2116832762912973220">原帖</a></td>
-<td width="50%" valign="top"><strong>MAKE IT MOVE：字体到空间的十五秒</strong><br><sub><a href="https://x.com/heypearlai">@heypearlai</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119903760529113116">▶ 播放</a> · <a href="https://x.com/heypearlai/status/2119903760529113116">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -362,7 +320,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>橙色圆点串起整支动效</strong><br><sub><a href="https://x.com/uxmiles">@uxmiles</a> · 短动效</sub><br><sub>0:15 · 收藏 4,720 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104618175803609305">▶ 播放</a> · <a href="https://x.com/uxmiles/status/2104618175803609305">原帖</a></td>
-<td width="50%" valign="top"><strong>Opus 视觉设计测试</strong><br><sub><a href="https://x.com/other__reality">@other__reality</a> · 短动效</sub><br><sub>2:37 · 收藏 4,192 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102514581684052169">▶ 播放</a> · <a href="https://x.com/other__reality/status/2102514581684052169">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -371,7 +328,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103403361022419005"><img src="../assets/covers/2103403361022419005.jpg" width="400" alt="以节拍组织的十五秒动效"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Opus 5.5 动效演示</strong><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · 短动效</sub><br><sub>0:32 · 收藏 4,153 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102436464323661880">▶ 播放</a> · <a href="https://x.com/devteamdrew/status/2102436464323661880">原帖</a></td>
 <td width="50%" valign="top"><strong>以节拍组织的十五秒动效</strong><br><sub><a href="https://x.com/aiehon_aya">@aiehon_aya</a> · 短动效</sub><br><sub>0:15 · 收藏 3,729 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103403361022419005">▶ 播放</a> · <a href="https://x.com/aiehon_aya/status/2103403361022419005">原帖</a></td>
 </tr>
 </tbody>
@@ -411,7 +367,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102572941699354900"><img src="../assets/covers/2102572941699354900.jpg" width="127" alt="模型想象中的短视频信息流"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>游戏抽卡动画与提示词线索</strong><br><sub><a href="https://x.com/op7418">@op7418</a> · 短动效</sub><br><sub>0:18 · 收藏 1,621 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104085484347818226">▶ 播放</a> · <a href="https://x.com/op7418/status/2104085484347818226">原帖</a></td>
 <td width="50%" valign="top"><strong>模型想象中的短视频信息流</strong><br><sub><a href="https://x.com/pleometric">@pleometric</a> · 短动效</sub><br><sub>0:47 · 收藏 1,318 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102572941699354900">▶ 播放</a> · <a href="https://x.com/pleometric/status/2102572941699354900">原帖</a></td>
 </tr>
 </tbody>
@@ -451,7 +406,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110010240825737683"><img src="../assets/covers/2110010240825737683.jpg" width="400" alt="蓝色小球穿过热气球世界"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>JavaScript 逐帧动画</strong><br><sub><a href="https://x.com/strawhatsu4">@strawhatsu4</a> · 短动效</sub><br><sub>0:14 · 收藏 695 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102457111787745405">▶ 播放</a> · <a href="https://x.com/strawhatsu4/status/2102457111787745405">原帖</a></td>
 <td width="50%" valign="top"><strong>蓝色小球穿过热气球世界</strong><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 短动效</sub><br><sub>0:28 · 收藏 663 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110010240825737683">▶ 播放</a> · <a href="https://x.com/kevin_t_ngo/status/2110010240825737683">原帖</a></td>
 </tr>
 </tbody>
@@ -512,7 +466,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>开发对话过程的三维回顾片</strong><br><sub><a href="https://x.com/shneural">@shneural</a> · 短动效</sub><br><sub>0:56 · 收藏 391 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103472385563459833">▶ 播放</a> · <a href="https://x.com/shneural/status/2103472385563459833">原帖</a></td>
-<td width="50%" valign="top"><strong>九十年代风格视听演示</strong><br><sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · 短动效</sub><br><sub>6:23 · 收藏 358 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102919394775220530">▶ 播放</a> · <a href="https://x.com/gandamu_ml/status/2102919394775220530">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -521,8 +474,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103288413969621231"><img src="../assets/covers/2103288413969621231.jpg" width="400" alt="逐笔生长的水墨宣纸"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>单指令沙画动画</strong><br><sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · 短动效</sub><br><sub>2:00 · 收藏 355 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102592355165782312">▶ 播放</a> · <a href="https://x.com/Michaelzsguo/status/2102592355165782312">原帖</a></td>
-<td width="50%" valign="top"><strong>逐笔生长的水墨宣纸</strong><br><sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · 短动效</sub><br><sub>0:39 · 收藏 347 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103288413969621231">▶ 播放</a> · <a href="https://x.com/AxtonLiu/status/2103288413969621231">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -532,7 +483,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>AndrewOnXYZ：待核作品</strong><br><sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 短动效</sub><br><sub>1:58 · 收藏 339 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102128068693266453">▶ 播放</a> · <a href="https://x.com/AndrewOnXYZ/status/2102128068693266453">原帖</a></td>
-<td width="50%" valign="top"><strong>从圆到鸟群</strong><br><sub><a href="https://x.com/HBCoop_">@HBCoop_</a> · 短动效</sub><br><sub>0:29 · 收藏 278 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107139305324122491">▶ 播放</a> · <a href="https://x.com/HBCoop_/status/2107139305324122491">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -581,8 +531,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102788371114246177"><img src="../assets/covers/2102788371114246177.jpg" width="400" alt="模型成长训练蒙太奇"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>从提示词到橙色胶片</strong><br><sub><a href="https://x.com/notdwd">@notdwd</a> · 短动效</sub><br><sub>0:12 · 收藏 217 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105031774904766641">▶ 播放</a> · <a href="https://x.com/notdwd/status/2105031774904766641">原帖</a></td>
-<td width="50%" valign="top"><strong>模型成长训练蒙太奇</strong><br><sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · 短动效</sub><br><sub>0:30 · 收藏 195 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102788371114246177">▶ 播放</a> · <a href="https://x.com/ishuagra02/status/2102788371114246177">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -632,7 +580,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>参考影片视觉节奏程序化复现</strong><br><sub><a href="https://x.com/leo_xiaolei">@leo_xiaolei</a> · 短动效</sub><br><sub>0:28 · 收藏 140 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102724347446305104">▶ 播放</a> · <a href="https://x.com/leo_xiaolei/status/2102724347446305104">原帖</a></td>
-<td width="50%" valign="top"><strong>DESIGN / WEIGHT：字体与故障动效</strong><br><sub><a href="https://x.com/tequilafunks">@tequilafunks</a> · 短动效</sub><br><sub>0:15 · 收藏 108 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103528644828127728">▶ 播放</a> · <a href="https://x.com/tequilafunks/status/2103528644828127728">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -692,7 +639,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Excel 图形组成的逐格短片</strong><br><sub><a href="https://x.com/aicreataro">@aicreataro</a> · 短动效</sub><br><sub>1:01 · 收藏 61 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109892378383540394">▶ 播放</a> · <a href="https://x.com/aicreataro/status/2109892378383540394">原帖</a></td>
-<td width="50%" valign="top"><strong>HyperFrames 单指令动效试片</strong><br><sub><a href="https://x.com/leandroriviello">@leandroriviello</a> · 短动效</sub><br><sub>0:14 · 收藏 52 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104728379798827135">▶ 播放</a> · <a href="https://x.com/leandroriviello/status/2104728379798827135">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -732,7 +678,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>像素字与发光标志的预告</strong><br><sub><a href="https://x.com/jgarcelan">@jgarcelan</a> · 短动效</sub><br><sub>0:08 · 收藏 38 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103797521612996910">▶ 播放</a> · <a href="https://x.com/jgarcelan/status/2103797521612996910">原帖</a></td>
-<td width="50%" valign="top"><strong>MOTION：几何、粒子与节奏排版</strong><br><sub><a href="https://x.com/RaphaelAubryy">@RaphaelAubryy</a> · 短动效</sub><br><sub>0:15 · 收藏 35 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103416909857190360">▶ 播放</a> · <a href="https://x.com/RaphaelAubryy/status/2103416909857190360">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -751,8 +696,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103247490237825416"><img src="../assets/covers/2103247490237825416.jpg" width="400" alt="本机对话历史变成动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>蚂蚁群落的代码动画</strong><br><sub><a href="https://x.com/hanifproduktif">@hanifproduktif</a> · 短动效</sub><br><sub>0:32 · 收藏 31 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102742924148830211">▶ 播放</a> · <a href="https://x.com/hanifproduktif/status/2102742924148830211">原帖</a></td>
-<td width="50%" valign="top"><strong>本机对话历史变成动画</strong><br><sub><a href="https://x.com/jake11moran">@jake11moran</a> · 短动效</sub><br><sub>0:53 · 收藏 29 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103247490237825416">▶ 播放</a> · <a href="https://x.com/jake11moran/status/2103247490237825416">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -761,7 +704,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109056620831649927"><img src="../assets/covers/2109056620831649927.jpg" width="400" alt="184 种 SwiftUI 文字动效"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>货币购买力主题的十五秒字排片</strong><br><sub><a href="https://x.com/cboyack">@cboyack</a> · 短动效</sub><br><sub>0:15 · 收藏 27 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103617085402407181">▶ 播放</a> · <a href="https://x.com/cboyack/status/2103617085402407181">原帖</a></td>
 <td width="50%" valign="top"><strong>184 种 SwiftUI 文字动效</strong><br><sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · 短动效</sub><br><sub>2:16 · 收藏 26 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109056620831649927">▶ 播放</a> · <a href="https://x.com/amos_gyamfi/status/2109056620831649927">原帖</a></td>
 </tr>
 </tbody>
@@ -771,7 +713,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105711844090429564"><img src="../assets/covers/2105711844090429564.jpg" width="400" alt="Claude 家族的马赛克肖像"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>fframes：Rust 几何与音频响应动效</strong><br><sub><a href="https://x.com/BuildFastWithAI">@BuildFastWithAI</a> · 短动效</sub><br><sub>0:30 · 收藏 22 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108403445304844291">▶ 播放</a> · <a href="https://x.com/BuildFastWithAI/status/2108403445304844291">原帖</a></td>
 <td width="50%" valign="top"><strong>Claude 家族的马赛克肖像</strong><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · 短动效</sub><br><sub>0:17 · 收藏 19 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105711844090429564">▶ 播放</a> · <a href="https://x.com/devteamdrew/status/2105711844090429564">原帖</a></td>
 </tr>
 </tbody>
@@ -811,7 +752,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107484860717973791"><img src="../assets/covers/2107484860717973791.jpg" width="400" alt="Roblox 魔法特效修改试验"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Python 三维方块、字体变化与音符同步</strong><br><sub><a href="https://x.com/Dannnnnok">@Dannnnnok</a> · 短动效</sub><br><sub>0:20 · 收藏 9</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103846630088716687">▶ 播放</a> · <a href="https://x.com/Dannnnnok/status/2103846630088716687">原帖</a></td>
 <td width="50%" valign="top"><strong>Roblox 魔法特效修改试验</strong><br><sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · 短动效</sub><br><sub>0:06 · 收藏 9 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107484860717973791">▶ 播放</a> · <a href="https://x.com/JohnKlerAI/status/2107484860717973791">原帖</a></td>
 </tr>
 </tbody>
@@ -862,7 +802,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>液体玻璃与动态文字网页实验</strong><br><sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · 短动效</sub><br><sub>0:50 · 收藏 4 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105367456025874553">▶ 播放</a> · <a href="https://x.com/Aurelien_Gz/status/2105367456025874553">原帖</a></td>
-<td width="50%" valign="top"><strong>HyperFrames 单轮复刻与语音实验</strong><br><sub><a href="https://x.com/justinbuilds">@justinbuilds</a> · 短动效</sub><br><sub>0:22 · 收藏 4</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107655437969412401">▶ 播放</a> · <a href="https://x.com/justinbuilds/status/2107655437969412401">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -871,7 +810,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109232824838467652"><img src="../assets/covers/2109232824838467652.jpg" width="180" alt="卡片入场动效与缓动曲线校正"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>DesignLoop、HyperFrames 与语音协作实验</strong><br><sub><a href="https://x.com/vince_builds">@vince_builds</a> · 短动效</sub><br><sub>0:56 · 收藏 4</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104257989100355650">▶ 播放</a> · <a href="https://x.com/vince_builds/status/2104257989100355650">原帖</a></td>
 <td width="50%" valign="top"><strong>卡片入场动效与缓动曲线校正</strong><br><sub><a href="https://x.com/genuenci">@genuenci</a> · 短动效</sub><br><sub>0:25 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109232824838467652">▶ 播放</a> · <a href="https://x.com/genuenci/status/2109232824838467652">原帖</a></td>
 </tr>
 </tbody>
@@ -891,7 +829,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107641558073803075"><img src="../assets/covers/2107641558073803075.jpg" width="400" alt="同一角色穿越漫画、像素与蒸汽波"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Remotion 动效与声音返修实验</strong><br><sub><a href="https://x.com/saxxyweb3">@saxxyweb3</a> · 短动效</sub><br><sub>0:40 · 收藏 3</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104961677963690124">▶ 播放</a> · <a href="https://x.com/saxxyweb3/status/2104961677963690124">原帖</a></td>
 <td width="50%" valign="top"><strong>同一角色穿越漫画、像素与蒸汽波</strong><br><sub><a href="https://x.com/AlchainHust">@AlchainHust</a> · 短动效</sub><br><sub>0:20 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107641558073803075">▶ 播放</a> · <a href="https://x.com/AlchainHust/status/2107641558073803075">原帖</a></td>
 </tr>
 </tbody>
@@ -921,7 +858,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108920438244143547"><img src="../assets/covers/2108920438244143547.jpg" width="360" alt="作品集 Work 区域转场"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>深色图形与数据动效练习</strong><br><sub><a href="https://x.com/0xRapzz">@0xRapzz</a> · 短动效</sub><br><sub>0:45 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106062139920433554">▶ 播放</a> · <a href="https://x.com/0xRapzz/status/2106062139920433554">原帖</a></td>
 <td width="50%" valign="top"><strong>作品集 Work 区域转场</strong><br><sub><a href="https://x.com/adamhmwn">@adamhmwn</a> · 短动效</sub><br><sub>0:05 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108920438244143547">▶ 播放</a> · <a href="https://x.com/adamhmwn/status/2108920438244143547">原帖</a></td>
 </tr>
 </tbody>
@@ -932,7 +868,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>铬金属结：绽放、解体与重组</strong><br><sub><a href="https://x.com/gogu_name">@gogu_name</a> · 短动效</sub><br><sub>0:15 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104347638883873255">▶ 播放</a> · <a href="https://x.com/gogu_name/status/2104347638883873255">原帖</a></td>
-<td width="50%" valign="top"><strong>HyperFrames Studio 半小时视频实验</strong><br><sub><a href="https://x.com/joaquimcassano">@joaquimcassano</a> · 短动效</sub><br><sub>0:30 · 收藏 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107237736121778239">▶ 播放</a> · <a href="https://x.com/joaquimcassano/status/2107237736121778239">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -941,7 +876,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110639818845966569"><img src="../assets/covers/2110639818845966569.jpg" width="400" alt="OPUS 5.5 ROCKS：字体变形"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>虚构企业的三维片尾标志</strong><br><sub><a href="https://x.com/arumii_movie">@arumii_movie</a> · 短动效</sub><br><sub>0:15 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107737607908249613">▶ 播放</a> · <a href="https://x.com/arumii_movie/status/2107737607908249613">原帖</a></td>
 <td width="50%" valign="top"><strong>OPUS 5.5 ROCKS：字体变形</strong><br><sub><a href="https://x.com/neha_d4">@neha_d4</a> · 短动效</sub><br><sub>0:12 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110639818845966569">▶ 播放</a> · <a href="https://x.com/neha_d4/status/2110639818845966569">原帖</a></td>
 </tr>
 </tbody>
@@ -951,7 +885,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102548178646016377"><img src="../assets/covers/2102548178646016377.jpg" width="180" alt="旋转杯子视频的叠加动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>HyperFrames 动效与代码配乐</strong><br><sub><a href="https://x.com/Dheepanratnam">@Dheepanratnam</a> · 短动效</sub><br><sub>0:58 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107568904075706454">▶ 播放</a> · <a href="https://x.com/Dheepanratnam/status/2107568904075706454">原帖</a></td>
 <td width="50%" valign="top"><strong>旋转杯子视频的叠加动画</strong><br><sub><a href="https://x.com/AnduArtist">@AnduArtist</a> · 短动效</sub><br><sub>0:15 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102548178646016377">▶ 播放</a> · <a href="https://x.com/AnduArtist/status/2102548178646016377">原帖</a></td>
 </tr>
 </tbody>
@@ -971,7 +904,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107863174095769958"><img src="../assets/covers/2107863174095769958.jpg" width="225" alt="一个形状贯穿五种 UI 状态"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>HyperFrames 单轮指令录屏实验</strong><br><sub><a href="https://x.com/TimGuignard">@TimGuignard</a> · 短动效</sub><br><sub>0:25 · 收藏 1</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104515756159623571">▶ 播放</a> · <a href="https://x.com/TimGuignard/status/2104515756159623571">原帖</a></td>
 <td width="50%" valign="top"><strong>一个形状贯穿五种 UI 状态</strong><br><sub><a href="https://x.com/zheng_qili666">@zheng_qili666</a> · 短动效</sub><br><sub>0:14 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107863174095769958">▶ 播放</a> · <a href="https://x.com/zheng_qili666/status/2107863174095769958">原帖</a></td>
 </tr>
 </tbody>
@@ -991,7 +923,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108970903048790440"><img src="../assets/covers/2108970903048790440.jpg" width="400" alt="THE JAGGED FRONTIER：课堂开场排版"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>虚构游戏主机的开机标志</strong><br><sub><a href="https://x.com/arumii_movie">@arumii_movie</a> · 短动效</sub><br><sub>0:25 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107790132061622720">▶ 播放</a> · <a href="https://x.com/arumii_movie/status/2107790132061622720">原帖</a></td>
 <td width="50%" valign="top"><strong>THE JAGGED FRONTIER：课堂开场排版</strong><br><sub><a href="https://x.com/LinXule">@LinXule</a> · 短动效</sub><br><sub>5:04 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108970903048790440">▶ 播放</a> · <a href="https://x.com/LinXule/status/2108970903048790440">原帖</a></td>
 </tr>
 </tbody>
@@ -1001,7 +932,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109195278913880455"><img src="../assets/covers/2109195278913880455.jpg" width="346" alt="Rive 卡通角色的庆祝循环"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Swift 伦敦雪景球</strong><br><sub><a href="https://x.com/eigeorguy">@eigeorguy</a> · 短动效</sub><br><sub>0:06 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103992442072813651">▶ 播放</a> · <a href="https://x.com/eigeorguy/status/2103992442072813651">原帖</a></td>
 <td width="50%" valign="top"><strong>Rive 卡通角色的庆祝循环</strong><br><sub><a href="https://x.com/osmatrixcode">@osmatrixcode</a> · 短动效</sub><br><sub>0:02 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109195278913880455">▶ 播放</a> · <a href="https://x.com/osmatrixcode/status/2109195278913880455">原帖</a></td>
 </tr>
 </tbody>
@@ -1021,8 +951,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107019496078843957"><img src="../assets/covers/2107019496078843957.jpg" width="400" alt="Opus 与 Remotion 动效制作实验"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>开源 TTS 与声音分层的片头实验</strong><br><sub><a href="https://x.com/itsahmedharoon">@itsahmedharoon</a> · 短动效</sub><br><sub>0:41 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103986344414544194">▶ 播放</a> · <a href="https://x.com/itsahmedharoon/status/2103986344414544194">原帖</a></td>
-<td width="50%" valign="top"><strong>Opus 与 Remotion 动效制作实验</strong><br><sub><a href="https://x.com/SmitJainEditor">@SmitJainEditor</a> · 短动效</sub><br><sub>0:40 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107019496078843957">▶ 播放</a> · <a href="https://x.com/SmitJainEditor/status/2107019496078843957">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1031,7 +959,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107649731229094304"><img src="../assets/covers/2107649731229094304.jpg" width="127" alt="奶龙的 2.5D 节奏剪辑"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>HyperFrames 单轮提示词动效实验</strong><br><sub><a href="https://x.com/kzmucx">@kzmucx</a> · 短动效</sub><br><sub>0:24 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107225121123402052">▶ 播放</a> · <a href="https://x.com/kzmucx/status/2107225121123402052">原帖</a></td>
 <td width="50%" valign="top"><strong>奶龙的 2.5D 节奏剪辑</strong><br><sub><a href="https://x.com/tirtaVEX">@tirtaVEX</a> · 短动效</sub><br><sub>0:28 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107649731229094304">▶ 播放</a> · <a href="https://x.com/tirtaVEX/status/2107649731229094304">原帖</a></td>
 </tr>
 </tbody>
@@ -1041,7 +968,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106040056616239235"><img src="../assets/covers/2106040056616239235.jpg" width="374" alt="粒子排字：Opus 动画与 Fable 文案"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Painting the Night：从空白画布到夜空</strong><br><sub><a href="https://x.com/obydulme">@obydulme</a> · 短动效</sub><br><sub>1:14 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104802322518052905">▶ 播放</a> · <a href="https://x.com/obydulme/status/2104802322518052905">原帖</a></td>
 <td width="50%" valign="top"><strong>粒子排字：Opus 动画与 Fable 文案</strong><br><sub><a href="https://x.com/mszzz0011">@mszzz0011</a> · 短动效</sub><br><sub>0:20 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106040056616239235">▶ 播放</a> · <a href="https://x.com/mszzz0011/status/2106040056616239235">原帖</a></td>
 </tr>
 </tbody>
@@ -1051,7 +977,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107499130536763520"><img src="../assets/covers/2107499130536763520.jpg" width="180" alt="365 笔油画过程动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>曼德勃罗集合的无尽缩放</strong><br><sub><a href="https://x.com/AiDinzeo">@AiDinzeo</a> · 短动效</sub><br><sub>0:55 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107126979841708182">▶ 播放</a> · <a href="https://x.com/AiDinzeo/status/2107126979841708182">原帖</a></td>
 <td width="50%" valign="top"><strong>365 笔油画过程动画</strong><br><sub><a href="https://x.com/redp314">@redp314</a> · 短动效</sub><br><sub>0:32 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107499130536763520">▶ 播放</a> · <a href="https://x.com/redp314/status/2107499130536763520">原帖</a></td>
 </tr>
 </tbody>
@@ -1092,7 +1017,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>After Effects 多轮制作对照</strong><br><sub><a href="https://x.com/throughiris_">@throughiris_</a> · 短动效</sub><br><sub>0:12 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102911234526048706">▶ 播放</a> · <a href="https://x.com/throughiris_/status/2102911234526048706">原帖</a></td>
-<td width="50%" valign="top"><strong>I MAKE PIXELS：橙黄色动态排版</strong><br><sub><a href="https://x.com/karanb192">@karanb192</a> · 短动效</sub><br><sub>0:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103690266633032177">▶ 播放</a> · <a href="https://x.com/karanb192/status/2103690266633032177">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1112,7 +1036,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Design Builder 入职短片</strong><br><sub><a href="https://x.com/Prathamesh_812">@Prathamesh_812</a> · 短动效</sub><br><sub>0:15 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104776177609293975">▶ 播放</a> · <a href="https://x.com/Prathamesh_812/status/2104776177609293975">原帖</a></td>
-<td width="50%" valign="top"><strong>单页 HTML 折纸发布短片</strong><br><sub><a href="https://x.com/Vignesh_rav">@Vignesh_rav</a> · 短动效</sub><br><sub>0:13 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104837895773417649">▶ 播放</a> · <a href="https://x.com/Vignesh_rav/status/2104837895773417649">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1152,7 +1075,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>设计与代码错位的等距动画</strong><br><sub><a href="https://x.com/Arnaud34Web">@Arnaud34Web</a> · 短动效</sub><br><sub>1:16 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108183084847841636">▶ 播放</a> · <a href="https://x.com/Arnaud34Web/status/2108183084847841636">原帖</a></td>
-<td width="50%" valign="top"><strong>天坛祈年殿：从铅笔线稿到彩色建筑</strong><br><sub><a href="https://x.com/shunshu32385143">@shunshu32385143</a> · 短动效</sub><br><sub>0:45 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108480534254944719">▶ 播放</a> · <a href="https://x.com/shunshu32385143/status/2108480534254944719">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1192,7 +1114,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>复刻与原创主题的简洁字卡</strong><br><sub><a href="https://x.com/2irl4u">@2irl4u</a> · 短动效</sub><br><sub>0:45 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103650989849055268">▶ 播放</a> · <a href="https://x.com/2irl4u/status/2103650989849055268">原帖</a></td>
-<td width="50%" valign="top"><strong>粒子数字与光线的十秒作品集</strong><br><sub><a href="https://x.com/mattiapomelli">@mattiapomelli</a> · 短动效</sub><br><sub>0:10 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103757371357229129">▶ 播放</a> · <a href="https://x.com/mattiapomelli/status/2103757371357229129">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1222,7 +1143,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>落向镜头的立体文字</strong><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · 短动效</sub><br><sub>0:12 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106383855464615963">▶ 播放</a> · <a href="https://x.com/flxrnc/status/2106383855464615963">原帖</a></td>
-<td width="50%" valign="top"><strong>Clawd 的立体旋转与粒子散开</strong><br><sub><a href="https://x.com/FriskyGGG">@FriskyGGG</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103766565389054427">▶ 播放</a> · <a href="https://x.com/FriskyGGG/status/2103766565389054427">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1231,8 +1151,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103763542432505873"><img src="../assets/covers/2103763542432505873.jpg" width="400" alt="粗体字母与几何空间的作品集"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Lumio 的几何与法语字卡</strong><br><sub><a href="https://x.com/mousszy_baby">@mousszy_baby</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103966434280014197">▶ 播放</a> · <a href="https://x.com/mousszy_baby/status/2103966434280014197">原帖</a></td>
-<td width="50%" valign="top"><strong>粗体字母与几何空间的作品集</strong><br><sub><a href="https://x.com/ambiguous_ai">@ambiguous_ai</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103763542432505873">▶ 播放</a> · <a href="https://x.com/ambiguous_ai/status/2103763542432505873">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1241,8 +1159,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103837917538107563"><img src="../assets/covers/2103837917538107563.jpg" width="225" alt="蓝底评论卡片与粒子作品集"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>日文字形与漫画速度线</strong><br><sub><a href="https://x.com/ambiguous_ai">@ambiguous_ai</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103813886684389509">▶ 播放</a> · <a href="https://x.com/ambiguous_ai/status/2103813886684389509">原帖</a></td>
-<td width="50%" valign="top"><strong>蓝底评论卡片与粒子作品集</strong><br><sub><a href="https://x.com/Ishaaqahamed">@Ishaaqahamed</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103837917538107563">▶ 播放</a> · <a href="https://x.com/Ishaaqahamed/status/2103837917538107563">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1251,7 +1167,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103195160435691990"><img src="../assets/covers/2103195160435691990.jpg" width="397" alt="俯瞰海岸的代码波浪"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>代码汽车变形成机器人</strong><br><sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · 短动效</sub><br><sub>1:21 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103056276188238147">▶ 播放</a> · <a href="https://x.com/pradeepXkapoor/status/2103056276188238147">原帖</a></td>
 <td width="50%" valign="top"><strong>俯瞰海岸的代码波浪</strong><br><sub><a href="https://x.com/gruberbuilds">@gruberbuilds</a> · 短动效</sub><br><sub>0:40 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103195160435691990">▶ 播放</a> · <a href="https://x.com/gruberbuilds/status/2103195160435691990">原帖</a></td>
 </tr>
 </tbody>
@@ -1262,7 +1177,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>刺绣锦鲤的图案动画</strong><br><sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · 短动效</sub><br><sub>1:00 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103308087319007283">▶ 播放</a> · <a href="https://x.com/nicekate8888/status/2103308087319007283">原帖</a></td>
-<td width="50%" valign="top"><strong>字形与虹彩柔体的短作品集</strong><br><sub><a href="https://x.com/kenn">@kenn</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103337314021937232">▶ 播放</a> · <a href="https://x.com/kenn/status/2103337314021937232">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1271,8 +1185,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103411244468498547"><img src="../assets/covers/2103411244468498547.jpg" width="225" alt="高对比大字与形状节拍短片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Opus 吉祥物的文字自我介绍</strong><br><sub><a href="https://x.com/mtvneo_">@mtvneo_</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103407629880148436">▶ 播放</a> · <a href="https://x.com/mtvneo_/status/2103407629880148436">原帖</a></td>
-<td width="50%" valign="top"><strong>高对比大字与形状节拍短片</strong><br><sub><a href="https://x.com/techhalla">@techhalla</a> · 短动效</sub><br><sub>0:20 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103411244468498547">▶ 播放</a> · <a href="https://x.com/techhalla/status/2103411244468498547">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1282,7 +1194,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>字形与三维机械部件的短动效</strong><br><sub><a href="https://x.com/DentalAkimoto">@DentalAkimoto</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103417432757166200">▶ 播放</a> · <a href="https://x.com/DentalAkimoto/status/2103417432757166200">原帖</a></td>
-<td width="50%" valign="top"><strong>文字变形与粒子星旋作品集</strong><br><sub><a href="https://x.com/darel023">@darel023</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103424524297420829">▶ 播放</a> · <a href="https://x.com/darel023/status/2103424524297420829">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1301,8 +1212,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103499771206156628"><img src="../assets/covers/2103499771206156628.jpg" width="250" alt="玻璃鱼缸的折射与焦散"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>彩色按钮与胶囊形状的变奏</strong><br><sub><a href="https://x.com/__morse">@__morse</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103485566570369333">▶ 播放</a> · <a href="https://x.com/__morse/status/2103485566570369333">原帖</a></td>
-<td width="50%" valign="top"><strong>玻璃鱼缸的折射与焦散</strong><br><sub><a href="https://x.com/NicolaManzini">@NicolaManzini</a> · 短动效</sub><br><sub>0:35 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103499771206156628">▶ 播放</a> · <a href="https://x.com/NicolaManzini/status/2103499771206156628">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1311,8 +1220,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103505435802341449"><img src="../assets/covers/2103505435802341449.jpg" width="126" alt="阿拉伯文与几何图形的竖屏动效"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>纯时间函数驱动的界面动效</strong><br><sub><a href="https://x.com/yankis0x">@yankis0x</a> · 短动效</sub><br><sub>0:14 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103502194578174321">▶ 播放</a> · <a href="https://x.com/yankis0x/status/2103502194578174321">原帖</a></td>
-<td width="50%" valign="top"><strong>阿拉伯文与几何图形的竖屏动效</strong><br><sub><a href="https://x.com/YarHmm">@YarHmm</a> · 短动效</sub><br><sub>0:56 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103505435802341449">▶ 播放</a> · <a href="https://x.com/YarHmm/status/2103505435802341449">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1321,8 +1228,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103544855276503053"><img src="../assets/covers/2103544855276503053.jpg" width="400" alt="几何拼贴与大字节拍作品集"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>发光形体与 BEAT 字样的声音设计作品集</strong><br><sub><a href="https://x.com/prasenx">@prasenx</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103538744695693512">▶ 播放</a> · <a href="https://x.com/prasenx/status/2103538744695693512">原帖</a></td>
-<td width="50%" valign="top"><strong>几何拼贴与大字节拍作品集</strong><br><sub><a href="https://x.com/samuel_spitz">@samuel_spitz</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103544855276503053">▶ 播放</a> · <a href="https://x.com/samuel_spitz/status/2103544855276503053">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1351,7 +1256,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103620708601639016"><img src="../assets/covers/2103620708601639016.jpg" width="400" alt="三十秒文字与点阵设计扩展版"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>引文、星点与线条的六十秒动效</strong><br><sub><a href="https://x.com/chrisjdimarco">@chrisjdimarco</a> · 短动效</sub><br><sub>1:00 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103606498928808196">▶ 播放</a> · <a href="https://x.com/chrisjdimarco/status/2103606498928808196">原帖</a></td>
 <td width="50%" valign="top"><strong>三十秒文字与点阵设计扩展版</strong><br><sub><a href="https://x.com/himanshutwtxs">@himanshutwtxs</a> · 短动效</sub><br><sub>0:30 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103620708601639016">▶ 播放</a> · <a href="https://x.com/himanshutwtxs/status/2103620708601639016">原帖</a></td>
 </tr>
 </tbody>
@@ -1371,7 +1275,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103967858455933221"><img src="../assets/covers/2103967858455933221.jpg" width="400" alt="UNFOLD 诗歌的字形变化"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>MOVE：大字与点阵形变</strong><br><sub><a href="https://x.com/ChatGptAstra">@ChatGptAstra</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103834787647807540">▶ 播放</a> · <a href="https://x.com/ChatGptAstra/status/2103834787647807540">原帖</a></td>
 <td width="50%" valign="top"><strong>UNFOLD 诗歌的字形变化</strong><br><sub><a href="https://x.com/aiehon_aya">@aiehon_aya</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103967858455933221">▶ 播放</a> · <a href="https://x.com/aiehon_aya/status/2103967858455933221">原帖</a></td>
 </tr>
 </tbody>
@@ -1381,7 +1284,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104172104015048751"><img src="../assets/covers/2104172104015048751.jpg" width="400" alt="平成电子物件的怀旧动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>从字形到弹簧轨迹的动效作品集</strong><br><sub><a href="https://x.com/geneLab_999">@geneLab_999</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104163377560088672">▶ 播放</a> · <a href="https://x.com/geneLab_999/status/2104163377560088672">原帖</a></td>
 <td width="50%" valign="top"><strong>平成电子物件的怀旧动画</strong><br><sub><a href="https://x.com/__su888">@__su888</a> · 短动效</sub><br><sub>1:27 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104172104015048751">▶ 播放</a> · <a href="https://x.com/__su888/status/2104172104015048751">原帖</a></td>
 </tr>
 </tbody>
@@ -1511,8 +1413,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119878952588329192"><img src="../assets/covers/2119878952588329192.jpg" width="400" alt="Express Yourself：一条线长出字母之树"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>amani/studio：从蓝图到镀铬标志</strong><br><sub><a href="https://x.com/hello_amani">@hello_amani</a> · 短动效</sub><br><sub>0:36 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119873980786237842">▶ 播放</a> · <a href="https://x.com/hello_amani/status/2119873980786237842">原帖</a></td>
-<td width="50%" valign="top"><strong>Express Yourself：一条线长出字母之树</strong><br><sub><a href="https://x.com/dariuusnv">@dariuusnv</a> · 短动效</sub><br><sub>0:10 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119878952588329192">▶ 播放</a> · <a href="https://x.com/dariuusnv/status/2119878952588329192">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1521,8 +1421,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119902325460590834"><img src="../assets/covers/2119902325460590834.jpg" width="400" alt="ChatGPT 四周年的非官方庆生动效"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>一粒火花写出 Fable 的自我介绍</strong><br><sub><a href="https://x.com/itssotsot">@itssotsot</a> · 短动效</sub><br><sub>0:29 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119888070283845716">▶ 播放</a> · <a href="https://x.com/itssotsot/status/2119888070283845716">原帖</a></td>
-<td width="50%" valign="top"><strong>ChatGPT 四周年的非官方庆生动效</strong><br><sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · 短动效</sub><br><sub>0:58 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119902325460590834">▶ 播放</a> · <a href="https://x.com/Khazix0918/status/2119902325460590834">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1532,7 +1430,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>从模型菜单切入动态文字作品集</strong><br><sub><a href="https://x.com/kaif9998">@kaif9998</a> · 短动效</sub><br><sub>0:15 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119903824848761287">▶ 播放</a> · <a href="https://x.com/kaif9998/status/2119903824848761287">原帖</a></td>
-<td width="50%" valign="top"><strong>ASCII 字符里的火把地牢</strong><br><sub><a href="https://x.com/josendev">@josendev</a> · 短动效</sub><br><sub>0:08 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119906280118845704">▶ 播放</a> · <a href="https://x.com/josendev/status/2119906280118845704">原帖</a></td>
 </tr>
 </tbody>
 <tbody>

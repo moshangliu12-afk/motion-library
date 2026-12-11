@@ -12,7 +12,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Pip travels through twelve visual styles</strong><br><sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · Pixel art &amp; characters</sub><br><sub>1:15 · Bookmarks 532</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103099194693271874">▶ Play</a> · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">Original post</a></td>
-<td width="50%" valign="top"><strong>A pixel wizard casting spells</strong><br><sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · Pixel art &amp; characters</sub><br><sub>0:11 · Bookmarks 2,639</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102476258948927543">▶ Play</a> · <a href="https://x.com/majidmanzarpour/status/2102476258948927543">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -21,7 +20,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105816670896009224"><img src="../assets/covers/2105816670896009224.jpg" width="400" alt="A tea-drinking character beside ukiyo-e waves"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Rainy Pixel Paris</strong><br><sub><a href="https://x.com/minosdevs">@minosdevs</a> · Pixel art &amp; characters</sub><br><sub>0:06 · Bookmarks 1,338 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103112945341251920">▶ Play</a> · <a href="https://x.com/minosdevs/status/2103112945341251920">Original post</a></td>
 <td width="50%" valign="top"><strong>A tea-drinking character beside ukiyo-e waves</strong><br><sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · Pixel art &amp; characters</sub><br><sub>0:17 · Bookmarks 457 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105816670896009224">▶ Play</a> · <a href="https://x.com/cherry_mx_reds/status/2105816670896009224">Original post</a></td>
 </tr>
 </tbody>
@@ -41,7 +39,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111215178532491265"><img src="../assets/covers/2111215178532491265.jpg" width="400" alt="3D Tetris in a Western Desert"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Stickman inside a Battery</strong><br><sub><a href="https://x.com/byaiden_vu">@byaiden_vu</a> · Pixel art &amp; characters</sub><br><sub>0:15 · Bookmarks 11 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104846047256469948">▶ Play</a> · <a href="https://x.com/byaiden_vu/status/2104846047256469948">Original post</a></td>
 <td width="50%" valign="top"><strong>3D Tetris in a Western Desert</strong><br><sub><a href="https://x.com/SimonasLTU1">@SimonasLTU1</a> · Pixel art &amp; characters</sub><br><sub>0:59 · Bookmarks 4 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111215178532491265">▶ Play</a> · <a href="https://x.com/SimonasLTU1/status/2111215178532491265">Original post</a></td>
 </tr>
 </tbody>
@@ -52,7 +49,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>ASHEN FRONTIER: a wasteland side-scroller</strong><br><sub><a href="https://x.com/jiangjiangling">@jiangjiangling</a> · Pixel art &amp; characters</sub><br><sub>0:30 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107399895011434935">▶ Play</a> · <a href="https://x.com/jiangjiangling/status/2107399895011434935">Original post</a></td>
-<td width="50%" valign="top"><strong>A Pixel-Art Boomerang through LLM History</strong><br><sub><a href="https://x.com/PluginPlay__">@PluginPlay__</a> · Pixel art &amp; characters</sub><br><sub>0:26 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103910844677472343">▶ Play</a> · <a href="https://x.com/PluginPlay__/status/2103910844677472343">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -61,8 +57,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104193522715029657"><img src="../assets/covers/2104193522715029657.jpg" width="127" alt="Three Vehicles Combine into a Robot"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>One Last Toast at Oktoberfest</strong><br><sub><a href="https://x.com/uiNerd">@uiNerd</a> · Pixel art &amp; characters</sub><br><sub>0:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106842274537635877">▶ Play</a> · <a href="https://x.com/uiNerd/status/2106842274537635877">Original post</a></td>
-<td width="50%" valign="top"><strong>Three Vehicles Combine into a Robot</strong><br><sub><a href="https://x.com/allforbigfire">@allforbigfire</a> · Pixel art &amp; characters</sub><br><sub>0:25 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104193522715029657">▶ Play</a> · <a href="https://x.com/allforbigfire/status/2104193522715029657">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -72,7 +66,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Pixel Prince-of-Persia-Style Level in One Page</strong><br><sub><a href="https://x.com/iannuttall">@iannuttall</a> · Pixel art &amp; characters</sub><br><sub>2:25 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102685186919932404">▶ Play</a> · <a href="https://x.com/iannuttall/status/2102685186919932404">Original post</a></td>
-<td width="50%" valign="top"><strong>A Pelican Cycling through a Pixel City</strong><br><sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · Pixel art &amp; characters</sub><br><sub>0:37 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106789700807856416">▶ Play</a> · <a href="https://x.com/SadAlbert10/status/2106789700807856416">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -322,7 +315,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Tire Running through a City</strong><br><sub><a href="https://x.com/oguzthedev">@oguzthedev</a> · Pixel art &amp; characters</sub><br><sub>0:20 · Bookmarks 56 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2113274109354520936">▶ Play</a> · <a href="https://x.com/oguzthedev/status/2113274109354520936">Original post</a></td>
-<td width="50%" valign="top"><strong>Cartoon Group Dance on a Code-Built Stage</strong><br><sub><a href="https://x.com/oab10don">@oab10don</a> · Pixel art &amp; characters</sub><br><sub>0:10 · Bookmarks 56 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105879685322457273">▶ Play</a> · <a href="https://x.com/oab10don/status/2105879685322457273">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -351,7 +343,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107378136933355651"><img src="../assets/covers/2107378136933355651.jpg" width="358" alt="A Plush Jellyfish's Bell and Tentacles"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Night Drive in the Style of Another World</strong><br><sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · Pixel art &amp; characters</sub><br><sub>4:17 · Bookmarks 43 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104402167906124280">▶ Play</a> · <a href="https://x.com/gandamu_ml/status/2104402167906124280">Original post</a></td>
 <td width="50%" valign="top"><strong>A Plush Jellyfish's Bell and Tentacles</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · Pixel art &amp; characters</sub><br><sub>0:17 · Bookmarks 26 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107378136933355651">▶ Play</a> · <a href="https://x.com/vib3coded/status/2107378136933355651">Original post</a></td>
 </tr>
 </tbody>
@@ -472,7 +463,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Gregg Hatches</strong><br><sub><a href="https://x.com/MyWestLord">@MyWestLord</a> · Pixel art &amp; characters</sub><br><sub>0:19 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109297316242812936">▶ Play</a> · <a href="https://x.com/MyWestLord/status/2109297316242812936">Original post</a></td>
-<td width="50%" valign="top"><strong>A Tiny Film Set for a Cat</strong><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · Pixel art &amp; characters</sub><br><sub>0:15 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106434118640619627">▶ Play</a> · <a href="https://x.com/flxrnc/status/2106434118640619627">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -481,7 +471,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111477720806834269"><img src="../assets/covers/2111477720806834269.jpg" width="400" alt="A Flying Taxi Game in Istanbul"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Pixel Founder's Launch Journey</strong><br><sub><a href="https://x.com/HenriToivar">@HenriToivar</a> · Pixel art &amp; characters</sub><br><sub>0:43 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102832525798445215">▶ Play</a> · <a href="https://x.com/HenriToivar/status/2102832525798445215">Original post</a></td>
 <td width="50%" valign="top"><strong>A Flying Taxi Game in Istanbul</strong><br><sub><a href="https://x.com/AIMevzulari">@AIMevzulari</a> · Pixel art &amp; characters</sub><br><sub>0:40 · Bookmarks 4 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111477720806834269">▶ Play</a> · <a href="https://x.com/AIMevzulari/status/2111477720806834269">Original post</a></td>
 </tr>
 </tbody>
@@ -531,7 +520,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106743642668875913"><img src="../assets/covers/2106743642668875913.jpg" width="400" alt="Inkrunner: paint a path to the finish"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Claude Code mascot character short</strong><br><sub><a href="https://x.com/rishit30g">@rishit30g</a> · Pixel art &amp; characters</sub><br><sub>0:10 · Bookmarks 1</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106061225851568278">▶ Play</a> · <a href="https://x.com/rishit30g/status/2106061225851568278">Original post</a></td>
 <td width="50%" valign="top"><strong>Inkrunner: paint a path to the finish</strong><br><sub><a href="https://x.com/cryptowluha">@cryptowluha</a> · Pixel art &amp; characters</sub><br><sub>0:27 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106743642668875913">▶ Play</a> · <a href="https://x.com/cryptowluha/status/2106743642668875913">Original post</a></td>
 </tr>
 </tbody>
@@ -542,7 +530,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Four gacha-style model-character animations</strong><br><sub><a href="https://x.com/nelvOfficial">@nelvOfficial</a> · Pixel art &amp; characters</sub><br><sub>0:32 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106063780891459846">▶ Play</a> · <a href="https://x.com/nelvOfficial/status/2106063780891459846">Original post</a></td>
-<td width="50%" valign="top"><strong>A character short with generated voice and effects</strong><br><sub><a href="https://x.com/ayumi_t820">@ayumi_t820</a> · Pixel art &amp; characters</sub><br><sub>0:12 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104807505297871023">▶ Play</a> · <a href="https://x.com/ayumi_t820/status/2104807505297871023">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -581,7 +568,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104721373545558470"><img src="../assets/covers/2104721373545558470.jpg" width="400" alt="Fureha Fumu: Original Character in 3D"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Three animated game-concept experiments</strong><br><sub><a href="https://x.com/KenjiPhang">@KenjiPhang</a> · Pixel art &amp; characters</sub><br><sub>0:24 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103859812123750512">▶ Play</a> · <a href="https://x.com/KenjiPhang/status/2103859812123750512">Original post</a></td>
 <td width="50%" valign="top"><strong>Fureha Fumu: Original Character in 3D</strong><br><sub><a href="https://x.com/Kta_Z">@Kta_Z</a> · Pixel art &amp; characters</sub><br><sub>0:23 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104721373545558470">▶ Play</a> · <a href="https://x.com/Kta_Z/status/2104721373545558470">Original post</a></td>
 </tr>
 </tbody>
@@ -601,7 +587,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108329897563160663"><img src="../assets/covers/2108329897563160663.jpg" width="400" alt="An Unsuccessful Anime-dialogue Style Test"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Procedural Cow Running and Flicking Its Tail</strong><br><sub><a href="https://x.com/atif_0075">@atif_0075</a> · Pixel art &amp; characters</sub><br><sub>0:25 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107568937764639088">▶ Play</a> · <a href="https://x.com/atif_0075/status/2107568937764639088">Original post</a></td>
 <td width="50%" valign="top"><strong>An Unsuccessful Anime-dialogue Style Test</strong><br><sub><a href="https://x.com/EthanStryhaus">@EthanStryhaus</a> · Pixel art &amp; characters</sub><br><sub>1:20 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108329897563160663">▶ Play</a> · <a href="https://x.com/EthanStryhaus/status/2108329897563160663">Original post</a></td>
 </tr>
 </tbody>
@@ -621,7 +606,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104225527401972058"><img src="../assets/covers/2104225527401972058.jpg" width="400" alt="Pixel Characters on Stage"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>CatWalk: A Black Cat by a Moonlit Canal</strong><br><sub><a href="https://x.com/blitast_studio">@blitast_studio</a> · Pixel art &amp; characters</sub><br><sub>0:36 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104003920251257328">▶ Play</a> · <a href="https://x.com/blitast_studio/status/2104003920251257328">Original post</a></td>
 <td width="50%" valign="top"><strong>Pixel Characters on Stage</strong><br><sub><a href="https://x.com/chapi13">@chapi13</a> · Pixel art &amp; characters</sub><br><sub>1:15 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104225527401972058">▶ Play</a> · <a href="https://x.com/chapi13/status/2104225527401972058">Original post</a></td>
 </tr>
 </tbody>
@@ -682,7 +666,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>The Procedural Town of Willowmere</strong><br><sub><a href="https://x.com/jurlycat">@jurlycat</a> · Pixel art &amp; characters</sub><br><sub>1:01 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104002281641542008">▶ Play</a> · <a href="https://x.com/jurlycat/status/2104002281641542008">Original post</a></td>
-<td width="50%" valign="top"><strong>A 3D Chest from Rare to Legendary</strong><br><sub><a href="https://x.com/op7418">@op7418</a> · Pixel art &amp; characters</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103724883301814408">▶ Play</a> · <a href="https://x.com/op7418/status/2103724883301814408">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -741,8 +724,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103280356371702076"><img src="../assets/covers/2103280356371702076.jpg" width="400" alt="Doctor Doom Brick Assembly"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Coded Character Moonwalk</strong><br><sub><a href="https://x.com/otatechie">@otatechie</a> · Pixel art &amp; characters</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103257988895035448">▶ Play</a> · <a href="https://x.com/otatechie/status/2103257988895035448">Original post</a></td>
-<td width="50%" valign="top"><strong>Doctor Doom Brick Assembly</strong><br><sub><a href="https://x.com/SammmAing">@SammmAing</a> · Pixel art &amp; characters</sub><br><sub>0:57 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103280356371702076">▶ Play</a> · <a href="https://x.com/SammmAing/status/2103280356371702076">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -762,7 +743,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Live2D Character Expression Study</strong><br><sub><a href="https://x.com/manaimovie">@manaimovie</a> · Pixel art &amp; characters</sub><br><sub>0:53 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103495077721231664">▶ Play</a> · <a href="https://x.com/manaimovie/status/2103495077721231664">Original post</a></td>
-<td width="50%" valign="top"><strong>Cartoon Cat Crossing a City Street</strong><br><sub><a href="https://x.com/wzarok">@wzarok</a> · Pixel art &amp; characters</sub><br><sub>0:24 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103530789510283635">▶ Play</a> · <a href="https://x.com/wzarok/status/2103530789510283635">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -832,7 +812,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Paper Characters Enter a 3D World</strong><br><sub><a href="https://x.com/chetanankola">@chetanankola</a> · Pixel art &amp; characters</sub><br><sub>0:16 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2117069916121817591">▶ Play</a> · <a href="https://x.com/chetanankola/status/2117069916121817591">Original post</a></td>
-<td width="50%" valign="top"><strong>An Isometric Watermill Village Above the Clouds</strong><br><sub><a href="https://x.com/josendev">@josendev</a> · Pixel art &amp; characters</sub><br><sub>0:08 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119876164051243409">▶ Play</a> · <a href="https://x.com/josendev/status/2119876164051243409">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -841,8 +820,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119896335843529121"><img src="../assets/covers/2119896335843529121.jpg" width="400" alt="A Cartoon Rocket Lifts from Its Build Site to the Moon"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A River Houseboat in Impressionist Pixels</strong><br><sub><a href="https://x.com/aimi_teno">@aimi_teno</a> · Pixel art &amp; characters</sub><br><sub>1:00 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119881949540229421">▶ Play</a> · <a href="https://x.com/aimi_teno/status/2119881949540229421">Original post</a></td>
-<td width="50%" valign="top"><strong>A Cartoon Rocket Lifts from Its Build Site to the Moon</strong><br><sub><a href="https://x.com/ZirkoMirko">@ZirkoMirko</a> · Pixel art &amp; characters</sub><br><sub>0:14 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119896335843529121">▶ Play</a> · <a href="https://x.com/ZirkoMirko/status/2119896335843529121">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -851,8 +828,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119903489270694319"><img src="../assets/covers/2119903489270694319.jpg" width="236" alt="Wind and Falling Leaves Across Nine Pixel Trees"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An SVG Pelican: Pedals, Wheels and a Coastal Loop</strong><br><sub><a href="https://x.com/eyadnour">@eyadnour</a> · Pixel art &amp; characters</sub><br><sub>0:10 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119899260606910886">▶ Play</a> · <a href="https://x.com/eyadnour/status/2119899260606910886">Original post</a></td>
-<td width="50%" valign="top"><strong>Wind and Falling Leaves Across Nine Pixel Trees</strong><br><sub><a href="https://x.com/JBabaTalks">@JBabaTalks</a> · Pixel art &amp; characters</sub><br><sub>0:41 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119903489270694319">▶ Play</a> · <a href="https://x.com/JBabaTalks/status/2119903489270694319">Original post</a></td>
 </tr>
 </tbody>
 <tbody>

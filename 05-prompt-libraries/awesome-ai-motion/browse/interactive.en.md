@@ -32,7 +32,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A prehistoric island: Opus 5 vs. Opus 5.5</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3D &amp; interactive</sub><br><sub>0:20 · Bookmarks 77</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102450239923720440">▶ Play</a> · <a href="https://x.com/vib3coded/status/2102450239923720440">Original post</a></td>
-<td width="50%" valign="top"><strong>Pelican Cycling Along a Seaside Pier</strong><br><sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · 3D &amp; interactive</sub><br><sub>0:38 · Bookmarks 57 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103119648271290566">▶ Play</a> · <a href="https://x.com/AxtonLiu/status/2103119648271290566">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -52,7 +51,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Combos and Splashes in Splat Knight</strong><br><sub><a href="https://x.com/code_coded">@code_coded</a> · 3D &amp; interactive</sub><br><sub>0:23 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111121904388251714">▶ Play</a> · <a href="https://x.com/code_coded/status/2111121904388251714">Original post</a></td>
-<td width="50%" valign="top"><strong>Moving inside and around a Three-Dimensional Pagoda</strong><br><sub><a href="https://x.com/BuildFastWithAI">@BuildFastWithAI</a> · 3D &amp; interactive</sub><br><sub>1:19 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103483174957597035">▶ Play</a> · <a href="https://x.com/BuildFastWithAI/status/2103483174957597035">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -61,8 +59,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104276129381220369"><img src="../assets/covers/2104276129381220369.jpg" width="400" alt="Halcyon: A Future City above the Sea"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A felt character: Sol and Opus with the same reference</strong><br><sub><a href="https://x.com/JakubAntowski">@JakubAntowski</a> · 3D &amp; interactive</sub><br><sub>0:20 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105245039521628213">▶ Play</a> · <a href="https://x.com/JakubAntowski/status/2105245039521628213">Original post</a></td>
-<td width="50%" valign="top"><strong>Halcyon: A Future City above the Sea</strong><br><sub><a href="https://x.com/Muhamma61700589">@Muhamma61700589</a> · 3D &amp; interactive</sub><br><sub>0:24 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104276129381220369">▶ Play</a> · <a href="https://x.com/Muhamma61700589/status/2104276129381220369">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -182,7 +178,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>I Just Wanted to Fish: a fishing game demonstration</strong><br><sub><a href="https://x.com/ForkedPush">@ForkedPush</a> · 3D &amp; interactive</sub><br><sub>2:42 · Bookmarks 1,096 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106313584829431901">▶ Play</a> · <a href="https://x.com/ForkedPush/status/2106313584829431901">Original post</a></td>
-<td width="50%" valign="top"><strong>Catapult sketch becomes a simulation</strong><br><sub><a href="https://x.com/poolio">@poolio</a> · 3D &amp; interactive</sub><br><sub>1:20 · Bookmarks 1,073 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102445641205248145">▶ Play</a> · <a href="https://x.com/poolio/status/2102445641205248145">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -261,7 +256,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107752774423511539"><img src="../assets/covers/2107752774423511539.jpg" width="400" alt="A VFX Iteration Demo with Effekseer and Godot"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Draggable Black Hole Lab for Gravitational Lensing</strong><br><sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · 3D &amp; interactive</sub><br><sub>0:22 · Bookmarks 468 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103117246860345550">▶ Play</a> · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">Original post</a></td>
 <td width="50%" valign="top"><strong>A VFX Iteration Demo with Effekseer and Godot</strong><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · 3D &amp; interactive</sub><br><sub>0:32 · Bookmarks 463 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107752774423511539">▶ Play</a> · <a href="https://x.com/KanaWorks_AI/status/2107752774423511539">Original post</a></td>
 </tr>
 </tbody>
@@ -481,7 +475,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103243328041132100"><img src="../assets/covers/2103243328041132100.jpg" width="400" alt="Kinkakuji Rising from a Drawing"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Explorable Fusion Reactor</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · 3D &amp; interactive</sub><br><sub>0:43 · Bookmarks 174 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104216976801587629">▶ Play</a> · <a href="https://x.com/konstantinsaifo/status/2104216976801587629">Original post</a></td>
 <td width="50%" valign="top"><strong>Kinkakuji Rising from a Drawing</strong><br><sub><a href="https://x.com/Ayu_AI_0912">@Ayu_AI_0912</a> · 3D &amp; interactive</sub><br><sub>0:24 · Bookmarks 174 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103243328041132100">▶ Play</a> · <a href="https://x.com/Ayu_AI_0912/status/2103243328041132100">Original post</a></td>
 </tr>
 </tbody>
@@ -771,7 +764,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108206814236184802"><img src="../assets/covers/2108206814236184802.jpg" width="362" alt="The Inbox Kingdom Email Castle Prototype"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Annecy canals: a navigable 3D travel prototype</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 3D &amp; interactive</sub><br><sub>0:20 · Bookmarks 65</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103933640392786274">▶ Play</a> · <a href="https://x.com/techartist_/status/2103933640392786274">Original post</a></td>
 <td width="50%" valign="top"><strong>The Inbox Kingdom Email Castle Prototype</strong><br><sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · 3D &amp; interactive</sub><br><sub>1:13 · Bookmarks 65 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108206814236184802">▶ Play</a> · <a href="https://x.com/thebuggeddev/status/2108206814236184802">Original post</a></td>
 </tr>
 </tbody>
@@ -881,7 +873,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2112310470124122503"><img src="../assets/covers/2112310470124122503.jpg" width="400" alt="Athens Two Millennia Further On"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Future Flight from Earth Orbit to a Solar Mirror Swarm</strong><br><sub><a href="https://x.com/theSethian">@theSethian</a> · 3D &amp; interactive</sub><br><sub>1:21 · Bookmarks 34 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106447666519384517">▶ Play</a> · <a href="https://x.com/theSethian/status/2106447666519384517">Original post</a></td>
 <td width="50%" valign="top"><strong>Athens Two Millennia Further On</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · 3D &amp; interactive</sub><br><sub>0:38 · Bookmarks 34 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2112310470124122503">▶ Play</a> · <a href="https://x.com/konstantinsaifo/status/2112310470124122503">Original post</a></td>
 </tr>
 </tbody>
@@ -891,7 +882,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106449409978626416"><img src="../assets/covers/2106449409978626416.jpg" width="400" alt="Mars GT: a driving demo through red canyons"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Jelly Dice Falling and Rebounding</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3D &amp; interactive</sub><br><sub>0:16 · Bookmarks 33 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105832839023415521">▶ Play</a> · <a href="https://x.com/vib3coded/status/2105832839023415521">Original post</a></td>
 <td width="50%" valign="top"><strong>Mars GT: a driving demo through red canyons</strong><br><sub><a href="https://x.com/AndreiProvkin">@AndreiProvkin</a> · 3D &amp; interactive</sub><br><sub>1:06 · Bookmarks 33 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106449409978626416">▶ Play</a> · <a href="https://x.com/AndreiProvkin/status/2106449409978626416">Original post</a></td>
 </tr>
 </tbody>
@@ -941,7 +931,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2114295486299664582"><img src="../assets/covers/2114295486299664582.jpg" width="355" alt="A Trebuchet against a Voxel Castle"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>From a Marble to a Giant Domino</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 3D &amp; interactive</sub><br><sub>0:44 · Bookmarks 27 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107514291213697078">▶ Play</a> · <a href="https://x.com/techartist_/status/2107514291213697078">Original post</a></td>
 <td width="50%" valign="top"><strong>A Trebuchet against a Voxel Castle</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3D &amp; interactive</sub><br><sub>0:18 · Bookmarks 24 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2114295486299664582">▶ Play</a> · <a href="https://x.com/vib3coded/status/2114295486299664582">Original post</a></td>
 </tr>
 </tbody>
@@ -961,7 +950,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111761593327345779"><img src="../assets/covers/2111761593327345779.jpg" width="169" alt="Two Jelly Octopuses in Motion"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Particles of Sand, Water and Fire</strong><br><sub><a href="https://x.com/cyrilXBT">@cyrilXBT</a> · 3D &amp; interactive</sub><br><sub>0:44 · Bookmarks 21 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103532793406149036">▶ Play</a> · <a href="https://x.com/cyrilXBT/status/2103532793406149036">Original post</a></td>
 <td width="50%" valign="top"><strong>Two Jelly Octopuses in Motion</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3D &amp; interactive</sub><br><sub>0:18 · Bookmarks 20 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111761593327345779">▶ Play</a> · <a href="https://x.com/vib3coded/status/2111761593327345779">Original post</a></td>
 </tr>
 </tbody>
@@ -1051,8 +1039,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105350783416021472"><img src="../assets/covers/2105350783416021472.jpg" width="361" alt="An interactive house from foundation to finish"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A 3D Zen Garden You Can Rake</strong><br><sub><a href="https://x.com/arixxbt">@arixxbt</a> · 3D &amp; interactive</sub><br><sub>0:15 · Bookmarks 13 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108541814718292438">▶ Play</a> · <a href="https://x.com/arixxbt/status/2108541814718292438">Original post</a></td>
-<td width="50%" valign="top"><strong>An interactive house from foundation to finish</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 3D &amp; interactive</sub><br><sub>0:37 · Bookmarks 13 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105350783416021472">▶ Play</a> · <a href="https://x.com/techartist_/status/2105350783416021472">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1071,7 +1057,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107538944002773379"><img src="../assets/covers/2107538944002773379.jpg" width="180" alt="An Autumn Cottage Inside a Glass Globe"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Rigid Bodies and Cloth in a Browser</strong><br><sub><a href="https://x.com/nybobs">@nybobs</a> · 3D &amp; interactive</sub><br><sub>0:26 · Bookmarks 12 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103385835328680050">▶ Play</a> · <a href="https://x.com/nybobs/status/2103385835328680050">Original post</a></td>
 <td width="50%" valign="top"><strong>An Autumn Cottage Inside a Glass Globe</strong><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · 3D &amp; interactive</sub><br><sub>0:13 · Bookmarks 12 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107538944002773379">▶ Play</a> · <a href="https://x.com/flxrnc/status/2107538944002773379">Original post</a></td>
 </tr>
 </tbody>
@@ -1102,7 +1087,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Jet Moto-Style Canyon Racing</strong><br><sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · 3D &amp; interactive</sub><br><sub>3:54 · Bookmarks 10 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102850529718055250">▶ Play</a> · <a href="https://x.com/cherry_mx_reds/status/2102850529718055250">Original post</a></td>
-<td width="50%" valign="top"><strong>A Shaoshan 8 Locomotive on a Drivable Loop</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · 3D &amp; interactive</sub><br><sub>0:31 · Bookmarks 10 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104222017696469188">▶ Play</a> · <a href="https://x.com/akokoi1/status/2104222017696469188">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1182,7 +1166,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A 3D Moon-Collision Scenario</strong><br><sub><a href="https://x.com/ottollm">@ottollm</a> · 3D &amp; interactive</sub><br><sub>1:20 · Bookmarks 7 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108517404712325592">▶ Play</a> · <a href="https://x.com/ottollm/status/2108517404712325592">Original post</a></td>
-<td width="50%" valign="top"><strong>Four clips of new mobs in a block-world game</strong><br><sub><a href="https://x.com/kepochnik">@kepochnik</a> · 3D &amp; interactive</sub><br><sub>0:17 · Bookmarks 6</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103867115044237752">▶ Play</a> · <a href="https://x.com/kepochnik/status/2103867115044237752">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1191,7 +1174,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108082845528756475"><img src="../assets/covers/2108082845528756475.jpg" width="172" alt="Haiku and Opus Build a Scroll-animation Page"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Three.js Rock-Skipping Game</strong><br><sub><a href="https://x.com/llama3dstudio">@llama3dstudio</a> · 3D &amp; interactive</sub><br><sub>0:44 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104115092124012980">▶ Play</a> · <a href="https://x.com/llama3dstudio/status/2104115092124012980">Original post</a></td>
 <td width="50%" valign="top"><strong>Haiku and Opus Build a Scroll-animation Page</strong><br><sub><a href="https://x.com/exploraX_">@exploraX_</a> · 3D &amp; interactive</sub><br><sub>0:53 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108082845528756475">▶ Play</a> · <a href="https://x.com/exploraX_/status/2108082845528756475">Original post</a></td>
 </tr>
 </tbody>
@@ -1202,7 +1184,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>An Interactive Mendelian Pea-Crossing Experiment</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · 3D &amp; interactive</sub><br><sub>0:32 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109242856305238410">▶ Play</a> · <a href="https://x.com/akokoi1/status/2109242856305238410">Original post</a></td>
-<td width="50%" valign="top"><strong>A 3D forest-conservation website experiment</strong><br><sub><a href="https://x.com/Souradip3000">@Souradip3000</a> · 3D &amp; interactive</sub><br><sub>0:25 · Bookmarks 5</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103876499262800291">▶ Play</a> · <a href="https://x.com/Souradip3000/status/2103876499262800291">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1252,7 +1233,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>From intake to exhaust: a 3D jet-engine demo</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 3D &amp; interactive</sub><br><sub>0:24 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106064200535859685">▶ Play</a> · <a href="https://x.com/techartist_/status/2106064200535859685">Original post</a></td>
-<td width="50%" valign="top"><strong>A Beach of Glowing Particles and Ribbons</strong><br><sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · 3D &amp; interactive</sub><br><sub>1:00 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102920408743678129">▶ Play</a> · <a href="https://x.com/ishuagra02/status/2102920408743678129">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1282,7 +1262,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Cardboard Robot Made of Shaders</strong><br><sub><a href="https://x.com/gcduncombe">@gcduncombe</a> · 3D &amp; interactive</sub><br><sub>0:12 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110539227347951617">▶ Play</a> · <a href="https://x.com/gcduncombe/status/2110539227347951617">Original post</a></td>
-<td width="50%" valign="top"><strong>Ladprao Flood Ski: drains and water chases</strong><br><sub><a href="https://x.com/vibechine">@vibechine</a> · 3D &amp; interactive</sub><br><sub>0:11 · Bookmarks 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103966021451465008">▶ Play</a> · <a href="https://x.com/vibechine/status/2103966021451465008">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1341,7 +1320,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105448284139454974"><img src="../assets/covers/2105448284139454974.jpg" width="400" alt="A Record Shelf with Spinning Vinyl"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>From Floor Plan to a Walkable House</strong><br><sub><a href="https://x.com/aayush4soni">@aayush4soni</a> · 3D &amp; interactive</sub><br><sub>0:38 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104181266459644283">▶ Play</a> · <a href="https://x.com/aayush4soni/status/2104181266459644283">Original post</a></td>
 <td width="50%" valign="top"><strong>A Record Shelf with Spinning Vinyl</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 3D &amp; interactive</sub><br><sub>0:17 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105448284139454974">▶ Play</a> · <a href="https://x.com/aichrislee/status/2105448284139454974">Original post</a></td>
 </tr>
 </tbody>
@@ -1362,7 +1340,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>TRI-USAGI: a Side-view Shooting Action Game</strong><br><sub><a href="https://x.com/act_pike">@act_pike</a> · 3D &amp; interactive</sub><br><sub>0:15 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108154705549656175">▶ Play</a> · <a href="https://x.com/act_pike/status/2108154705549656175">Original post</a></td>
-<td width="50%" valign="top"><strong>Workspace: A 3D Office for Coding Sessions</strong><br><sub><a href="https://x.com/kum1ta">@kum1ta</a> · 3D &amp; interactive</sub><br><sub>0:30 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103998389058740521">▶ Play</a> · <a href="https://x.com/kum1ta/status/2103998389058740521">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1402,7 +1379,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A Folding-phone Anatomy and Scroll Loop</strong><br><sub><a href="https://x.com/saitopatopo">@saitopatopo</a> · 3D &amp; interactive</sub><br><sub>0:12 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108156566059020511">▶ Play</a> · <a href="https://x.com/saitopatopo/status/2108156566059020511">Original post</a></td>
-<td width="50%" valign="top"><strong>Turning Street View into a Block-Building World</strong><br><sub><a href="https://x.com/0xverdao">@0xverdao</a> · 3D &amp; interactive</sub><br><sub>0:29 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108188411844776363">▶ Play</a> · <a href="https://x.com/0xverdao/status/2108188411844776363">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1411,8 +1387,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103876982819954689"><img src="../assets/covers/2103876982819954689.jpg" width="385" alt="Jiggle Buddies: translucent jelly characters"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Krakatoa: Real-Time Lava and Smoke</strong><br><sub><a href="https://x.com/pagustafsson">@pagustafsson</a> · 3D &amp; interactive</sub><br><sub>0:37 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108936279081566609">▶ Play</a> · <a href="https://x.com/pagustafsson/status/2108936279081566609">Original post</a></td>
-<td width="50%" valign="top"><strong>Jiggle Buddies: translucent jelly characters</strong><br><sub><a href="https://x.com/angie_carel">@angie_carel</a> · 3D &amp; interactive</sub><br><sub>0:41 · Bookmarks 1</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103876982819954689">▶ Play</a> · <a href="https://x.com/angie_carel/status/2103876982819954689">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1422,7 +1396,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>The Apex Rush: A Single-File 3D Browser Game</strong><br><sub><a href="https://x.com/sidgiri2104">@sidgiri2104</a> · 3D &amp; interactive</sub><br><sub>1:07 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104820347875045751">▶ Play</a> · <a href="https://x.com/sidgiri2104/status/2104820347875045751">Original post</a></td>
-<td width="50%" valign="top"><strong>Interactive Particles, from Galaxies to Surfaces</strong><br><sub><a href="https://x.com/chudry223">@chudry223</a> · 3D &amp; interactive</sub><br><sub>0:33 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105374954195657142">▶ Play</a> · <a href="https://x.com/chudry223/status/2105374954195657142">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1441,7 +1414,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108311732376453546"><img src="../assets/covers/2108311732376453546.jpg" width="360" alt="Hraunheim: a Home beside a Lava River"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Fractal Browser Made of Layered Paper</strong><br><sub><a href="https://x.com/jrayon">@jrayon</a> · 3D &amp; interactive</sub><br><sub>0:35 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102861376184054015">▶ Play</a> · <a href="https://x.com/jrayon/status/2102861376184054015">Original post</a></td>
 <td width="50%" valign="top"><strong>Hraunheim: a Home beside a Lava River</strong><br><sub><a href="https://x.com/ottollm">@ottollm</a> · 3D &amp; interactive</sub><br><sub>0:20 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108311732376453546">▶ Play</a> · <a href="https://x.com/ottollm/status/2108311732376453546">Original post</a></td>
 </tr>
 </tbody>
@@ -1571,8 +1543,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104214187522318512"><img src="../assets/covers/2104214187522318512.jpg" width="400" alt="A House Designed as Code"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Pixel Racer: pixel-space racing and its project page</strong><br><sub><a href="https://x.com/dmowlin">@dmowlin</a> · 3D &amp; interactive</sub><br><sub>0:10 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103830851897221566">▶ Play</a> · <a href="https://x.com/dmowlin/status/2103830851897221566">Original post</a></td>
-<td width="50%" valign="top"><strong>A House Designed as Code</strong><br><sub><a href="https://x.com/AJtheMongol">@AJtheMongol</a> · 3D &amp; interactive</sub><br><sub>0:51 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104214187522318512">▶ Play</a> · <a href="https://x.com/AJtheMongol/status/2104214187522318512">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1581,7 +1551,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107640509967536301"><img src="../assets/covers/2107640509967536301.jpg" width="400" alt="Worldmaker particle-system worlds"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Nine-Camera Rocket Launch Simulation</strong><br><sub><a href="https://x.com/abyssallD">@abyssallD</a> · 3D &amp; interactive</sub><br><sub>0:53 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106434250467602690">▶ Play</a> · <a href="https://x.com/abyssallD/status/2106434250467602690">Original post</a></td>
 <td width="50%" valign="top"><strong>Worldmaker particle-system worlds</strong><br><sub><a href="https://x.com/Aaron_Wacker">@Aaron_Wacker</a> · 3D &amp; interactive</sub><br><sub>1:00 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107640509967536301">▶ Play</a> · <a href="https://x.com/Aaron_Wacker/status/2107640509967536301">Original post</a></td>
 </tr>
 </tbody>
@@ -1592,7 +1561,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>YUDHVEER mythological action-game trailer</strong><br><sub><a href="https://x.com/TejasGovin17982">@TejasGovin17982</a> · 3D &amp; interactive</sub><br><sub>1:00 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107663339664949463">▶ Play</a> · <a href="https://x.com/TejasGovin17982/status/2107663339664949463">Original post</a></td>
-<td width="50%" valign="top"><strong>Black Bulls hideout: visitors as floating lights</strong><br><sub><a href="https://x.com/lribes4">@lribes4</a> · 3D &amp; interactive</sub><br><sub>0:23 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103938636173742305">▶ Play</a> · <a href="https://x.com/lribes4/status/2103938636173742305">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1601,7 +1569,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104504480968683521"><img src="../assets/covers/2104504480968683521.jpg" width="400" alt="Sydney Harbour Bridge: Dawn to Dusk"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Turning Python learning into a surfing game</strong><br><sub><a href="https://x.com/deeprajO1">@deeprajO1</a> · 3D &amp; interactive</sub><br><sub>0:52 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103938972426834106">▶ Play</a> · <a href="https://x.com/deeprajO1/status/2103938972426834106">Original post</a></td>
 <td width="50%" valign="top"><strong>Sydney Harbour Bridge: Dawn to Dusk</strong><br><sub><a href="https://x.com/CeciliaW888">@CeciliaW888</a> · 3D &amp; interactive</sub><br><sub>0:23 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104504480968683521">▶ Play</a> · <a href="https://x.com/CeciliaW888/status/2104504480968683521">Original post</a></td>
 </tr>
 </tbody>
@@ -1631,7 +1598,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107644521521807650"><img src="../assets/covers/2107644521521807650.jpg" width="400" alt="A rainy Saigon alley"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Five-Story Pagoda Built from a Blueprint</strong><br><sub><a href="https://x.com/dan__proggg">@dan__proggg</a> · 3D &amp; interactive</sub><br><sub>0:19 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106477834873274533">▶ Play</a> · <a href="https://x.com/dan__proggg/status/2106477834873274533">Original post</a></td>
 <td width="50%" valign="top"><strong>A rainy Saigon alley</strong><br><sub><a href="https://x.com/toankhontech">@toankhontech</a> · 3D &amp; interactive</sub><br><sub>0:44 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107644521521807650">▶ Play</a> · <a href="https://x.com/toankhontech/status/2107644521521807650">Original post</a></td>
 </tr>
 </tbody>
@@ -1662,7 +1628,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Dawnroll: A Beetle Rolling Its Sun Through a Miniature Garden</strong><br><sub><a href="https://x.com/Nickxyzn">@Nickxyzn</a> · 3D &amp; interactive</sub><br><sub>0:30 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102543530002456775">▶ Play</a> · <a href="https://x.com/Nickxyzn/status/2102543530002456775">Original post</a></td>
-<td width="50%" valign="top"><strong>An Underground Delivery Network Game</strong><br><sub><a href="https://x.com/lisp_mi">@lisp_mi</a> · 3D &amp; interactive</sub><br><sub>0:11 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104046743751139812">▶ Play</a> · <a href="https://x.com/lisp_mi/status/2104046743751139812">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1671,7 +1636,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105329006149001333"><img src="../assets/covers/2105329006149001333.jpg" width="400" alt="An Interactive Mining Truck Breakdown"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Latentown: AI News as a 3D City</strong><br><sub><a href="https://x.com/sanjay_khadka07">@sanjay_khadka07</a> · 3D &amp; interactive</sub><br><sub>0:42 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104102479927620029">▶ Play</a> · <a href="https://x.com/sanjay_khadka07/status/2104102479927620029">Original post</a></td>
 <td width="50%" valign="top"><strong>An Interactive Mining Truck Breakdown</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 3D &amp; interactive</sub><br><sub>0:10 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105329006149001333">▶ Play</a> · <a href="https://x.com/aichrislee/status/2105329006149001333">Original post</a></td>
 </tr>
 </tbody>
@@ -1712,7 +1676,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>From an Empty UE5 Level to a Fantasy Game</strong><br><sub><a href="https://x.com/willa_wu7">@willa_wu7</a> · 3D &amp; interactive</sub><br><sub>0:31 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108401715494244619">▶ Play</a> · <a href="https://x.com/willa_wu7/status/2108401715494244619">Original post</a></td>
-<td width="50%" valign="top"><strong>Day and Night in a Manor Garden</strong><br><sub><a href="https://x.com/Thusatharan">@Thusatharan</a> · 3D &amp; interactive</sub><br><sub>1:48 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108544807333433543">▶ Play</a> · <a href="https://x.com/Thusatharan/status/2108544807333433543">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1721,8 +1684,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103870009877635565"><img src="../assets/covers/2103870009877635565.jpg" width="400" alt="Compound QUEST: concepts as pixel-game levels"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Low Tide: a playable beach painting and its trailer</strong><br><sub><a href="https://x.com/boona11">@boona11</a> · 3D &amp; interactive</sub><br><sub>0:31 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103830083446415751">▶ Play</a> · <a href="https://x.com/boona11/status/2103830083446415751">Original post</a></td>
-<td width="50%" valign="top"><strong>Compound QUEST: concepts as pixel-game levels</strong><br><sub><a href="https://x.com/0xpai_eth">@0xpai_eth</a> · 3D &amp; interactive</sub><br><sub>0:40 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103870009877635565">▶ Play</a> · <a href="https://x.com/0xpai_eth/status/2103870009877635565">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1731,8 +1692,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104211672370201053"><img src="../assets/covers/2104211672370201053.jpg" width="127" alt="A 3D Bicycle Product Demo"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Different models for game development and video</strong><br><sub><a href="https://x.com/loverWNL">@loverWNL</a> · 3D &amp; interactive</sub><br><sub>0:36 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103888380794712109">▶ Play</a> · <a href="https://x.com/loverWNL/status/2103888380794712109">Original post</a></td>
-<td width="50%" valign="top"><strong>A 3D Bicycle Product Demo</strong><br><sub><a href="https://x.com/EWashoku">@EWashoku</a> · 3D &amp; interactive</sub><br><sub>0:49 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104211672370201053">▶ Play</a> · <a href="https://x.com/EWashoku/status/2104211672370201053">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1741,7 +1700,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104242902218285246"><img src="../assets/covers/2104242902218285246.jpg" width="400" alt="3D house walkthrough video"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>An Explorable Engine: Pistons and Magnets</strong><br><sub><a href="https://x.com/StefanoStraus">@StefanoStraus</a> · 3D &amp; interactive</sub><br><sub>0:32 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104236916316971191">▶ Play</a> · <a href="https://x.com/StefanoStraus/status/2104236916316971191">Original post</a></td>
 <td width="50%" valign="top"><strong>3D house walkthrough video</strong><br><sub><a href="https://x.com/truenyl">@truenyl</a> · 3D &amp; interactive</sub><br><sub>1:00 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104242902218285246">▶ Play</a> · <a href="https://x.com/truenyl/status/2104242902218285246">Original post</a></td>
 </tr>
 </tbody>
@@ -1832,7 +1790,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Sky Runner: a Vertical Flight Game</strong><br><sub><a href="https://x.com/JohnSlagboom1">@JohnSlagboom1</a> · 3D &amp; interactive</sub><br><sub>1:17 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108337781198217451">▶ Play</a> · <a href="https://x.com/JohnSlagboom1/status/2108337781198217451">Original post</a></td>
-<td width="50%" valign="top"><strong>An Exploded View of Saturn V</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 3D &amp; interactive</sub><br><sub>0:16 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108347412636938609">▶ Play</a> · <a href="https://x.com/aichrislee/status/2108347412636938609">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1872,7 +1829,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Alley Cat: CGA and HD Remaster Comparison</strong><br><sub><a href="https://x.com/davidkal88">@davidkal88</a> · 3D &amp; interactive</sub><br><sub>0:35 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108521844819337635">▶ Play</a> · <a href="https://x.com/davidkal88/status/2108521844819337635">Original post</a></td>
-<td width="50%" valign="top"><strong>Golden Gate Bridge through Fog and Night</strong><br><sub><a href="https://x.com/MondemSuraj">@MondemSuraj</a> · 3D &amp; interactive</sub><br><sub>0:26 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108716642540691517">▶ Play</a> · <a href="https://x.com/MondemSuraj/status/2108716642540691517">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1971,8 +1927,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107817784432267498"><img src="../assets/covers/2107817784432267498.jpg" width="400" alt="A Hillside House Built along a Timeline"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Procedural Streets in Endless Space Colonies</strong><br><sub><a href="https://x.com/smallhusk">@smallhusk</a> · 3D &amp; interactive</sub><br><sub>0:49 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104046074600272056">▶ Play</a> · <a href="https://x.com/smallhusk/status/2104046074600272056">Original post</a></td>
-<td width="50%" valign="top"><strong>A Hillside House Built along a Timeline</strong><br><sub><a href="https://x.com/MrKindey">@MrKindey</a> · 3D &amp; interactive</sub><br><sub>0:35 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107817784432267498">▶ Play</a> · <a href="https://x.com/MrKindey/status/2107817784432267498">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -2011,7 +1965,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103129303752102075"><img src="../assets/covers/2103129303752102075.jpg" width="225" alt="A Mechanical Butterfly and Golden Flowers"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>3D Virtual Studio Intro</strong><br><sub><a href="https://x.com/myonisto">@myonisto</a> · 3D &amp; interactive</sub><br><sub>0:08 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103082459503923578">▶ Play</a> · <a href="https://x.com/myonisto/status/2103082459503923578">Original post</a></td>
 <td width="50%" valign="top"><strong>A Mechanical Butterfly and Golden Flowers</strong><br><sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · 3D &amp; interactive</sub><br><sub>0:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103129303752102075">▶ Play</a> · <a href="https://x.com/hayashimon1/status/2103129303752102075">Original post</a></td>
 </tr>
 </tbody>
@@ -2041,7 +1994,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103860153929937050"><img src="../assets/covers/2103860153929937050.jpg" width="126" alt="A Loop through the Framehouse Office"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Words Become Live Particles and Sound</strong><br><sub><a href="https://x.com/MiaAI_lab">@MiaAI_lab</a> · 3D &amp; interactive</sub><br><sub>1:37 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103837519615774895">▶ Play</a> · <a href="https://x.com/MiaAI_lab/status/2103837519615774895">Original post</a></td>
 <td width="50%" valign="top"><strong>A Loop through the Framehouse Office</strong><br><sub><a href="https://x.com/Vladic_ETH">@Vladic_ETH</a> · 3D &amp; interactive</sub><br><sub>0:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103860153929937050">▶ Play</a> · <a href="https://x.com/Vladic_ETH/status/2103860153929937050">Original post</a></td>
 </tr>
 </tbody>
@@ -2331,8 +2283,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119883560937001387"><img src="../assets/covers/2119883560937001387.jpg" width="400" alt="Deep Dive Switch: From Coral to the Abyss"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Glass Slider Turns a Pixel Room from Night to Day</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3D &amp; interactive</sub><br><sub>0:13 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119876781700505627">▶ Play</a> · <a href="https://x.com/vib3coded/status/2119876781700505627">Original post</a></td>
-<td width="50%" valign="top"><strong>Deep Dive Switch: From Coral to the Abyss</strong><br><sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3D &amp; interactive</sub><br><sub>0:11 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119883560937001387">▶ Play</a> · <a href="https://x.com/N1njaCodex/status/2119883560937001387">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -2341,8 +2291,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119906202330988961"><img src="../assets/covers/2119906202330988961.jpg" width="400" alt="Tokyo Night Rain: Snow at a Ramen Stall"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Ten Pixel Worlds Inside Glass Switches</strong><br><sub><a href="https://x.com/repodoting">@repodoting</a> · 3D &amp; interactive</sub><br><sub>0:35 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119898879340765513">▶ Play</a> · <a href="https://x.com/repodoting/status/2119898879340765513">Original post</a></td>
-<td width="50%" valign="top"><strong>Tokyo Night Rain: Snow at a Ramen Stall</strong><br><sub><a href="https://x.com/sprinntt">@sprinntt</a> · 3D &amp; interactive</sub><br><sub>0:19 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119906202330988961">▶ Play</a> · <a href="https://x.com/sprinntt/status/2119906202330988961">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -2351,8 +2299,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119909780269785332"><img src="../assets/covers/2119909780269785332.jpg" width="400" alt="Piranha P-7: A Mechanical Fish Comes Apart"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Voxel Pagoda Island Through Day and Night</strong><br><sub><a href="https://x.com/LuminaBench">@LuminaBench</a> · 3D &amp; interactive</sub><br><sub>0:47 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119907096636657696">▶ Play</a> · <a href="https://x.com/LuminaBench/status/2119907096636657696">Original post</a></td>
-<td width="50%" valign="top"><strong>Piranha P-7: A Mechanical Fish Comes Apart</strong><br><sub><a href="https://x.com/Scratcherrrr">@Scratcherrrr</a> · 3D &amp; interactive</sub><br><sub>0:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119909780269785332">▶ Play</a> · <a href="https://x.com/Scratcherrrr/status/2119909780269785332">Original post</a></td>
 </tr>
 </tbody>
 <tbody>

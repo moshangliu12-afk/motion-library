@@ -4,13 +4,11 @@
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
-| [《Claude Pop》音乐视频重制版](https://x.com/donaldjewkes/status/2102801274173587569) | Opus 5.5 | [@donaldjewkes](https://x.com/donaldjewkes) | 2:22 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102801274173587569) |
 | [TTS语音对比解说视频制作](https://x.com/nakazakifam/status/2104803180877906110) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 5:12 | — |
 | [动画发布视频](https://x.com/higgsfield/status/2104573404552819196) | Opus 5.5 | [@higgsfield](https://x.com/higgsfield) | 1:10 | — |
 | [巴赫风格赋格曲创作](https://x.com/aug5thmusic/status/2102758849619062796) | Opus 5.5 | [@aug5thmusic](https://x.com/aug5thmusic) | 2:10 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102758849619062796) |
 | [用Synthesizer V和Opus制作的歌曲](https://x.com/qibiz_me/status/2102594977264234578) | Opus 5.5 | [@qibiz_me](https://x.com/qibiz_me) | 2:23 | — |
 | [泰国经济动画解说单集](https://x.com/WaterrrMiao/status/2112122511509065797) | Opus 5.5 | [@WaterrrMiao](https://x.com/WaterrrMiao) | 9:35 | — |
-| [自建剪辑软件自我剪辑演示](https://x.com/NFT_Chen/status/2102681172367323300) | Opus 5.5 | [@NFT_Chen](https://x.com/NFT_Chen) | 0:30 | — |
 | [用骨骼追踪驱动AE文字动效测试](https://x.com/aicreataro/status/2103757144789221819) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:32 | — |
 | [Open Edit：将视频转为可编辑项目](https://x.com/sab8a/status/2104627757766578399) | Opus 5.5 | [@sab8a](https://x.com/sab8a) | 1:00 | — |
 | [AI 辅助音乐视频](https://x.com/jasondainter/status/2120429993755099515) | Opus 5.5 | [@jasondainter](https://x.com/jasondainter) | 3:37 | — |
@@ -20,11 +18,9 @@
 | [由代理调用音效库完成的视频剪辑](https://x.com/lucakvlr/status/2110111408364888065) | Opus 5.5 | [@lucakvlr](https://x.com/lucakvlr) | 0:23 | — |
 | [站姿哑铃推举动作分析视频](https://x.com/bynia_m/status/2128853260698017919) | Opus 5.5 | [@bynia_m](https://x.com/bynia_m) | 0:13 | — |
 | [《火箭》音乐视频制作流程](https://x.com/tapehead_Lab/status/2118659661394035007) | Opus 5.5 | [@tapehead_Lab](https://x.com/tapehead_Lab) | 2:46 | — |
-| [代码生成的视频演示](https://x.com/VincentWei93/status/2103381720410333314) | Opus 5.5 | [@VincentWei93](https://x.com/VincentWei93) | 3:44 | — |
 | [完全代码化的影音制作](https://x.com/__gsk__/status/2104832372164444162) | Opus 5.5 | [@__gsk__](https://x.com/__gsk__) | 0:30 | — |
 | [重新剪辑的Instagram发布视频](https://x.com/joshaeeee/status/2103386096411553888) | Opus 5.5 | [@joshaeeee](https://x.com/joshaeeee) | 0:25 | — |
 | [Blender Python动画配音](https://x.com/chetaslua/status/2111157145102397817) | Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 2:00 | — |
-| [代码生成的朋克摇滚音乐视频](https://x.com/aj_dev_smith/status/2102575577563570450) | Opus 5.5 | [@aj_dev_smith](https://x.com/aj_dev_smith) | 2:30 | — |
 | [分层素材赛璐珞风动画制作流程](https://x.com/nakazakifam/status/2125117939913232571) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:30 | — |
 | [语音合成视听展示](https://x.com/keitowebai/status/2104184011820236976) | Opus 5.5 | [@keitowebai](https://x.com/keitowebai) | 0:43 | — |
 | [无限生成的LoFi音乐网站](https://x.com/SafaElmali/status/2103581911016685882) | Opus 5.5 | [@SafaElmali](https://x.com/SafaElmali) | 0:12 | — |
@@ -43,7 +39,6 @@
 | [分层赛璐璐风格动画制作流程](https://x.com/nakazakifam/status/2125845143081173011) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:51 | — |
 | [用低成本片段合成的鱿鱼游戏场景](https://x.com/mickeyxfriedman/status/2112653827644301328) | Opus 5.5 | [@mickeyxfriedman](https://x.com/mickeyxfriedman) | 1:00 | — |
 | [智力测试应用营销短视频](https://x.com/ErnestoSOFTWARE/status/2118352769534894202) | Opus 5.5 | [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE) | 0:30 | — |
-| [用Claude Code生成Live2D动作](https://x.com/rotejin/status/2103384608301830297) | Opus 5.5 | [@rotejin](https://x.com/rotejin) | 0:27 | — |
 | [Premiere Pro自定义眨眼转场预设](https://x.com/jboogx_creative/status/2107779118091943941) | Opus 5.5 | [@jboogx_creative](https://x.com/jboogx_creative) | 1:04 | — |
 | [档案影像混剪音乐短片](https://x.com/bitstein/status/2104040489301295502) | Opus 5.5 | [@bitstein](https://x.com/bitstein) | 1:54 | — |
 | [双语八卦视频](https://x.com/dotey/status/2106144184449085474) | Opus 5.5 | [@dotey](https://x.com/dotey) | 5:51 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2106144184449085474) |
@@ -51,22 +46,17 @@
 | [将视频复刻为可编辑的After Effects项目](https://x.com/gmharhar/status/2107936315081986480) | Opus 5.5 | [@gmharhar](https://x.com/gmharhar) | 0:20 | — |
 | [用于课程规划的AI动态分镜视频](https://x.com/mattpocockuk/status/2105212971307667862) | Opus 5.5 | [@mattpocockuk](https://x.com/mattpocockuk) | 8:31 | — |
 | [舞蹈角色视频的运镜与音效剪辑](https://x.com/29meat_ai/status/2115038221801570564) | Opus 5.5 | [@29meat_ai](https://x.com/29meat_ai) | 0:20 | — |
-| [AI剪辑的口播视频](https://x.com/sab8a/status/2103144778481475686) | Opus 5.5 | [@sab8a](https://x.com/sab8a) | 0:37 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103144778481475686) |
 | [AI虚拟主播播客视频演示](https://x.com/nakazakifam/status/2111929310256984210) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 2:04 | — |
 | [新账号短视频爆款系列](https://x.com/bizdevelo/status/2115408359771779573) | Opus 5.5 | [@bizdevelo](https://x.com/bizdevelo) | 0:42 | — |
 | [AI制作的乐观续作歌曲](https://x.com/nssharpe/status/2103549676234637516) | Opus 5.5 | [@nssharpe](https://x.com/nssharpe) | 2:20 | — |
-| [AI配音配合AE剪辑的广告视频流程](https://x.com/seiiiiiiiiiiru/status/2103227982592831846) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:29 | — |
 | [浏览器磁带氛围音机](https://x.com/parhelion318/status/2120212304809918827) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:44 | — |
 | [塞浦路斯旅行短片剪辑](https://x.com/yulikay/status/2124144919287840954) | Opus 5.5 | [@yulikay](https://x.com/yulikay) | 0:59 | — |
-| [AI剪辑生成的发布视频](https://x.com/gregpr07/status/2102984873351037161) | Opus 5.5 | [@gregpr07](https://x.com/gregpr07) | 0:18 | — |
 | [用代码生成的低音音乐](https://x.com/aj_dev_smith/status/2102504509637587339) | Opus 5.5 | [@aj_dev_smith](https://x.com/aj_dev_smith) | 2:00 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102504509637587339) |
 | [AI创作的电子音乐视频](https://x.com/leodavincs3/status/2103777099941060913) | Opus 5.5 | [@leodavincs3](https://x.com/leodavincs3) | 2:32 | — |
 | [Opus5.5配合Gemini语音合成演示](https://x.com/YoheiN2023/status/2103590367518171295) | Opus 5.5 | [@YoheiN2023](https://x.com/YoheiN2023) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103590367518171295) |
 | [程序化拼贴音乐视频编辑工具](https://x.com/tapehead_Lab/status/2120122000727220618) | Opus 5.5 | [@tapehead_Lab](https://x.com/tapehead_Lab) | 0:49 | — |
 | [程序化三维舞蹈视频框架](https://x.com/lucianlamp/status/2116804148301848846) | Opus 5.5 | [@lucianlamp](https://x.com/lucianlamp) | 0:15 | — |
 | [单提示词自动视频剪辑](https://x.com/davydavincii/status/2128121009949556948) | Opus 5.5 | [@davydavincii](https://x.com/davydavincii) | 1:09 | — |
-| [After Effects自动化处理AI视频测试](https://x.com/aicreataro/status/2102656273112326609) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:15 | — |
-| [本地制作的动画音乐视频](https://x.com/anshuc/status/2106131543752122774) | Opus 5.5 | [@anshuc](https://x.com/anshuc) | 3:20 | — |
 | [梗图风格视频剪辑](https://x.com/blueemi99/status/2107459553369760024) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 0:30 | — |
 | [使用 Seedance 的视频到视频转换](https://x.com/techguyver/status/2119663783316758596) | Opus 5.5 | [@techguyver](https://x.com/techguyver) | 0:16 | — |
 | [未用剪辑软件制作的Pivot风格视频](https://x.com/shupeiman/status/2105191698523729997) | Opus 5.5 | [@shupeiman](https://x.com/shupeiman) | 1:01 | — |
@@ -80,7 +70,6 @@
 | [AI剪辑的Instagram短视频](https://x.com/naometzger/status/2123522798488539388) | Opus 5.5 | [@naometzger](https://x.com/naometzger) | 0:08 | — |
 | [自动化语录视频制作](https://x.com/TheAhmadOsman/status/2119039736002249212) | Opus 5.5 | [@TheAhmadOsman](https://x.com/TheAhmadOsman) | 2:39 | — |
 | [电子音乐（Techno）创作](https://x.com/Dr_Singularity/status/2104013854909116657) | Opus 5.5 | [@Dr_Singularity](https://x.com/Dr_Singularity) | 5:02 | — |
-| [游戏自动VFX生成流水线](https://x.com/KanaWorks_AI/status/2107752774423511539) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:32 | — |
 | [AI配音配图制作的电台风格视频](https://x.com/mmmiyama_D/status/2109603289939738813) | Opus 5.5 | [@mmmiyama_D](https://x.com/mmmiyama_D) | 1:36 | — |
 | [多工具流水线制作的克隆声音短视频](https://x.com/masahirochaen/status/2103872865770836012) | Opus 5.5 | [@masahirochaen](https://x.com/masahirochaen) | 0:57 | — |
 | [山姆·奥特曼YTP恶搞视频](https://x.com/JaydenDavisNC/status/2109764557308592537) | Opus 5.5 | [@JaydenDavisNC](https://x.com/JaydenDavisNC) | 3:39 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2109764557308592537) |
@@ -90,8 +79,6 @@
 | [用Opus 5.5操控Blender制作的舞蹈残影特效测试](https://x.com/aicreataro/status/2105070161908957633) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:17 | — |
 | [动漫角色合成实景散步汇报视频](https://x.com/nakazakifam/status/2126966477441929257) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:52 | — |
 | [生成视频的幕后制作花絮](https://x.com/hello_sugimoto/status/2103514349901926401) | Opus 5.5 | [@hello_sugimoto](https://x.com/hello_sugimoto) | 0:30 | — |
-| [VRChat着色器中构建的RISC-V模拟器](https://x.com/Michael_Moroz_/status/2107713497224130638) | Opus 5.5 | [@Michael_Moroz_](https://x.com/Michael_Moroz_) | 3:11 | — |
-| [真人口播转线稿动画B-roll](https://x.com/AxtonLiu/status/2102827887732932956) | Opus 5.5 | [@AxtonLiu](https://x.com/AxtonLiu) | 1:24 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102827887732932956) |
 | [一镜胜过两个月剪辑流程的视频](https://x.com/SimonHoiberg/status/2103916672080097521) | Opus 5.5 | [@SimonHoiberg](https://x.com/SimonHoiberg) | 0:15 | — |
 | [用Opus和Blender完成单提示词视频剪辑](https://x.com/rileybrown/status/2111616349071913051) | Opus 5.5 | [@rileybrown](https://x.com/rileybrown) | 1:22 | — |
 | [代码制作的燃向视频剪辑](https://x.com/pleometric/status/2102804821623386523) | Opus 5.5 | [@pleometric](https://x.com/pleometric) | 0:23 | — |
@@ -108,7 +95,6 @@
 | [Opus 5.5多工具协作生成短视频](https://x.com/AIWarper/status/2105370568178479476) | Opus 5.5 | [@AIWarper](https://x.com/AIWarper) | 0:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105370568178479476) |
 | [枪手慢动作残影特效剪辑](https://x.com/aimikoda/status/2114007429146964169) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:32 | — |
 | [AI剪辑旅行视频日志](https://x.com/dashiAIxz/status/2106091485125091695) | Opus 5.5 | [@dashiAIxz](https://x.com/dashiAIxz) | 4:25 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2106091485125091695) |
-| [用代码剪辑制作的品牌音乐视频](https://x.com/gkxspace/status/2107108561851445324) | Opus 5.5 | [@gkxspace](https://x.com/gkxspace) | 0:15 | — |
 | [幼儿日常瞬间短视频](https://x.com/hoko525/status/2110292964270608425) | Opus 5.5 | [@hoko525](https://x.com/hoko525) | 0:11 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110292964270608425) |
 | [犯罪纪录片风格视频](https://x.com/sarpstar/status/2113695392705523855) | Opus 5.5 | [@sarpstar](https://x.com/sarpstar) | 7:58 | — |
 | [万圣节涩谷街头影像剪辑](https://x.com/_3912657840/status/2110298969997996370) | Opus 5.5 | [@_3912657840](https://x.com/_3912657840) | 0:30 | — |
@@ -141,14 +127,12 @@
 | [快速完成的视频剪辑演示](https://x.com/KanaWorks_AI/status/2103681377862582573) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:14 | — |
 | [After Effects中的场景转移特效](https://x.com/higgsfield_ai/status/2103521966376587593) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:06 | — |
 | [Claude视频剪辑实验](https://x.com/filip_animation/status/2116239008187425135) | Opus 5.5 | [@filip_animation](https://x.com/filip_animation) | 0:14 | — |
-| [视频制作幕后工作流程](https://x.com/aicreataro/status/2109286588891214094) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:42 | — |
 | [由标题与配音本地生成的自动化视频](https://x.com/whothefukboris/status/2126755521751339341) | Opus 5.5 | [@whothefukboris](https://x.com/whothefukboris) | 0:56 | — |
 | [互动音乐系统演示](https://x.com/kyubuns/status/2111453039228043604) | Opus 5.5 | [@kyubuns](https://x.com/kyubuns) | 0:27 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111453039228043604) |
 | [在After Effects中用Claude操控TouchDesigner](https://x.com/higgsfield_ai/status/2103525847991025776) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:06 | — |
 | [多角色口型同步视频测试](https://x.com/nakazakifam/status/2116476728176418823) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 6:43 | — |
 | [喜爱美剧的介绍视频](https://x.com/_nogu66/status/2103751299808497959) | Opus 5.5 | [@_nogu66](https://x.com/_nogu66) | 0:15 | — |
 | [希伯来语一次生成的AI配音特效视频](https://x.com/itaydressler/status/2105268598100865461) | Opus 5.5 | [@itaydressler](https://x.com/itaydressler) | 3:26 | — |
-| [KAMI Circuit音乐可视化影像](https://x.com/aratamadao/status/2103706285204255186) | Opus 5.5 | [@aratamadao](https://x.com/aratamadao) | 0:28 | — |
 | [多工具漫才短片制作流程](https://x.com/tkz_aiart/status/2103408393470066754) | Opus 5.5 | [@tkz_aiart](https://x.com/tkz_aiart) | 0:56 | — |
 | [委内瑞拉政治集会画面对比剪辑](https://x.com/anibal/status/2115608213059940689) | Opus 5.5 | [@anibal](https://x.com/anibal) | 2:58 | — |
 | [智能体生成的社交媒体图文轮播](https://x.com/_mattwelter/status/2112202863912861828) | Opus 5.5 | [@_mattwelter](https://x.com/_mattwelter) | 11:06 | — |
@@ -169,7 +153,6 @@
 | [AI视频剪辑演示](https://x.com/shupeiman/status/2105272288769978634) | Opus 5.5 | [@shupeiman](https://x.com/shupeiman) | 0:23 | — |
 | [用代码制作的比特币主题剪辑](https://x.com/skwp/status/2103093628230873415) | Opus 5.5 | [@skwp](https://x.com/skwp) | 0:41 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103093628230873415) |
 | [AI图像细节修复技能演示](https://x.com/higgsfield_ai/status/2103518041908908250) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:05 | — |
-| [由一张图和一首mp3生成的音乐视频](https://x.com/cgnot996/status/2110982632854966766) | Opus 5.5 | [@cgnot996](https://x.com/cgnot996) | 2:34 | — |
 | [静态图片剪辑成游戏预告片](https://x.com/yugen_matuni/status/2103621917785862229) | Opus 5.5 | [@yugen_matuni](https://x.com/yugen_matuni) | 3:04 | — |
 | [After Effects自动剪辑演示](https://x.com/fumanpnp/status/2102990349098799471) | Opus 5.5 | [@fumanpnp](https://x.com/fumanpnp) | 0:24 | — |
 | [AI 编辑的短视频](https://x.com/stevenvan_/status/2118799847293608416) | Opus 5.5 | [@stevenvan_](https://x.com/stevenvan_) | 0:56 | — |
@@ -182,17 +165,13 @@
 | [AI剪辑纪录片](https://x.com/slashui/status/2113441111742062604) | Opus 5.5 | [@slashui](https://x.com/slashui) | 6:10 | — |
 | [自动化制作的AI音乐视频](https://x.com/maxescu/status/2106395987996536913) | Opus 5.5 | [@maxescu](https://x.com/maxescu) | 3:20 | — |
 | [节拍同步视频剪辑](https://x.com/aimikoda/status/2114356633849516157) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:59 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2114356633849516157) |
-| [《小王子》浏览器3D游戏](https://x.com/rewind02/status/2112125144508277165) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:51 | — |
 | [程序化3D球雨动态制作流程](https://x.com/plusxbt/status/2129576048408903885) | Opus 5.5 | [@plusxbt](https://x.com/plusxbt) | 0:20 | — |
 | [结合Opus 5.5画面与TTS配音的视频](https://x.com/lucky_note_lab/status/2103630446202667376) | Opus 5.5 | [@lucky_note_lab](https://x.com/lucky_note_lab) | 1:41 | — |
-| [用Opus 5.5和EffectCraft制作的歌词MV](https://x.com/wtry1102/status/2107744155007062101) | Opus 5.5 | [@wtry1102](https://x.com/wtry1102) | 1:51 | — |
 | [借助Suno MCP制作的音乐MV](https://x.com/Ayu_AI_0912/status/2117930777413603598) | Opus 5.5 | [@Ayu_AI_0912](https://x.com/Ayu_AI_0912) | 1:13 | — |
 | [AI全程剪辑的短视频](https://x.com/mehulmpt/status/2103639263271367140) | Opus 5.5 | [@mehulmpt](https://x.com/mehulmpt) | 0:49 | — |
 | [AI辅助视频剪辑演示](https://x.com/shraddhaha/status/2103552356495597990) | Opus 5.5 | [@shraddhaha](https://x.com/shraddhaha) | 0:30 | — |
-| [代码生成音乐视频](https://x.com/kloss_xyz/status/2112006151885705553) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 2:16 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112006151885705553) |
 | [基于自定义音效技能的智能体视频剪辑](https://x.com/stxrmye/status/2110190072628642204) | Opus 5.5 | [@stxrmye](https://x.com/stxrmye) | 0:31 | — |
 | [全自动生成的三分钟AI新闻解说视频](https://x.com/old_pgmrs_will/status/2108908117874635170) | Opus 5.5 | [@old_pgmrs_will](https://x.com/old_pgmrs_will) | 2:53 | — |
-| [Excel定格动画结合Blender制作](https://x.com/aicreataro/status/2109892378383540394) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 1:01 | — |
 | [配有B-roll的完整剪辑出镜短视频](https://x.com/rpnickson/status/2113727289355554829) | Opus 5.5 | [@rpnickson](https://x.com/rpnickson) | 1:54 | — |
 | [档案馆风格双语演讲视频](https://x.com/huangyun_122/status/2114417230792491070) | Opus 5.5 | [@huangyun_122](https://x.com/huangyun_122) | 1:32 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2114417230792491070) |
 | [用原始素材剪辑出的AI视频](https://x.com/lewangx/status/2103523508957446423) | Opus 5.5 | [@lewangx](https://x.com/lewangx) | 0:42 | — |

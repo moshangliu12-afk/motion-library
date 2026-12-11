@@ -21,8 +21,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103272686570918334"><img src="../assets/covers/2103272686570918334.jpg" width="400" alt="无法阅读的书本动画故事"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>啤酒节短动画</strong><br><sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · 叙事短片</sub><br><sub>0:30 · 收藏 852 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102493303388475855">▶ 播放</a> · <a href="https://x.com/cherry_mx_reds/status/2102493303388475855">原帖</a></td>
-<td width="50%" valign="top"><strong>无法阅读的书本动画故事</strong><br><sub><a href="https://x.com/emollick">@emollick</a> · 叙事短片</sub><br><sub>2:07 · 收藏 642 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103272686570918334">▶ 播放</a> · <a href="https://x.com/emollick/status/2103272686570918334">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -51,8 +49,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103247844542922825"><img src="../assets/covers/2103247844542922825.jpg" width="400" alt="代码绘制的动漫预告片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>日落海面上的三维空战场景</strong><br><sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · 叙事短片</sub><br><sub>0:14 · 收藏 53</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103882415299350878">▶ 播放</a> · <a href="https://x.com/NFT_Chen/status/2103882415299350878">原帖</a></td>
-<td width="50%" valign="top"><strong>代码绘制的动漫预告片</strong><br><sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · 叙事短片</sub><br><sub>1:41 · 收藏 44 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103247844542922825">▶ 播放</a> · <a href="https://x.com/ishuagra02/status/2103247844542922825">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -71,7 +67,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103082248320766456"><img src="../assets/covers/2103082248320766456.jpg" width="400" alt="红手套角色无声短片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>不想被修好的程序错误</strong><br><sub><a href="https://x.com/KamStudioLabs">@KamStudioLabs</a> · 叙事短片</sub><br><sub>1:30 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102903173161877996">▶ 播放</a> · <a href="https://x.com/KamStudioLabs/status/2102903173161877996">原帖</a></td>
 <td width="50%" valign="top"><strong>红手套角色无声短片</strong><br><sub><a href="https://x.com/yaakuups">@yaakuups</a> · 叙事短片</sub><br><sub>2:18 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103082248320766456">▶ 播放</a> · <a href="https://x.com/yaakuups/status/2103082248320766456">原帖</a></td>
 </tr>
 </tbody>
@@ -81,8 +76,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106605246235762929"><img src="../assets/covers/2106605246235762929.jpg" width="400" alt="蜘蛛之丝：漫画分镜里的纵深运动"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>雨滴前的一笔巴黎速写</strong><br><sub><a href="https://x.com/dan_riverbendai">@dan_riverbendai</a> · 叙事短片</sub><br><sub>4:45 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103985505302163640">▶ 播放</a> · <a href="https://x.com/dan_riverbendai/status/2103985505302163640">原帖</a></td>
-<td width="50%" valign="top"><strong>蜘蛛之丝：漫画分镜里的纵深运动</strong><br><sub><a href="https://x.com/Kaiyu_AI">@Kaiyu_AI</a> · 叙事短片</sub><br><sub>4:12 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106605246235762929">▶ 播放</a> · <a href="https://x.com/Kaiyu_AI/status/2106605246235762929">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -91,8 +84,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103019799614034026"><img src="../assets/covers/2103019799614034026.jpg" width="127" alt="关于家的剪影纸戏"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>灯塔守夜人的无对白故事</strong><br><sub><a href="https://x.com/KamStudioLabs">@KamStudioLabs</a> · 叙事短片</sub><br><sub>0:46 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102908742518100086">▶ 播放</a> · <a href="https://x.com/KamStudioLabs/status/2102908742518100086">原帖</a></td>
-<td width="50%" valign="top"><strong>关于家的剪影纸戏</strong><br><sub><a href="https://x.com/x4b47x">@x4b47x</a> · 叙事短片</sub><br><sub>0:57 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103019799614034026">▶ 播放</a> · <a href="https://x.com/x4b47x/status/2103019799614034026">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -102,7 +93,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>桌面上的 Claude 与 ChatGPT 对决</strong><br><sub><a href="https://x.com/KadaPlaysAI">@KadaPlaysAI</a> · 叙事短片</sub><br><sub>1:57 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103709291530363013">▶ 播放</a> · <a href="https://x.com/KadaPlaysAI/status/2103709291530363013">原帖</a></td>
-<td width="50%" valign="top"><strong>余白与彩色玻璃的光影短片</strong><br><sub><a href="https://x.com/AGIOyaZ">@AGIOyaZ</a> · 叙事短片</sub><br><sub>0:37 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103167623303397647">▶ 播放</a> · <a href="https://x.com/AGIOyaZ/status/2103167623303397647">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -131,8 +121,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102512879258009818"><img src="../assets/covers/2102512879258009818.jpg" width="400" alt="火星探测器短片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>女孩向 Claude 提问的短片</strong><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 叙事短片</sub><br><sub>0:28 · 收藏 2,902 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102437977435893771">▶ 播放</a> · <a href="https://x.com/kevin_t_ngo/status/2102437977435893771">原帖</a></td>
-<td width="50%" valign="top"><strong>火星探测器短片</strong><br><sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 叙事短片</sub><br><sub>3:59 · 收藏 2,163 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102512879258009818">▶ 播放</a> · <a href="https://x.com/AndrewOnXYZ/status/2102512879258009818">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -161,7 +149,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102498589259821559"><img src="../assets/covers/2102498589259821559.jpg" width="127" alt="一滴雨的故事动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>冻结的手记：文字叙事</strong><br><sub><a href="https://x.com/aicreataro">@aicreataro</a> · 叙事短片</sub><br><sub>1:26 · 收藏 1,083 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107794785188864070">▶ 播放</a> · <a href="https://x.com/aicreataro/status/2107794785188864070">原帖</a></td>
 <td width="50%" valign="top"><strong>一滴雨的故事动画</strong><br><sub><a href="https://x.com/aollivier82">@aollivier82</a> · 叙事短片</sub><br><sub>0:32 · 收藏 988 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102498589259821559">▶ 播放</a> · <a href="https://x.com/aollivier82/status/2102498589259821559">原帖</a></td>
 </tr>
 </tbody>
@@ -172,7 +159,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>单页生成的七十八秒动画</strong><br><sub><a href="https://x.com/jurlycat">@jurlycat</a> · 叙事短片</sub><br><sub>1:18 · 收藏 812 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102645793828036643">▶ 播放</a> · <a href="https://x.com/jurlycat/status/2102645793828036643">原帖</a></td>
-<td width="50%" valign="top"><strong>Small Print 文字故事动画</strong><br><sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · 叙事短片</sub><br><sub>0:29 · 收藏 796 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102531681450119426">▶ 播放</a> · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -232,7 +218,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>中秋夜景的拼贴动画</strong><br><sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · 叙事短片</sub><br><sub>0:40 · 收藏 492 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102986085328716066">▶ 播放</a> · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">原帖</a></td>
-<td width="50%" valign="top"><strong>用代码想象难题求解</strong><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · 叙事短片</sub><br><sub>0:30 · 收藏 393 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102478640428773861">▶ 播放</a> · <a href="https://x.com/chetaslua/status/2102478640428773861">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -332,7 +317,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>第七区下层：三维城市预演转视频</strong><br><sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · 叙事短片</sub><br><sub>0:20 · 收藏 122 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103997282270248974">▶ 播放</a> · <a href="https://x.com/akakuma0219/status/2103997282270248974">原帖</a></td>
-<td width="50%" valign="top"><strong>小蝌蚪找妈妈水墨短片</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · 叙事短片</sub><br><sub>3:55 · 收藏 113 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102699703309898026">▶ 播放</a> · <a href="https://x.com/akokoi1/status/2102699703309898026">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -501,7 +485,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111659007564026121"><img src="../assets/covers/2111659007564026121.jpg" width="400" alt="代码报错与退款气泡的卡通短片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>GPU 火焰模拟与离线电影运镜</strong><br><sub><a href="https://x.com/NathanWilbanks_">@NathanWilbanks_</a> · 叙事短片</sub><br><sub>0:38 · 收藏 10</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103881538592981110">▶ 播放</a> · <a href="https://x.com/NathanWilbanks_/status/2103881538592981110">原帖</a></td>
 <td width="50%" valign="top"><strong>代码报错与退款气泡的卡通短片</strong><br><sub><a href="https://x.com/LufzzLiz">@LufzzLiz</a> · 叙事短片</sub><br><sub>3:02 · 收藏 9 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111659007564026121">▶ 播放</a> · <a href="https://x.com/LufzzLiz/status/2111659007564026121">原帖</a></td>
 </tr>
 </tbody>
@@ -531,8 +514,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106732228181160324"><img src="../assets/covers/2106732228181160324.jpg" width="400" alt="像素风的人类进步与未来长片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>人生年龄的图形循环</strong><br><sub><a href="https://x.com/loicRambo">@loicRambo</a> · 叙事短片</sub><br><sub>0:20 · 收藏 7 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103428454355980558">▶ 播放</a> · <a href="https://x.com/loicRambo/status/2103428454355980558">原帖</a></td>
-<td width="50%" valign="top"><strong>像素风的人类进步与未来长片</strong><br><sub><a href="https://x.com/xodud_rkd">@xodud_rkd</a> · 叙事短片</sub><br><sub>6:08 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106732228181160324">▶ 播放</a> · <a href="https://x.com/xodud_rkd/status/2106732228181160324">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -552,7 +533,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>夸父逐日：会动的神话绘本</strong><br><sub><a href="https://x.com/HaileyAILabs">@HaileyAILabs</a> · 叙事短片</sub><br><sub>3:01 · 收藏 5 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2112015719294783622">▶ 播放</a> · <a href="https://x.com/HaileyAILabs/status/2112015719294783622">原帖</a></td>
-<td width="50%" valign="top"><strong>HyperFrames 编排的混合素材短片</strong><br><sub><a href="https://x.com/mattworkman">@mattworkman</a> · 叙事短片</sub><br><sub>0:30 · 收藏 5 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104662818742309357">▶ 播放</a> · <a href="https://x.com/mattworkman/status/2104662818742309357">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -591,7 +571,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108319013239427198"><img src="../assets/covers/2108319013239427198.jpg" width="400" alt="RONIN：游戏中的武士开场"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>他的糖葫芦：散步纸偶动画</strong><br><sub><a href="https://x.com/Jamee_now">@Jamee_now</a> · 叙事短片</sub><br><sub>0:31 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104782293558583635">▶ 播放</a> · <a href="https://x.com/Jamee_now/status/2104782293558583635">原帖</a></td>
 <td width="50%" valign="top"><strong>RONIN：游戏中的武士开场</strong><br><sub><a href="https://x.com/JuanByteLabs">@JuanByteLabs</a> · 叙事短片</sub><br><sub>0:50 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108319013239427198">▶ 播放</a> · <a href="https://x.com/JuanByteLabs/status/2108319013239427198">原帖</a></td>
 </tr>
 </tbody>
@@ -612,7 +591,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>批评与辱骂：小灯角色的故事</strong><br><sub><a href="https://x.com/RisingSunInt_">@RisingSunInt_</a> · 叙事短片</sub><br><sub>0:35 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108498649269567492">▶ 播放</a> · <a href="https://x.com/RisingSunInt_/status/2108498649269567492">原帖</a></td>
-<td width="50%" valign="top"><strong>住在代码编辑器里的驼鹿</strong><br><sub><a href="https://x.com/p_trawka">@p_trawka</a> · 叙事短片</sub><br><sub>0:10 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103073554581671954">▶ 播放</a> · <a href="https://x.com/p_trawka/status/2103073554581671954">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -631,8 +609,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104207365008687553"><img src="../assets/covers/2104207365008687553.jpg" width="400" alt="古印度史诗灵感的动作游戏预告"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Blender、Remotion 与生成视频协作短片</strong><br><sub><a href="https://x.com/Tardigrade111">@Tardigrade111</a> · 叙事短片</sub><br><sub>0:52 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104620857826160686">▶ 播放</a> · <a href="https://x.com/Tardigrade111/status/2104620857826160686">原帖</a></td>
-<td width="50%" valign="top"><strong>古印度史诗灵感的动作游戏预告</strong><br><sub><a href="https://x.com/mayuresh_empire">@mayuresh_empire</a> · 叙事短片</sub><br><sub>0:53 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104207365008687553">▶ 播放</a> · <a href="https://x.com/mayuresh_empire/status/2104207365008687553">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -641,8 +617,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104719121783091362"><img src="../assets/covers/2104719121783091362.jpg" width="127" alt="超现实沙漠的线条动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>五十五年人生变成动态图形履历</strong><br><sub><a href="https://x.com/niirajrshah">@niirajrshah</a> · 叙事短片</sub><br><sub>0:34 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104551258657034330">▶ 播放</a> · <a href="https://x.com/niirajrshah/status/2104551258657034330">原帖</a></td>
-<td width="50%" valign="top"><strong>超现实沙漠的线条动画</strong><br><sub><a href="https://x.com/Lalulu_create">@Lalulu_create</a> · 叙事短片</sub><br><sub>2:00 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104719121783091362">▶ 播放</a> · <a href="https://x.com/Lalulu_create/status/2104719121783091362">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -662,7 +636,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>The Beam：暗色民俗卡通短片</strong><br><sub><a href="https://x.com/Govindaiii">@Govindaiii</a> · 叙事短片</sub><br><sub>1:52 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110691314765639839">▶ 播放</a> · <a href="https://x.com/Govindaiii/status/2110691314765639839">原帖</a></td>
-<td width="50%" valign="top"><strong>一条线画出的信念短片</strong><br><sub><a href="https://x.com/paripune">@paripune</a> · 叙事短片</sub><br><sub>0:41 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106458692669657175">▶ 播放</a> · <a href="https://x.com/paripune/status/2106458692669657175">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -687,11 +660,9 @@
 </tbody>
 <tbody>
 <tr>
-<td width="50%" height="225" align="center" valign="middle"><a href="https://x.com/NoFollowers2023/status/2104792004978974928"><img src="../assets/covers/2104792004978974928.jpg" width="400" alt="远离尘嚣：太空前哨剪纸短片"></a></td>
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105361184543133877"><img src="../assets/covers/2105361184543133877.jpg" width="400" alt="AI 时代，人类决定去向"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>远离尘嚣：太空前哨剪纸短片</strong><br><sub><a href="https://x.com/NoFollowers2023">@NoFollowers2023</a> · 叙事短片</sub><br><sub>5:27 · 收藏 0 · 资料待完善</sub><br><a href="https://x.com/NoFollowers2023/status/2104792004978974928">▶ 在 X 观看</a> · <a href="https://x.com/NoFollowers2023/status/2104792004978974928">原帖</a></td>
 <td width="50%" valign="top"><strong>AI 时代，人类决定去向</strong><br><sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · 叙事短片</sub><br><sub>1:24 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105361184543133877">▶ 播放</a> · <a href="https://x.com/nakazakifam/status/2105361184543133877">原帖</a></td>
 </tr>
 </tbody>
@@ -751,7 +722,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102495020872044645"><img src="../assets/covers/2102495020872044645.jpg" width="400" alt="Claude 与 Codex 的卡通银行短片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>普罗米修斯的剪影神话</strong><br><sub><a href="https://x.com/IliaReingold">@IliaReingold</a> · 叙事短片</sub><br><sub>3:14 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103988928621486492">▶ 播放</a> · <a href="https://x.com/IliaReingold/status/2103988928621486492">原帖</a></td>
 <td width="50%" valign="top"><strong>Claude 与 Codex 的卡通银行短片</strong><br><sub><a href="https://x.com/hanifproduktif">@hanifproduktif</a> · 叙事短片</sub><br><sub>0:27 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102495020872044645">▶ 播放</a> · <a href="https://x.com/hanifproduktif/status/2102495020872044645">原帖</a></td>
 </tr>
 </tbody>
@@ -802,7 +772,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>I Will Never Be a Human 的墨线故事</strong><br><sub><a href="https://x.com/shfred0">@shfred0</a> · 叙事短片</sub><br><sub>2:00 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102879301876031808">▶ 播放</a> · <a href="https://x.com/shfred0/status/2102879301876031808">原帖</a></td>
-<td width="50%" valign="top"><strong>玻璃与金色马赛克的变形短片</strong><br><sub><a href="https://x.com/zeezomb">@zeezomb</a> · 叙事短片</sub><br><sub>1:20 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102906701552726206">▶ 播放</a> · <a href="https://x.com/zeezomb/status/2102906701552726206">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -812,7 +781,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>独立创作者的三维动画短片</strong><br><sub><a href="https://x.com/andresmatte">@andresmatte</a> · 叙事短片</sub><br><sub>1:00 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102914470762983889">▶ 播放</a> · <a href="https://x.com/andresmatte/status/2102914470762983889">原帖</a></td>
-<td width="50%" valign="top"><strong>比特币信仰的数字与图形叙事</strong><br><sub><a href="https://x.com/oxpsats">@oxpsats</a> · 叙事短片</sub><br><sub>0:49 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102927498858369282">▶ 播放</a> · <a href="https://x.com/oxpsats/status/2102927498858369282">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -831,7 +799,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103054730054517244"><img src="../assets/covers/2103054730054517244.jpg" width="400" alt="雪夜小屋与礼物的圣诞故事"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>红围巾小鼠的雾中寻亲故事</strong><br><sub><a href="https://x.com/superalesha">@superalesha</a> · 叙事短片</sub><br><sub>6:30 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103052154931970412">▶ 播放</a> · <a href="https://x.com/superalesha/status/2103052154931970412">原帖</a></td>
 <td width="50%" valign="top"><strong>雪夜小屋与礼物的圣诞故事</strong><br><sub><a href="https://x.com/ICO_AIvideo">@ICO_AIvideo</a> · 叙事短片</sub><br><sub>1:27 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103054730054517244">▶ 播放</a> · <a href="https://x.com/ICO_AIvideo/status/2103054730054517244">原帖</a></td>
 </tr>
 </tbody>
@@ -841,7 +808,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103143902723096848"><img src="../assets/covers/2103143902723096848.jpg" width="298" alt="旅行手账的书写与翻页"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>列车窗外的四季更替</strong><br><sub><a href="https://x.com/itsolelehmann">@itsolelehmann</a> · 叙事短片</sub><br><sub>0:30 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103124033365762215">▶ 播放</a> · <a href="https://x.com/itsolelehmann/status/2103124033365762215">原帖</a></td>
 <td width="50%" valign="top"><strong>旅行手账的书写与翻页</strong><br><sub><a href="https://x.com/arni0x9053">@arni0x9053</a> · 叙事短片</sub><br><sub>1:34 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103143902723096848">▶ 播放</a> · <a href="https://x.com/arni0x9053/status/2103143902723096848">原帖</a></td>
 </tr>
 </tbody>
@@ -871,7 +837,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103468826364948584"><img src="../assets/covers/2103468826364948584.jpg" width="400" alt="人工智能寓言的二维讲解长片"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>灯塔与风暴海面的四分钟动画</strong><br><sub><a href="https://x.com/faroukzy">@faroukzy</a> · 叙事短片</sub><br><sub>4:00 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103387771180138551">▶ 播放</a> · <a href="https://x.com/faroukzy/status/2103387771180138551">原帖</a></td>
 <td width="50%" valign="top"><strong>人工智能寓言的二维讲解长片</strong><br><sub><a href="https://x.com/Tz_2022">@Tz_2022</a> · 叙事短片</sub><br><sub>7:40 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103468826364948584">▶ 播放</a> · <a href="https://x.com/Tz_2022/status/2103468826364948584">原帖</a></td>
 </tr>
 </tbody>
@@ -891,7 +856,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103868710561911209"><img src="../assets/covers/2103868710561911209.jpg" width="400" alt="LobeHub 脑洞与火星的仓库故事"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>机械寄居蟹追逐光束的深海故事</strong><br><sub><a href="https://x.com/liefmusk">@liefmusk</a> · 叙事短片</sub><br><sub>0:50 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103793820815245507">▶ 播放</a> · <a href="https://x.com/liefmusk/status/2103793820815245507">原帖</a></td>
 <td width="50%" valign="top"><strong>LobeHub 脑洞与火星的仓库故事</strong><br><sub><a href="https://x.com/hylarucoder">@hylarucoder</a> · 叙事短片</sub><br><sub>2:05 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103868710561911209">▶ 播放</a> · <a href="https://x.com/hylarucoder/status/2103868710561911209">原帖</a></td>
 </tr>
 </tbody>
@@ -971,8 +935,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119892540950241283"><img src="../assets/covers/2119892540950241283.jpg" width="400" alt="Claude 小方块眼中的神经元与宇宙"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>小巫师 Clawd 发布新模型</strong><br><sub><a href="https://x.com/other__reality">@other__reality</a> · 叙事短片</sub><br><sub>0:26 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119885430627913784">▶ 播放</a> · <a href="https://x.com/other__reality/status/2119885430627913784">原帖</a></td>
-<td width="50%" valign="top"><strong>Claude 小方块眼中的神经元与宇宙</strong><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · 叙事短片</sub><br><sub>0:32 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119892540950241283">▶ 播放</a> · <a href="https://x.com/devteamdrew/status/2119892540950241283">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -981,7 +943,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2120008924204310895"><img src="../assets/covers/2120008924204310895.jpg" width="400" alt="Assembly：桌面上的微缩森林"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>剪纸太阳穿过海边山城</strong><br><sub><a href="https://x.com/eluchocha">@eluchocha</a> · 叙事短片</sub><br><sub>0:38 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119902302001635455">▶ 播放</a> · <a href="https://x.com/eluchocha/status/2119902302001635455">原帖</a></td>
 <td width="50%" valign="top"><strong>Assembly：桌面上的微缩森林</strong><br><sub><a href="https://x.com/j_h_h_3">@j_h_h_3</a> · 叙事短片</sub><br><sub>1:00 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2120008924204310895">▶ 播放</a> · <a href="https://x.com/j_h_h_3/status/2120008924204310895">原帖</a></td>
 </tr>
 </tbody>

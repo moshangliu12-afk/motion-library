@@ -167,7 +167,6 @@
 
 - **相关工具**：[HyperFrames 视频制作工具](https://github.com/heygen-com/hyperframes) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/b0596000838d513200d64d6cad9ad0298d287785/LICENSE)
   作者原帖链接所用工具；核得 Apache-2.0 许可。它是通用工具仓库，尚未取得这支视频的完整工程。
-  [链接出处](https://x.com/liu8in/status/2105750054908891423) · 链接核对 2026-10-09 17:12 UTC
 
 ## [Mac 发布风格片：代码界面与壁纸](../cases/2104225890800705789.md) · @charliejhills
 
@@ -196,7 +195,6 @@
 
 - **相关工具**：[HyperFrames](https://github.com/heygen-com/hyperframes/tree/9a27b9f9349b43b9fd194a95ace830d7cbe38b42) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/9a27b9f9349b43b9fd194a95ace830d7cbe38b42/LICENSE)
   作者明确列为该视频制作所用工具之一；这是通用制作工具，不是该片工程源码。该固定提交标注 Apache-2.0。
-  [链接出处](https://x.com/washow_cfo/status/2104595346882175311) · 链接核对 2026-09-30 09:55 UTC
 
 ## [dplanner 项目说明视频](../cases/2106067189300113572.md) · @knutsi
 
@@ -217,13 +215,11 @@
 
 - **直接源码**：[BIRIBIRI 游戏与公开 HTML](https://biribiri-game.web.app/) · 未标明许可
   作者直接链接的游戏页包含可读的内联实现及日英入口；它是游戏代码，尚未取得宣传片工程，也未核得整个项目的复用许可。
-  [链接出处](https://x.com/mappletour/status/2104206756482334921) · 链接核对 2026-10-10 04:56 UTC
 
 ## [IdeaVim 产品宣传片](../cases/2105231699407986785.md) · @ideavim
 
 - **相关工具**：[HyperFrames](https://github.com/heygen-com/hyperframes/tree/9a27b9f9349b43b9fd194a95ace830d7cbe38b42) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/9a27b9f9349b43b9fd194a95ace830d7cbe38b42/LICENSE)
   作者原帖注明使用 HyperFrames；此为通用制作工具。
-  [链接出处](https://x.com/ideavim/status/2105231699407986785) · 链接核对 2026-09-30 10:04 UTC
 
 ## [docs-governance：文档治理宣传片](../cases/2107397947168362555.md) · @GdML1b0OFr90679
 
@@ -302,7 +298,6 @@
 
 - **公开网页**：[作者作品体验入口](https://cannon.wasmer.app/)
   作者原帖链接；本轮未验证完整交互与可用性。
-  [链接出处](https://x.com/thebuggeddev/status/2107449104926482912) · 链接核对 2026-10-19 09:12 UTC
 
 ## [Huashu：白板式讲解样片](../cases/2107018546194882678.md) · @AlchainHust
 
@@ -512,15 +507,12 @@
 
 - **直接源码**：[蚂蚁群落示例影片源码](https://github.com/buildwithhanif/claude-animation-skill/tree/main/examples/ant-colony) · [MIT](https://github.com/buildwithhanif/claude-animation-skill/blob/4ddb8c80fdec96dc9f55d4b9bdee60bde6f0134b/LICENSE)
   仓库包含对应蚂蚁示例的 film.mjs 与渲染脚本。
-  [链接出处](https://x.com/hanifproduktif/status/2102742924148830211) · 链接核对 2026-09-29 06:17 UTC
 - **相关工具**：[作者的 Claude Animation Skill](https://github.com/buildwithhanif/claude-animation-skill) · [MIT](https://github.com/buildwithhanif/claude-animation-skill/blob/4ddb8c80fdec96dc9f55d4b9bdee60bde6f0134b/LICENSE)
-  [链接出处](https://x.com/hanifproduktif/status/2102742924148830211) · 链接核对 2026-09-29 06:17 UTC
 
 ## [本机对话历史变成动画](../cases/2103247490237825416.md) · @jake11moran
 
 - **相关工具**：[Session Story：会话动画 Skill](https://github.com/heygen-com/hyperframes-community-skills/tree/master/skills/session-story) · [Apache-2.0](https://github.com/heygen-com/hyperframes-community-skills/blob/ba7a0bb6d3567d124c51f6074625043bfe0b32eb/LICENSE)
   提供制作工具和示例引擎；不包含作者的私人会话记录。内置引擎另附 MIT 许可。
-  [链接出处](https://x.com/jake11moran/status/2103247490237825416) · 链接核对 2026-09-29 06:17 UTC
 
 ## [184 种 SwiftUI 文字动效](../cases/2109056620831649927.md) · @amos\_gyamfi
 
@@ -567,7 +559,6 @@
 
 - **直接源码**：[单页动画与渲染脚本](https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427) · 未标明许可
   公开的 HTML、音频分析与逐帧渲染脚本；未见整体许可证，未核得音轨复用权利。
-  [链接出处](https://x.com/__morse/status/2103485566570369333) · 链接核对 2026-11-03 09:18 UTC
 
 ## [184 种 SwiftUI 文字动画合集](../cases/2104216792877154656.md) · @amos\_gyamfi
 
@@ -652,9 +643,7 @@
 
 - **直接源码**：[积木动画的单页工程](https://github.com/Sam1983Aing/doom-in-bricks) · 未标明许可
   公开可读的非官方角色积木演示，未见整体许可证；不表示取得角色或品牌素材许可。
-  [链接出处](https://x.com/SammmAing/status/2103280356371702076) · 链接核对 2026-11-03 09:18 UTC
 - **公开网页**：[在线查看积木搭建](https://sam1983aing.github.io/doom-in-bricks/)
-  [链接出处](https://x.com/SammmAing/status/2103280356371702076) · 链接核对 2026-11-03 09:18 UTC
 
 ## [Live2D 角色的哈欠与喷嚏动作](../cases/2103384608301830297.md) · @rotejin
 
@@ -909,9 +898,7 @@
 
 - **直接源码**：[刚体场景与求解器源码](https://github.com/sbobyn/three-avbd) · [MIT](https://github.com/sbobyn/three-avbd/blob/main/LICENSE)
   代码采用 MIT；仓库另列第三方软件声明，复用时须保留相应通知。
-  [链接出处](https://x.com/nybobs/status/2103385835328680050) · 链接核对 2026-10-24 12:19 UTC
 - **公开网页**：[浏览器刚体物理演示](https://three-avbd.vercel.app/)
-  [链接出处](https://x.com/nybobs/status/2103385835328680050) · 链接核对 2026-10-24 12:19 UTC
 
 ## [Falcon 9 着陆交互模拟](../cases/2109061641027678483.md) · @konstantinsaifo
 
@@ -943,13 +930,11 @@
 ## [粒子与光带组成的海滨夜景](../cases/2102920408743678129.md) · @ishuagra02
 
 - **公开网页**：[作者公开的交互场景](https://particle-beach.vercel.app/)
-  [链接出处](https://x.com/ishuagra02/status/2102920408743678129) · 链接核对 2026-10-22 08:41 UTC
 
 ## [Ladprao Flood Ski：排水与水上追逐](../cases/2103966021451465008.md) · @vibechine
 
 - **直接源码**：[Flood Ski 游戏与公开 HTML](https://ladprao-flood-ski.vercel.app/) · 未标明许可
   作者直接链接的游戏页包含可读的内联实现，并引用 Three.js 等外部依赖；未核得整个项目的复用许可。
-  [链接出处](https://x.com/vibechine/status/2103966021451465008) · 链接核对 2026-10-10 04:56 UTC
 
 ## [SOMNOLITH α：抽象探索游戏](../cases/2108481299707203767.md) · @minima\_ai
 
@@ -1003,7 +988,6 @@
 
 - **直接源码**：[Jiggle Buddies 与公开 HTML](https://www.angiecarel.com/jiggle-buddies) · 未标明许可
   作者直接链接的游戏页包含可读的内联实现；浏览器可显示三维果冻角色和互动按钮，未核得整个项目的复用许可。
-  [链接出处](https://x.com/angie_carel/status/2103876982819954689) · 链接核对 2026-10-10 04:56 UTC
 
 ## [The Apex Rush：单文件 3D 网页游戏](../cases/2104820347875045751.md) · @sidgiri2104
 
@@ -1028,13 +1012,11 @@
 
 - **公开网页**：[Pixel Racer 作品与游戏页](https://velven.ai/david/pixel-racer)
   作者原帖归因于 Opus 5.5，当前作品页另标 Claude Fable 5.1；保留不同归因，未推断版本变更原因。
-  [链接出处](https://x.com/dmowlin/status/2103830851897221566) · 链接核对 2026-10-10 04:57 UTC
 
 ## [黑色暴牛据点：访客成为漂浮光点](../cases/2103938636173742305.md) · @lribes4
 
 - **公开网页**：[黑色暴牛据点体验页](https://ribes.cc/hideout/)
   作者直接链接的三维网页，说明访客光点与拖动视角；页面入口不代表提供完整工程或复用许可。
-  [链接出处](https://x.com/lribes4/status/2103938636173742305) · 链接核对 2026-10-10 04:57 UTC
 
 ## [Casper：网页三维幽灵吉祥物](../cases/2105595903943774360.md) · @bazfurby
 
@@ -1076,7 +1058,6 @@
 
 - **公开网页**：[Low Tide 游戏入口](https://low-tide.netlify.app/)
   作者直接链接的游戏页面可查玩法与操作；这是游戏入口，未取得视频预告的完整制作工程。
-  [链接出处](https://x.com/boona11/status/2103830083446415751) · 链接核对 2026-10-10 04:57 UTC
 
 ## [自行车三维产品演示](../cases/2104211672370201053.md) · @EWashoku
 
@@ -1230,7 +1211,6 @@
 
 - **相关工具**：[HyperFrames](https://github.com/heygen-com/hyperframes/tree/9a27b9f9349b43b9fd194a95ace830d7cbe38b42) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/9a27b9f9349b43b9fd194a95ace830d7cbe38b42/LICENSE)
   作者明确列出 HyperFrames staging/edit、JavaScript 和 ThreeJS；仅将 HyperFrames 作为通用工具，不能据此认定该片源码已公开。
-  [链接出处](https://x.com/mattworkman/status/2104662818742309357) · 链接核对 2026-09-30 09:55 UTC
 
 ## [Three.js 合作恐怖游戏展示片](../cases/2104747385692053930.md) · @AmaySignedIn
 
@@ -1344,4 +1324,3 @@
 
 - **直接源码**：[本片分镜、场景代码与修改记录](https://github.com/okazaky/claude-skill-lyric-mv-3d/tree/main/examples/yoru-code) · [MIT](https://github.com/okazaky/claude-skill-lyric-mv-3d/blob/main/LICENSE)
   改编自 Giacomo Magnanini 的 mexicat/pdoom-video；仓库不含歌曲与歌词文件，代码许可不覆盖这些素材。
-  [链接出处](https://x.com/okazaky/status/2107826563786084783) · 链接核对 2026-11-02 08:50 UTC

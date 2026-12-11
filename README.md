@@ -17,10 +17,10 @@
 | `02-effects/claude-animation-base` | 手绘卡通吉祥物底座（p5.js + p5.brush），带表情、ANIMATION_GUIDE.md 时间与分镜指南 | 角色动画 | MIT |
 | `03-editing-recipes/video-shotcraft` | 124 张 Remotion 宣传片镜头配方卡，带卡点和音效设计的 Claude Code skill | 剪辑配方 | 见 LICENSE |
 | `04-styles/lemo-opuscar` | 99 种成片风格（纸片、水墨、复古终端、等距等），每种有风格指南 + 代码示范片 | 风格 | NOASSERTION（自定义条款，商用前看 LICENSE） |
-| `05-prompt-libraries/awesome-opus-5.5-video` | Opus 5.5 视频作品合集，自报 2,489 作品 + 592 条双语提示词 | 提示词库 | 未声明（仅参考） |
-| `05-prompt-libraries/awesome-opus-5-5-motion-design` | 468 个动效视频，463 个带完整提示词（prompts/） | 提示词库 | NOASSERTION（仅参考） |
+| `05-prompt-libraries/awesome-opus-5.5-video` | Opus 5.5 视频作品索引，去重后 2,537 个作品，496 个链到外部提示词页 | 提示词库 | 未声明（仅参考） |
+| `05-prompt-libraries/awesome-opus-5-5-motion-design` | 去重后 16 个动效视频（其余已并入 motiongit-956） | 提示词库 | NOASSERTION（仅参考） |
 | `05-prompt-libraries/motion-prompt-zh` | Motion Prompt 动效词典中文版，画廊 motion-prompt.2077tech.com | 提示词库 | MIT |
-| `05-prompt-libraries/opus-video-prompts` | 54 个代码渲染视频案例，提示词可直接复制 | 提示词库 | 未声明（仅参考） |
+| `05-prompt-libraries/opus-video-prompts` | 中文导读 + 35 个案例，13 份独立提示词（重复的已链到 oneshotted） | 提示词库 | 未声明（仅参考） |
 | `05-prompt-libraries/feishu-opus55-cases` | 飞书《Opus 5.5 动效大片案例》37 条中文提示词，六类各 5 例 | 提示词库 | 未声明（仅参考） |
 | `05-prompt-libraries/applied-ai-mograph-repos` | Applied AI《10 GitHub Repos for AI Motion Graphics》摘录：10 个仓 + 每个的调用提示词 | 提示词库 | 摘录（注明出处） |
 | `02-effects/lottiefiles-index` | LottieFiles 免费动画入口，仅索引（许可禁止汇编） | 单个动效 | Lottie Simple License |
@@ -32,11 +32,11 @@
 | `02-effects/fisheye-motion` | 鱼眼镜头动效 | 单个动效 | 未找到 licence，复用前确认 |
 | `03-editing-recipes/naomi-cookbook` | 剪辑配方合集 | 剪辑配方 | 有版权声明，仅参考 |
 | `04-styles/mg-styles-15` | 15 种 MG 动画风格及示例 | 风格 | MIT |
-| `05-prompt-libraries/awesome-ai-motion` | 2,129 个 AI 动效作品与提示词 | 提示词库 | 脚本 MIT；提示词归作者 |
-| `05-prompt-libraries/awesome-opus5-5-videos` | 703 条 Opus 视频提示词 | 提示词库 | MIT |
-| `05-prompt-libraries/awesome-claude-motion-graphics` | 304 个 Claude 动态图形案例 | 提示词库 | MIT |
+| `05-prompt-libraries/awesome-ai-motion` | 去重后 1,634 个 AI 动效作品，70 条带提示词 | 提示词库 | 脚本 MIT；提示词归作者 |
+| `05-prompt-libraries/awesome-opus5-5-videos` | 去重后 118 条 Opus 视频提示词 | 提示词库 | MIT |
+| `05-prompt-libraries/awesome-claude-motion-graphics` | 去重后 28 个 Claude 动态图形案例 | 提示词库 | MIT |
 | `05-prompt-libraries/motionface-replicate-112` | MotionFace 112 条复刻 prompt 索引（已脱敏，仅标题+片段页） | 提示词库 | MotionFace 条款，仅私用 |
-| `05-prompt-libraries/motiongit-956` | MotionGit 956 条社区作品完整提示词 | 提示词库 | 归原作者，仅私用 |
+| `05-prompt-libraries/motiongit-956` | MotionGit 912 条社区作品完整提示词（全库主提示词库） | 提示词库 | 归原作者，仅私用 |
 | `05-prompt-libraries/oneshotted-index` | Oneshotted 405 个动效索引（青柠 149 / 猫学长 213 / 通用 43） | 提示词库 | oneshotted 条款：只存索引 |
 | `06-sound/sound` | 音效技能：选音、混音 | 音效 | 未找到 licence，复用前确认 |
 

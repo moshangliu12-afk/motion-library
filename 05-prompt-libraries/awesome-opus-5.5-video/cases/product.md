@@ -5,7 +5,6 @@
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
 | [3D game builder demo on a cloud AI platform](https://x.com/abacusai/status/2102996347171524614) | Opus 5.5 | [@abacusai](https://x.com/abacusai) | 1:07 | — |
-| [Wildfire progression tracking tool](https://x.com/DilumSanjaya/status/2108241054298415258) | Opus 5.5 | [@DilumSanjaya](https://x.com/DilumSanjaya) | 1:55 | — |
 | [Buildable life-size LEGO duck design](https://x.com/victormustar/status/2103110908444631120) | Opus 5.5 | [@victormustar](https://x.com/victormustar) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103110908444631120) |
 | [Portfolio site built in three prompts](https://x.com/cambreedesigns/status/2104999693113766152) | Opus 5.5 | [@cambreedesigns](https://x.com/cambreedesigns) | 0:19 | — |
 | [Interactive Tokyo last-train map site](https://x.com/MatoToushi/status/2103643548163928183) | Opus 5.5 | [@MatoToushi](https://x.com/MatoToushi) | 1:02 | — |
@@ -17,7 +16,6 @@
 | [Intro video for Bend 2 programming language](https://x.com/VictorTaelin/status/2104568082169749982) | Opus 5.5 | [@VictorTaelin](https://x.com/VictorTaelin) | 1:30 | — |
 | [Mac app demo for auto HEIC conversion](https://x.com/okota_tsu_/status/2104211036534718882) | Opus 5.5 | [@okota_tsu_](https://x.com/okota_tsu_) | 0:37 | — |
 | [UI generation quality demo](https://x.com/fayazara/status/2104915749206896758) | Opus 5.5 | [@fayazara](https://x.com/fayazara) | 0:28 | — |
-| [AI inference startup launch video](https://x.com/deedydas/status/2102787937482252537) | Opus 5.5 | [@deedydas](https://x.com/deedydas) | 0:26 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102787937482252537) |
 | [ToDopa task-starting app demo](https://x.com/eta1ia/status/2103779108438077923) | Opus 5.5 | [@eta1ia](https://x.com/eta1ia) | 0:59 | — |
 | [AI-produced faceless YouTube video service demo](https://x.com/drecamz/status/2103184506329170373) | Opus 5.5 | [@drecamz](https://x.com/drecamz) | 0:54 | — |
 | [Interactive room layout and interior design tool](https://x.com/RyanSael/status/2104155582555165055) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:36 | — |
@@ -27,23 +25,18 @@
 | [Light and dark mode toggle designs](https://x.com/chetaslua/status/2119353034165891308) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:49 | — |
 | [3D gym equipment builder app](https://x.com/wesbos/status/2102450119975277027) | Opus 5.5 | [@wesbos](https://x.com/wesbos) | 0:18 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102450119975277027) |
 | [Character builder with sliders demo](https://x.com/magnific/status/2104587476014964879) | Opus 5.5 | [@magnific](https://x.com/magnific) | 0:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104587476014964879) |
-| [Product launch video for Rankhog](https://x.com/anthonyriera/status/2103784508860305566) | Opus 5.5 | [@anthonyriera](https://x.com/anthonyriera) | 0:53 | — |
-| [Personal website redesign trailer](https://x.com/trq212/status/2102477340920152162) | Opus 5.5 | [@trq212](https://x.com/trq212) | 1:35 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102477340920152162) |
-| [Product promo video for CodePilot](https://x.com/op7418/status/2103148288400924827) | Opus 5.5 | [@op7418](https://x.com/op7418) | 0:50 | — |
 | [Cross-platform disk cleanup app](https://x.com/0xMovez/status/2115870373300326503) | Opus 5.5 | [@0xMovez](https://x.com/0xMovez) | 0:35 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115870373300326503) |
 | [Letters Abroad language-learning app demo](https://x.com/anshuc/status/2102519201554690273) | Opus 5.5 | [@anshuc](https://x.com/anshuc) | 0:26 | — |
 | [Video sampler tool demo](https://x.com/eguri89/status/2110703030660378913) | Opus 5.5 | [@eguri89](https://x.com/eguri89) | 0:58 | — |
 | [BlitzClean Mac utility demo video](https://x.com/virgilerietsch/status/2107463995070291985) | Opus 5.5 | [@virgilerietsch](https://x.com/virgilerietsch) | 0:15 | — |
 | [Live Solana trading card explorer](https://x.com/AlleyBo55/status/2112805269000646907) | Opus 5.5 | [@AlleyBo55](https://x.com/AlleyBo55) | 1:16 | — |
 | [Korean traditional design and yakgwa packaging showcase](https://x.com/nono_ai_archive/status/2117918771172294822) | Opus 5.5 | [@nono_ai_archive](https://x.com/nono_ai_archive) | 0:09 | — |
-| [Product launch video for an app](https://x.com/Miguel07Code/status/2102441708395041170) | Opus 5.5 | [@Miguel07Code](https://x.com/Miguel07Code) | 0:58 | — |
 | [Dashboard built with one prompt](https://x.com/sparkpxldesign/status/2102808261389058079) | Opus 5.5 | [@sparkpxldesign](https://x.com/sparkpxldesign) | 0:34 | — |
 | [Miniature agent automation town](https://x.com/Khazix0918/status/2114343004471460341) | Opus 5.5 | [@Khazix0918](https://x.com/Khazix0918) | 1:20 | — |
 | [AI ad agency workflow with Meta Ads MCP](https://x.com/PrajwalTomar_/status/2103862956211704144) | Opus 5.5 | [@PrajwalTomar_](https://x.com/PrajwalTomar_) | 0:25 | — |
 | [Punchy ad video from a marketing email](https://x.com/gastypm/status/2102863204472799549) | Opus 5.5 | [@gastypm](https://x.com/gastypm) | 0:20 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102863204472799549) |
 | [30-Second Product Promo](https://x.com/shownotover/status/2104124596957933687) | Opus 5.5 | [@shownotover](https://x.com/shownotover) | 0:30 | — |
 | [PDF concept turned into a prototype](https://x.com/seeconvm/status/2116502065950441554) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:14 | — |
-| [Apple-style product launch video](https://x.com/twoclipping/status/2103835273813496100) | Opus 5.5 | [@twoclipping](https://x.com/twoclipping) | 0:29 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103835273813496100) |
 | [iPhone Duo app redesign demo video](https://x.com/anshuc/status/2103598854801084824) | Opus 5.5 | [@anshuc](https://x.com/anshuc) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103598854801084824) |
 | [Trade Journal open-source app edit](https://x.com/LuxAlgo/status/2104668775798739107) | Opus 5.5 | [@LuxAlgo](https://x.com/LuxAlgo) | 0:30 | — |
 | [Redesigned railway station UX concept](https://x.com/jgarcelan/status/2103131351557763433) | Opus 5.5 | [@jgarcelan](https://x.com/jgarcelan) | 0:15 | — |
@@ -62,26 +55,20 @@
 | [Down jacket advertising film](https://x.com/ring_hyacinth/status/2118599269850779812) | Opus 5.5 | [@ring_hyacinth](https://x.com/ring_hyacinth) | 3:23 | — |
 | [Live website redesign tool demo](https://x.com/0xMovez/status/2103177715125752176) | Opus 5.5 | [@0xMovez](https://x.com/0xMovez) | 0:33 | — |
 | [Photo to foil embossed greeting card site](https://x.com/ann_nnng/status/2105844268640420296) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:39 | — |
-| [Promo video for an expense-tracking app](https://x.com/gonahmias/status/2102893439159251247) | Opus 5.5 | [@gonahmias](https://x.com/gonahmias) | 0:38 | — |
-| [One-prompt SaaS launch video](https://x.com/moritzkremb/status/2103066071838466494) | Opus 5.5 | [@moritzkremb](https://x.com/moritzkremb) | 0:46 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103066071838466494) |
-| [AI streamer system built for virtual broadcasting](https://x.com/manaimovie/status/2104008163561451923) | Opus 5.5 | [@manaimovie](https://x.com/manaimovie) | 0:55 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104008163561451923) |
 | [Personal health and location radar](https://x.com/CJHandmer/status/2118102104997032047) | Opus 5.5 | [@CJHandmer](https://x.com/CJHandmer) | 0:09 | — |
 | [App design iteration using image references](https://x.com/premiumtantan/status/2102474993783468529) | Opus 5.5 | [@premiumtantan](https://x.com/premiumtantan) | 0:32 | — |
 | [China promotional video](https://x.com/AndyL5cc/status/2128829087271797029) | Opus 5.5 | [@AndyL5cc](https://x.com/AndyL5cc) | 0:26 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128829087271797029) |
 | [Photo to LEGO instructions tool demo](https://x.com/johnkarp/status/2103802201739256312) | Opus 5.5 | [@johnkarp](https://x.com/johnkarp) | 0:24 | — |
 | [DocJev product teaser video](https://x.com/jerryjliu0/status/2102479924032577686) | Opus 5.5 | [@jerryjliu0](https://x.com/jerryjliu0) | 0:31 | — |
-| [Epic 3D game trailer](https://x.com/Saccc_c/status/2109630088782463077) | Opus 5.5 | [@Saccc_c](https://x.com/Saccc_c) | 0:33 | — |
 | [Mac app onboarding flow demo](https://x.com/dhruvalgolakiya/status/2102719130726285784) | Opus 5.5 | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | 0:13 | — |
 | [Coded promotional film](https://x.com/GaoYipeng/status/2117045423378665704) | Opus 5.5 | [@GaoYipeng](https://x.com/GaoYipeng) | 0:30 | — |
 | [Escape-room game intro video](https://x.com/moya_vc/status/2103681038862147977) | Opus 5.5 | [@moya_vc](https://x.com/moya_vc) | 1:41 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103681038862147977) |
 | [Subscription management app design](https://x.com/amine_prcs/status/2114678483213234526) | Opus 5.5 | [@amine_prcs](https://x.com/amine_prcs) | 0:46 | — |
-| [Fast-Paced Brand Advertisement](https://x.com/LexnLin/status/2106101651010449796) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:14 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106101651010449796) |
 | [Product promo video generated by Opus 5.5](https://x.com/decohack/status/2102621064518160485) | Opus 5.5 | [@decohack](https://x.com/decohack) | 0:39 | — |
 | [Sonnet 5.5 self-made game trailer](https://x.com/0xPaulius/status/2105368838699204717) | Sonnet 5.5 | [@0xPaulius](https://x.com/0xPaulius) | 0:27 | — |
 | [Interactive California farm field map](https://x.com/sabhyac267/status/2109751973625110827) | Opus 5.5 | [@sabhyac267](https://x.com/sabhyac267) | 0:14 | — |
 | [One-line prompt promotional video](https://x.com/berryxia/status/2103391717894566368) | Opus 5.5 | [@berryxia](https://x.com/berryxia) | 0:29 | — |
 | [SaaS promo video from a single prompt](https://x.com/condzxyz/status/2103570367763882199) | Opus 5.5 | [@condzxyz](https://x.com/condzxyz) | 0:15 | — |
-| [Stock Slayer app intro music video](https://x.com/FABYMETAL4/status/2105205875870924824) | Opus 5.5 | [@FABYMETAL4](https://x.com/FABYMETAL4) | 1:38 | — |
 | [CRM app built via a multi-agent workflow](https://x.com/adomicael/status/2103188137220427958) | Opus 5.5 | [@adomicael](https://x.com/adomicael) | 0:36 | — |
 | [Imagined Spanish government web portal](https://x.com/jgarcelan/status/2105198801623409043) | Opus 5.5 | [@jgarcelan](https://x.com/jgarcelan) | 0:50 | — |
 | [AI algorithmic trading bot demo](https://x.com/milesdeutscher/status/2103149036933165110) | Opus 5.5 | [@milesdeutscher](https://x.com/milesdeutscher) | 0:13 | — |
@@ -102,24 +89,17 @@
 | [Cinematic home renovation presentation](https://x.com/bnj/status/2118113244405739725) | Opus 5.5 | [@bnj](https://x.com/bnj) | 2:12 | — |
 | [Short animated demo clip](https://x.com/devteamdrew/status/2108254006036296116) | Sonnet 5.5 / Haiku 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:32 | — |
 | [VR time-freeze app built end to end](https://x.com/lucas_martinic/status/2112514417300758643) | Opus 5.5 | [@lucas_martinic](https://x.com/lucas_martinic) | 0:52 | — |
-| [SaaS product launch video (one shot)](https://x.com/pbteja1998/status/2103176101497651644) | Opus 5.5 | [@pbteja1998](https://x.com/pbteja1998) | 1:05 | — |
-| [Pig Love Notes: An Animated App Promo](https://x.com/jackfriks/status/2103132260589338762) | Opus 5.5 | [@jackfriks](https://x.com/jackfriks) | 0:20 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103132260589338762) |
 | [Isometric landing page design](https://x.com/itsnotryan/status/2108228989063991575) | Opus 5.5 | [@itsnotryan](https://x.com/itsnotryan) | 0:06 | — |
 | [Landing page UI built quickly](https://x.com/dhruvalgolakiya/status/2102802914024845385) | Opus 5.5 | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | 0:33 | — |
 | [Product promo video variation using 3D data](https://x.com/yoshifujidesign/status/2103988134069617127) | Opus 5.5 | [@yoshifujidesign](https://x.com/yoshifujidesign) | 0:30 | — |
 | [Product PV with fine-tuned instructions](https://x.com/yoshifujidesign/status/2103989912676741479) | Opus 5.5 | [@yoshifujidesign](https://x.com/yoshifujidesign) | 0:30 | — |
 | [Product concept video](https://x.com/thegreatola/status/2117336381630435666) | Opus 5.5 | [@thegreatola](https://x.com/thegreatola) | 0:13 | — |
-| [Promotional video for a Roblox game](https://x.com/dataX_e/status/2104967024812118196) | Opus 5.5 | [@dataX_e](https://x.com/dataX_e) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104967024812118196) |
 | [Claudia Popstar video](https://x.com/heyglif/status/2117642044571288057) | Opus 5.5 | [@heyglif](https://x.com/heyglif) | 0:44 | — |
 | [Product launch video showcase](https://x.com/Varcyyyy/status/2127432595998904636) | Opus 5.5 | [@Varcyyyy](https://x.com/Varcyyyy) | 0:11 | — |
 | [FPV flight controller PCB rebuild](https://x.com/Peter05704721/status/2102725548229456351) | Opus 5.5 | [@Peter05704721](https://x.com/Peter05704721) | 0:12 | — |
-| [Dub.co promo video one-shot](https://x.com/steventey/status/2103625902211088880) | Opus 5.5 | [@steventey](https://x.com/steventey) | 0:15 | — |
 | [Olipop ad made with Opus 5.5 and Boreal-H3](https://x.com/marcusyul/status/2105355809677001180) | Opus 5.5 | [@marcusyul](https://x.com/marcusyul) | 0:46 | — |
-| [AI-driven launch video via After Effects](https://x.com/seiiiiiiiiiiru/status/2102636308707287201) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:30 | — |
 | [OpsLoop dashboard built in one day](https://x.com/jubayer6910/status/2103496352005296635) | Opus 5.5 | [@jubayer6910](https://x.com/jubayer6910) | 1:59 | — |
-| [Marketing video made with simple prompt](https://x.com/samuel_yostt/status/2105746669035733275) | Opus 5.5 | [@samuel_yostt](https://x.com/samuel_yostt) | 0:15 | — |
 | [Property showcase video generated from a webpage](https://x.com/kiarohidawa/status/2103661278300610623) | Opus 5.5 | [@kiarohidawa](https://x.com/kiarohidawa) | 1:40 | — |
-| [Fishing game trailer made in Blender](https://x.com/Blushneyy/status/2108644023330390194) | Opus 5.5 | [@Blushneyy](https://x.com/Blushneyy) | 0:43 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2108644023330390194) |
 | [Dedicated PR reviewer tool demo](https://x.com/jessethanley/status/2103981726779531444) | Opus 5.5 | [@jessethanley](https://x.com/jessethanley) | 0:07 | — |
 | [Mac app design system overhaul](https://x.com/dprophecyguy/status/2102735000177451446) | Opus 5.5 | [@dprophecyguy](https://x.com/dprophecyguy) | 0:45 | — |
 | [Interactive 3D paper planner](https://x.com/Xian0063/status/2120417834694250522) | Opus 5.5 | [@Xian0063](https://x.com/Xian0063) | 0:40 | — |
@@ -137,7 +117,6 @@
 | [App launch video workflow](https://x.com/rileybrown/status/2119651130963537996) | Opus 5.5 | [@rileybrown](https://x.com/rileybrown) | 0:37 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2119651130963537996) |
 | [AI-assisted crypto trading desk workflow](https://x.com/leopardracer/status/2103783920248528997) | Opus 5.5 | [@leopardracer](https://x.com/leopardracer) | 0:30 | — |
 | [Interactive case-study animation](https://x.com/arjmahesh/status/2103201004850172258) | Opus 5.5 | [@arjmahesh](https://x.com/arjmahesh) | 0:29 | — |
-| [Launch film for a web product](https://x.com/nikhilbhima/status/2109019765134213540) | Opus 5.5 | [@nikhilbhima](https://x.com/nikhilbhima) | 0:44 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109019765134213540) |
 | [Redesigned book website](https://x.com/emollick/status/2114404221021778347) | Opus 5.5 | [@emollick](https://x.com/emollick) | 0:33 | — |
 | [Cinematic product launch film](https://x.com/AbhinavXJ/status/2104805179401068964) | Sonnet 5.5 | [@AbhinavXJ](https://x.com/AbhinavXJ) | 1:40 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104805179401068964) |
 | [Synthesizer with built-in visuals](https://x.com/parhelion318/status/2118917596980666793) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:28 | — |
@@ -149,10 +128,7 @@
 | [Software intro video generated from codebase](https://x.com/gesoikuo3/status/2103723885204254734) | Opus 5.5 | [@gesoikuo3](https://x.com/gesoikuo3) | 0:50 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103723885204254734) |
 | [Free AI ad video generated in code](https://x.com/Lucas_IA_/status/2102757164158689759) | Opus 5.5 | [@Lucas_IA_](https://x.com/Lucas_IA_) | 1:12 | — |
 | [Multiple app design variations demo](https://x.com/heycape_/status/2102671212598132975) | Opus 5.5 | [@heycape_](https://x.com/heycape_) | 0:18 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102671212598132975) |
-| [Spec ad built with Blender](https://x.com/granttheeking/status/2105773778676429021) | Opus 5.5 | [@granttheeking](https://x.com/granttheeking) | 0:51 | — |
 | [App promo video generated from codebase](https://x.com/akokoi1/status/2103299308460429602) | Opus 5.5 | [@akokoi1](https://x.com/akokoi1) | 0:40 | — |
-| [Rebuilt design tool prototype in three.js](https://x.com/MengTo/status/2105680287854440715) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:14 | — |
-| [Wrapscribe product video](https://x.com/shribuilds/status/2102827288190689364) | Opus 5.5 | [@shribuilds](https://x.com/shribuilds) | 0:41 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102827288190689364) |
 | [Clucky alarm clock app demo](https://x.com/adrianabelarde/status/2105195481874002217) | Opus 5.5 | [@adrianabelarde](https://x.com/adrianabelarde) | 0:12 | — |
 | [Iteratively refined website design](https://x.com/yogesharc/status/2117319579018088681) | Opus 5.5 | [@yogesharc](https://x.com/yogesharc) | 0:31 | — |
 | [Street-to-QR Pickup Transition](https://x.com/timothylindblom/status/2117597825081254024) | Opus 5.5 | [@timothylindblom](https://x.com/timothylindblom) | 0:08 | — |
@@ -163,11 +139,9 @@
 | [Odin and raylib desktop dashboard UI](https://x.com/ggs4ns/status/2116088544519188528) | Opus 5.5 | [@ggs4ns](https://x.com/ggs4ns) | 0:27 | — |
 | [Custom flame branding effect demo](https://x.com/nusretuzman/status/2103582679358718050) | Opus 5.5 | [@nusretuzman](https://x.com/nusretuzman) | 0:04 | — |
 | [Interactive animated drawing scratchpad](https://x.com/ChrisGPT/status/2102615272054231093) | Opus 5.5 | [@ChrisGPT](https://x.com/ChrisGPT) | 1:51 | — |
-| [Lightspark product promo video](https://x.com/davidmarcus/status/2103275618045686217) | Opus 5.5 | [@davidmarcus](https://x.com/davidmarcus) | 0:23 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103275618045686217) |
 | [Box-breathing app on ESP32](https://x.com/sylvechv/status/2125613023968567710) | Opus 5.5 | [@sylvechv](https://x.com/sylvechv) | 0:29 | — |
 | [Promotional travel video about Poland](https://x.com/KinasRemek/status/2102728913579327722) | Opus 5.5 | [@KinasRemek](https://x.com/KinasRemek) | 1:26 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102728913579327722) |
 | [Pixar-style animated song ad](https://x.com/0xROAS/status/2120520242136826183) | Opus 5.5 | [@0xROAS](https://x.com/0xROAS) | 1:51 | — |
-| [Promotional video for a landing page](https://x.com/cleeeeeeeeement/status/2110039903312425385) | Opus 5.5 | [@cleeeeeeeeement](https://x.com/cleeeeeeeeement) | 0:15 | — |
 | [Halloween sticker pack](https://x.com/ann_nnng/status/2116468079794545038) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:32 | — |
 | [Claude mascot coworker mod demo](https://x.com/ishuagra02/status/2106138602073641241) | Fable 5.5 (preview) | [@ishuagra02](https://x.com/ishuagra02) | 0:37 | — |
 | [Hyprland desktop theme customization](https://x.com/XMihura/status/2109991235545190801) | Opus 5.5 | [@XMihura](https://x.com/XMihura) | 1:00 | — |
@@ -185,7 +159,6 @@
 | [Meta advertising video prototype](https://x.com/tadako_ai/status/2122612440571756938) | Opus 5.5 | [@tadako_ai](https://x.com/tadako_ai) | 0:15 | — |
 | [DumbTV update promo video](https://x.com/DevMuzzammil/status/2112227989685768653) | Opus 5.5 | [@DevMuzzammil](https://x.com/DevMuzzammil) | 0:31 | — |
 | [Automated YouTube video with AI voice](https://x.com/thibaultbessonm/status/2103584854432514124) | Opus 5.5 | [@thibaultbessonm](https://x.com/thibaultbessonm) | 0:35 | — |
-| [Claude Duet promo video remake](https://x.com/AlchainHust/status/2113061393541050715) | Opus 5.5 | [@AlchainHust](https://x.com/AlchainHust) | 0:29 | — |
 | [Photo letter tool promotional video](https://x.com/Gimi_min/status/2122896130073854346) | Opus 5.5 | [@Gimi_min](https://x.com/Gimi_min) | 3:06 | — |
 | [Website made with Opus 5.5](https://x.com/xevrion_the1/status/2103557513962745923) | Opus 5.5 | [@xevrion_the1](https://x.com/xevrion_the1) | 0:15 | — |
 | [Bluey voice-controlled Mac app and 3D box](https://x.com/rileybrown/status/2107960241065263265) | Opus 5.5 | [@rileybrown](https://x.com/rileybrown) | 0:40 | — |
@@ -196,28 +169,21 @@
 | [One-versus-ten advertising format](https://x.com/0xROAS/status/2117639164669653110) | Opus 5.5 | [@0xROAS](https://x.com/0xROAS) | 1:12 | — |
 | [Pet dog brand concept](https://x.com/nono_ai_archive/status/2121551216329343363) | Opus 5.5 | [@nono_ai_archive](https://x.com/nono_ai_archive) | 0:29 | — |
 | [Chart style gallery launch video](https://x.com/mhmazur/status/2105300597888970901) | Opus 5.5 | [@mhmazur](https://x.com/mhmazur) | 0:30 | — |
-| [App promotional animation in one prompt](https://x.com/yz_chow/status/2103747696620093644) | Opus 5.5 | [@yz_chow](https://x.com/yz_chow) | 0:42 | — |
-| [USDai product assembly line demo](https://x.com/0xZergs/status/2109609404450607352) | Opus 5.5 | [@0xZergs](https://x.com/0xZergs) | 1:44 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109609404450607352) |
 | [Live calendar dashboard](https://x.com/_insan18/status/2106268513644273809) | Opus 5.5 | [@_insan18](https://x.com/_insan18) | 0:20 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106268513644273809) |
 | [iOS 6 browser simulator](https://x.com/0x0SojalSec/status/2112280540644770054) | Opus 5.5 | [@0x0SojalSec](https://x.com/0x0SojalSec) | 0:58 | — |
 | [Animated website built from a reference image](https://x.com/exploraX_/status/2122714974980116893) | Opus 5.5 | [@exploraX_](https://x.com/exploraX_) | 0:40 | — |
 | [1-minute AI capability explainer video](https://x.com/showheyohtaki/status/2103552919249563691) | Opus 5.5 | [@showheyohtaki](https://x.com/showheyohtaki) | 0:54 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103552919249563691) |
-| [Unofficial Tesla Roadster commercial](https://x.com/kevin_t_ngo/status/2111887585639624828) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 1:05 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111887585639624828) |
 | [One-shot marketing video built with code](https://x.com/matthewmillerai/status/2103532155481833538) | Opus 5.5 | [@matthewmillerai](https://x.com/matthewmillerai) | 1:00 | — |
 | [Replicated interface demo](https://x.com/yyyole/status/2119439631330726244) | Opus 5.5 | [@yyyole](https://x.com/yyyole) | 0:14 | — |
 | [Trader profiling and analysis workflow demo](https://x.com/immortalhowwl/status/2103890985650422006) | Opus 5.5 | [@immortalhowwl](https://x.com/immortalhowwl) | 0:33 | — |
-| [Meta VR Glasses video variations](https://x.com/mouri45/status/2107036053949575311) | Opus 5.5 | [@mouri45](https://x.com/mouri45) | 4:46 | — |
 | [Ten AI-generated UGC product ads](https://x.com/jakecastilloooo/status/2112552356210778380) | Opus 5.5 | [@jakecastilloooo](https://x.com/jakecastilloooo) | 0:08 | — |
 | [2D cartoon story ad drawn in code](https://x.com/caesarscales/status/2119554953018773795) | Opus 5.5 | [@caesarscales](https://x.com/caesarscales) | 0:50 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2119554953018773795) |
 | [Light and dark mode interfaces](https://x.com/Ben_escrito/status/2120531797008175491) | Opus 5.5 | [@Ben_escrito](https://x.com/Ben_escrito) | 0:49 | — |
-| [Motion ads for Chipper](https://x.com/Aygramm_/status/2115759392192659746) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:30 | — |
 | [One-hour build from a PDF guide](https://x.com/seeconvm/status/2116138303028138040) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:18 | — |
 | [Real estate video from 2D floor plan](https://x.com/techhalla/status/2105376621737746716) | Opus 5.5 | [@techhalla](https://x.com/techhalla) | 0:37 | — |
 | [Six websites in distinct design styles](https://x.com/okapi_fukugyo/status/2118120814503763973) | Opus 5.5 | [@okapi_fukugyo](https://x.com/okapi_fukugyo) | 0:34 | — |
 | [Self-made introduction video for the model](https://x.com/nemumusitocha/status/2102528528613019932) | Opus 5.5 | [@nemumusitocha](https://x.com/nemumusitocha) | 6:37 | — |
 | [Fly Anywhere app launch trailer](https://x.com/ai_for_success/status/2105289786647007685) | Opus 5.5 | [@ai_for_success](https://x.com/ai_for_success) | 0:30 | — |
-| [Flying road bike simulation](https://x.com/thebuggeddev/status/2114377433369739331) | Opus 5.5 | [@thebuggeddev](https://x.com/thebuggeddev) | 0:58 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2114377433369739331) |
-| [Interactive 3D airport operations app](https://x.com/viktoroddy/status/2113602878288052581) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:26 | — |
 | [One-prompt product launch video](https://x.com/javiiarchive/status/2108149080568545694) | Opus 5.5 | [@javiiarchive](https://x.com/javiiarchive) | 0:31 | — |
 | [Small ad made with Opus and ElevenLabs](https://x.com/pivi___/status/2103820692500156664) | Opus 5.5 | [@pivi___](https://x.com/pivi___) | 0:30 | — |
 | [Animated bento feature grid for a product site](https://x.com/Kubai087/status/2115393082472681875) | Opus 5.5 | [@Kubai087](https://x.com/Kubai087) | 0:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115393082472681875) |
@@ -227,9 +193,7 @@
 | [Liquid glass web hero section](https://x.com/viktoroddy/status/2106061619176620344) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 12:52 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106061619176620344) |
 | [iOS photo-to-video app prototype](https://x.com/Avenoxai/status/2105284205852696594) | Opus 5.5 | [@Avenoxai](https://x.com/Avenoxai) | 0:19 | — |
 | [PR video generated via a prompt with image gathering](https://x.com/hituji_1234/status/2102634536660316557) | Opus 5.5 | [@hituji_1234](https://x.com/hituji_1234) | 0:34 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102634536660316557) |
-| [Real estate listing motion graphic ad](https://x.com/alfageeh9/status/2103771626395357203) | Opus 5.5 | [@alfageeh9](https://x.com/alfageeh9) | 0:30 | — |
 | [Ad-free streaming service clone](https://x.com/0x0SojalSec/status/2110110952008069345) | Opus 5.5 | [@0x0SojalSec](https://x.com/0x0SojalSec) | 0:23 | — |
-| [AI breakthroughs showcase](https://x.com/devteamdrew/status/2113761947325702324) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 1:05 | — |
 | [AI note-taking app landing page](https://x.com/LexnLin/status/2118860490734707053) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:29 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118860490734707053) |
 | [3D interactive ice cream landing page](https://x.com/hamzeh_ux/status/2126589854943240355) | Opus 5.5 | [@hamzeh_ux](https://x.com/hamzeh_ux) | 0:38 | — |
 | [Camper van trip planner interactive map](https://x.com/Skylartkitchen/status/2103591755564085589) | Opus 5.5 | [@Skylartkitchen](https://x.com/Skylartkitchen) | 0:30 | — |
@@ -237,22 +201,17 @@
 | [Animated needle-felting kit characters](https://x.com/kevin_t_ngo/status/2117654352374702378) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:30 | — |
 | [One-shot build using a shared skill file](https://x.com/mannupaaji/status/2103815657385267599) | Opus 5.5 | [@mannupaaji](https://x.com/mannupaaji) | 0:15 | — |
 | [Motion MCP product launch video](https://x.com/motion_so/status/2107136416342061418) | Opus 5.5 | [@motion_so](https://x.com/motion_so) | 0:26 | — |
-| [App promotional video before launch](https://x.com/yayoi_threee/status/2103106389489127504) | Opus 5.5 | [@yayoi_threee](https://x.com/yayoi_threee) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103106389489127504) |
-| [Spec advertisement for Fomo](https://x.com/Sevas_ae/status/2113609472639894013) | Opus 5.5 | [@Sevas_ae](https://x.com/Sevas_ae) | 0:20 | — |
-| [Interactive toy store website](https://x.com/techartist_/status/2113735969174360081) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:21 | — |
 | [Animated eagle finance assistant demo](https://x.com/rork/status/2110788460596310311) | Opus 5.5 | [@rork](https://x.com/rork) | 1:16 | — |
 | [Motion-heavy product launch video](https://x.com/higgsfield_ai/status/2103955965733462505) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:09 | — |
 | [App demo with prompt-generated audio and visuals](https://x.com/surucudev/status/2103520477428027482) | Opus 5.5 | [@surucudev](https://x.com/surucudev) | 0:30 | — |
 | [Sewing machine designed in a browser CAD clone](https://x.com/Solvaix/status/2116968405165375859) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 2:50 | — |
 | [Higgsfield competitor product build](https://x.com/viktoroddy/status/2103533275834896657) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 10:04 | — |
-| [MotionSites AI launch video](https://x.com/viktoroddy/status/2103802280617402509) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:54 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103802280617402509) |
 | [Native macOS coding agent app](https://x.com/chaaai/status/2109563099703660773) | Opus 5.5 | [@chaaai](https://x.com/chaaai) | 0:35 | — |
 | [Product launch video replicating brand UI](https://x.com/steventey/status/2103843311807349148) | Opus 5.5 | [@steventey](https://x.com/steventey) | 0:15 | — |
 | [Amber glass bottle CGI product ad](https://x.com/Y0urDumble/status/2114084322227503206) | Opus 5.5 | [@Y0urDumble](https://x.com/Y0urDumble) | 0:15 | — |
 | [Yacht owner dashboard](https://x.com/konstantinsaifo/status/2113161829891686767) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:31 | — |
 | [Exploded view animation of a product model](https://x.com/higgsfield_ai/status/2103516954447462586) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:03 | — |
 | [Obsidian introduction video](https://x.com/pkm_tk111/status/2103521677259026878) | Opus 5.5 | [@pkm_tk111](https://x.com/pkm_tk111) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103521677259026878) |
-| [Unofficial Theranos commercial](https://x.com/kevin_t_ngo/status/2112877982239096988) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 1:04 | — |
 | [Cinematic 3D scrolling brand website](https://x.com/janm_uiux/status/2116972762514207070) | Opus 5.5 | [@janm_uiux](https://x.com/janm_uiux) | 0:09 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116972762514207070) |
 | [Minimalist website hero section design](https://x.com/dokaNjs/status/2128452012979126311) | Opus 5.5 | [@dokaNjs](https://x.com/dokaNjs) | 0:19 | — |
 | [Newsletter recap tool built in 30 minutes](https://x.com/itsrishabh/status/2103885966205124975) | Opus 5.5 | [@itsrishabh](https://x.com/itsrishabh) | 0:45 | — |
@@ -269,25 +228,18 @@
 | [Demo video for a Claude mods tool](https://x.com/oikon48/status/2103756961938633159) | Opus 5.5 | [@oikon48](https://x.com/oikon48) | 0:25 | — |
 | [Effort slider UI feature in MyGo](https://x.com/localhost_5173/status/2108236225291407435) | Opus 5.5 | [@localhost_5173](https://x.com/localhost_5173) | 0:07 | — |
 | [Form and list UI component collection](https://x.com/csaba_kissi/status/2122329088509739132) | Opus 5.5 | [@csaba_kissi](https://x.com/csaba_kissi) | 0:25 | — |
-| [Promo video for a gradient asset shop](https://x.com/basit_designs/status/2117933307585499192) | Opus 5.5 | [@basit_designs](https://x.com/basit_designs) | 0:30 | — |
 | [AI drama-style commercial](https://x.com/unikoukokun/status/2102991418860184057) | Opus 5.5 | [@unikoukokun](https://x.com/unikoukokun) | 2:34 | — |
-| [Ink-bleed brand effect tool](https://x.com/ann_nnng/status/2108926571021279560) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:17 | — |
 | [Personal website redesign with Sonnet 5.5](https://x.com/_tenZdhon_/status/2104680469451157900) | Sonnet 5.5 | [@_tenZdhon_](https://x.com/_tenZdhon_) | 0:27 | — |
 | [Coffee subscription advertisement](https://x.com/Toarukanshiin/status/2122163779471569261) | Opus 5.5 | [@Toarukanshiin](https://x.com/Toarukanshiin) | 0:15 | — |
-| [Unity Dolby Atmos visualizer](https://x.com/chroman/status/2109778453625020920) | Opus 5.5 | [@chroman](https://x.com/chroman) | 0:50 | — |
 | [App introduction video demo](https://x.com/hinata877889737/status/2102753427747168436) | Opus 5.5 | [@hinata877889737](https://x.com/hinata877889737) | 0:30 | — |
 | [Disk space analyzer utility app](https://x.com/SonofNun/status/2103589196472766505) | Opus 5.5 | [@SonofNun](https://x.com/SonofNun) | 1:40 | — |
 | [Product interface built with designer](https://x.com/Tanjim38/status/2123752535106158980) | Opus 5.5 | [@Tanjim38](https://x.com/Tanjim38) | 0:44 | — |
-| [Franco-Belgian comic style coffee ad](https://x.com/jeanalexandre_b/status/2103514734716977599) | Opus 5.5 | [@jeanalexandre_b](https://x.com/jeanalexandre_b) | 1:25 | — |
-| [Book promotional video](https://x.com/ama_ch/status/2103621603628306747) | Opus 5.5 | [@ama_ch](https://x.com/ama_ch) | 1:06 | — |
 | [Brand showreel from guidelines and website](https://x.com/AidinShahi/status/2103898861177880665) | Opus 5.5 | [@AidinShahi](https://x.com/AidinShahi) | 0:55 | — |
 | [Automation platform one-shot demo](https://x.com/getlindy/status/2103596650401018048) | Opus 5.5 | [@getlindy](https://x.com/getlindy) | 0:12 | — |
 | [Animal band music player app](https://x.com/ring_hyacinth/status/2109611621719109920) | Opus 5.5 | [@ring_hyacinth](https://x.com/ring_hyacinth) | 1:17 | — |
 | [Website promo video from a short request](https://x.com/sankenainai/status/2103340873773916491) | Opus 5.5 | [@sankenainai](https://x.com/sankenainai) | 0:29 | — |
 | [DaVinci Resolve style app for Android](https://x.com/4k_isn/status/2110398564610523199) | Opus 5.5 | [@4k_isn](https://x.com/4k_isn) | 1:42 | — |
 | [Fifteen-second motion graphics showreel](https://x.com/AntSeed/status/2104659402007703925) | Sonnet 5.5 | [@AntSeed](https://x.com/AntSeed) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104659402007703925) |
-| [Fan site promotional video](https://x.com/nek0n0tem0/status/2103637250420658403) | Opus 5.5 | [@nek0n0tem0](https://x.com/nek0n0tem0) | 0:15 | — |
-| [Product promo video via custom Skill](https://x.com/berryxia/status/2103419787565216023) | Opus 5.5 | [@berryxia](https://x.com/berryxia) | 1:01 | — |
 | [Auto-generated feature demo videos](https://x.com/okkshitij/status/2103570489071608061) | Opus 5.5 | [@okkshitij](https://x.com/okkshitij) | 0:37 | — |
 | [Code-generated 60fps commercial ad](https://x.com/Aygramm_/status/2124142792977093019) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:28 | — |
 | [Foreign drama series intro video](https://x.com/hAru_mAki_ch/status/2103789217147240824) | Opus 5.5 | [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) | 0:15 | — |

@@ -32,7 +32,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>史前岛屿的水上与水下</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 交互演示</sub><br><sub>0:20 · 收藏 77</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102450239923720440">▶ 播放</a> · <a href="https://x.com/vib3coded/status/2102450239923720440">原帖</a></td>
-<td width="50%" valign="top"><strong>海边栈桥上的骑车鹈鹕</strong><br><sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · 交互演示</sub><br><sub>0:38 · 收藏 57 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103119648271290566">▶ 播放</a> · <a href="https://x.com/AxtonLiu/status/2103119648271290566">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -52,7 +51,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Splat Knight 的连击与飞溅</strong><br><sub><a href="https://x.com/code_coded">@code_coded</a> · 交互演示</sub><br><sub>0:23 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111121904388251714">▶ 播放</a> · <a href="https://x.com/code_coded/status/2111121904388251714">原帖</a></td>
-<td width="50%" valign="top"><strong>三维塔楼的内外穿行</strong><br><sub><a href="https://x.com/BuildFastWithAI">@BuildFastWithAI</a> · 交互演示</sub><br><sub>1:19 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103483174957597035">▶ 播放</a> · <a href="https://x.com/BuildFastWithAI/status/2103483174957597035">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -61,8 +59,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104276129381220369"><img src="../assets/covers/2104276129381220369.jpg" width="400" alt="Halcyon：海面上的未来城市"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>毛绒角色：Sol 与 Opus 同参考对比</strong><br><sub><a href="https://x.com/JakubAntowski">@JakubAntowski</a> · 交互演示</sub><br><sub>0:20 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105245039521628213">▶ 播放</a> · <a href="https://x.com/JakubAntowski/status/2105245039521628213">原帖</a></td>
-<td width="50%" valign="top"><strong>Halcyon：海面上的未来城市</strong><br><sub><a href="https://x.com/Muhamma61700589">@Muhamma61700589</a> · 交互演示</sub><br><sub>0:24 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104276129381220369">▶ 播放</a> · <a href="https://x.com/Muhamma61700589/status/2104276129381220369">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -182,7 +178,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>I Just Wanted to Fish：钓鱼游戏演示</strong><br><sub><a href="https://x.com/ForkedPush">@ForkedPush</a> · 交互演示</sub><br><sub>2:42 · 收藏 1,096 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106313584829431901">▶ 播放</a> · <a href="https://x.com/ForkedPush/status/2106313584829431901">原帖</a></td>
-<td width="50%" valign="top"><strong>投石机草图变交互模拟</strong><br><sub><a href="https://x.com/poolio">@poolio</a> · 交互演示</sub><br><sub>1:20 · 收藏 1,073 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102445641205248145">▶ 播放</a> · <a href="https://x.com/poolio/status/2102445641205248145">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -261,7 +256,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107752774423511539"><img src="../assets/covers/2107752774423511539.jpg" width="400" alt="Effekseer 与 Godot 的 VFX 迭代演示"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>可拖动黑洞的引力透镜实验室</strong><br><sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · 交互演示</sub><br><sub>0:22 · 收藏 468 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103117246860345550">▶ 播放</a> · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">原帖</a></td>
 <td width="50%" valign="top"><strong>Effekseer 与 Godot 的 VFX 迭代演示</strong><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · 交互演示</sub><br><sub>0:32 · 收藏 463 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107752774423511539">▶ 播放</a> · <a href="https://x.com/KanaWorks_AI/status/2107752774423511539">原帖</a></td>
 </tr>
 </tbody>
@@ -481,7 +475,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103243328041132100"><img src="../assets/covers/2103243328041132100.jpg" width="400" alt="从图纸升起的金阁寺"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>可拆解聚变反应堆讲解</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · 交互演示</sub><br><sub>0:43 · 收藏 174 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104216976801587629">▶ 播放</a> · <a href="https://x.com/konstantinsaifo/status/2104216976801587629">原帖</a></td>
 <td width="50%" valign="top"><strong>从图纸升起的金阁寺</strong><br><sub><a href="https://x.com/Ayu_AI_0912">@Ayu_AI_0912</a> · 交互演示</sub><br><sub>0:24 · 收藏 174 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103243328041132100">▶ 播放</a> · <a href="https://x.com/Ayu_AI_0912/status/2103243328041132100">原帖</a></td>
 </tr>
 </tbody>
@@ -771,7 +764,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108206814236184802"><img src="../assets/covers/2108206814236184802.jpg" width="362" alt="Inbox Kingdom 邮件城堡原型"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>安纳西水道：可导航的三维旅行原型</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 交互演示</sub><br><sub>0:20 · 收藏 65</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103933640392786274">▶ 播放</a> · <a href="https://x.com/techartist_/status/2103933640392786274">原帖</a></td>
 <td width="50%" valign="top"><strong>Inbox Kingdom 邮件城堡原型</strong><br><sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · 交互演示</sub><br><sub>1:13 · 收藏 65 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108206814236184802">▶ 播放</a> · <a href="https://x.com/thebuggeddev/status/2108206814236184802">原帖</a></td>
 </tr>
 </tbody>
@@ -881,7 +873,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2112310470124122503"><img src="../assets/covers/2112310470124122503.jpg" width="400" alt="如果雅典从未衰落：两千年后的城市"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>从地球轨道到太阳镜群的未来航行</strong><br><sub><a href="https://x.com/theSethian">@theSethian</a> · 交互演示</sub><br><sub>1:21 · 收藏 34 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106447666519384517">▶ 播放</a> · <a href="https://x.com/theSethian/status/2106447666519384517">原帖</a></td>
 <td width="50%" valign="top"><strong>如果雅典从未衰落：两千年后的城市</strong><br><sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · 交互演示</sub><br><sub>0:38 · 收藏 34 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2112310470124122503">▶ 播放</a> · <a href="https://x.com/konstantinsaifo/status/2112310470124122503">原帖</a></td>
 </tr>
 </tbody>
@@ -891,7 +882,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106449409978626416"><img src="../assets/covers/2106449409978626416.jpg" width="400" alt="Mars GT：红色峡谷中的驾驶演示"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>果冻骰子的跌落与回弹</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 交互演示</sub><br><sub>0:16 · 收藏 33 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105832839023415521">▶ 播放</a> · <a href="https://x.com/vib3coded/status/2105832839023415521">原帖</a></td>
 <td width="50%" valign="top"><strong>Mars GT：红色峡谷中的驾驶演示</strong><br><sub><a href="https://x.com/AndreiProvkin">@AndreiProvkin</a> · 交互演示</sub><br><sub>1:06 · 收藏 33 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106449409978626416">▶ 播放</a> · <a href="https://x.com/AndreiProvkin/status/2106449409978626416">原帖</a></td>
 </tr>
 </tbody>
@@ -941,7 +931,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2114295486299664582"><img src="../assets/covers/2114295486299664582.jpg" width="355" alt="投石机摧毁体素城堡"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>从弹珠到巨型多米诺的连锁反应</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 交互演示</sub><br><sub>0:44 · 收藏 27 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107514291213697078">▶ 播放</a> · <a href="https://x.com/techartist_/status/2107514291213697078">原帖</a></td>
 <td width="50%" valign="top"><strong>投石机摧毁体素城堡</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 交互演示</sub><br><sub>0:18 · 收藏 24 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2114295486299664582">▶ 播放</a> · <a href="https://x.com/vib3coded/status/2114295486299664582">原帖</a></td>
 </tr>
 </tbody>
@@ -961,7 +950,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111761593327345779"><img src="../assets/covers/2111761593327345779.jpg" width="169" alt="两种果冻章鱼的软体运动"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>沙、水与火的粒子实验</strong><br><sub><a href="https://x.com/cyrilXBT">@cyrilXBT</a> · 交互演示</sub><br><sub>0:44 · 收藏 21 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103532793406149036">▶ 播放</a> · <a href="https://x.com/cyrilXBT/status/2103532793406149036">原帖</a></td>
 <td width="50%" valign="top"><strong>两种果冻章鱼的软体运动</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 交互演示</sub><br><sub>0:18 · 收藏 20 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2111761593327345779">▶ 播放</a> · <a href="https://x.com/vib3coded/status/2111761593327345779">原帖</a></td>
 </tr>
 </tbody>
@@ -1051,8 +1039,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105350783416021472"><img src="../assets/covers/2105350783416021472.jpg" width="361" alt="从地基到竣工的交互住宅"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>可耙出纹路的三维枯山水</strong><br><sub><a href="https://x.com/arixxbt">@arixxbt</a> · 交互演示</sub><br><sub>0:15 · 收藏 13 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108541814718292438">▶ 播放</a> · <a href="https://x.com/arixxbt/status/2108541814718292438">原帖</a></td>
-<td width="50%" valign="top"><strong>从地基到竣工的交互住宅</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 交互演示</sub><br><sub>0:37 · 收藏 13 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105350783416021472">▶ 播放</a> · <a href="https://x.com/techartist_/status/2105350783416021472">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1071,7 +1057,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107538944002773379"><img src="../assets/covers/2107538944002773379.jpg" width="180" alt="秋日小屋的玻璃球世界"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>浏览器里的刚体与布料</strong><br><sub><a href="https://x.com/nybobs">@nybobs</a> · 交互演示</sub><br><sub>0:26 · 收藏 12 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103385835328680050">▶ 播放</a> · <a href="https://x.com/nybobs/status/2103385835328680050">原帖</a></td>
 <td width="50%" valign="top"><strong>秋日小屋的玻璃球世界</strong><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · 交互演示</sub><br><sub>0:13 · 收藏 12 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107538944002773379">▶ 播放</a> · <a href="https://x.com/flxrnc/status/2107538944002773379">原帖</a></td>
 </tr>
 </tbody>
@@ -1102,7 +1087,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Jet Moto 风格的峡谷竞速</strong><br><sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · 交互演示</sub><br><sub>3:54 · 收藏 10 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102850529718055250">▶ 播放</a> · <a href="https://x.com/cherry_mx_reds/status/2102850529718055250">原帖</a></td>
-<td width="50%" valign="top"><strong>韶山8机车与可驾驶环形铁路</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · 交互演示</sub><br><sub>0:31 · 收藏 10 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104222017696469188">▶ 播放</a> · <a href="https://x.com/akokoi1/status/2104222017696469188">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1182,7 +1166,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>月球逼近地球的三维想象</strong><br><sub><a href="https://x.com/ottollm">@ottollm</a> · 交互演示</sub><br><sub>1:20 · 收藏 7 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108517404712325592">▶ 播放</a> · <a href="https://x.com/ottollm/status/2108517404712325592">原帖</a></td>
-<td width="50%" valign="top"><strong>方块世界新增生物的四段展示</strong><br><sub><a href="https://x.com/kepochnik">@kepochnik</a> · 交互演示</sub><br><sub>0:17 · 收藏 6</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103867115044237752">▶ 播放</a> · <a href="https://x.com/kepochnik/status/2103867115044237752">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1191,7 +1174,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108082845528756475"><img src="../assets/covers/2108082845528756475.jpg" width="172" alt="滚动动画网页的 Haiku 与 Opus 对照"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>水面打石子 Three.js 游戏</strong><br><sub><a href="https://x.com/llama3dstudio">@llama3dstudio</a> · 交互演示</sub><br><sub>0:44 · 收藏 6 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104115092124012980">▶ 播放</a> · <a href="https://x.com/llama3dstudio/status/2104115092124012980">原帖</a></td>
 <td width="50%" valign="top"><strong>滚动动画网页的 Haiku 与 Opus 对照</strong><br><sub><a href="https://x.com/exploraX_">@exploraX_</a> · 交互演示</sub><br><sub>0:53 · 收藏 5 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108082845528756475">▶ 播放</a> · <a href="https://x.com/exploraX_/status/2108082845528756475">原帖</a></td>
 </tr>
 </tbody>
@@ -1202,7 +1184,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>孟德尔豌豆杂交交互实验</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · 交互演示</sub><br><sub>0:32 · 收藏 5 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2109242856305238410">▶ 播放</a> · <a href="https://x.com/akokoi1/status/2109242856305238410">原帖</a></td>
-<td width="50%" valign="top"><strong>森林保护机构的三维网站实验</strong><br><sub><a href="https://x.com/Souradip3000">@Souradip3000</a> · 交互演示</sub><br><sub>0:25 · 收藏 5</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103876499262800291">▶ 播放</a> · <a href="https://x.com/Souradip3000/status/2103876499262800291">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1252,7 +1233,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>从进气到排气：喷气发动机 3D 演示</strong><br><sub><a href="https://x.com/techartist_">@techartist_</a> · 交互演示</sub><br><sub>0:24 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106064200535859685">▶ 播放</a> · <a href="https://x.com/techartist_/status/2106064200535859685">原帖</a></td>
-<td width="50%" valign="top"><strong>粒子与光带组成的海滨夜景</strong><br><sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · 交互演示</sub><br><sub>1:00 · 收藏 3 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102920408743678129">▶ 播放</a> · <a href="https://x.com/ishuagra02/status/2102920408743678129">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1282,7 +1262,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>纯着色器生成的纸箱机器人</strong><br><sub><a href="https://x.com/gcduncombe">@gcduncombe</a> · 交互演示</sub><br><sub>0:12 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2110539227347951617">▶ 播放</a> · <a href="https://x.com/gcduncombe/status/2110539227347951617">原帖</a></td>
-<td width="50%" valign="top"><strong>Ladprao Flood Ski：排水与水上追逐</strong><br><sub><a href="https://x.com/vibechine">@vibechine</a> · 交互演示</sub><br><sub>0:11 · 收藏 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103966021451465008">▶ 播放</a> · <a href="https://x.com/vibechine/status/2103966021451465008">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1341,7 +1320,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105448284139454974"><img src="../assets/covers/2105448284139454974.jpg" width="400" alt="唱片架与旋转黑胶"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>从住宅平面图到可行走的三维空间</strong><br><sub><a href="https://x.com/aayush4soni">@aayush4soni</a> · 交互演示</sub><br><sub>0:38 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104181266459644283">▶ 播放</a> · <a href="https://x.com/aayush4soni/status/2104181266459644283">原帖</a></td>
 <td width="50%" valign="top"><strong>唱片架与旋转黑胶</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 交互演示</sub><br><sub>0:17 · 收藏 2 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105448284139454974">▶ 播放</a> · <a href="https://x.com/aichrislee/status/2105448284139454974">原帖</a></td>
 </tr>
 </tbody>
@@ -1362,7 +1340,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>TRI-USAGI：侧视射击动作游戏</strong><br><sub><a href="https://x.com/act_pike">@act_pike</a> · 交互演示</sub><br><sub>0:15 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108154705549656175">▶ 播放</a> · <a href="https://x.com/act_pike/status/2108154705549656175">原帖</a></td>
-<td width="50%" valign="top"><strong>Workspace：给编程会话一间三维办公室</strong><br><sub><a href="https://x.com/kum1ta">@kum1ta</a> · 交互演示</sub><br><sub>0:30 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103998389058740521">▶ 播放</a> · <a href="https://x.com/kum1ta/status/2103998389058740521">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1402,7 +1379,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>折叠手机的结构与滚动循环演示</strong><br><sub><a href="https://x.com/saitopatopo">@saitopatopo</a> · 交互演示</sub><br><sub>0:12 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108156566059020511">▶ 播放</a> · <a href="https://x.com/saitopatopo/status/2108156566059020511">原帖</a></td>
-<td width="50%" valign="top"><strong>把街景变成可爆破的方块世界</strong><br><sub><a href="https://x.com/0xverdao">@0xverdao</a> · 交互演示</sub><br><sub>0:29 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108188411844776363">▶ 播放</a> · <a href="https://x.com/0xverdao/status/2108188411844776363">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1411,8 +1387,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103876982819954689"><img src="../assets/covers/2103876982819954689.jpg" width="385" alt="Jiggle Buddies：透明果冻角色互动"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Krakatoa：实时熔岩与烟雾</strong><br><sub><a href="https://x.com/pagustafsson">@pagustafsson</a> · 交互演示</sub><br><sub>0:37 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108936279081566609">▶ 播放</a> · <a href="https://x.com/pagustafsson/status/2108936279081566609">原帖</a></td>
-<td width="50%" valign="top"><strong>Jiggle Buddies：透明果冻角色互动</strong><br><sub><a href="https://x.com/angie_carel">@angie_carel</a> · 交互演示</sub><br><sub>0:41 · 收藏 1</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103876982819954689">▶ 播放</a> · <a href="https://x.com/angie_carel/status/2103876982819954689">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1422,7 +1396,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>The Apex Rush：单文件 3D 网页游戏</strong><br><sub><a href="https://x.com/sidgiri2104">@sidgiri2104</a> · 交互演示</sub><br><sub>1:07 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104820347875045751">▶ 播放</a> · <a href="https://x.com/sidgiri2104/status/2104820347875045751">原帖</a></td>
-<td width="50%" valign="top"><strong>从星系到曲面的交互粒子</strong><br><sub><a href="https://x.com/chudry223">@chudry223</a> · 交互演示</sub><br><sub>0:33 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105374954195657142">▶ 播放</a> · <a href="https://x.com/chudry223/status/2105374954195657142">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1441,7 +1414,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108311732376453546"><img src="../assets/covers/2108311732376453546.jpg" width="360" alt="Hraunheim：熔岩河旁的居所"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>纸层切出的分形浏览器</strong><br><sub><a href="https://x.com/jrayon">@jrayon</a> · 交互演示</sub><br><sub>0:35 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102861376184054015">▶ 播放</a> · <a href="https://x.com/jrayon/status/2102861376184054015">原帖</a></td>
 <td width="50%" valign="top"><strong>Hraunheim：熔岩河旁的居所</strong><br><sub><a href="https://x.com/ottollm">@ottollm</a> · 交互演示</sub><br><sub>0:20 · 收藏 1 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108311732376453546">▶ 播放</a> · <a href="https://x.com/ottollm/status/2108311732376453546">原帖</a></td>
 </tr>
 </tbody>
@@ -1571,8 +1543,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104214187522318512"><img src="../assets/covers/2104214187522318512.jpg" width="400" alt="以代码设计住宅：图纸与三维查看器"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Pixel Racer：像素星际竞速与作品页</strong><br><sub><a href="https://x.com/dmowlin">@dmowlin</a> · 交互演示</sub><br><sub>0:10 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103830851897221566">▶ 播放</a> · <a href="https://x.com/dmowlin/status/2103830851897221566">原帖</a></td>
-<td width="50%" valign="top"><strong>以代码设计住宅：图纸与三维查看器</strong><br><sub><a href="https://x.com/AJtheMongol">@AJtheMongol</a> · 交互演示</sub><br><sub>0:51 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104214187522318512">▶ 播放</a> · <a href="https://x.com/AJtheMongol/status/2104214187522318512">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1581,7 +1551,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107640509967536301"><img src="../assets/covers/2107640509967536301.jpg" width="400" alt="Worldmaker：粒子系统世界"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>九机位火箭发射模拟</strong><br><sub><a href="https://x.com/abyssallD">@abyssallD</a> · 交互演示</sub><br><sub>0:53 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106434250467602690">▶ 播放</a> · <a href="https://x.com/abyssallD/status/2106434250467602690">原帖</a></td>
 <td width="50%" valign="top"><strong>Worldmaker：粒子系统世界</strong><br><sub><a href="https://x.com/Aaron_Wacker">@Aaron_Wacker</a> · 交互演示</sub><br><sub>1:00 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107640509967536301">▶ 播放</a> · <a href="https://x.com/Aaron_Wacker/status/2107640509967536301">原帖</a></td>
 </tr>
 </tbody>
@@ -1592,7 +1561,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>YUDHVEER：神话动作游戏预告</strong><br><sub><a href="https://x.com/TejasGovin17982">@TejasGovin17982</a> · 交互演示</sub><br><sub>1:00 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107663339664949463">▶ 播放</a> · <a href="https://x.com/TejasGovin17982/status/2107663339664949463">原帖</a></td>
-<td width="50%" valign="top"><strong>黑色暴牛据点：访客成为漂浮光点</strong><br><sub><a href="https://x.com/lribes4">@lribes4</a> · 交互演示</sub><br><sub>0:23 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103938636173742305">▶ 播放</a> · <a href="https://x.com/lribes4/status/2103938636173742305">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1601,7 +1569,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104504480968683521"><img src="../assets/covers/2104504480968683521.jpg" width="400" alt="悉尼海港大桥：从黎明到黄昏"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>把 Python 学习做成冲浪游戏</strong><br><sub><a href="https://x.com/deeprajO1">@deeprajO1</a> · 交互演示</sub><br><sub>0:52 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103938972426834106">▶ 播放</a> · <a href="https://x.com/deeprajO1/status/2103938972426834106">原帖</a></td>
 <td width="50%" valign="top"><strong>悉尼海港大桥：从黎明到黄昏</strong><br><sub><a href="https://x.com/CeciliaW888">@CeciliaW888</a> · 交互演示</sub><br><sub>0:23 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104504480968683521">▶ 播放</a> · <a href="https://x.com/CeciliaW888/status/2104504480968683521">原帖</a></td>
 </tr>
 </tbody>
@@ -1631,7 +1598,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107644521521807650"><img src="../assets/covers/2107644521521807650.jpg" width="400" alt="雨夜西贡巷道"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>逐层搭建的五重塔蓝图</strong><br><sub><a href="https://x.com/dan__proggg">@dan__proggg</a> · 交互演示</sub><br><sub>0:19 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2106477834873274533">▶ 播放</a> · <a href="https://x.com/dan__proggg/status/2106477834873274533">原帖</a></td>
 <td width="50%" valign="top"><strong>雨夜西贡巷道</strong><br><sub><a href="https://x.com/toankhontech">@toankhontech</a> · 交互演示</sub><br><sub>0:44 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107644521521807650">▶ 播放</a> · <a href="https://x.com/toankhontech/status/2107644521521807650">原帖</a></td>
 </tr>
 </tbody>
@@ -1662,7 +1628,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Dawnroll：甲虫滚动小太阳的微缩花园</strong><br><sub><a href="https://x.com/Nickxyzn">@Nickxyzn</a> · 交互演示</sub><br><sub>0:30 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2102543530002456775">▶ 播放</a> · <a href="https://x.com/Nickxyzn/status/2102543530002456775">原帖</a></td>
-<td width="50%" valign="top"><strong>地下配送网络：午餐高峰小游戏</strong><br><sub><a href="https://x.com/lisp_mi">@lisp_mi</a> · 交互演示</sub><br><sub>0:11 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104046743751139812">▶ 播放</a> · <a href="https://x.com/lisp_mi/status/2104046743751139812">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1671,7 +1636,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105329006149001333"><img src="../assets/covers/2105329006149001333.jpg" width="400" alt="矿用卡车的交互拆解"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Latentown：把 AI 新闻变成三维城市</strong><br><sub><a href="https://x.com/sanjay_khadka07">@sanjay_khadka07</a> · 交互演示</sub><br><sub>0:42 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104102479927620029">▶ 播放</a> · <a href="https://x.com/sanjay_khadka07/status/2104102479927620029">原帖</a></td>
 <td width="50%" valign="top"><strong>矿用卡车的交互拆解</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 交互演示</sub><br><sub>0:10 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2105329006149001333">▶ 播放</a> · <a href="https://x.com/aichrislee/status/2105329006149001333">原帖</a></td>
 </tr>
 </tbody>
@@ -1712,7 +1676,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>从空 UE5 关卡到奇幻游戏</strong><br><sub><a href="https://x.com/willa_wu7">@willa_wu7</a> · 交互演示</sub><br><sub>0:31 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108401715494244619">▶ 播放</a> · <a href="https://x.com/willa_wu7/status/2108401715494244619">原帖</a></td>
-<td width="50%" valign="top"><strong>庄园庭院的昼夜变化</strong><br><sub><a href="https://x.com/Thusatharan">@Thusatharan</a> · 交互演示</sub><br><sub>1:48 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108544807333433543">▶ 播放</a> · <a href="https://x.com/Thusatharan/status/2108544807333433543">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1721,8 +1684,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103870009877635565"><img src="../assets/covers/2103870009877635565.jpg" width="400" alt="复利 QUEST：知识转成像素关卡"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Low Tide：可玩的海滩绘画与自动预告</strong><br><sub><a href="https://x.com/boona11">@boona11</a> · 交互演示</sub><br><sub>0:31 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103830083446415751">▶ 播放</a> · <a href="https://x.com/boona11/status/2103830083446415751">原帖</a></td>
-<td width="50%" valign="top"><strong>复利 QUEST：知识转成像素关卡</strong><br><sub><a href="https://x.com/0xpai_eth">@0xpai_eth</a> · 交互演示</sub><br><sub>0:40 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103870009877635565">▶ 播放</a> · <a href="https://x.com/0xpai_eth/status/2103870009877635565">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1731,8 +1692,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104211672370201053"><img src="../assets/covers/2104211672370201053.jpg" width="127" alt="自行车三维产品演示"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>游戏开发与展示视频的双模型分工</strong><br><sub><a href="https://x.com/loverWNL">@loverWNL</a> · 交互演示</sub><br><sub>0:36 · 收藏 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103888380794712109">▶ 播放</a> · <a href="https://x.com/loverWNL/status/2103888380794712109">原帖</a></td>
-<td width="50%" valign="top"><strong>自行车三维产品演示</strong><br><sub><a href="https://x.com/EWashoku">@EWashoku</a> · 交互演示</sub><br><sub>0:49 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104211672370201053">▶ 播放</a> · <a href="https://x.com/EWashoku/status/2104211672370201053">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1741,7 +1700,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104242902218285246"><img src="../assets/covers/2104242902218285246.jpg" width="400" alt="房屋 3D 漫游视频"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>可拆解引擎：活塞与磁体对照</strong><br><sub><a href="https://x.com/StefanoStraus">@StefanoStraus</a> · 交互演示</sub><br><sub>0:32 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104236916316971191">▶ 播放</a> · <a href="https://x.com/StefanoStraus/status/2104236916316971191">原帖</a></td>
 <td width="50%" valign="top"><strong>房屋 3D 漫游视频</strong><br><sub><a href="https://x.com/truenyl">@truenyl</a> · 交互演示</sub><br><sub>1:00 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104242902218285246">▶ 播放</a> · <a href="https://x.com/truenyl/status/2104242902218285246">原帖</a></td>
 </tr>
 </tbody>
@@ -1832,7 +1790,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Sky Runner：竖屏飞行游戏</strong><br><sub><a href="https://x.com/JohnSlagboom1">@JohnSlagboom1</a> · 交互演示</sub><br><sub>1:17 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108337781198217451">▶ 播放</a> · <a href="https://x.com/JohnSlagboom1/status/2108337781198217451">原帖</a></td>
-<td width="50%" valign="top"><strong>土星五号的拆解展示</strong><br><sub><a href="https://x.com/aichrislee">@aichrislee</a> · 交互演示</sub><br><sub>0:16 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108347412636938609">▶ 播放</a> · <a href="https://x.com/aichrislee/status/2108347412636938609">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1872,7 +1829,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Alley Cat：CGA 与高清重制对照</strong><br><sub><a href="https://x.com/davidkal88">@davidkal88</a> · 交互演示</sub><br><sub>0:35 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108521844819337635">▶ 播放</a> · <a href="https://x.com/davidkal88/status/2108521844819337635">原帖</a></td>
-<td width="50%" valign="top"><strong>雾中金门大桥的日夜</strong><br><sub><a href="https://x.com/MondemSuraj">@MondemSuraj</a> · 交互演示</sub><br><sub>0:26 · 收藏 0 · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2108716642540691517">▶ 播放</a> · <a href="https://x.com/MondemSuraj/status/2108716642540691517">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -1971,8 +1927,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107817784432267498"><img src="../assets/covers/2107817784432267498.jpg" width="400" alt="沿时间线建成的山坡住宅"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>无限太空殖民地的程序化街区</strong><br><sub><a href="https://x.com/smallhusk">@smallhusk</a> · 交互演示</sub><br><sub>0:49 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2104046074600272056">▶ 播放</a> · <a href="https://x.com/smallhusk/status/2104046074600272056">原帖</a></td>
-<td width="50%" valign="top"><strong>沿时间线建成的山坡住宅</strong><br><sub><a href="https://x.com/MrKindey">@MrKindey</a> · 交互演示</sub><br><sub>0:35 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2107817784432267498">▶ 播放</a> · <a href="https://x.com/MrKindey/status/2107817784432267498">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -2011,7 +1965,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103129303752102075"><img src="../assets/covers/2103129303752102075.jpg" width="225" alt="机械蝴蝶与金花的三维动画"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>三维虚拟演播室开场</strong><br><sub><a href="https://x.com/myonisto">@myonisto</a> · 交互演示</sub><br><sub>0:08 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103082459503923578">▶ 播放</a> · <a href="https://x.com/myonisto/status/2103082459503923578">原帖</a></td>
 <td width="50%" valign="top"><strong>机械蝴蝶与金花的三维动画</strong><br><sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · 交互演示</sub><br><sub>0:20 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103129303752102075">▶ 播放</a> · <a href="https://x.com/hayashimon1/status/2103129303752102075">原帖</a></td>
 </tr>
 </tbody>
@@ -2041,7 +1994,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103860153929937050"><img src="../assets/covers/2103860153929937050.jpg" width="126" alt="Framehouse 办公室的循环穿梭"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>输入文字生成粒子与声音的实时作品</strong><br><sub><a href="https://x.com/MiaAI_lab">@MiaAI_lab</a> · 交互演示</sub><br><sub>1:37 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103837519615774895">▶ 播放</a> · <a href="https://x.com/MiaAI_lab/status/2103837519615774895">原帖</a></td>
 <td width="50%" valign="top"><strong>Framehouse 办公室的循环穿梭</strong><br><sub><a href="https://x.com/Vladic_ETH">@Vladic_ETH</a> · 交互演示</sub><br><sub>0:20 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2103860153929937050">▶ 播放</a> · <a href="https://x.com/Vladic_ETH/status/2103860153929937050">原帖</a></td>
 </tr>
 </tbody>
@@ -2331,8 +2283,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119883560937001387"><img src="../assets/covers/2119883560937001387.jpg" width="400" alt="深潜开关：从珊瑚海滑向深渊"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>像素小屋的玻璃珠昼夜滑块</strong><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · 交互演示</sub><br><sub>0:13 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119876781700505627">▶ 播放</a> · <a href="https://x.com/vib3coded/status/2119876781700505627">原帖</a></td>
-<td width="50%" valign="top"><strong>深潜开关：从珊瑚海滑向深渊</strong><br><sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 交互演示</sub><br><sub>0:11 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119883560937001387">▶ 播放</a> · <a href="https://x.com/N1njaCodex/status/2119883560937001387">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -2341,8 +2291,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119906202330988961"><img src="../assets/covers/2119906202330988961.jpg" width="400" alt="东京夜雨：拉面摊等到雪落"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>玻璃开关中的十幕像素小世界</strong><br><sub><a href="https://x.com/repodoting">@repodoting</a> · 交互演示</sub><br><sub>0:35 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119898879340765513">▶ 播放</a> · <a href="https://x.com/repodoting/status/2119898879340765513">原帖</a></td>
-<td width="50%" valign="top"><strong>东京夜雨：拉面摊等到雪落</strong><br><sub><a href="https://x.com/sprinntt">@sprinntt</a> · 交互演示</sub><br><sub>0:19 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119906202330988961">▶ 播放</a> · <a href="https://x.com/sprinntt/status/2119906202330988961">原帖</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -2351,8 +2299,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119909780269785332"><img src="../assets/covers/2119909780269785332.jpg" width="400" alt="Piranha P-7：机械食人鱼的拆解与换色"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>樱花体素浮岛上的昼夜宝塔</strong><br><sub><a href="https://x.com/LuminaBench">@LuminaBench</a> · 交互演示</sub><br><sub>0:47 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119907096636657696">▶ 播放</a> · <a href="https://x.com/LuminaBench/status/2119907096636657696">原帖</a></td>
-<td width="50%" valign="top"><strong>Piranha P-7：机械食人鱼的拆解与换色</strong><br><sub><a href="https://x.com/Scratcherrrr">@Scratcherrrr</a> · 交互演示</sub><br><sub>0:20 · 收藏 — · 资料待完善</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/#case-2119909780269785332">▶ 播放</a> · <a href="https://x.com/Scratcherrrr/status/2119909780269785332">原帖</a></td>
 </tr>
 </tbody>
 <tbody>

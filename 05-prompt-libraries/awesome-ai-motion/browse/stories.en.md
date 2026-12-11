@@ -21,8 +21,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103272686570918334"><img src="../assets/covers/2103272686570918334.jpg" width="400" alt="Animated Story of an Unreadable Book"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Oktoberfest short animation</strong><br><sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · Narrative films</sub><br><sub>0:30 · Bookmarks 852 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102493303388475855">▶ Play</a> · <a href="https://x.com/cherry_mx_reds/status/2102493303388475855">Original post</a></td>
-<td width="50%" valign="top"><strong>Animated Story of an Unreadable Book</strong><br><sub><a href="https://x.com/emollick">@emollick</a> · Narrative films</sub><br><sub>2:07 · Bookmarks 642 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103272686570918334">▶ Play</a> · <a href="https://x.com/emollick/status/2103272686570918334">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -51,8 +49,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103247844542922825"><img src="../assets/covers/2103247844542922825.jpg" width="400" alt="Code-Drawn Anime Trailer"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A 3D aerial scene above a sunset sea</strong><br><sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · Narrative films</sub><br><sub>0:14 · Bookmarks 53</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103882415299350878">▶ Play</a> · <a href="https://x.com/NFT_Chen/status/2103882415299350878">Original post</a></td>
-<td width="50%" valign="top"><strong>Code-Drawn Anime Trailer</strong><br><sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · Narrative films</sub><br><sub>1:41 · Bookmarks 44 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103247844542922825">▶ Play</a> · <a href="https://x.com/ishuagra02/status/2103247844542922825">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -71,7 +67,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103082248320766456"><img src="../assets/covers/2103082248320766456.jpg" width="400" alt="Wordless Film with a Red-Glove Character"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>The Bug That Refused to Be Fixed</strong><br><sub><a href="https://x.com/KamStudioLabs">@KamStudioLabs</a> · Narrative films</sub><br><sub>1:30 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102903173161877996">▶ Play</a> · <a href="https://x.com/KamStudioLabs/status/2102903173161877996">Original post</a></td>
 <td width="50%" valign="top"><strong>Wordless Film with a Red-Glove Character</strong><br><sub><a href="https://x.com/yaakuups">@yaakuups</a> · Narrative films</sub><br><sub>2:18 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103082248320766456">▶ Play</a> · <a href="https://x.com/yaakuups/status/2103082248320766456">Original post</a></td>
 </tr>
 </tbody>
@@ -81,8 +76,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106605246235762929"><img src="../assets/covers/2106605246235762929.jpg" width="400" alt="The Spider's Thread: Depth and Motion in Manga Panels"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A One-Line Paris Sketch behind Raindrops</strong><br><sub><a href="https://x.com/dan_riverbendai">@dan_riverbendai</a> · Narrative films</sub><br><sub>4:45 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103985505302163640">▶ Play</a> · <a href="https://x.com/dan_riverbendai/status/2103985505302163640">Original post</a></td>
-<td width="50%" valign="top"><strong>The Spider's Thread: Depth and Motion in Manga Panels</strong><br><sub><a href="https://x.com/Kaiyu_AI">@Kaiyu_AI</a> · Narrative films</sub><br><sub>4:12 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106605246235762929">▶ Play</a> · <a href="https://x.com/Kaiyu_AI/status/2106605246235762929">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -91,8 +84,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103019799614034026"><img src="../assets/covers/2103019799614034026.jpg" width="127" alt="Paper-Shadow Film About Home"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Wordless Story of a Lighthouse Keeper</strong><br><sub><a href="https://x.com/KamStudioLabs">@KamStudioLabs</a> · Narrative films</sub><br><sub>0:46 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102908742518100086">▶ Play</a> · <a href="https://x.com/KamStudioLabs/status/2102908742518100086">Original post</a></td>
-<td width="50%" valign="top"><strong>Paper-Shadow Film About Home</strong><br><sub><a href="https://x.com/x4b47x">@x4b47x</a> · Narrative films</sub><br><sub>0:57 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103019799614034026">▶ Play</a> · <a href="https://x.com/x4b47x/status/2103019799614034026">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -102,7 +93,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Claude and ChatGPT Face Off on a Desktop</strong><br><sub><a href="https://x.com/KadaPlaysAI">@KadaPlaysAI</a> · Narrative films</sub><br><sub>1:57 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103709291530363013">▶ Play</a> · <a href="https://x.com/KadaPlaysAI/status/2103709291530363013">Original post</a></td>
-<td width="50%" valign="top"><strong>White Space and Stained-Glass Light</strong><br><sub><a href="https://x.com/AGIOyaZ">@AGIOyaZ</a> · Narrative films</sub><br><sub>0:37 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103167623303397647">▶ Play</a> · <a href="https://x.com/AGIOyaZ/status/2103167623303397647">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -131,8 +121,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102512879258009818"><img src="../assets/covers/2102512879258009818.jpg" width="400" alt="Mars rover short film"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A girl asks Claude a question</strong><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · Narrative films</sub><br><sub>0:28 · Bookmarks 2,902 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102437977435893771">▶ Play</a> · <a href="https://x.com/kevin_t_ngo/status/2102437977435893771">Original post</a></td>
-<td width="50%" valign="top"><strong>Mars rover short film</strong><br><sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · Narrative films</sub><br><sub>3:59 · Bookmarks 2,163 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102512879258009818">▶ Play</a> · <a href="https://x.com/AndrewOnXYZ/status/2102512879258009818">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -161,7 +149,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102498589259821559"><img src="../assets/covers/2102498589259821559.jpg" width="127" alt="A raindrop story animation"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Frozen Notebook</strong><br><sub><a href="https://x.com/aicreataro">@aicreataro</a> · Narrative films</sub><br><sub>1:26 · Bookmarks 1,083 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107794785188864070">▶ Play</a> · <a href="https://x.com/aicreataro/status/2107794785188864070">Original post</a></td>
 <td width="50%" valign="top"><strong>A raindrop story animation</strong><br><sub><a href="https://x.com/aollivier82">@aollivier82</a> · Narrative films</sub><br><sub>0:32 · Bookmarks 988 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102498589259821559">▶ Play</a> · <a href="https://x.com/aollivier82/status/2102498589259821559">Original post</a></td>
 </tr>
 </tbody>
@@ -172,7 +159,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Seventy-Eight-Second One-Page Animation</strong><br><sub><a href="https://x.com/jurlycat">@jurlycat</a> · Narrative films</sub><br><sub>1:18 · Bookmarks 812 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102645793828036643">▶ Play</a> · <a href="https://x.com/jurlycat/status/2102645793828036643">Original post</a></td>
-<td width="50%" valign="top"><strong>Small Print animated story</strong><br><sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · Narrative films</sub><br><sub>0:29 · Bookmarks 796 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102531681450119426">▶ Play</a> · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -232,7 +218,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Collage Animation of a Mid-Autumn Night</strong><br><sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · Narrative films</sub><br><sub>0:40 · Bookmarks 492 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102986085328716066">▶ Play</a> · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">Original post</a></td>
-<td width="50%" valign="top"><strong>Code animation about hard problems</strong><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · Narrative films</sub><br><sub>0:30 · Bookmarks 393 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102478640428773861">▶ Play</a> · <a href="https://x.com/chetaslua/status/2102478640428773861">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -332,7 +317,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>District Seven: From 3D Previs to Video</strong><br><sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · Narrative films</sub><br><sub>0:20 · Bookmarks 122 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103997282270248974">▶ Play</a> · <a href="https://x.com/akakuma0219/status/2103997282270248974">Original post</a></td>
-<td width="50%" valign="top"><strong>Ink wash tadpole story</strong><br><sub><a href="https://x.com/akokoi1">@akokoi1</a> · Narrative films</sub><br><sub>3:55 · Bookmarks 113 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102699703309898026">▶ Play</a> · <a href="https://x.com/akokoi1/status/2102699703309898026">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -501,7 +485,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111659007564026121"><img src="../assets/covers/2111659007564026121.jpg" width="400" alt="Code Errors and Refund Bubbles"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>GPU fire simulation with offline cinematic cameras</strong><br><sub><a href="https://x.com/NathanWilbanks_">@NathanWilbanks_</a> · Narrative films</sub><br><sub>0:38 · Bookmarks 10</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103881538592981110">▶ Play</a> · <a href="https://x.com/NathanWilbanks_/status/2103881538592981110">Original post</a></td>
 <td width="50%" valign="top"><strong>Code Errors and Refund Bubbles</strong><br><sub><a href="https://x.com/LufzzLiz">@LufzzLiz</a> · Narrative films</sub><br><sub>3:02 · Bookmarks 9 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2111659007564026121">▶ Play</a> · <a href="https://x.com/LufzzLiz/status/2111659007564026121">Original post</a></td>
 </tr>
 </tbody>
@@ -531,8 +514,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106732228181160324"><img src="../assets/covers/2106732228181160324.jpg" width="400" alt="Human Progress and the Future in Pixel Art"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Graphic Cycle through Life's Ages</strong><br><sub><a href="https://x.com/loicRambo">@loicRambo</a> · Narrative films</sub><br><sub>0:20 · Bookmarks 7 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103428454355980558">▶ Play</a> · <a href="https://x.com/loicRambo/status/2103428454355980558">Original post</a></td>
-<td width="50%" valign="top"><strong>Human Progress and the Future in Pixel Art</strong><br><sub><a href="https://x.com/xodud_rkd">@xodud_rkd</a> · Narrative films</sub><br><sub>6:08 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106732228181160324">▶ Play</a> · <a href="https://x.com/xodud_rkd/status/2106732228181160324">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -552,7 +533,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Kuafu Chases the Sun: An Animated Myth</strong><br><sub><a href="https://x.com/HaileyAILabs">@HaileyAILabs</a> · Narrative films</sub><br><sub>3:01 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2112015719294783622">▶ Play</a> · <a href="https://x.com/HaileyAILabs/status/2112015719294783622">Original post</a></td>
-<td width="50%" valign="top"><strong>A Mixed-Media Clip Staged in HyperFrames</strong><br><sub><a href="https://x.com/mattworkman">@mattworkman</a> · Narrative films</sub><br><sub>0:30 · Bookmarks 5 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104662818742309357">▶ Play</a> · <a href="https://x.com/mattworkman/status/2104662818742309357">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -591,7 +571,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108319013239427198"><img src="../assets/covers/2108319013239427198.jpg" width="400" alt="RONIN: a Samurai Game Opening"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>His Candied Hawthorn: A Walking Paper-Puppet Story</strong><br><sub><a href="https://x.com/Jamee_now">@Jamee_now</a> · Narrative films</sub><br><sub>0:31 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104782293558583635">▶ Play</a> · <a href="https://x.com/Jamee_now/status/2104782293558583635">Original post</a></td>
 <td width="50%" valign="top"><strong>RONIN: a Samurai Game Opening</strong><br><sub><a href="https://x.com/JuanByteLabs">@JuanByteLabs</a> · Narrative films</sub><br><sub>0:50 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108319013239427198">▶ Play</a> · <a href="https://x.com/JuanByteLabs/status/2108319013239427198">Original post</a></td>
 </tr>
 </tbody>
@@ -612,7 +591,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Criticism and Abuse: a Little Light’s Story</strong><br><sub><a href="https://x.com/RisingSunInt_">@RisingSunInt_</a> · Narrative films</sub><br><sub>0:35 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108498649269567492">▶ Play</a> · <a href="https://x.com/RisingSunInt_/status/2108498649269567492">Original post</a></td>
-<td width="50%" valign="top"><strong>A Moose Living inside a Code Editor</strong><br><sub><a href="https://x.com/p_trawka">@p_trawka</a> · Narrative films</sub><br><sub>0:10 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103073554581671954">▶ Play</a> · <a href="https://x.com/p_trawka/status/2103073554581671954">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -631,8 +609,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104207365008687553"><img src="../assets/covers/2104207365008687553.jpg" width="400" alt="A Mythic Action Game Trailer"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Blender, Remotion and generative-video short</strong><br><sub><a href="https://x.com/Tardigrade111">@Tardigrade111</a> · Narrative films</sub><br><sub>0:52 · Bookmarks 0</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104620857826160686">▶ Play</a> · <a href="https://x.com/Tardigrade111/status/2104620857826160686">Original post</a></td>
-<td width="50%" valign="top"><strong>A Mythic Action Game Trailer</strong><br><sub><a href="https://x.com/mayuresh_empire">@mayuresh_empire</a> · Narrative films</sub><br><sub>0:53 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104207365008687553">▶ Play</a> · <a href="https://x.com/mayuresh_empire/status/2104207365008687553">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -641,8 +617,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104719121783091362"><img src="../assets/covers/2104719121783091362.jpg" width="127" alt="A Line-Drawn Surreal Desert"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Fifty-Five Years as a Motion Resume</strong><br><sub><a href="https://x.com/niirajrshah">@niirajrshah</a> · Narrative films</sub><br><sub>0:34 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104551258657034330">▶ Play</a> · <a href="https://x.com/niirajrshah/status/2104551258657034330">Original post</a></td>
-<td width="50%" valign="top"><strong>A Line-Drawn Surreal Desert</strong><br><sub><a href="https://x.com/Lalulu_create">@Lalulu_create</a> · Narrative films</sub><br><sub>2:00 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104719121783091362">▶ Play</a> · <a href="https://x.com/Lalulu_create/status/2104719121783091362">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -662,7 +636,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>The Beam</strong><br><sub><a href="https://x.com/Govindaiii">@Govindaiii</a> · Narrative films</sub><br><sub>1:52 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110691314765639839">▶ Play</a> · <a href="https://x.com/Govindaiii/status/2110691314765639839">Original post</a></td>
-<td width="50%" valign="top"><strong>A Story of Faith Drawn by One Line</strong><br><sub><a href="https://x.com/paripune">@paripune</a> · Narrative films</sub><br><sub>0:41 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106458692669657175">▶ Play</a> · <a href="https://x.com/paripune/status/2106458692669657175">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -687,11 +660,9 @@
 </tbody>
 <tbody>
 <tr>
-<td width="50%" height="225" align="center" valign="middle"><a href="https://x.com/NoFollowers2023/status/2104792004978974928"><img src="../assets/covers/2104792004978974928.jpg" width="400" alt="Far from the Madding Crowd: A Space-Outpost Paper Film"></a></td>
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105361184543133877"><img src="../assets/covers/2105361184543133877.jpg" width="400" alt="Humans choose the direction in the AI era"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Far from the Madding Crowd: A Space-Outpost Paper Film</strong><br><sub><a href="https://x.com/NoFollowers2023">@NoFollowers2023</a> · Narrative films</sub><br><sub>5:27 · Bookmarks 0 · Details pending</sub><br><a href="https://x.com/NoFollowers2023/status/2104792004978974928">▶ Watch on X</a> · <a href="https://x.com/NoFollowers2023/status/2104792004978974928">Original post</a></td>
 <td width="50%" valign="top"><strong>Humans choose the direction in the AI era</strong><br><sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · Narrative films</sub><br><sub>1:24 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105361184543133877">▶ Play</a> · <a href="https://x.com/nakazakifam/status/2105361184543133877">Original post</a></td>
 </tr>
 </tbody>
@@ -751,7 +722,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102495020872044645"><img src="../assets/covers/2102495020872044645.jpg" width="400" alt="Claude and Codex in a Cartoon Bank Short"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Prometheus in a Silhouette Myth</strong><br><sub><a href="https://x.com/IliaReingold">@IliaReingold</a> · Narrative films</sub><br><sub>3:14 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103988928621486492">▶ Play</a> · <a href="https://x.com/IliaReingold/status/2103988928621486492">Original post</a></td>
 <td width="50%" valign="top"><strong>Claude and Codex in a Cartoon Bank Short</strong><br><sub><a href="https://x.com/hanifproduktif">@hanifproduktif</a> · Narrative films</sub><br><sub>0:27 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102495020872044645">▶ Play</a> · <a href="https://x.com/hanifproduktif/status/2102495020872044645">Original post</a></td>
 </tr>
 </tbody>
@@ -802,7 +772,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>I Will Never Be a Human: An Ink-Line Story</strong><br><sub><a href="https://x.com/shfred0">@shfred0</a> · Narrative films</sub><br><sub>2:00 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102879301876031808">▶ Play</a> · <a href="https://x.com/shfred0/status/2102879301876031808">Original post</a></td>
-<td width="50%" valign="top"><strong>A Morphing Glass-and-Gold Mosaic</strong><br><sub><a href="https://x.com/zeezomb">@zeezomb</a> · Narrative films</sub><br><sub>1:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102906701552726206">▶ Play</a> · <a href="https://x.com/zeezomb/status/2102906701552726206">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -812,7 +781,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A 3D Animated Film about Solo Builders</strong><br><sub><a href="https://x.com/andresmatte">@andresmatte</a> · Narrative films</sub><br><sub>1:00 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102914470762983889">▶ Play</a> · <a href="https://x.com/andresmatte/status/2102914470762983889">Original post</a></td>
-<td width="50%" valign="top"><strong>Bitcoin Faith Told through Numbers and Graphics</strong><br><sub><a href="https://x.com/oxpsats">@oxpsats</a> · Narrative films</sub><br><sub>0:49 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102927498858369282">▶ Play</a> · <a href="https://x.com/oxpsats/status/2102927498858369282">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -831,7 +799,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103054730054517244"><img src="../assets/covers/2103054730054517244.jpg" width="400" alt="A Christmas Story of Snow, Home and Gifts"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Red-Scarf Mouse Searches through the Fog</strong><br><sub><a href="https://x.com/superalesha">@superalesha</a> · Narrative films</sub><br><sub>6:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103052154931970412">▶ Play</a> · <a href="https://x.com/superalesha/status/2103052154931970412">Original post</a></td>
 <td width="50%" valign="top"><strong>A Christmas Story of Snow, Home and Gifts</strong><br><sub><a href="https://x.com/ICO_AIvideo">@ICO_AIvideo</a> · Narrative films</sub><br><sub>1:27 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103054730054517244">▶ Play</a> · <a href="https://x.com/ICO_AIvideo/status/2103054730054517244">Original post</a></td>
 </tr>
 </tbody>
@@ -841,7 +808,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103143902723096848"><img src="../assets/covers/2103143902723096848.jpg" width="298" alt="Travel Journal Writing and Page Turns"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Four Seasons Passing a Train Window</strong><br><sub><a href="https://x.com/itsolelehmann">@itsolelehmann</a> · Narrative films</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103124033365762215">▶ Play</a> · <a href="https://x.com/itsolelehmann/status/2103124033365762215">Original post</a></td>
 <td width="50%" valign="top"><strong>Travel Journal Writing and Page Turns</strong><br><sub><a href="https://x.com/arni0x9053">@arni0x9053</a> · Narrative films</sub><br><sub>1:34 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103143902723096848">▶ Play</a> · <a href="https://x.com/arni0x9053/status/2103143902723096848">Original post</a></td>
 </tr>
 </tbody>
@@ -871,7 +837,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103468826364948584"><img src="../assets/covers/2103468826364948584.jpg" width="400" alt="An Illustrated AI Fable"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Four-Minute Animated Lighthouse Story</strong><br><sub><a href="https://x.com/faroukzy">@faroukzy</a> · Narrative films</sub><br><sub>4:00 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103387771180138551">▶ Play</a> · <a href="https://x.com/faroukzy/status/2103387771180138551">Original post</a></td>
 <td width="50%" valign="top"><strong>An Illustrated AI Fable</strong><br><sub><a href="https://x.com/Tz_2022">@Tz_2022</a> · Narrative films</sub><br><sub>7:40 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103468826364948584">▶ Play</a> · <a href="https://x.com/Tz_2022/status/2103468826364948584">Original post</a></td>
 </tr>
 </tbody>
@@ -891,7 +856,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103868710561911209"><img src="../assets/covers/2103868710561911209.jpg" width="400" alt="LobeHub's Repository Story in Sparks and Stars"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Mechanical Hermit Crab Follows a Light</strong><br><sub><a href="https://x.com/liefmusk">@liefmusk</a> · Narrative films</sub><br><sub>0:50 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103793820815245507">▶ Play</a> · <a href="https://x.com/liefmusk/status/2103793820815245507">Original post</a></td>
 <td width="50%" valign="top"><strong>LobeHub's Repository Story in Sparks and Stars</strong><br><sub><a href="https://x.com/hylarucoder">@hylarucoder</a> · Narrative films</sub><br><sub>2:05 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103868710561911209">▶ Play</a> · <a href="https://x.com/hylarucoder/status/2103868710561911209">Original post</a></td>
 </tr>
 </tbody>
@@ -971,8 +935,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119892540950241283"><img src="../assets/covers/2119892540950241283.jpg" width="400" alt="Neurons and the Cosmos Through a Claude Block's Eyes"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Clawd the Little Wizard Releases a New Model</strong><br><sub><a href="https://x.com/other__reality">@other__reality</a> · Narrative films</sub><br><sub>0:26 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119885430627913784">▶ Play</a> · <a href="https://x.com/other__reality/status/2119885430627913784">Original post</a></td>
-<td width="50%" valign="top"><strong>Neurons and the Cosmos Through a Claude Block's Eyes</strong><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · Narrative films</sub><br><sub>0:32 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119892540950241283">▶ Play</a> · <a href="https://x.com/devteamdrew/status/2119892540950241283">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -981,7 +943,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2120008924204310895"><img src="../assets/covers/2120008924204310895.jpg" width="400" alt="Assembly: A Miniature Forest on a Desk"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Paper-Cut Sun Crosses a Seaside Town</strong><br><sub><a href="https://x.com/eluchocha">@eluchocha</a> · Narrative films</sub><br><sub>0:38 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119902302001635455">▶ Play</a> · <a href="https://x.com/eluchocha/status/2119902302001635455">Original post</a></td>
 <td width="50%" valign="top"><strong>Assembly: A Miniature Forest on a Desk</strong><br><sub><a href="https://x.com/j_h_h_3">@j_h_h_3</a> · Narrative films</sub><br><sub>1:00 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2120008924204310895">▶ Play</a> · <a href="https://x.com/j_h_h_3/status/2120008924204310895">Original post</a></td>
 </tr>
 </tbody>

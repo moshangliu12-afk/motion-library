@@ -11,8 +11,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104257855142474136"><img src="../assets/covers/2104257855142474136.jpg" width="388" alt="A Canvas Piano and Black Cat at Night"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Jazz Record Card with Tonearm, Beats and Spectrum</strong><br><sub><a href="https://x.com/tkz_aiart">@tkz_aiart</a> · Music &amp; lyrics</sub><br><sub>0:15 · Bookmarks 58 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107799962037911786">▶ Play</a> · <a href="https://x.com/tkz_aiart/status/2107799962037911786">Original post</a></td>
-<td width="50%" valign="top"><strong>A Canvas Piano and Black Cat at Night</strong><br><sub><a href="https://x.com/0xCodez">@0xCodez</a> · Music &amp; lyrics</sub><br><sub>1:25 · Bookmarks 35 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104257855142474136">▶ Play</a> · <a href="https://x.com/0xCodez/status/2104257855142474136">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -21,7 +19,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102852546620744010"><img src="../assets/covers/2102852546620744010.jpg" width="400" alt="A Graphic Song about the Jev Model"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Turn It Up Now: A Kinetic Lyric Video</strong><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · Music &amp; lyrics</sub><br><sub>1:50 · Bookmarks 34 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109087249572749553">▶ Play</a> · <a href="https://x.com/kloss_xyz/status/2109087249572749553">Original post</a></td>
 <td width="50%" valign="top"><strong>A Graphic Song about the Jev Model</strong><br><sub><a href="https://x.com/goodside">@goodside</a> · Music &amp; lyrics</sub><br><sub>2:20 · Bookmarks 29 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102852546620744010">▶ Play</a> · <a href="https://x.com/goodside/status/2102852546620744010">Original post</a></td>
 </tr>
 </tbody>
@@ -31,7 +28,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107093105992417482"><img src="../assets/covers/2107093105992417482.jpg" width="400" alt="Dynamic visuals for a Suno song"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Twenty-Second Music Video</strong><br><sub><a href="https://x.com/anjmaxx">@anjmaxx</a> · Music &amp; lyrics</sub><br><sub>0:20 · Bookmarks 7 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103173729656459455">▶ Play</a> · <a href="https://x.com/anjmaxx/status/2103173729656459455">Original post</a></td>
 <td width="50%" valign="top"><strong>Dynamic visuals for a Suno song</strong><br><sub><a href="https://x.com/hungryturbo">@hungryturbo</a> · Music &amp; lyrics</sub><br><sub>2:37 · Bookmarks 6 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107093105992417482">▶ Play</a> · <a href="https://x.com/hungryturbo/status/2107093105992417482">Original post</a></td>
 </tr>
 </tbody>
@@ -41,8 +37,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103741636635496583"><img src="../assets/covers/2103741636635496583.jpg" width="127" alt="An animated lyric video"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Neon Fractal VJ Experiment</strong><br><sub><a href="https://x.com/yama_kiyo">@yama_kiyo</a> · Music &amp; lyrics</sub><br><sub>0:30 · Bookmarks 3 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103740786177134910">▶ Play</a> · <a href="https://x.com/yama_kiyo/status/2103740786177134910">Original post</a></td>
-<td width="50%" valign="top"><strong>An animated lyric video</strong><br><sub><a href="https://x.com/kurahu_capten">@kurahu_capten</a> · Music &amp; lyrics</sub><br><sub>0:48 · Bookmarks 2</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103741636635496583">▶ Play</a> · <a href="https://x.com/kurahu_capten/status/2103741636635496583">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -52,7 +46,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>AI Takes Over: a song-visual experiment</strong><br><sub><a href="https://x.com/Dheepanratnam">@Dheepanratnam</a> · Music &amp; lyrics</sub><br><sub>1:00 · Bookmarks 2 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107455787823952091">▶ Play</a> · <a href="https://x.com/Dheepanratnam/status/2107455787823952091">Original post</a></td>
-<td width="50%" valign="top"><strong>Collision-Driven Musical Machine</strong><br><sub><a href="https://x.com/KamStudioLabs">@KamStudioLabs</a> · Music &amp; lyrics</sub><br><sub>0:47 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2102899866762440893">▶ Play</a> · <a href="https://x.com/KamStudioLabs/status/2102899866762440893">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -61,7 +54,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104254444603076730"><img src="../assets/covers/2104254444603076730.jpg" width="400" alt="Code drawn music video"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Hand-Drawn Lyric Film for Founders</strong><br><sub><a href="https://x.com/YanivM79">@YanivM79</a> · Music &amp; lyrics</sub><br><sub>3:50 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106720729265795579">▶ Play</a> · <a href="https://x.com/YanivM79/status/2106720729265795579">Original post</a></td>
 <td width="50%" valign="top"><strong>Code drawn music video</strong><br><sub><a href="https://x.com/linus5x">@linus5x</a> · Music &amp; lyrics</sub><br><sub>1:45 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104254444603076730">▶ Play</a> · <a href="https://x.com/linus5x/status/2104254444603076730">Original post</a></td>
 </tr>
 </tbody>
@@ -72,7 +64,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>One Prompt: A p5.js Music Video</strong><br><sub><a href="https://x.com/ppop123">@ppop123</a> · Music &amp; lyrics</sub><br><sub>2:10 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105230653457650116">▶ Play</a> · <a href="https://x.com/ppop123/status/2105230653457650116">Original post</a></td>
-<td width="50%" valign="top"><strong>Paper Characters in a Music Animation about Mean Comments</strong><br><sub><a href="https://x.com/thewevr">@thewevr</a> · Music &amp; lyrics</sub><br><sub>3:20 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106772719614234885">▶ Play</a> · <a href="https://x.com/thewevr/status/2106772719614234885">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -91,8 +82,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103722556918464968"><img src="../assets/covers/2103722556918464968.jpg" width="400" alt="Japanese-Style Glitch Character MV"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Japanese Kinetic Type in a Vertical MV</strong><br><sub><a href="https://x.com/itnavi2022">@itnavi2022</a> · Music &amp; lyrics</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103416250743574988">▶ Play</a> · <a href="https://x.com/itnavi2022/status/2103416250743574988">Original post</a></td>
-<td width="50%" valign="top"><strong>Japanese-Style Glitch Character MV</strong><br><sub><a href="https://x.com/pound75423">@pound75423</a> · Music &amp; lyrics</sub><br><sub>1:04 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103722556918464968">▶ Play</a> · <a href="https://x.com/pound75423/status/2103722556918464968">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -102,7 +91,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>8-Bit RPG Music and Graphic Beats</strong><br><sub><a href="https://x.com/gigabit_million">@gigabit_million</a> · Music &amp; lyrics</sub><br><sub>1:00 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104048491295318358">▶ Play</a> · <a href="https://x.com/gigabit_million/status/2104048491295318358">Original post</a></td>
-<td width="50%" valign="top"><strong>Perler-Bead Character Lyric Video</strong><br><sub><a href="https://x.com/hahazwei">@hahazwei</a> · Music &amp; lyrics</sub><br><sub>1:05 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104809910152425483">▶ Play</a> · <a href="https://x.com/hahazwei/status/2104809910152425483">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -151,7 +139,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103108967194833310"><img src="../assets/covers/2103108967194833310.jpg" width="127" alt="Music Video on Monetary History"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Spectrogram Becomes a Magma Canyon and an Eye</strong><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · Music &amp; lyrics</sub><br><sub>0:21 · Bookmarks 658 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107696042053431360">▶ Play</a> · <a href="https://x.com/kloss_xyz/status/2107696042053431360">Original post</a></td>
 <td width="50%" valign="top"><strong>Music Video on Monetary History</strong><br><sub><a href="https://x.com/bradmillscan">@bradmillscan</a> · Music &amp; lyrics</sub><br><sub>3:23 · Bookmarks 358 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103108967194833310">▶ Play</a> · <a href="https://x.com/bradmillscan/status/2103108967194833310">Original post</a></td>
 </tr>
 </tbody>
@@ -191,7 +178,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110989121682559063"><img src="../assets/covers/2110989121682559063.jpg" width="400" alt="An AI-Agent Song Told with Cartoon Characters"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Cartoon Song about Linear Algebra and Neural Networks</strong><br><sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · Music &amp; lyrics</sub><br><sub>4:22 · Bookmarks 169 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103697580421181894">▶ Play</a> · <a href="https://x.com/doubleunplussed/status/2103697580421181894">Original post</a></td>
 <td width="50%" valign="top"><strong>An AI-Agent Song Told with Cartoon Characters</strong><br><sub><a href="https://x.com/AIMevzulari">@AIMevzulari</a> · Music &amp; lyrics</sub><br><sub>2:43 · Bookmarks 156 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2110989121682559063">▶ Play</a> · <a href="https://x.com/AIMevzulari/status/2110989121682559063">Original post</a></td>
 </tr>
 </tbody>
@@ -392,7 +378,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>A P(doom) music video made with GenMotion</strong><br><sub><a href="https://x.com/haxzie_">@haxzie_</a> · Music &amp; lyrics</sub><br><sub>2:37 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105282502726484258">▶ Play</a> · <a href="https://x.com/haxzie_/status/2105282502726484258">Original post</a></td>
-<td width="50%" valign="top"><strong>A pigeon music opening with word-level lyrics</strong><br><sub><a href="https://x.com/aijipusi75693">@aijipusi75693</a> · Music &amp; lyrics</sub><br><sub>0:40 · Bookmarks 1</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106201281199284735">▶ Play</a> · <a href="https://x.com/aijipusi75693/status/2106201281199284735">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -401,7 +386,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105926129567879524"><img src="../assets/covers/2105926129567879524.jpg" width="400" alt="EUDoom: a European P(doom) music animation"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Mechanical Eye That Reacts to Music</strong><br><sub><a href="https://x.com/Acoramaa">@Acoramaa</a> · Music &amp; lyrics</sub><br><sub>0:28 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104145227573248467">▶ Play</a> · <a href="https://x.com/Acoramaa/status/2104145227573248467">Original post</a></td>
 <td width="50%" valign="top"><strong>EUDoom: a European P(doom) music animation</strong><br><sub><a href="https://x.com/JSalmisaari">@JSalmisaari</a> · Music &amp; lyrics</sub><br><sub>2:37 · Bookmarks 1 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2105926129567879524">▶ Play</a> · <a href="https://x.com/JSalmisaari/status/2105926129567879524">Original post</a></td>
 </tr>
 </tbody>
@@ -451,7 +435,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106883204762185728"><img src="../assets/covers/2106883204762185728.jpg" width="400" alt="Word Is Bond: The Merchant of Venice"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Strings, Flutes and Bubbles: Coded Sound</strong><br><sub><a href="https://x.com/Rakhsh_Tech">@Rakhsh_Tech</a> · Music &amp; lyrics</sub><br><sub>0:26 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2104144532644544921">▶ Play</a> · <a href="https://x.com/Rakhsh_Tech/status/2104144532644544921">Original post</a></td>
 <td width="50%" valign="top"><strong>Word Is Bond: The Merchant of Venice</strong><br><sub><a href="https://x.com/DFakkeldy">@DFakkeldy</a> · Music &amp; lyrics</sub><br><sub>6:30 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106883204762185728">▶ Play</a> · <a href="https://x.com/DFakkeldy/status/2106883204762185728">Original post</a></td>
 </tr>
 </tbody>
@@ -492,7 +475,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>An animated-band music clip</strong><br><sub><a href="https://x.com/Kyle_Coghlan">@Kyle_Coghlan</a> · Music &amp; lyrics</sub><br><sub>0:22 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2106877108693913741">▶ Play</a> · <a href="https://x.com/Kyle_Coghlan/status/2106877108693913741">Original post</a></td>
-<td width="50%" valign="top"><strong>A Copper Thread Connects a Song about AI Agents</strong><br><sub><a href="https://x.com/IvySparkleAI">@IvySparkleAI</a> · Music &amp; lyrics</sub><br><sub>2:31 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107065771658543294">▶ Play</a> · <a href="https://x.com/IvySparkleAI/status/2107065771658543294">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -512,7 +494,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>An Iterative Lyric-motion Experiment</strong><br><sub><a href="https://x.com/NEMUNFT">@NEMUNFT</a> · Music &amp; lyrics</sub><br><sub>0:35 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2108505253738058209">▶ Play</a> · <a href="https://x.com/NEMUNFT/status/2108505253738058209">Original post</a></td>
-<td width="50%" valign="top"><strong>An Orbital Lounge beneath a Moving Sky</strong><br><sub><a href="https://x.com/_drishtantk">@_drishtantk</a> · Music &amp; lyrics</sub><br><sub>10:00 · Bookmarks 0 · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103448068423356656">▶ Play</a> · <a href="https://x.com/_drishtantk/status/2103448068423356656">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -602,7 +583,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Japanese Lyric Motion for Refrain</strong><br><sub><a href="https://x.com/owata_aiart">@owata_aiart</a> · Music &amp; lyrics</sub><br><sub>3:53 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103363872212258860">▶ Play</a> · <a href="https://x.com/owata_aiart/status/2103363872212258860">Original post</a></td>
-<td width="50%" valign="top"><strong>A Lyric Reel from Quiet to the Drop</strong><br><sub><a href="https://x.com/Kisalay_">@Kisalay_</a> · Music &amp; lyrics</sub><br><sub>0:15 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103479649728921896">▶ Play</a> · <a href="https://x.com/Kisalay_/status/2103479649728921896">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
@@ -611,7 +591,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103535326325055843"><img src="../assets/covers/2103535326325055843.jpg" width="251" alt="Violin and Seasonal Tree Animation"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Beat-Synced MV of Lyrics, Paper and Light Rings</strong><br><sub><a href="https://x.com/samaote">@samaote</a> · Music &amp; lyrics</sub><br><sub>0:30 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103510974796124569">▶ Play</a> · <a href="https://x.com/samaote/status/2103510974796124569">Original post</a></td>
 <td width="50%" valign="top"><strong>Violin and Seasonal Tree Animation</strong><br><sub><a href="https://x.com/Hesamation">@Hesamation</a> · Music &amp; lyrics</sub><br><sub>1:02 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2103535326325055843">▶ Play</a> · <a href="https://x.com/Hesamation/status/2103535326325055843">Original post</a></td>
 </tr>
 </tbody>
@@ -651,7 +630,6 @@
 <td width="50%" height="225" align="center" valign="middle"><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109282512824565884"><img src="../assets/covers/2109282512824565884.jpg" width="126" alt="Jelly in Motion: A Cat-Jelly Music Video"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>A Vertical Lyric MV in Engraved 3D Lines</strong><br><sub><a href="https://x.com/okazaky">@okazaky</a> · Music &amp; lyrics</sub><br><sub>0:51 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2107826563786084783">▶ Play</a> · <a href="https://x.com/okazaky/status/2107826563786084783">Original post</a></td>
 <td width="50%" valign="top"><strong>Jelly in Motion: A Cat-Jelly Music Video</strong><br><sub><a href="https://x.com/karou2rikon">@karou2rikon</a> · Music &amp; lyrics</sub><br><sub>1:20 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2109282512824565884">▶ Play</a> · <a href="https://x.com/karou2rikon/status/2109282512824565884">Original post</a></td>
 </tr>
 </tbody>
@@ -672,7 +650,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>One Note Travels Through a Bass</strong><br><sub><a href="https://x.com/akiyoshisan">@akiyoshisan</a> · Music &amp; lyrics</sub><br><sub>0:33 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2117077271823691935">▶ Play</a> · <a href="https://x.com/akiyoshisan/status/2117077271823691935">Original post</a></td>
-<td width="50%" valign="top"><strong>A Pocket Synthesizer: Keys and Knobs in Close-Up</strong><br><sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · Music &amp; lyrics</sub><br><sub>0:10 · Bookmarks — · Details pending</sub><br><a href="https://guanmo-ai.github.io/awesome-ai-motion/?lang=en#case-2119903338078564844">▶ Play</a> · <a href="https://x.com/AmirMushich/status/2119903338078564844">Original post</a></td>
 </tr>
 </tbody>
 <tbody>
