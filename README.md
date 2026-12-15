@@ -45,6 +45,9 @@
 | `05-prompt-libraries/oneshotted-index` | Oneshotted 405 个动效索引（青柠 149 / 猫学长 213 / 通用 43） | 提示词库 | oneshotted 条款：只存索引 | 只能参考 |
 | `05-prompt-libraries/gpt-code-video-skills` | 拆片反推提示词脚本 + 662 个代码做视频技能链接清单 | 提示词参考 | MIT | 只能参考 |
 | `06-sound/sound` | 音效技能：选音、混音 | 音效 | 未找到 licence，复用前确认 | 只能参考 |
+| `02-effects/cursor-remotion` | 光标三件套 Remotion 版：录屏自动放大跟随点击、AI 光标带名字标签逐字打步骤、I 形光标选中文字加粗（已试跑） | 单个动效 | Apache-2.0（HyperFrames，见 NOTICE） | 能直接用 |
+| `02-effects/hyperframes` | HyperFrames 462 个动效索引（转场 78、UI 模拟 62、字幕 29、镜头 21、光标 18 等 16 类），只收索引 | 单个动效 | Apache-2.0 | 只能参考 |
+| `06-sound/wyzowl-sfx-kit` | SFX Kit 69 条音效（whoosh、叮、点击、撞击、弹出、打字、翻纸等），带响度和人声下增益 | 音效 | CC0-1.0 | 能直接用 |
 
 ## 规则
 - 新动效链接按类别放进对应文件夹，并更新 catalog.json。

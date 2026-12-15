@@ -1,0 +1,6 @@
+source: https://github.com/wyzowl/sfx-kit
+commit: 92780e7ab0cdfb557497a988089c47f46e8c7412
+via: PopostAI/popost assets/video/sfx/catalogue.json
+added: 2026-12-15
+licence: CC0-1.0
+removed_large_media: all audio (download from catalogue addresses)

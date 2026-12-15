@@ -1,0 +1,6 @@
+source: https://github.com/heygen-com/hyperframes
+commit: a8332860c396e9224d42b7ea2a9cc8f42918c961
+via: https://github.com/PopostAI/popost (skills/popost/references/video-effects.md)
+added: 2026-12-15
+licence: Apache-2.0
+content: index only, no code copied

@@ -1,0 +1,4 @@
+source: https://github.com/heygen-com/hyperframes (registry/components)
+commit: a8332860c396e9224d42b7ea2a9cc8f42918c961
+added: 2026-12-15
+licence: Apache-2.0 (NOTICE)

@@ -17,3 +17,5 @@
 - 02-effects/vibe-motion-skills: colorize、fisheye-motion → 用 02-effects/colorize、02-effects/fisheye-motion
 
 以后入库：先按 status ID 查 catalog 里各库，已有就不再收。
+
+- 2026-12-15 hyperframes（索引）与 opus-motion-library 重叠：标注圈画（cursor-annotate ≈ scribble-circle-highlight）、点击波纹（≈ click-ripple-markers）、放大镜。重叠项用 opus 的 Remotion 版，hyperframes 只取 opus 没有的（录屏放大跟随、AI 光标、选字）。
