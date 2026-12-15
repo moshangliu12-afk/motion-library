@@ -598,5 +598,40 @@
     "source": "https://github.com/zhenbai123/GPT-code-video-skills",
     "可用性": "只能参考",
     "可用性说明": "662 个只是链接清单；拆片脚本可直接跑"
+  },
+  {
+    "path": "03-editing-recipes/remotion-official-skills",
+    "summary": "Remotion 官方 12 个技能（v4.0.506）：建项目、时序/转场/配音/音效/静音检测写法、字幕转写与动画、读音视频时长、导出（含透明视频）、地图动画等",
+    "用途": "写法手册",
+    "技术": "Remotion",
+    "licence": "未声明（仅参考）",
+    "tags": [
+      "remotion",
+      "字幕",
+      "配音对时",
+      "渲染",
+      "官方"
+    ],
+    "适合管线": "青柠/安静漫画/水彩天蓝（所有 Remotion 管线）",
+    "source": "https://github.com/openai/plugins/tree/main/plugins/remotion",
+    "可用性": "只能参考",
+    "可用性说明": "官方写法说明，不是动效素材；仓库没写 licence"
+  },
+  {
+    "path": "03-editing-recipes/lottie-motion-design-skill",
+    "summary": "LottieFiles 动效导演原则：节奏与缓动表、迪士尼原则、情绪映射、多元素编排、入场退场模式、质量清单，不限工具",
+    "用途": "写法手册",
+    "技术": "通用（CSS/GSAP/Lottie/Remotion）",
+    "licence": "MIT",
+    "tags": [
+      "缓动",
+      "节奏",
+      "编排",
+      "原则"
+    ],
+    "适合管线": "所有管线",
+    "source": "https://github.com/LottieFiles/motion-design-skill",
+    "可用性": "能直接用",
+    "可用性说明": "纯原则文档，MIT，可直接给 AI 当规范"
   }
 ]

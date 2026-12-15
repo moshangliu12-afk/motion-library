@@ -1,0 +1,3 @@
+来源：https://github.com/LottieFiles/motion-design-skill @ d77a9fc（2026-12-15 收录）
+授权：MIT
+内容：动效导演原则——节奏与缓动表、迪士尼原则、情绪映射、编排、入场退场等模式、质量清单；不限工具。

@@ -34,6 +34,8 @@
 | `02-effects/fisheye-motion` | 鱼眼镜头动效 | 单个动效 | 未找到 licence，复用前确认 | 只能参考 |
 | `02-effects/banana3-25d-parallax` | 一张平面图拆层做 60fps 2.5D 视差镜头（拆层要 Nano Banana 3） | 单个动效 | MIT | 只能参考 |
 | `03-editing-recipes/naomi-cookbook` | 剪辑配方合集 | 剪辑配方 | 有版权声明，仅参考 | 只能参考 |
+| `03-editing-recipes/remotion-official-skills` | Remotion 官方 12 个技能：字幕、配音对时、静音检测、转场、导出等写法 | 写法手册 | 未声明（仅参考） | 只能参考 |
+| `03-editing-recipes/lottie-motion-design-skill` | LottieFiles 动效导演原则：节奏、缓动表、编排、质量清单 | 写法手册 | MIT | 能直接用 |
 | `04-styles/mg-styles-15` | 15 种 MG 动画风格及示例 | 风格 | MIT | 能直接用 |
 | `05-prompt-libraries/awesome-ai-motion` | 去重后 1,634 个 AI 动效作品，13 条带提示词 | 提示词库 | 脚本 MIT；提示词归作者 | 只能参考 |
 | `05-prompt-libraries/awesome-opus5-5-videos` | 82 条 Opus 视频提示词（一句话级已删） | 提示词库 | MIT | 只能参考 |
