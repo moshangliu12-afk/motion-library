@@ -26,6 +26,7 @@
 | `02-effects/lottiefiles-index` | LottieFiles 免费动画入口，仅索引（许可禁止汇编） | 单个动效 | Lottie Simple License | 只能参考 |
 | `02-effects/animista-keyframes` | Animista 670 个 CSS 关键帧（入场、出场、文字、强调、背景） | 单个动效 | FreeBSD | 能直接用 |
 | `02-effects/opus-motion-library` | 616 个参数化 Remotion 动效、97 转场、148 风格（自带 catalog.json） | 单个动效 | MIT | 能直接用 |
+| `02-effects/xiaxia-motion-library` | 夏夏 28 期 256 组 UI/交互动效（开关、进度条、音量等），每组带中文提示词 | 单个动效 | MIT | 能直接用 |
 | `02-effects/orencut` | OrenCut 51 种剪辑动效（catalog.json 自带） | 单个动效 | MIT | 能直接用 |
 | `02-effects/vibe-motion-skills` | vibe-motion 技能集：打字机、迪士尼动画原则、3D 克拉德尼等 | 单个动效 | 未找到 licence，复用前确认 | 只能参考 |
 | `02-effects/colorize` | 上色/调色效果 | 单个动效 | 未找到 licence，复用前确认 | 只能参考 |

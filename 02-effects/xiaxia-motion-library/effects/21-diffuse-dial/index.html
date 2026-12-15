@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>阻尼刻度 · 弥散光 UI</title><link rel="stylesheet" href="style.css"></head>
+<body><main><h1>阻尼刻度</h1>
+<div class="stage"><canvas id="stage" width="1152" height="584" role="img" aria-label="阻尼刻度的定稿演示"></canvas><canvas id="glow" width="1152" height="584" aria-hidden="true"></canvas><canvas id="live" width="1152" height="584" tabindex="0" aria-label="阻尼刻度可操作画布" hidden></canvas></div>
+<fieldset id="panel" disabled aria-label="预览与操作"><button id="mode" type="button" aria-pressed="false">自己操作</button>
+<div id="timeline"><button id="play" type="button">播放</button><button id="restart" type="button">从头播放</button><input type="range" id="time" aria-label="演示时间"><output id="readout"></output></div>
+<div id="actions" hidden><label>增益<input id="value" type="range" min="-18" max="12" step=".1" value="-12"></label></div></fieldset><p id="status" role="status" aria-live="polite"></p>
+</main><script src="settings.js"></script><script src="vendor/three.js"></script><script src="effect.js"></script><script src="controls.js"></script><script src="viewer.js"></script></body></html>

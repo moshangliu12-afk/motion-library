@@ -1,0 +1,5 @@
+来源：https://github.com/xiaxia-motion/xiaxia-motion-library @ 9737c9e（2026-12-15 收录）
+作者：夏夏的AI灵感 · 授权：MIT（见 LICENSE）
+在线展馆：https://xiaxia-motion.github.io/xiaxia-motion-library/
+整理说明：原仓库 zips/ 里 256 个 ZIP 已解压到 effects/<id>/（每个含 index.html、effect.js、提示词.txt，部分有 interactive/ 和 sound.js），删去 zips/ 和 source/（source/*.js 与 effects/<id>/effect.js 相同；唯一不同的 24-pixel-duel-moonblade.js 和 NOTICES.md 留在 _variants/source/）。
+原 catalog.json 改名为 xiaxia-catalog.json；notes/ 里指向 ../zips/*.zip 的链接对应 effects/<同名>/。

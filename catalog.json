@@ -528,5 +528,23 @@
     "source": "https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb",
     "可用性": "只能参考",
     "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+  },
+  {
+    "path": "02-effects/xiaxia-motion-library",
+    "summary": "夏夏的AI灵感 28 期 256 组 UI/交互动效（开关、进度条、音量、像素对决等），每组 index.html + effect.js + 中文提示词，159 组可交互，自带 xiaxia-catalog.json",
+    "用途": "单个动效",
+    "技术": "HTML5 Canvas/React（部分原片为 Remotion）",
+    "licence": "MIT",
+    "tags": [
+      "中文",
+      "交互",
+      "UI动效",
+      "提示词",
+      "canvas"
+    ],
+    "适合管线": "青柠/自牧（UI、产品、科普镜头）",
+    "source": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "可用性": "能直接用",
+    "可用性说明": "256 组可离线运行的代码 + 提示词，MIT；Remotion 里需把逐帧时间改接 useCurrentFrame"
   }
 ]
