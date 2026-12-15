@@ -1,0 +1,3 @@
+来源：https://github.com/zhenbai123/GPT-code-video-skills @ ef323ef（2026-12-15 收录）
+授权：MIT（另见 NOTICE）
+说明：「662 个技能」是 resources/skills_catalog.json 里的外部链接清单，不含代码；真正可运行的是 scripts/reverse_video_probe.py（切镜、抽帧、故事板、VIDEO.md 拆片骨架），反推提示词由 AI 看帧完成。

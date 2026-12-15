@@ -546,5 +546,57 @@
     "source": "https://github.com/xiaxia-motion/xiaxia-motion-library",
     "可用性": "能直接用",
     "可用性说明": "256 组可离线运行的代码 + 提示词，MIT；Remotion 里需把逐帧时间改接 useCurrentFrame"
+  },
+  {
+    "path": "01-video-pipelines/explainer-video",
+    "summary": "132 套科普解说风格模板（仿 Vox、Kurzgesagt、Fern、3Blue1Brown 等 100+ 频道，另有 SaaS 3D 发布、CLI 演示、竖屏 Shorts），一句话出 1080p MP4（配音、字幕、音效），styles/INDEX.md 有中英对照目录",
+    "用途": "整片生成",
+    "技术": "Three.js/WebGL/Canvas",
+    "licence": "MIT",
+    "tags": [
+      "科普",
+      "解说",
+      "3D",
+      "风格模板",
+      "shorts"
+    ],
+    "适合管线": "自牧科普/讲解视频（非 Remotion，借风格或单独出片）",
+    "source": "https://github.com/doorlessai/explainer-video",
+    "可用性": "能直接用",
+    "可用性说明": "132 套代码模板齐全，MIT；不是 Remotion，进青柠要移植"
+  },
+  {
+    "path": "02-effects/banana3-25d-parallax",
+    "summary": "一张平面图拆 3–6 层，做成 60fps 2.5D 视差镜头，5 种运镜，带 SSIM 质检",
+    "用途": "单个动效",
+    "技术": "Python/OpenCV/FFmpeg + Nano Banana 3",
+    "licence": "MIT",
+    "tags": [
+      "2.5D",
+      "视差",
+      "静图动起来",
+      "AI拆层"
+    ],
+    "适合管线": "安静漫画/水彩天蓝（AI 插画动起来）",
+    "source": "https://github.com/maobao-ai/banana3-25d-parallax",
+    "可用性": "只能参考",
+    "可用性说明": "拆层依赖 Antigravity 的 Nano Banana 3，不是纯代码；视差渲染脚本可借"
+  },
+  {
+    "path": "05-prompt-libraries/gpt-code-video-skills",
+    "summary": "拆片反推：reverse_video_probe.py 切镜抽帧出故事板和 VIDEO.md，再让 AI 反推复刻提示词；附 662 个代码做视频开源技能的链接清单和 10 类手册",
+    "用途": "提示词参考",
+    "技术": "Python 脚本 + 手册",
+    "licence": "MIT",
+    "tags": [
+      "拆片",
+      "反推提示词",
+      "爆款复刻",
+      "索引"
+    ],
+    "适合管线": "自牧选题/拆爆款",
+    "source": "https://github.com/zhenbai123/GPT-code-video-skills",
+    "可用性": "只能参考",
+    "可用性说明": "662 个只是链接清单；拆片脚本可直接跑"
   }
 ]

@@ -1,0 +1,3 @@
+来源：https://github.com/maobao-ai/banana3-25d-parallax @ d9a728a（2026-12-15 收录）
+授权：MIT
+注意：拆图层依赖 Antigravity 内置 Nano Banana 3（image-generator），不是纯代码免费流程；视差渲染部分（OpenCV+FFmpeg，5 种运镜）可单独借用。

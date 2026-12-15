@@ -1,0 +1,3 @@
+来源：https://github.com/doorlessai/explainer-video @ 94d8889（2026-12-15 收录）
+授权：MIT
+整理：删去 docs/cards（70M 预览卡片）和 docs/trailer（宣传片 mp4），可在 https://doorlessai.github.io/explainer-video/ 在线看。

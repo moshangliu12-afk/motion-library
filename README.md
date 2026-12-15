@@ -13,6 +13,7 @@
 | `01-video-pipelines/remotion-starter` | Remotion 起步模板 + kit | 脚手架 | MIT | 能直接用 |
 | `01-video-pipelines/remotion-code-motion-explainer` | 代码讲解动画 | 讲解 | MIT | 能直接用 |
 | `01-video-pipelines/motion-tools-and-skills` | 多路线动效 skill 合集：Three.js+GSAP、HyperFrames、Remotion、Blender、ComfyUI，含发布片、新闻讲解等 | 整条管线 | MIT | 能直接用 |
+| `01-video-pipelines/explainer-video` | 132 套科普解说风格模板（Vox、Kurzgesagt、3Blue1Brown 等），一句话出片 | 整片生成 | MIT | 能直接用 |
 | `02-effects/pixelfx` | 244 个像素风特效（爆炸、天气、火焰、闪电、魔法），带 Claude Code skill | 单个动效 | MIT | 能直接用 |
 | `02-effects/claude-animation-base` | 手绘卡通吉祥物底座（p5.js + p5.brush），带表情、ANIMATION_GUIDE.md 时间与分镜指南 | 角色动画 | MIT | 能直接用 |
 | `03-editing-recipes/video-shotcraft` | 124 张 Remotion 宣传片镜头配方卡，带卡点和音效设计的 Claude Code skill | 剪辑配方 | 见 LICENSE | 能直接用 |
@@ -31,6 +32,7 @@
 | `02-effects/vibe-motion-skills` | vibe-motion 技能集：打字机、迪士尼动画原则、3D 克拉德尼等 | 单个动效 | 未找到 licence，复用前确认 | 只能参考 |
 | `02-effects/colorize` | 上色/调色效果 | 单个动效 | 未找到 licence，复用前确认 | 只能参考 |
 | `02-effects/fisheye-motion` | 鱼眼镜头动效 | 单个动效 | 未找到 licence，复用前确认 | 只能参考 |
+| `02-effects/banana3-25d-parallax` | 一张平面图拆层做 60fps 2.5D 视差镜头（拆层要 Nano Banana 3） | 单个动效 | MIT | 只能参考 |
 | `03-editing-recipes/naomi-cookbook` | 剪辑配方合集 | 剪辑配方 | 有版权声明，仅参考 | 只能参考 |
 | `04-styles/mg-styles-15` | 15 种 MG 动画风格及示例 | 风格 | MIT | 能直接用 |
 | `05-prompt-libraries/awesome-ai-motion` | 去重后 1,634 个 AI 动效作品，13 条带提示词 | 提示词库 | 脚本 MIT；提示词归作者 | 只能参考 |
@@ -39,6 +41,7 @@
 | `05-prompt-libraries/motionface-replicate-112` | MotionFace 112 条复刻 prompt 索引（已脱敏，仅标题+片段页） | 提示词库 | MotionFace 条款，仅私用 | 只能参考 |
 | `05-prompt-libraries/motiongit-956` | MotionGit 459 条社区作品完整提示词（一句话级已删）（全库主提示词库） | 提示词库 | 归原作者，仅私用 | 只能参考 |
 | `05-prompt-libraries/oneshotted-index` | Oneshotted 405 个动效索引（青柠 149 / 猫学长 213 / 通用 43） | 提示词库 | oneshotted 条款：只存索引 | 只能参考 |
+| `05-prompt-libraries/gpt-code-video-skills` | 拆片反推提示词脚本 + 662 个代码做视频技能链接清单 | 提示词参考 | MIT | 只能参考 |
 | `06-sound/sound` | 音效技能：选音、混音 | 音效 | 未找到 licence，复用前确认 | 只能参考 |
 
 ## 规则
