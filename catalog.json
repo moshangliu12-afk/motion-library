@@ -1,694 +1,714 @@
 [
-  {
-    "path": "01-video-pipelines/xiaopu-motion-generator",
-    "summary": "小普动效生成器：一句话生成 Remotion 动效视频，50 种模板",
-    "用途": "整片生成",
-    "技术": "Remotion",
-    "licence": "MIT",
-    "tags": [
-      "remotion",
-      "模板库",
-      "中文"
-    ],
-    "适合管线": "青柠/安静漫画",
-    "source": "https://github.com/xiaopu-ai/xiaopu-motion-generator",
-    "可用性": "能直接用",
-    "可用性说明": "Remotion 代码 + 音效齐全，MIT"
-  },
-  {
-    "path": "01-video-pipelines/video-talkcraft",
-    "summary": "口播视频加工：字幕、版式、动效",
-    "用途": "口播加工",
-    "技术": "Remotion/FFmpeg",
-    "licence": "见 LICENSE + THIRD_PARTY_NOTICES",
-    "tags": [
-      "口播",
-      "字幕"
-    ],
-    "适合管线": "eva/自牧",
-    "source": "https://github.com/Vincentwei1021/video-talkcraft",
-    "可用性": "能直接用",
-    "可用性说明": "Remotion 代码齐全，有 LICENSE"
-  },
-  {
-    "path": "01-video-pipelines/huanyu-skills",
-    "summary": "Huanyu 技能合集（含 PPT 设计、GitHub 改造等）",
-    "用途": "技能合集",
-    "技术": "Claude skills",
-    "licence": "未确认",
-    "tags": [
-      "skills",
-      "ppt"
-    ],
-    "适合管线": "通用",
-    "source": "https://github.com/Huanyu-Hibiki/Huanyu-Skills",
-    "可用性": "只能参考",
-    "可用性说明": "授权未确认"
-  },
-  {
-    "path": "01-video-pipelines/auto-motion",
-    "summary": "自动从素材生成动效",
-    "用途": "整片生成",
-    "技术": "Agent",
-    "licence": "未找到 licence，复用前确认",
-    "tags": [
-      "自动化"
-    ],
-    "适合管线": "通用",
-    "source": "https://github.com/vibe-motion/auto-motion",
-    "可用性": "只能参考",
-    "可用性说明": "授权未找到"
-  },
-  {
-    "path": "01-video-pipelines/remotion-starter",
-    "summary": "Remotion 起步模板 + kit",
-    "用途": "脚手架",
-    "技术": "Remotion",
-    "licence": "MIT",
-    "tags": [
-      "remotion",
-      "starter"
-    ],
-    "适合管线": "所有 Remotion 管线",
-    "source": "https://github.com/vibe-motion/remotion-starter",
-    "可用性": "能直接用",
-    "可用性说明": "Remotion 脚手架，MIT"
-  },
-  {
-    "path": "01-video-pipelines/remotion-code-motion-explainer",
-    "summary": "代码讲解动画",
-    "用途": "讲解",
-    "技术": "Remotion",
-    "licence": "MIT",
-    "tags": [
-      "代码",
-      "讲解"
-    ],
-    "适合管线": "青柠长教程",
-    "source": "https://github.com/vibe-motion/remotion-code-motion-explainer",
-    "可用性": "能直接用",
-    "可用性说明": "Remotion 代码，MIT"
-  },
-  {
-    "path": "02-effects/orencut",
-    "summary": "OrenCut 51 种剪辑动效（catalog.json 自带）",
-    "用途": "单个动效",
-    "技术": "Remotion",
-    "licence": "MIT",
-    "tags": [
-      "转场",
-      "文字",
-      "剪辑"
-    ],
-    "适合管线": "所有管线",
-    "source": "https://github.com/OrenFang/orencut",
-    "可用性": "能直接用",
-    "可用性说明": "51 个 Remotion 组件，MIT"
-  },
-  {
-    "path": "02-effects/vibe-motion-skills",
-    "summary": "vibe-motion 技能集：打字机、迪士尼动画原则、3D 克拉德尼等",
-    "用途": "单个动效",
-    "技术": "Claude skills",
-    "licence": "未找到 licence，复用前确认",
-    "tags": [
-      "打字机",
-      "动画原则",
-      "3d"
-    ],
-    "适合管线": "通用",
-    "source": "https://github.com/vibe-motion/skills",
-    "可用性": "只能参考",
-    "可用性说明": "授权未找到"
-  },
-  {
-    "path": "02-effects/colorize",
-    "summary": "上色/调色效果",
-    "用途": "单个动效",
-    "技术": "脚本",
-    "licence": "未找到 licence，复用前确认",
-    "tags": [
-      "调色"
-    ],
-    "适合管线": "通用",
-    "source": "https://github.com/vibe-motion/colorize",
-    "可用性": "只能参考",
-    "可用性说明": "授权未找到，几乎没代码"
-  },
-  {
-    "path": "02-effects/fisheye-motion",
-    "summary": "鱼眼镜头动效",
-    "用途": "单个动效",
-    "技术": "Web/Vite",
-    "licence": "未找到 licence，复用前确认",
-    "tags": [
-      "鱼眼",
-      "镜头"
-    ],
-    "适合管线": "通用",
-    "source": "https://github.com/vibe-motion/fisheye-motion",
-    "可用性": "只能参考",
-    "可用性说明": "授权未找到"
-  },
-  {
-    "path": "03-editing-recipes/naomi-cookbook",
-    "summary": "剪辑配方合集",
-    "用途": "剪辑配方",
-    "技术": "多种",
-    "licence": "有版权声明，仅参考",
-    "tags": [
-      "配方"
-    ],
-    "适合管线": "通用",
-    "source": "https://github.com/naomimetzger/cookbook",
-    "可用性": "只能参考",
-    "可用性说明": "有版权声明，仅参考"
-  },
-  {
-    "path": "04-styles/mg-styles-15",
-    "summary": "15 种 MG 动画风格及示例",
-    "用途": "风格",
-    "技术": "HTML/Remotion",
-    "licence": "MIT",
-    "tags": [
-      "mg",
-      "风格"
-    ],
-    "适合管线": "选风格时",
-    "source": "https://github.com/Vincentwei1021/mg-styles-15",
-    "可用性": "能直接用",
-    "可用性说明": "代码示例，MIT"
-  },
-  {
-    "path": "05-prompt-libraries/awesome-ai-motion",
-    "summary": "去重后 1,634 个 AI 动效作品，13 条带提示词",
-    "用途": "提示词库",
-    "技术": "—",
-    "licence": "脚本 MIT；提示词归作者",
-    "tags": [
-      "提示词",
-      "作品集"
-    ],
-    "适合管线": "找灵感",
-    "source": "https://github.com/guanmo-ai/awesome-ai-motion",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "05-prompt-libraries/awesome-opus5-5-videos",
-    "summary": "82 条 Opus 视频提示词（一句话级已删）",
-    "用途": "提示词库",
-    "技术": "—",
-    "licence": "MIT",
-    "tags": [
-      "提示词"
-    ],
-    "适合管线": "找灵感",
-    "source": "https://github.com/yihui-dev/awesome-opus5-5-videos",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "05-prompt-libraries/awesome-claude-motion-graphics",
-    "summary": "11 个 Claude 动态图形案例（一句话级已删）",
-    "用途": "提示词库",
-    "技术": "—",
-    "licence": "MIT",
-    "tags": [
-      "claude",
-      "mg"
-    ],
-    "适合管线": "找灵感",
-    "source": "https://github.com/ZeroLu/awesome-claude-motion-graphics",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "05-prompt-libraries/motionface-replicate-112",
-    "summary": "MotionFace 112 条复刻 prompt 索引（已脱敏，仅标题+片段页）",
-    "用途": "提示词库",
-    "技术": "Remotion",
-    "licence": "MotionFace 条款，仅私用",
-    "tags": [
-      "复刻",
-      "motionface"
-    ],
-    "适合管线": "复刻参考",
-    "source": "motionface.cc 复刻prompts (user-supplied txt, 112 items)",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "06-sound/sound",
-    "summary": "音效技能：选音、混音",
-    "用途": "音效",
-    "技术": "脚本",
-    "licence": "未找到 licence，复用前确认",
-    "tags": [
-      "音效",
-      "sfx"
-    ],
-    "适合管线": "所有管线",
-    "source": "https://github.com/vibe-motion/sound",
-    "可用性": "只能参考",
-    "可用性说明": "授权未找到"
-  },
-  {
-    "path": "05-prompt-libraries/oneshotted-index",
-    "summary": "Oneshotted 405 个动效索引，按青柠 / 猫学长 / 通用细节分组，130 条有可信 prompt（需到详情页看）",
-    "用途": "提示词库",
-    "技术": "多种（GSAP/Three.js/Canvas/Remotion）",
-    "licence": "oneshotted 条款：只存索引",
-    "tags": [
-      "oneshotted",
-      "索引",
-      "青柠",
-      "猫学长"
-    ],
-    "适合管线": "青柠/猫学长",
-    "source": "https://oneshotted.io/",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "05-prompt-libraries/motiongit-956",
-    "summary": "MotionGit 459 条社区作品完整提示词（一句话级已删），带作者与原帖（全库主提示词库）",
-    "用途": "提示词库",
-    "技术": "Three.js/Canvas/GSAP/Remotion 等",
-    "licence": "提示词归原作者，仅私用",
-    "tags": [
-      "motiongit",
-      "提示词",
-      "全文"
-    ],
-    "适合管线": "找灵感/复刻",
-    "source": "https://motiongit.com/templates?status=claim",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "02-effects/opus-motion-library",
-    "summary": "616 个参数化 Remotion 动效 + 97 转场 + 148 风格 + 33 配方，自带 catalog.json、CLI 和 MCP",
-    "用途": "单个动效",
-    "技术": "Remotion/React/Three.js",
-    "licence": "MIT",
-    "tags": [
-      "remotion",
-      "转场",
-      "标题",
-      "图表",
-      "字幕条",
-      "3d",
-      "mcp"
-    ],
-    "适合管线": "青柠/猫学长/所有 Remotion 管线",
-    "source": "https://github.com/GovinduSasanka/opus-motion-library",
-    "可用性": "能直接用",
-    "可用性说明": "616 个参数化 Remotion 组件，MIT"
-  },
-  {
-    "path": "01-video-pipelines/motion-tools-and-skills",
-    "summary": "多路线动效 skill 合集：Three.js+GSAP、HyperFrames、Remotion、Blender、ComfyUI，含发布片、新闻讲解等",
-    "用途": "整条管线",
-    "技术": "多种",
-    "licence": "MIT",
-    "tags": [
-      "skill",
-      "three.js",
-      "gsap",
-      "remotion",
-      "blender",
-      "comfyui"
-    ],
-    "适合管线": "参考，挑单个 skill 用",
-    "source": "https://github.com/VisualxIntelligence/motion-tools-and-skills",
-    "可用性": "能直接用",
-    "可用性说明": "代码齐全，MIT；挑单个 skill 用"
-  },
-  {
-    "path": "02-effects/pixelfx",
-    "summary": "244 个像素风特效（爆炸、天气、火焰、闪电、魔法），带 Claude Code skill",
-    "用途": "单个动效",
-    "技术": "Canvas/JS",
-    "licence": "MIT",
-    "tags": [
-      "像素",
-      "特效",
-      "skill"
-    ],
-    "适合管线": "游戏/像素题材",
-    "source": "https://github.com/patch-gg/pixelfx",
-    "可用性": "能直接用",
-    "可用性说明": "JS 特效代码，MIT"
-  },
-  {
-    "path": "02-effects/claude-animation-base",
-    "summary": "手绘卡通吉祥物底座（p5.js + p5.brush），带表情、ANIMATION_GUIDE.md 时间与分镜指南",
-    "用途": "角色动画",
-    "技术": "p5.js",
-    "licence": "MIT",
-    "tags": [
-      "角色",
-      "吉祥物",
-      "手绘",
-      "讲解"
-    ],
-    "适合管线": "安静漫画/讲解视频固定角色",
-    "source": "https://github.com/JohnHeibel/ClaudeAnimationBase",
-    "可用性": "能直接用",
-    "可用性说明": "p5.js 代码，MIT"
-  },
-  {
-    "path": "03-editing-recipes/video-shotcraft",
-    "summary": "124 张 Remotion 宣传片镜头配方卡，带卡点和音效设计的 Claude Code skill",
-    "用途": "剪辑配方",
-    "技术": "Remotion",
-    "licence": "见 LICENSE",
-    "tags": [
-      "宣传片",
-      "镜头配方",
-      "卡点",
-      "音效",
-      "skill"
-    ],
-    "适合管线": "产品宣传/发布片",
-    "source": "https://github.com/Vincentwei1021/video-shotcraft",
-    "可用性": "能直接用",
-    "可用性说明": "Remotion 镜头代码，有 LICENSE"
-  },
-  {
-    "path": "04-styles/lemo-opuscar",
-    "summary": "99 种成片风格（纸片、水墨、复古终端、等距等），每种有风格指南 + 代码示范片",
-    "用途": "风格",
-    "技术": "Remotion/代码渲染",
-    "licence": "NOASSERTION（自定义条款，商用前看 LICENSE）",
-    "tags": [
-      "风格指南",
-      "纸片",
-      "水墨",
-      "等距",
-      "终端"
-    ],
-    "适合管线": "所有管线选风格",
-    "source": "https://github.com/lemomo-ai/lemo-opuscar",
-    "可用性": "只能参考",
-    "可用性说明": "自定义授权条款未核，商用前看 LICENSE"
-  },
-  {
-    "path": "05-prompt-libraries/awesome-opus-5.5-video",
-    "summary": "Opus 5.5 视频作品索引，去重后 2,537 个作品，496 个链到外部提示词页",
-    "用途": "提示词库",
-    "技术": "—",
-    "licence": "未声明（仅参考）",
-    "tags": [
-      "提示词",
-      "作品集",
-      "双语"
-    ],
-    "适合管线": "找参考",
-    "source": "https://github.com/zhuyansen/awesome-opus-5.5-video",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "05-prompt-libraries/awesome-opus-5-5-motion-design",
-    "summary": "10 个动效视频带完整提示词（其余并入 motiongit-956）",
-    "用途": "提示词库",
-    "技术": "—",
-    "licence": "NOASSERTION（仅参考）",
-    "tags": [
-      "提示词",
-      "动效设计"
-    ],
-    "适合管线": "找参考",
-    "source": "https://github.com/motionvideohq/awesome-opus-5-5-motion-design",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "05-prompt-libraries/motion-prompt-zh",
-    "summary": "Motion Prompt 动效词典中文版，画廊 motion-prompt.2077tech.com",
-    "用途": "提示词库",
-    "技术": "—",
-    "licence": "MIT",
-    "tags": [
-      "词典",
-      "中文",
-      "动效术语"
-    ],
-    "适合管线": "写分镜/提示词时查词",
-    "source": "https://github.com/liunnn1994/motion-prompt",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "05-prompt-libraries/opus-video-prompts",
-    "summary": "中文导读 + 35 个案例，7 份独立提示词",
-    "用途": "提示词库",
-    "技术": "—",
-    "licence": "未声明（仅参考）",
-    "tags": [
-      "提示词",
-      "案例"
-    ],
-    "适合管线": "找参考",
-    "source": "https://github.com/joeseesun/opus-video-prompts",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "05-prompt-libraries/applied-ai-mograph-repos",
-    "summary": "Applied AI《10 GitHub Repos for AI Motion Graphics》摘录：10 个仓 + 每个的调用提示词",
-    "用途": "提示词库",
-    "技术": "—",
-    "licence": "摘录（注明出处）",
-    "tags": [
-      "盘点",
-      "three.js",
-      "blender",
-      "物理",
-      "后期",
-      "卡点"
-    ],
-    "适合管线": "选工具",
-    "source": "https://www.its-applied-ai.com/r/mograph-repos",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "02-effects/lottiefiles-index",
-    "summary": "LottieFiles 免费 Lottie 动画入口（仅索引）：图标微动效、对勾、加载、彩带、箭头等，按需单个下载",
-    "用途": "单个动效",
-    "技术": "Lottie/@remotion/lottie",
-    "licence": "Lottie Simple License（可商用，禁止汇编成素材库）",
-    "tags": [
-      "lottie",
-      "图标",
-      "微动效",
-      "加载",
-      "庆祝"
-    ],
-    "适合管线": "所有 Remotion 管线，点缀用",
-    "source": "https://lottiefiles.com/popular-free-animations",
-    "可用性": "只能参考",
-    "可用性说明": "只有入口索引，要单个去下载"
-  },
-  {
-    "path": "02-effects/animista-keyframes",
-    "summary": "Animista 670 个 CSS @keyframes：入场、出场、文字、强调、背景平移（scale、slide、flip、puff、jello、text-pop-up 等）",
-    "用途": "单个动效",
-    "技术": "CSS keyframes（Remotion 需改写为 interpolate）",
-    "licence": "FreeBSD",
-    "tags": [
-      "css",
-      "入场",
-      "出场",
-      "文字动画",
-      "强调",
-      "缓动"
-    ],
-    "适合管线": "网页/Daybreak 直接用；Remotion 管线参考改写",
-    "source": "https://animista.net/",
-    "可用性": "能直接用",
-    "可用性说明": "CSS 代码，FreeBSD（Remotion 里要改写成 interpolate）"
-  },
-  {
-    "path": "05-prompt-libraries/feishu-opus55-cases",
-    "summary": "飞书《Opus 5.5 动效大片案例》12 条中文提示词（一句话级已删）（产品片/科普/3D/MV/风格/基础动效）",
-    "用途": "提示词参考",
-    "技术": "HTML/代码动画",
-    "licence": "未声明（仅参考）",
-    "tags": [
-      "中文",
-      "提示词",
-      "opus-5.5",
-      "飞书"
-    ],
-    "适合管线": "青柠/安静漫画/水彩天蓝",
-    "source": "https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb",
-    "可用性": "只能参考",
-    "可用性说明": "只有提示词/索引，没有可运行的动效代码"
-  },
-  {
-    "path": "02-effects/xiaxia-motion-library",
-    "summary": "夏夏的AI灵感 28 期 256 组 UI/交互动效（开关、进度条、音量、像素对决等），每组 index.html + effect.js + 中文提示词，159 组可交互，自带 xiaxia-catalog.json",
-    "用途": "单个动效",
-    "技术": "HTML5 Canvas/React（部分原片为 Remotion）",
-    "licence": "MIT",
-    "tags": [
-      "中文",
-      "交互",
-      "UI动效",
-      "提示词",
-      "canvas"
-    ],
-    "适合管线": "青柠/自牧（UI、产品、科普镜头）",
-    "source": "https://github.com/xiaxia-motion/xiaxia-motion-library",
-    "可用性": "能直接用",
-    "可用性说明": "256 组可离线运行的代码 + 提示词，MIT；Remotion 里需把逐帧时间改接 useCurrentFrame"
-  },
-  {
-    "path": "01-video-pipelines/explainer-video",
-    "summary": "132 套科普解说风格模板（仿 Vox、Kurzgesagt、Fern、3Blue1Brown 等 100+ 频道，另有 SaaS 3D 发布、CLI 演示、竖屏 Shorts），一句话出 1080p MP4（配音、字幕、音效），styles/INDEX.md 有中英对照目录",
-    "用途": "整片生成",
-    "技术": "Three.js/WebGL/Canvas",
-    "licence": "MIT",
-    "tags": [
-      "科普",
-      "解说",
-      "3D",
-      "风格模板",
-      "shorts"
-    ],
-    "适合管线": "自牧科普/讲解视频（非 Remotion，借风格或单独出片）",
-    "source": "https://github.com/doorlessai/explainer-video",
-    "可用性": "能直接用",
-    "可用性说明": "132 套代码模板齐全，MIT；不是 Remotion，进青柠要移植"
-  },
-  {
-    "path": "02-effects/banana3-25d-parallax",
-    "summary": "一张平面图拆 3–6 层，做成 60fps 2.5D 视差镜头，5 种运镜，带 SSIM 质检",
-    "用途": "单个动效",
-    "技术": "Python/OpenCV/FFmpeg + Nano Banana 3",
-    "licence": "MIT",
-    "tags": [
-      "2.5D",
-      "视差",
-      "静图动起来",
-      "AI拆层"
-    ],
-    "适合管线": "安静漫画/水彩天蓝（AI 插画动起来）",
-    "source": "https://github.com/maobao-ai/banana3-25d-parallax",
-    "可用性": "只能参考",
-    "可用性说明": "拆层依赖 Antigravity 的 Nano Banana 3，不是纯代码；视差渲染脚本可借"
-  },
-  {
-    "path": "05-prompt-libraries/gpt-code-video-skills",
-    "summary": "拆片反推：reverse_video_probe.py 切镜抽帧出故事板和 VIDEO.md，再让 AI 反推复刻提示词；附 662 个代码做视频开源技能的链接清单和 10 类手册",
-    "用途": "提示词参考",
-    "技术": "Python 脚本 + 手册",
-    "licence": "MIT",
-    "tags": [
-      "拆片",
-      "反推提示词",
-      "爆款复刻",
-      "索引"
-    ],
-    "适合管线": "自牧选题/拆爆款",
-    "source": "https://github.com/zhenbai123/GPT-code-video-skills",
-    "可用性": "只能参考",
-    "可用性说明": "662 个只是链接清单；拆片脚本可直接跑"
-  },
-  {
-    "path": "03-editing-recipes/remotion-official-skills",
-    "summary": "Remotion 官方 12 个技能（v4.0.506）：建项目、时序/转场/配音/音效/静音检测写法、字幕转写与动画、读音视频时长、导出（含透明视频）、地图动画等",
-    "用途": "写法手册",
-    "技术": "Remotion",
-    "licence": "未声明（仅参考）",
-    "tags": [
-      "remotion",
-      "字幕",
-      "配音对时",
-      "渲染",
-      "官方"
-    ],
-    "适合管线": "青柠/安静漫画/水彩天蓝（所有 Remotion 管线）",
-    "source": "https://github.com/openai/plugins/tree/main/plugins/remotion",
-    "可用性": "只能参考",
-    "可用性说明": "官方写法说明，不是动效素材；仓库没写 licence"
-  },
-  {
-    "path": "03-editing-recipes/lottie-motion-design-skill",
-    "summary": "LottieFiles 动效导演原则：节奏与缓动表、迪士尼原则、情绪映射、多元素编排、入场退场模式、质量清单，不限工具",
-    "用途": "写法手册",
-    "技术": "通用（CSS/GSAP/Lottie/Remotion）",
-    "licence": "MIT",
-    "tags": [
-      "缓动",
-      "节奏",
-      "编排",
-      "原则"
-    ],
-    "适合管线": "所有管线",
-    "source": "https://github.com/LottieFiles/motion-design-skill",
-    "可用性": "能直接用",
-    "可用性说明": "纯原则文档，MIT，可直接给 AI 当规范"
-  },
-  {
-    "path": "02-effects/cursor-remotion",
-    "summary": "光标三件套 Remotion 版：录屏自动放大跟随点击、AI 光标带名字标签逐字打步骤、I 形光标选中文字加粗（已试跑）",
-    "用途": "单个动效",
-    "技术": "Remotion",
-    "licence": "Apache-2.0（HyperFrames，见 NOTICE）",
-    "tags": [
-      "光标",
-      "录屏",
-      "放大",
-      "点击",
-      "AI操作",
-      "选中文字"
-    ],
-    "适合管线": "青柠/自牧",
-    "source": "https://github.com/heygen-com/hyperframes",
-    "可用性": "能直接用",
-    "可用性说明": "3 个 Remotion 组件，1080p 试跑通过，有样片"
-  },
-  {
-    "path": "02-effects/hyperframes",
-    "summary": "HyperFrames 462 个动效索引（转场 78、UI 模拟 62、字幕 29、镜头 21、光标 18 等 16 类），只收索引",
-    "用途": "单个动效",
-    "技术": "HTML/GSAP/three.js",
-    "licence": "Apache-2.0",
-    "tags": [
-      "hyperframes",
-      "heygen",
-      "转场",
-      "字幕",
-      "UI",
-      "镜头",
-      "光标"
-    ],
-    "适合管线": "所有管线（Remotion 要移植）",
-    "source": "https://github.com/heygen-com/hyperframes",
-    "可用性": "只能参考",
-    "可用性说明": "库里只有索引，没拷代码；要用去源仓库取，移植成 Remotion 并试跑后另立条目"
-  },
-  {
-    "path": "06-sound/wyzowl-sfx-kit",
-    "summary": "SFX Kit 69 条音效（whoosh、叮、点击、撞击、弹出、打字、翻纸等），带响度和人声下增益",
-    "用途": "音效",
-    "技术": "wav",
-    "licence": "CC0-1.0",
-    "tags": [
-      "音效",
-      "whoosh",
-      "click",
-      "pop",
-      "typing"
-    ],
-    "适合管线": "所有管线",
-    "source": "https://github.com/wyzowl/sfx-kit",
-    "可用性": "能直接用",
-    "可用性说明": "CC0 不用署名；库里存清单，音频按地址下载"
-  }
+ {
+  "path": "01-video-pipelines/xiaopu-motion-generator",
+  "summary": "小普动效生成器：一句话生成 Remotion 动效视频，50 种模板",
+  "用途": "整片生成",
+  "技术": "Remotion",
+  "licence": "MIT",
+  "tags": [
+   "remotion",
+   "模板库",
+   "中文"
+  ],
+  "适合管线": "青柠/安静漫画",
+  "source": "https://github.com/xiaopu-ai/xiaopu-motion-generator",
+  "可用性": "能直接用",
+  "可用性说明": "Remotion 代码 + 音效齐全，MIT"
+ },
+ {
+  "path": "01-video-pipelines/video-talkcraft",
+  "summary": "口播视频加工：字幕、版式、动效",
+  "用途": "口播加工",
+  "技术": "Remotion/FFmpeg",
+  "licence": "见 LICENSE + THIRD_PARTY_NOTICES",
+  "tags": [
+   "口播",
+   "字幕"
+  ],
+  "适合管线": "eva/自牧",
+  "source": "https://github.com/Vincentwei1021/video-talkcraft",
+  "可用性": "能直接用",
+  "可用性说明": "Remotion 代码齐全，有 LICENSE"
+ },
+ {
+  "path": "01-video-pipelines/huanyu-skills",
+  "summary": "Huanyu 技能合集（含 PPT 设计、GitHub 改造等）",
+  "用途": "技能合集",
+  "技术": "Claude skills",
+  "licence": "未确认",
+  "tags": [
+   "skills",
+   "ppt"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/Huanyu-Hibiki/Huanyu-Skills",
+  "可用性": "只能参考",
+  "可用性说明": "授权未确认"
+ },
+ {
+  "path": "01-video-pipelines/auto-motion",
+  "summary": "自动从素材生成动效",
+  "用途": "整片生成",
+  "技术": "Agent",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "自动化"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/vibe-motion/auto-motion",
+  "可用性": "只能参考",
+  "可用性说明": "授权未找到"
+ },
+ {
+  "path": "01-video-pipelines/remotion-starter",
+  "summary": "Remotion 起步模板 + kit",
+  "用途": "脚手架",
+  "技术": "Remotion",
+  "licence": "MIT",
+  "tags": [
+   "remotion",
+   "starter"
+  ],
+  "适合管线": "所有 Remotion 管线",
+  "source": "https://github.com/vibe-motion/remotion-starter",
+  "可用性": "能直接用",
+  "可用性说明": "Remotion 脚手架，MIT"
+ },
+ {
+  "path": "01-video-pipelines/remotion-code-motion-explainer",
+  "summary": "代码讲解动画",
+  "用途": "讲解",
+  "技术": "Remotion",
+  "licence": "MIT",
+  "tags": [
+   "代码",
+   "讲解"
+  ],
+  "适合管线": "青柠长教程",
+  "source": "https://github.com/vibe-motion/remotion-code-motion-explainer",
+  "可用性": "能直接用",
+  "可用性说明": "Remotion 代码，MIT"
+ },
+ {
+  "path": "02-effects/orencut",
+  "summary": "OrenCut 51 种剪辑动效（catalog.json 自带）",
+  "用途": "单个动效",
+  "技术": "Remotion",
+  "licence": "MIT",
+  "tags": [
+   "转场",
+   "文字",
+   "剪辑"
+  ],
+  "适合管线": "所有管线",
+  "source": "https://github.com/OrenFang/orencut",
+  "可用性": "能直接用",
+  "可用性说明": "51 个 Remotion 组件，MIT"
+ },
+ {
+  "path": "02-effects/vibe-motion-skills",
+  "summary": "vibe-motion 技能集：打字机、迪士尼动画原则、3D 克拉德尼等",
+  "用途": "单个动效",
+  "技术": "Claude skills",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "打字机",
+   "动画原则",
+   "3d"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/vibe-motion/skills",
+  "可用性": "只能参考",
+  "可用性说明": "授权未找到"
+ },
+ {
+  "path": "02-effects/colorize",
+  "summary": "上色/调色效果",
+  "用途": "单个动效",
+  "技术": "脚本",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "调色"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/vibe-motion/colorize",
+  "可用性": "只能参考",
+  "可用性说明": "授权未找到，几乎没代码"
+ },
+ {
+  "path": "02-effects/fisheye-motion",
+  "summary": "鱼眼镜头动效",
+  "用途": "单个动效",
+  "技术": "Web/Vite",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "鱼眼",
+   "镜头"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/vibe-motion/fisheye-motion",
+  "可用性": "只能参考",
+  "可用性说明": "授权未找到"
+ },
+ {
+  "path": "03-editing-recipes/naomi-cookbook",
+  "summary": "剪辑配方合集",
+  "用途": "剪辑配方",
+  "技术": "多种",
+  "licence": "有版权声明，仅参考",
+  "tags": [
+   "配方"
+  ],
+  "适合管线": "通用",
+  "source": "https://github.com/naomimetzger/cookbook",
+  "可用性": "只能参考",
+  "可用性说明": "有版权声明，仅参考"
+ },
+ {
+  "path": "04-styles/mg-styles-15",
+  "summary": "15 种 MG 动画风格及示例",
+  "用途": "风格",
+  "技术": "HTML/Remotion",
+  "licence": "MIT",
+  "tags": [
+   "mg",
+   "风格"
+  ],
+  "适合管线": "选风格时",
+  "source": "https://github.com/Vincentwei1021/mg-styles-15",
+  "可用性": "能直接用",
+  "可用性说明": "代码示例，MIT"
+ },
+ {
+  "path": "05-prompt-libraries/awesome-ai-motion",
+  "summary": "去重后 1,634 个 AI 动效作品，13 条带提示词",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "脚本 MIT；提示词归作者",
+  "tags": [
+   "提示词",
+   "作品集"
+  ],
+  "适合管线": "找灵感",
+  "source": "https://github.com/guanmo-ai/awesome-ai-motion",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "05-prompt-libraries/awesome-opus5-5-videos",
+  "summary": "82 条 Opus 视频提示词（一句话级已删）",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "MIT",
+  "tags": [
+   "提示词"
+  ],
+  "适合管线": "找灵感",
+  "source": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "05-prompt-libraries/awesome-claude-motion-graphics",
+  "summary": "11 个 Claude 动态图形案例（一句话级已删）",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "MIT",
+  "tags": [
+   "claude",
+   "mg"
+  ],
+  "适合管线": "找灵感",
+  "source": "https://github.com/ZeroLu/awesome-claude-motion-graphics",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "05-prompt-libraries/motionface-replicate-112",
+  "summary": "MotionFace 112 条复刻 prompt 索引（已脱敏，仅标题+片段页）",
+  "用途": "提示词库",
+  "技术": "Remotion",
+  "licence": "MotionFace 条款，仅私用",
+  "tags": [
+   "复刻",
+   "motionface"
+  ],
+  "适合管线": "复刻参考",
+  "source": "motionface.cc 复刻prompts (user-supplied txt, 112 items)",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "06-sound/sound",
+  "summary": "音效技能：选音、混音",
+  "用途": "音效",
+  "技术": "脚本",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "音效",
+   "sfx"
+  ],
+  "适合管线": "所有管线",
+  "source": "https://github.com/vibe-motion/sound",
+  "可用性": "只能参考",
+  "可用性说明": "授权未找到"
+ },
+ {
+  "path": "05-prompt-libraries/oneshotted-index",
+  "summary": "Oneshotted 405 个动效索引，按青柠 / 猫学长 / 通用细节分组，130 条有可信 prompt（需到详情页看）",
+  "用途": "提示词库",
+  "技术": "多种（GSAP/Three.js/Canvas/Remotion）",
+  "licence": "oneshotted 条款：只存索引",
+  "tags": [
+   "oneshotted",
+   "索引",
+   "青柠",
+   "猫学长"
+  ],
+  "适合管线": "青柠/猫学长",
+  "source": "https://oneshotted.io/",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "05-prompt-libraries/motiongit-956",
+  "summary": "MotionGit 459 条社区作品完整提示词（一句话级已删），带作者与原帖（全库主提示词库）",
+  "用途": "提示词库",
+  "技术": "Three.js/Canvas/GSAP/Remotion 等",
+  "licence": "提示词归原作者，仅私用",
+  "tags": [
+   "motiongit",
+   "提示词",
+   "全文"
+  ],
+  "适合管线": "找灵感/复刻",
+  "source": "https://motiongit.com/templates?status=claim",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "02-effects/opus-motion-library",
+  "summary": "616 个参数化 Remotion 动效 + 97 转场 + 148 风格 + 33 配方，自带 catalog.json、CLI 和 MCP",
+  "用途": "单个动效",
+  "技术": "Remotion/React/Three.js",
+  "licence": "MIT",
+  "tags": [
+   "remotion",
+   "转场",
+   "标题",
+   "图表",
+   "字幕条",
+   "3d",
+   "mcp"
+  ],
+  "适合管线": "青柠/猫学长/所有 Remotion 管线",
+  "source": "https://github.com/GovinduSasanka/opus-motion-library",
+  "可用性": "能直接用",
+  "可用性说明": "616 个参数化 Remotion 组件，MIT"
+ },
+ {
+  "path": "01-video-pipelines/motion-tools-and-skills",
+  "summary": "多路线动效 skill 合集：Three.js+GSAP、HyperFrames、Remotion、Blender、ComfyUI，含发布片、新闻讲解等",
+  "用途": "整条管线",
+  "技术": "多种",
+  "licence": "MIT",
+  "tags": [
+   "skill",
+   "three.js",
+   "gsap",
+   "remotion",
+   "blender",
+   "comfyui"
+  ],
+  "适合管线": "参考，挑单个 skill 用",
+  "source": "https://github.com/VisualxIntelligence/motion-tools-and-skills",
+  "可用性": "能直接用",
+  "可用性说明": "代码齐全，MIT；挑单个 skill 用"
+ },
+ {
+  "path": "02-effects/pixelfx",
+  "summary": "244 个像素风特效（爆炸、天气、火焰、闪电、魔法），带 Claude Code skill",
+  "用途": "单个动效",
+  "技术": "Canvas/JS",
+  "licence": "MIT",
+  "tags": [
+   "像素",
+   "特效",
+   "skill"
+  ],
+  "适合管线": "游戏/像素题材",
+  "source": "https://github.com/patch-gg/pixelfx",
+  "可用性": "能直接用",
+  "可用性说明": "JS 特效代码，MIT"
+ },
+ {
+  "path": "02-effects/claude-animation-base",
+  "summary": "手绘卡通吉祥物底座（p5.js + p5.brush），带表情、ANIMATION_GUIDE.md 时间与分镜指南",
+  "用途": "角色动画",
+  "技术": "p5.js",
+  "licence": "MIT",
+  "tags": [
+   "角色",
+   "吉祥物",
+   "手绘",
+   "讲解"
+  ],
+  "适合管线": "安静漫画/讲解视频固定角色",
+  "source": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+  "可用性": "能直接用",
+  "可用性说明": "p5.js 代码，MIT"
+ },
+ {
+  "path": "03-editing-recipes/video-shotcraft",
+  "summary": "124 张 Remotion 宣传片镜头配方卡，带卡点和音效设计的 Claude Code skill",
+  "用途": "剪辑配方",
+  "技术": "Remotion",
+  "licence": "见 LICENSE",
+  "tags": [
+   "宣传片",
+   "镜头配方",
+   "卡点",
+   "音效",
+   "skill"
+  ],
+  "适合管线": "产品宣传/发布片",
+  "source": "https://github.com/Vincentwei1021/video-shotcraft",
+  "可用性": "能直接用",
+  "可用性说明": "Remotion 镜头代码，有 LICENSE"
+ },
+ {
+  "path": "04-styles/lemo-opuscar",
+  "summary": "99 种成片风格（纸片、水墨、复古终端、等距等），每种有风格指南 + 代码示范片",
+  "用途": "风格",
+  "技术": "Remotion/代码渲染",
+  "licence": "NOASSERTION（自定义条款，商用前看 LICENSE）",
+  "tags": [
+   "风格指南",
+   "纸片",
+   "水墨",
+   "等距",
+   "终端"
+  ],
+  "适合管线": "所有管线选风格",
+  "source": "https://github.com/lemomo-ai/lemo-opuscar",
+  "可用性": "只能参考",
+  "可用性说明": "自定义授权条款未核，商用前看 LICENSE"
+ },
+ {
+  "path": "05-prompt-libraries/awesome-opus-5.5-video",
+  "summary": "Opus 5.5 视频作品索引，去重后 2,537 个作品，496 个链到外部提示词页",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "未声明（仅参考）",
+  "tags": [
+   "提示词",
+   "作品集",
+   "双语"
+  ],
+  "适合管线": "找参考",
+  "source": "https://github.com/zhuyansen/awesome-opus-5.5-video",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "05-prompt-libraries/awesome-opus-5-5-motion-design",
+  "summary": "10 个动效视频带完整提示词（其余并入 motiongit-956）",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "NOASSERTION（仅参考）",
+  "tags": [
+   "提示词",
+   "动效设计"
+  ],
+  "适合管线": "找参考",
+  "source": "https://github.com/motionvideohq/awesome-opus-5-5-motion-design",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "05-prompt-libraries/motion-prompt-zh",
+  "summary": "Motion Prompt 动效词典中文版，画廊 motion-prompt.2077tech.com",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "MIT",
+  "tags": [
+   "词典",
+   "中文",
+   "动效术语"
+  ],
+  "适合管线": "写分镜/提示词时查词",
+  "source": "https://github.com/liunnn1994/motion-prompt",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "05-prompt-libraries/opus-video-prompts",
+  "summary": "中文导读 + 35 个案例，7 份独立提示词",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "未声明（仅参考）",
+  "tags": [
+   "提示词",
+   "案例"
+  ],
+  "适合管线": "找参考",
+  "source": "https://github.com/joeseesun/opus-video-prompts",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "05-prompt-libraries/applied-ai-mograph-repos",
+  "summary": "Applied AI《10 GitHub Repos for AI Motion Graphics》摘录：10 个仓 + 每个的调用提示词",
+  "用途": "提示词库",
+  "技术": "—",
+  "licence": "摘录（注明出处）",
+  "tags": [
+   "盘点",
+   "three.js",
+   "blender",
+   "物理",
+   "后期",
+   "卡点"
+  ],
+  "适合管线": "选工具",
+  "source": "https://www.its-applied-ai.com/r/mograph-repos",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "02-effects/lottiefiles-index",
+  "summary": "LottieFiles 免费 Lottie 动画入口（仅索引）：图标微动效、对勾、加载、彩带、箭头等，按需单个下载",
+  "用途": "单个动效",
+  "技术": "Lottie/@remotion/lottie",
+  "licence": "Lottie Simple License（可商用，禁止汇编成素材库）",
+  "tags": [
+   "lottie",
+   "图标",
+   "微动效",
+   "加载",
+   "庆祝"
+  ],
+  "适合管线": "所有 Remotion 管线，点缀用",
+  "source": "https://lottiefiles.com/popular-free-animations",
+  "可用性": "只能参考",
+  "可用性说明": "只有入口索引，要单个去下载"
+ },
+ {
+  "path": "02-effects/animista-keyframes",
+  "summary": "Animista 670 个 CSS @keyframes：入场、出场、文字、强调、背景平移（scale、slide、flip、puff、jello、text-pop-up 等）",
+  "用途": "单个动效",
+  "技术": "CSS keyframes（Remotion 需改写为 interpolate）",
+  "licence": "FreeBSD",
+  "tags": [
+   "css",
+   "入场",
+   "出场",
+   "文字动画",
+   "强调",
+   "缓动"
+  ],
+  "适合管线": "网页/Daybreak 直接用；Remotion 管线参考改写",
+  "source": "https://animista.net/",
+  "可用性": "能直接用",
+  "可用性说明": "CSS 代码，FreeBSD（Remotion 里要改写成 interpolate）"
+ },
+ {
+  "path": "05-prompt-libraries/feishu-opus55-cases",
+  "summary": "飞书《Opus 5.5 动效大片案例》12 条中文提示词（一句话级已删）（产品片/科普/3D/MV/风格/基础动效）",
+  "用途": "提示词参考",
+  "技术": "HTML/代码动画",
+  "licence": "未声明（仅参考）",
+  "tags": [
+   "中文",
+   "提示词",
+   "opus-5.5",
+   "飞书"
+  ],
+  "适合管线": "青柠/安静漫画/水彩天蓝",
+  "source": "https://aiwarts101.feishu.cn/wiki/LMEcwg5jHiTSnqkwNE1cum7DnLb",
+  "可用性": "只能参考",
+  "可用性说明": "只有提示词/索引，没有可运行的动效代码"
+ },
+ {
+  "path": "02-effects/xiaxia-motion-library",
+  "summary": "夏夏的AI灵感 28 期 256 组 UI/交互动效（开关、进度条、音量、像素对决等），每组 index.html + effect.js + 中文提示词，159 组可交互，自带 xiaxia-catalog.json",
+  "用途": "单个动效",
+  "技术": "HTML5 Canvas/React（部分原片为 Remotion）",
+  "licence": "MIT",
+  "tags": [
+   "中文",
+   "交互",
+   "UI动效",
+   "提示词",
+   "canvas"
+  ],
+  "适合管线": "青柠/自牧（UI、产品、科普镜头）",
+  "source": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+  "可用性": "能直接用",
+  "可用性说明": "256 组可离线运行的代码 + 提示词，MIT；Remotion 里需把逐帧时间改接 useCurrentFrame"
+ },
+ {
+  "path": "01-video-pipelines/explainer-video",
+  "summary": "132 套科普解说风格模板（仿 Vox、Kurzgesagt、Fern、3Blue1Brown 等 100+ 频道，另有 SaaS 3D 发布、CLI 演示、竖屏 Shorts），一句话出 1080p MP4（配音、字幕、音效），styles/INDEX.md 有中英对照目录",
+  "用途": "整片生成",
+  "技术": "Three.js/WebGL/Canvas",
+  "licence": "MIT",
+  "tags": [
+   "科普",
+   "解说",
+   "3D",
+   "风格模板",
+   "shorts"
+  ],
+  "适合管线": "自牧科普/讲解视频（非 Remotion，借风格或单独出片）",
+  "source": "https://github.com/doorlessai/explainer-video",
+  "可用性": "能直接用",
+  "可用性说明": "132 套代码模板齐全，MIT；不是 Remotion，进青柠要移植"
+ },
+ {
+  "path": "02-effects/banana3-25d-parallax",
+  "summary": "一张平面图拆 3–6 层，做成 60fps 2.5D 视差镜头，5 种运镜，带 SSIM 质检",
+  "用途": "单个动效",
+  "技术": "Python/OpenCV/FFmpeg + Nano Banana 3",
+  "licence": "MIT",
+  "tags": [
+   "2.5D",
+   "视差",
+   "静图动起来",
+   "AI拆层"
+  ],
+  "适合管线": "安静漫画/水彩天蓝（AI 插画动起来）",
+  "source": "https://github.com/maobao-ai/banana3-25d-parallax",
+  "可用性": "只能参考",
+  "可用性说明": "拆层依赖 Antigravity 的 Nano Banana 3，不是纯代码；视差渲染脚本可借"
+ },
+ {
+  "path": "05-prompt-libraries/gpt-code-video-skills",
+  "summary": "拆片反推：reverse_video_probe.py 切镜抽帧出故事板和 VIDEO.md，再让 AI 反推复刻提示词；附 662 个代码做视频开源技能的链接清单和 10 类手册",
+  "用途": "提示词参考",
+  "技术": "Python 脚本 + 手册",
+  "licence": "MIT",
+  "tags": [
+   "拆片",
+   "反推提示词",
+   "爆款复刻",
+   "索引"
+  ],
+  "适合管线": "自牧选题/拆爆款",
+  "source": "https://github.com/zhenbai123/GPT-code-video-skills",
+  "可用性": "只能参考",
+  "可用性说明": "662 个只是链接清单；拆片脚本可直接跑"
+ },
+ {
+  "path": "03-editing-recipes/remotion-official-skills",
+  "summary": "Remotion 官方 12 个技能（v4.0.506）：建项目、时序/转场/配音/音效/静音检测写法、字幕转写与动画、读音视频时长、导出（含透明视频）、地图动画等",
+  "用途": "写法手册",
+  "技术": "Remotion",
+  "licence": "未声明（仅参考）",
+  "tags": [
+   "remotion",
+   "字幕",
+   "配音对时",
+   "渲染",
+   "官方"
+  ],
+  "适合管线": "青柠/安静漫画/水彩天蓝（所有 Remotion 管线）",
+  "source": "https://github.com/openai/plugins/tree/main/plugins/remotion",
+  "可用性": "只能参考",
+  "可用性说明": "官方写法说明，不是动效素材；仓库没写 licence"
+ },
+ {
+  "path": "03-editing-recipes/lottie-motion-design-skill",
+  "summary": "LottieFiles 动效导演原则：节奏与缓动表、迪士尼原则、情绪映射、多元素编排、入场退场模式、质量清单，不限工具",
+  "用途": "写法手册",
+  "技术": "通用（CSS/GSAP/Lottie/Remotion）",
+  "licence": "MIT",
+  "tags": [
+   "缓动",
+   "节奏",
+   "编排",
+   "原则"
+  ],
+  "适合管线": "所有管线",
+  "source": "https://github.com/LottieFiles/motion-design-skill",
+  "可用性": "能直接用",
+  "可用性说明": "纯原则文档，MIT，可直接给 AI 当规范"
+ },
+ {
+  "path": "02-effects/cursor-remotion",
+  "summary": "光标三件套 Remotion 版：录屏自动放大跟随点击、AI 光标带名字标签逐字打步骤、I 形光标选中文字加粗（已试跑）",
+  "用途": "单个动效",
+  "技术": "Remotion",
+  "licence": "Apache-2.0（HyperFrames，见 NOTICE）",
+  "tags": [
+   "光标",
+   "录屏",
+   "放大",
+   "点击",
+   "AI操作",
+   "选中文字"
+  ],
+  "适合管线": "青柠/自牧",
+  "source": "https://github.com/heygen-com/hyperframes",
+  "可用性": "能直接用",
+  "可用性说明": "3 个 Remotion 组件，1080p 试跑通过，有样片"
+ },
+ {
+  "path": "02-effects/hyperframes",
+  "summary": "HyperFrames 462 个动效索引（转场 78、UI 模拟 62、字幕 29、镜头 21、光标 18 等 16 类），只收索引",
+  "用途": "单个动效",
+  "技术": "HTML/GSAP/three.js",
+  "licence": "Apache-2.0",
+  "tags": [
+   "hyperframes",
+   "heygen",
+   "转场",
+   "字幕",
+   "UI",
+   "镜头",
+   "光标"
+  ],
+  "适合管线": "所有管线（Remotion 要移植）",
+  "source": "https://github.com/heygen-com/hyperframes",
+  "可用性": "只能参考",
+  "可用性说明": "库里只有索引，没拷代码；要用去源仓库取，移植成 Remotion 并试跑后另立条目"
+ },
+ {
+  "path": "06-sound/wyzowl-sfx-kit",
+  "summary": "SFX Kit 69 条音效（whoosh、叮、点击、撞击、弹出、打字、翻纸等），带响度和人声下增益",
+  "用途": "音效",
+  "技术": "wav",
+  "licence": "CC0-1.0",
+  "tags": [
+   "音效",
+   "whoosh",
+   "click",
+   "pop",
+   "typing"
+  ],
+  "适合管线": "所有管线",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "可用性": "能直接用",
+  "可用性说明": "CC0 不用署名；库里存清单，音频按地址下载"
+ },
+ {
+  "path": "03-editing-recipes/pluviobyte-video-production-skills",
+  "summary": "4 个视频制作 skill：AI 动效导演（运动隐喻、beat graph、反 PPT 质检）、参考视频复刻质检（抽帧对比脚本）、暗色 SaaS 产品短片风格、黑底白字打字开场",
+  "用途": "导演方法/质检/片头",
+  "技术": "SKILL.md + Python 质检脚本（HyperFrames/Remotion 思路）",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "导演",
+   "反PPT",
+   "复刻",
+   "质检",
+   "片头",
+   "打字开场",
+   "暗色SaaS"
+  ],
+  "适合管线": "自牧/青柠（做分镜前的导演检查、片头参考）",
+  "source": "https://github.com/Pluviobyte/video-production-skills",
+  "可用性": "只能参考",
+  "可用性说明": "主要是方法文档，没有现成动效组件；仓库无 LICENSE，只借思路。预览视频未搬，看源仓库"
+ }
 ]
