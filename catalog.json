@@ -767,5 +767,24 @@
   "source": "https://github.com/haidrrrry/claude-remotion-skill",
   "可用性": "能直接用",
   "可用性说明": "SKILL.md + Remotion 示例代码 MIT；demo 视频没搬"
+ },
+ {
+  "path": "01-video-pipelines/guizang-product-video-skill",
+  "summary": "归藏产品宣传片 skill：从代码库提炼更新卖点、写白话文案、接入产品原组件做动画、代码生成配乐和操作音效（关键音效处压低音乐）、出片+封面+交付检查；附新闻视频 extras（TTS、时间轴、叠层）",
+  "用途": "整片生成/产品宣传片",
+  "技术": "React+GSAP+Three.js，Playwright 逐帧渲染 + FFmpeg + Python 音频脚本",
+  "licence": "AGPL-3.0；CodePilot 默认样式另为 BSL",
+  "tags": [
+   "产品宣传片",
+   "版本更新",
+   "文案",
+   "配乐",
+   "音效",
+   "中文"
+  ],
+  "适合管线": "自牧/水彩天蓝（产品展示片）",
+  "source": "https://github.com/op7418/guizang-product-video-skill",
+  "可用性": "能直接用",
+  "可用性说明": "代码齐全；AGPL：自己做视频随便用，但别把它的代码混进要公开发布的软件；CodePilot 默认样式是 BSL，别直接照搬。不是 Remotion，进青柠要移植"
  }
 ]
