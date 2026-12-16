@@ -19,3 +19,14 @@
 以后入库：先按 status ID 查 catalog 里各库，已有就不再收。
 
 - 2026-12-15 hyperframes（索引）与 opus-motion-library 重叠：标注圈画（cursor-annotate ≈ scribble-circle-highlight）、点击波纹（≈ click-ripple-markers）、放大镜。重叠项用 opus 的 Remotion 版，hyperframes 只取 opus 没有的（录屏放大跟随、AI 光标、选字）。
+
+## 2026-12-16 合集副本去重
+- 01-video-pipelines/motion-tools-and-skills/starters/herk-edit-kit: 删 515 个与 01-video-pipelines/herk-edit-kit 相同的文件，独有 6 个挪到 01-video-pipelines/motion-tools-and-skills/_variants/herk-edit-kit/ → 用 01-video-pipelines/herk-edit-kit
+- 01-video-pipelines/motion-tools-and-skills/skills/motion-design-principles: 删 18 个与 03-editing-recipes/lottie-motion-design-skill 相同的文件，独有 2 个挪到 01-video-pipelines/motion-tools-and-skills/_variants/motion-design-principles/ → 用 03-editing-recipes/lottie-motion-design-skill
+- 01-video-pipelines/motion-tools-and-skills/docs/guides/howseen-motion-design: 删 5 个与 01-video-pipelines/claude-motion-design 相同的文件，独有 1 个挪到 01-video-pipelines/motion-tools-and-skills/_variants/howseen-motion-design/ → 用 01-video-pipelines/claude-motion-design
+- 01-video-pipelines/motion-tools-and-skills/docs/guides/iart-motion-fundamentals: 删 11 个与 03-editing-recipes/iart-motion-design-skills 相同的文件，独有 8 个挪到 01-video-pipelines/motion-tools-and-skills/_variants/iart-motion-fundamentals/ → 用 03-editing-recipes/iart-motion-design-skills
+- 01-video-pipelines/motion-tools-and-skills/docs/guides/motion-tokens: 删 3 个与 03-editing-recipes/awesome-motion-design-agent-skills 相同的文件，独有 2 个挪到 01-video-pipelines/motion-tools-and-skills/_variants/motion-tokens/ → 用 03-editing-recipes/awesome-motion-design-agent-skills
+- 01-video-pipelines/motion-tools-and-skills/tools/headless-render: 删 3 个与 02-effects/claude-animation-base 相同的文件，独有 1 个挪到 01-video-pipelines/motion-tools-and-skills/_variants/headless-render/ → 用 02-effects/claude-animation-base
+- 01-video-pipelines/motion-tools-and-skills/prompts/film-styles: 删 32 个与 04-styles/lemo-opuscar 相同的 STYLE 文件 → 用 lemo-opuscar
+- 01-video-pipelines/motion-tools-and-skills/skills/cinetic（旧版 v1）整体挪到 01-video-pipelines/cinetic/_variants/cinetic-v1-from-motion-tools；同一作品只留 01-video-pipelines/cinetic 一个入口
+- 没动：huanyu-skills / orencut / auto-motion 里内嵌的少量引用文件（属于它们工作流的一部分，删了会坏）。

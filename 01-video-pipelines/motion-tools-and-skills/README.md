@@ -315,3 +315,5 @@ English translations of copied material stay under that material's upstream lice
 | CC BY 4.0 | The athemeroy research and the adapted case list |
 
 Third-party assets fetched by these tools at install or render time (fonts, sample libraries, models) keep their own licences.
+
+> 2026-12-16 去重：starters/herk-edit-kit、skills/motion-design-principles、skills/cinetic、docs/guides/{howseen-motion-design,iart-motion-fundamentals,motion-tokens}、tools/headless-render 已删，改用库里独立条目（见根目录 DEDUP.md）；独有文件在 _variants/。
