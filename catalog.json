@@ -710,5 +710,43 @@
   "source": "https://github.com/Pluviobyte/video-production-skills",
   "可用性": "只能参考",
   "可用性说明": "主要是方法文档，没有现成动效组件；仓库无 LICENSE，只借思路。预览视频未搬，看源仓库"
+ },
+ {
+  "path": "01-video-pipelines/herk-edit-kit",
+  "summary": "Nate Herk 剪辑套件：口播剪气口、错句检测、故事规划、精准字幕、B-roll 规则、节拍对齐，15 个 skill + 406 张 HyperFrames/GSAP 动效卡片（两种风格）+ 2 个场景模板",
+  "用途": "口播剪辑/整条管线",
+  "技术": "HyperFrames/GSAP + 脚本",
+  "licence": "MIT（另见 THIRD_PARTY_NOTICES）",
+  "tags": [
+   "口播",
+   "剪辑",
+   "字幕",
+   "B-roll",
+   "动效卡片",
+   "短视频"
+  ],
+  "适合管线": "自牧/eva 口播",
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "可用性": "能直接用",
+  "可用性说明": "代码齐全 MIT；成片 mp4/音频没搬（405M），看源仓库；HyperFrames 不是 Remotion，进青柠要移植"
+ },
+ {
+  "path": "01-video-pipelines/cinetic",
+  "summary": "cinetic 2：让 AI 当导演做发布片/更新视频/UI 演示，先故事再概念再节拍（0.8–2.2 秒换一拍），附 192 个成品动效（字体动效、转场、镜头运动、产品 UI、收尾效果）",
+  "用途": "整片生成/导演方法",
+  "技术": "Remotion",
+  "licence": "MIT",
+  "tags": [
+   "发布片",
+   "导演",
+   "Remotion",
+   "转场",
+   "字体动效",
+   "产品演示"
+  ],
+  "适合管线": "青柠/自牧",
+  "source": "https://github.com/Leonxlnx/cinetic",
+  "可用性": "能直接用",
+  "可用性说明": "Remotion 代码齐全 MIT；进正式管线前单镜头试跑"
  }
 ]
