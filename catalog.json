@@ -805,5 +805,24 @@
   "source": "https://github.com/howseen-ai/claude-motion-design",
   "可用性": "能直接用",
   "可用性说明": "代码齐全 MIT；示例素材按 fetch_assets.py 下载，预览 gif 没搬；不是 Remotion"
+ },
+ {
+  "path": "03-editing-recipes/awesome-motion-design-agent-skills",
+  "summary": "FrankX 动效 skill 合集：5 个 SKILL（动效导演、Remotion 视频 agent、生成式媒体导演、网页动效总监、网页动效审查）+ 动效质量评分表 + 模式登记表 + GSAP/Motion/Remotion/Rive/Lottie/3D 工具清单和排名",
+  "用途": "写法手册/质检/工具清单",
+  "技术": "SKILL.md 文档为主（偏网页 UI 动效）",
+  "licence": "CC0-1.0",
+  "tags": [
+   "导演",
+   "质检",
+   "评分表",
+   "工具清单",
+   "网页动效",
+   "Remotion"
+  ],
+  "适合管线": "所有管线（做分镜前对照质量评分表）",
+  "source": "https://github.com/frankxai/awesome-motion-design-agent-skills",
+  "可用性": "只能参考",
+  "可用性说明": "CC0 随便用，但几乎没有可直接进片的动效代码，主要是方法、评分表和工具清单；偏网页动效"
  }
 ]
