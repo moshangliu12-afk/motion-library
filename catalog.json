@@ -748,5 +748,24 @@
   "source": "https://github.com/Leonxlnx/cinetic",
   "可用性": "能直接用",
   "可用性说明": "Remotion 代码齐全 MIT；进正式管线前单镜头试跑"
+ },
+ {
+  "path": "03-editing-recipes/claude-remotion-skill",
+  "summary": "Remotion 动效写法规则：弹簧缓动、错峰编排、调色、胶片颗粒、Ken Burns、逐字字幕、音效，外加「渲染→抽帧检查→修→重渲」强制循环；附 6 个示例场景（Hook/CTA/代码编辑/像素猫等）",
+  "用途": "写法手册",
+  "技术": "Remotion",
+  "licence": "MIT",
+  "tags": [
+   "Remotion",
+   "缓动",
+   "编排",
+   "字幕",
+   "调色",
+   "自检循环"
+  ],
+  "适合管线": "青柠/安静漫画/自牧",
+  "source": "https://github.com/haidrrrry/claude-remotion-skill",
+  "可用性": "能直接用",
+  "可用性说明": "SKILL.md + Remotion 示例代码 MIT；demo 视频没搬"
  }
 ]
