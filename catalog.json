@@ -786,5 +786,24 @@
   "source": "https://github.com/op7418/guizang-product-video-skill",
   "可用性": "能直接用",
   "可用性说明": "代码齐全；AGPL：自己做视频随便用，但别把它的代码混进要公开发布的软件；CodePilot 默认样式是 BSL，别直接照搬。不是 Remotion，进青柠要移植"
+ },
+ {
+  "path": "01-video-pipelines/claude-motion-design",
+  "summary": "Howseen 纯代码动效片 skill：HTML + Playwright 逐帧渲染，整片一个 seek(t)，子帧运动模糊，按音乐节拍图切镜、音效对齐峰值；含「参考片复刻」remake 脚本（分析/对齐/质检）和完整发布片示例",
+  "用途": "整片生成/卡点发布片",
+  "技术": "HTML/JS + Playwright + FFmpeg + Python",
+  "licence": "MIT",
+  "tags": [
+   "卡点",
+   "节拍",
+   "运动模糊",
+   "发布片",
+   "复刻",
+   "音效"
+  ],
+  "适合管线": "自牧/水彩天蓝（发布片、卡点短片）",
+  "source": "https://github.com/howseen-ai/claude-motion-design",
+  "可用性": "能直接用",
+  "可用性说明": "代码齐全 MIT；示例素材按 fetch_assets.py 下载，预览 gif 没搬；不是 Remotion"
  }
 ]

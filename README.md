@@ -17,6 +17,7 @@
 | `01-video-pipelines/herk-edit-kit` | Nate Herk 剪辑套件：剪气口、错句检测、字幕、B-roll，15 个 skill + 406 张 HyperFrames 动效卡片 | 口播剪辑 | MIT | 能直接用 |
 | `01-video-pipelines/cinetic` | AI 导演发布片：故事→概念→节拍，192 个 Remotion 成品动效 | 整片生成 | MIT | 能直接用 |
 | `01-video-pipelines/guizang-product-video-skill` | 归藏产品宣传片：代码库提卖点、白话文案、接原组件做动画、代码配乐+音效、交付检查 | 整片生成 | AGPL-3.0（默认样式 BSL） | 能直接用 |
+| `01-video-pipelines/claude-motion-design` | 纯代码卡点动效片：Playwright 逐帧渲染、运动模糊、按节拍切镜、音效对齐峰值，含参考片复刻脚本 | 整片生成 | MIT | 能直接用 |
 | `02-effects/pixelfx` | 244 个像素风特效（爆炸、天气、火焰、闪电、魔法），带 Claude Code skill | 单个动效 | MIT | 能直接用 |
 | `02-effects/claude-animation-base` | 手绘卡通吉祥物底座（p5.js + p5.brush），带表情、ANIMATION_GUIDE.md 时间与分镜指南 | 角色动画 | MIT | 能直接用 |
 | `03-editing-recipes/video-shotcraft` | 124 张 Remotion 宣传片镜头配方卡，带卡点和音效设计的 Claude Code skill | 剪辑配方 | 见 LICENSE | 能直接用 |
