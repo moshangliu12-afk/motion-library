@@ -824,5 +824,60 @@
   "source": "https://github.com/frankxai/awesome-motion-design-agent-skills",
   "可用性": "只能参考",
   "可用性说明": "CC0 随便用，但几乎没有可直接进片的动效代码，主要是方法、评分表和工具清单；偏网页动效"
+ },
+ {
+  "path": "03-editing-recipes/iart-motion-design-skills",
+  "summary": "iart 动效基础 9 个 skill：动画 12 原则与缓动、OKLCH 调色与渐变、构图与安全区、卡点剪辑、Logo 动画、动态背景、美术指导、Remotion、AE；附抽帧/联系表脚本",
+  "用途": "写法手册",
+  "技术": "SKILL.md 文档 + shell 脚本",
+  "licence": "MIT",
+  "tags": [
+   "缓动",
+   "调色",
+   "构图",
+   "卡点",
+   "Logo",
+   "背景"
+  ],
+  "适合管线": "所有管线",
+  "source": "https://github.com/iart-ai/motion-design-skills",
+  "可用性": "只能参考",
+  "可用性说明": "MIT 可随意用，但主要是方法文档，没有现成动效组件；卡点剪辑、Logo、动态背景三篇最实用"
+ },
+ {
+  "path": "03-editing-recipes/hyperframes-motion-reel-skill",
+  "summary": "HyperFrames 卡点展示片 skill：一句主题生成 120BPM/60fps 节拍对齐的 showreel，GSAP 时间线写法",
+  "用途": "写法手册/卡点片",
+  "技术": "HyperFrames/GSAP（单个 SKILL.md）",
+  "licence": "MIT（HyperFrames Apache-2.0）",
+  "tags": [
+   "卡点",
+   "showreel",
+   "HyperFrames",
+   "GSAP"
+  ],
+  "适合管线": "自牧（片头、预告）",
+  "source": "https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill",
+  "可用性": "只能参考",
+  "可用性说明": "只有一份 412 行 SKILL.md 和文档站，没有成品代码；不是 Remotion"
+ },
+ {
+  "path": "03-editing-recipes/klik-anim-skills",
+  "summary": "Klik 动效体系 3 个 skill：klik-anim（元素动效法则、视线路径、阅读停留、字体动效、特效配方 + 动效 lint 脚本）、klik-cam（镜头运动档位与语法）、klik-remotion-method（提问→SSOT→渲染静帧分镜→冻结执行计划→构建→新上下文质检）",
+  "用途": "写法手册/导演流程",
+  "技术": "Remotion + Python/JS 检查脚本",
+  "licence": "未找到 licence，复用前确认",
+  "tags": [
+   "Remotion",
+   "镜头运动",
+   "字体动效",
+   "分镜",
+   "质检",
+   "lint"
+  ],
+  "适合管线": "青柠/自牧",
+  "source": "https://github.com/t3knobox/klik-anim-skill-creation",
+  "可用性": "只能参考",
+  "可用性说明": "Remotion 思路很对口，但仓库无 LICENSE，只借思路不拷代码；dist 打包文件没搬"
  }
 ]

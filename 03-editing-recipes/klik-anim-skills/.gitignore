@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+
+# Copyrighted test audio dropped in for analyzer/POC runs — never commit
+*.m4a
+*.mp3
+*.wav
+
+# Rendered test videos (contain the copyrighted audio) — evidence, not source
+*-test.mp4
