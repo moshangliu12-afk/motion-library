@@ -1,0 +1,7 @@
+来源：
+- 目录 SQLite：Jiangdaolai/jxd-vibemotion-library @70f48f9 data/catalog-07b7ee00265f.sqlite3.part00–12.gz（不入库，find_model.py 首次运行按提交下载并校验 sha256 ca1af1e4…）。该库自有部分为非商业许可；目录内容源自 Objaverse 1.0（allenai/objaverse，ODC-By）。
+- 模型文件：Hugging Face allenai/objaverse，按需下载；每个模型授权见 CREDIT.txt。
+- three-loader/loaders：three.js r170 examples/jsm（MIT），只改了 import 路径。
+- model3d.js、find_model.py、examples：2026-12-19 自写。
+- examples/old_wrist_watch.glb：Objaverse uid 438651fc63e84a8aaf5f58202a79c157，"Old Wrist Watch DH" by TwilightFox，CC BY 4.0。
+未收：江小道库其余部分（Remocn、effects、atlas、音效、shotcraft 等）。

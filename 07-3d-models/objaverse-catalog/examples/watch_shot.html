@@ -1,0 +1,15 @@
+<!doctype html><html><body style="margin:0;background:#0a0912"><canvas id="c" width="1080" height="1440"></canvas>
+<script type="module">
+// 试镜：真 3D 手表推近 + 指针走动（4 秒，30fps）。模型 Old Wrist Watch DH by TwilightFox, CC BY 4.0
+import '../three-loader/stage3d.js';
+import '../three-loader/model3d.js';
+await M3D.load('w','old_wrist_watch.glb',{size:4,focus:'body_r_low_Clock_mat_0',lift:3.5});
+const N=120,ease=t=>1-Math.pow(1-t,3),lerp=(a,b,t)=>a+(b-a)*t;
+window.frame=f=>{const t=f/(N-1),e=ease(t),g=document.getElementById('c').getContext('2d');
+ g.fillStyle='#0a0912';g.fillRect(0,0,1080,1440);
+ const tick=Math.floor(f/7)+Math.min(1,(f%7)/2);            // 秒针一格一格跳（每格 2 帧回弹到位）
+ const c=M3D.render({id:'w',rx:1.1,ry:lerp(-.35,.12,e),cam:{d:lerp(15,7.6,e),pitch:lerp(.38,.28,e),ty:3.5},
+  nodes:{minute:{ry:lerp(0,Math.PI*2,e)+.6},hour_hand_r_low:{rz:-lerp(0,Math.PI/6,e)},second:{ry:tick*Math.PI/30}}});
+ S3D.put(g,c,Math.min(1,f/8),.3)};
+window.READY=true;
+</script></body></html>

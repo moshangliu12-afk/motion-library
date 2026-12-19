@@ -58,6 +58,7 @@
 | `02-effects/cursor-remotion` | 光标三件套 Remotion 版：录屏自动放大跟随点击、AI 光标带名字标签逐字打步骤、I 形光标选中文字加粗（已试跑） | 单个动效 | Apache-2.0（HyperFrames，见 NOTICE） | 能直接用 |
 | `02-effects/hyperframes` | HyperFrames 462 个动效索引（转场 78、UI 模拟 62、字幕 29、镜头 21、光标 18 等 16 类），只收索引 | 单个动效 | Apache-2.0 | 只能参考 |
 | `06-sound/wyzowl-sfx-kit` | SFX Kit 69 条音效（whoosh、叮、点击、撞击、弹出、打字、翻纸等），带响度和人声下增益 | 音效 | CC0-1.0 | 能直接用 |
+| `07-3d-models/objaverse-catalog` | 约 80 万个现成 3D 模型检索 + 下载，three.js 模型加载器，手表试镜例子 | 3D 模型 | 脚本自写；模型逐个授权（默认只列可商用） | 能直接用 |
 
 ## 规则
 - 新动效链接按类别放进对应文件夹，并更新 catalog.json。
