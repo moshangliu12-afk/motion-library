@@ -240,18 +240,18 @@
   },
   {
     "path": "06-sound/sound",
-    "summary": "音效技能：选音、混音",
+    "summary": "音效技能：选音、混音；audio/ 附 160 条音效原件（转场、冲击、UI、打字、纸张、玻璃、科幻等 16 类）",
     "用途": "音效",
     "技术": "脚本",
-    "licence": "未找到 licence，复用前确认",
+    "licence": "技能未找到 licence；音效逐条见 audio/local_index.json（Mixkit/CC0/BY/待核验）",
     "tags": [
       "音效",
       "sfx"
     ],
     "适合管线": "所有管线",
     "source": "https://github.com/vibe-motion/sound",
-    "可用性": "只能参考",
-    "可用性说明": "授权未找到"
+    "可用性": "能直接用",
+    "可用性说明": "技能本身未找到 licence 只借思路；audio/ 里 Mixkit 146 条和 CC0 7 条可直接用，BY 2 条要署名，待核验 5 条先别商用"
   },
   {
     "path": "05-prompt-libraries/oneshotted-index",

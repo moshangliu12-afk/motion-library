@@ -3,3 +3,5 @@ commit: 5cedc7e
 copied: 2026-12-09
 removed_large_media (get from source repo):
   - 
+
+2026-12-19 补回音效文件：audio/ 来自 Jiangdaolai/jxd-vibemotion-library @70f48f9 support/sound/audio（同一套 sound-design 的原件），16 类 160 条：Mixkit 免署名可商用 146、CC0 7、需署名 BY 2、待核验 5（商用前逐个确认，见 audio/ATTRIBUTION.md 和 audio/local_index.json 的 license 字段）。

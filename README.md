@@ -54,7 +54,7 @@
 | `05-prompt-libraries/motiongit-956` | MotionGit 459 条社区作品完整提示词（一句话级已删）（全库主提示词库） | 提示词库 | 归原作者，仅私用 | 只能参考 |
 | `05-prompt-libraries/oneshotted-index` | Oneshotted 405 个动效索引（青柠 149 / 猫学长 213 / 通用 43） | 提示词库 | oneshotted 条款：只存索引 | 只能参考 |
 | `05-prompt-libraries/gpt-code-video-skills` | 拆片反推提示词脚本 + 662 个代码做视频技能链接清单 | 提示词参考 | MIT | 只能参考 |
-| `06-sound/sound` | 音效技能：选音、混音 | 音效 | 未找到 licence，复用前确认 | 只能参考 |
+| `06-sound/sound` | 音效技能：选音、混音；audio/ 附 160 条音效原件（16 类） | 音效 | 技能未找到 licence；音效 Mixkit/CC0 为主，5 条待核验 | 能直接用 |
 | `02-effects/cursor-remotion` | 光标三件套 Remotion 版：录屏自动放大跟随点击、AI 光标带名字标签逐字打步骤、I 形光标选中文字加粗（已试跑） | 单个动效 | Apache-2.0（HyperFrames，见 NOTICE） | 能直接用 |
 | `02-effects/hyperframes` | HyperFrames 462 个动效索引（转场 78、UI 模拟 62、字幕 29、镜头 21、光标 18 等 16 类），只收索引 | 单个动效 | Apache-2.0 | 只能参考 |
 | `02-effects/remocn` | Remocn 935 个 Remotion 组件：动效、转场、背景、场景、UI、7 个整片模板 | 单个动效 | MIT | 能直接用 |
