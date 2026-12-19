@@ -1,0 +1,6 @@
+来源：https://github.com/Remocn/remocn @ 7a7e03f（2026-12-14），2026-12-19 收录，收录时 2251 星
+授权：MIT（LICENSE）
+内容：935 个 Remotion 组件源码（registry/remocn 792 + remocn-ui 48 + icons 102 + templates 7 + presets 919 个参数预设）、content/docs 文档、plugins 里的 Claude Code/Codex 插件和 skill。
+单个组件安装：npx shadcn@latest add @remocn/<名字>；在线预览 https://remocn.dev
+未收：网站代码 app/ components/ lib/ public/、构建产物 registry-artifacts/（45M）、数据库 drizzle 等。
+发现途径：江小道动效素材库（Jiangdaolai/jxd-vibemotion-library）收了它，这里取原仓库原版。

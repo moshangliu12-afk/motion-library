@@ -898,5 +898,43 @@
     "source": "https://github.com/Jiangdaolai/jxd-vibemotion-library",
     "可用性": "能直接用",
     "可用性说明": "手表镜头已试跑；每个模型授权单独看，CC BY 要在成片署名"
+  },
+  {
+    "path": "02-effects/remocn",
+    "summary": "Remocn 935 个 Remotion 组件源码：动效、转场、背景、整场景、UI、图标、7 个整片模板 + 919 个参数预设，带 Claude Code/Codex 插件和 skill",
+    "用途": "单个动效/转场/场景",
+    "技术": "Remotion",
+    "licence": "MIT",
+    "tags": [
+      "Remotion",
+      "转场",
+      "背景",
+      "场景",
+      "UI",
+      "模板"
+    ],
+    "适合管线": "青柠/安静漫画/水彩天蓝/自牧（所有 Remotion 管线）",
+    "source": "https://github.com/Remocn/remocn",
+    "可用性": "能直接用",
+    "可用性说明": "MIT 源码，可 npx shadcn add 单个装；进管线前单镜头试跑"
+  },
+  {
+    "path": "02-effects/agarwal-remotion-effects",
+    "summary": "92 个 Remotion 特效（15 类）：字幕（TikTok 字幕、按停顿断句）、图表（柱状赛跑、桑基、地球弧线、计数）、示意（手绘批注、打勾清单）、调色、质感、转场、标题、3D 等，附 NASA 公有领域素材",
+    "用途": "单个动效",
+    "技术": "Remotion",
+    "licence": "MIT（素材 NASA 公有领域 + CC0）",
+    "tags": [
+      "Remotion",
+      "字幕",
+      "图表",
+      "调色",
+      "转场",
+      "示意图"
+    ],
+    "适合管线": "青柠/自牧/水彩天蓝",
+    "source": "https://github.com/Jiangdaolai/jxd-vibemotion-library/tree/main/sources/effects",
+    "可用性": "能直接用",
+    "可用性说明": "MIT，原作者 Vivek Agarwal，原仓库未找到；先单镜头试跑"
   }
 ]
