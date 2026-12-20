@@ -1,1 +1,0 @@
-"""Motion Analyzer package."""

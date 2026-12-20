@@ -31,21 +31,6 @@
     "可用性说明": "Remotion 代码齐全，有 LICENSE"
   },
   {
-    "path": "01-video-pipelines/huanyu-skills",
-    "summary": "Huanyu 技能合集（含 PPT 设计、GitHub 改造等）",
-    "用途": "技能合集",
-    "技术": "Claude skills",
-    "licence": "未确认",
-    "tags": [
-      "skills",
-      "ppt"
-    ],
-    "适合管线": "通用",
-    "source": "https://github.com/Huanyu-Hibiki/Huanyu-Skills",
-    "可用性": "只能参考",
-    "可用性说明": "授权未确认"
-  },
-  {
     "path": "01-video-pipelines/auto-motion",
     "summary": "自动从素材生成动效",
     "用途": "整片生成",

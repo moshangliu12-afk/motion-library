@@ -30,3 +30,5 @@
 - 01-video-pipelines/motion-tools-and-skills/prompts/film-styles: 删 32 个与 04-styles/lemo-opuscar 相同的 STYLE 文件 → 用 lemo-opuscar
 - 01-video-pipelines/motion-tools-and-skills/skills/cinetic（旧版 v1）整体挪到 01-video-pipelines/cinetic/_variants/cinetic-v1-from-motion-tools；同一作品只留 01-video-pipelines/cinetic 一个入口
 - 没动：huanyu-skills / orencut / auto-motion 里内嵌的少量引用文件（属于它们工作流的一部分，删了会坏）。
+
+- 2026-12-20：用户确认删除 01-video-pipelines/huanyu-skills（PPT 设计、GitHub 改造等，与做视频无关，授权未确认）。可从 06d74a1 找回。

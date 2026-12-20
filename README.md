@@ -8,7 +8,6 @@
 |---|---|---|---|---|
 | `01-video-pipelines/xiaopu-motion-generator` | 小普动效生成器：一句话生成 Remotion 动效视频，50 种模板 | 整片生成 | MIT | 能直接用 |
 | `01-video-pipelines/video-talkcraft` | 口播视频加工：字幕、版式、动效 | 口播加工 | 见 LICENSE + THIRD_PARTY_NOTICES | 能直接用 |
-| `01-video-pipelines/huanyu-skills` | Huanyu 技能合集（含 PPT 设计、GitHub 改造等） | 技能合集 | 未确认 | 只能参考 |
 | `01-video-pipelines/auto-motion` | 自动从素材生成动效 | 整片生成 | 未找到 licence，复用前确认 | 只能参考 |
 | `01-video-pipelines/remotion-starter` | Remotion 起步模板 + kit | 脚手架 | MIT | 能直接用 |
 | `01-video-pipelines/remotion-code-motion-explainer` | 代码讲解动画 | 讲解 | MIT | 能直接用 |
