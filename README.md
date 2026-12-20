@@ -41,6 +41,7 @@
 | `03-editing-recipes/lottie-motion-design-skill` | LottieFiles 动效导演原则：节奏、缓动表、编排、质量清单 | 写法手册 | MIT | 能直接用 |
 | `03-editing-recipes/pluviobyte-video-production-skills` | 4 个视频制作 skill：AI 动效导演（反 PPT 质检）、参考视频复刻质检脚本、暗色 SaaS 短片风格、黑底白字打字开场 | 导演方法/质检/片头 | 未找到 licence | 只能参考 |
 | `03-editing-recipes/claude-remotion-skill` | Remotion 动效写法规则（弹簧、错峰、调色、颗粒、逐字字幕、音效）+ 渲染抽帧自检循环 + 6 个示例场景 | 写法手册 | MIT | 能直接用 |
+| `03-editing-recipes/cut-flow` | 跨镜头衔接 22 条规则（动作踩拍、主体同位、运动延续、音效引导、J-cut、声音桥）+ 切点检查清单，整理自 @beegnyc 22 个剪辑教程 | 剪辑配方 | 自写整理 | 能直接用 |
 | `03-editing-recipes/awesome-motion-design-agent-skills` | FrankX 动效 skill 合集：动效导演、Remotion 视频 agent 等 5 个 SKILL + 质量评分表 + 工具清单（偏网页动效） | 写法手册/质检 | CC0-1.0 | 只能参考 |
 | `03-editing-recipes/iart-motion-design-skills` | iart 动效基础 9 个 skill：动画 12 原则与缓动、OKLCH 调色与渐变、构图与安全区、卡点剪辑、Logo 动画、动态背景、美术指导、Remotion、AE；附抽帧/联系表脚本 | 写法手册 | MIT | 只能参考 |
 | `03-editing-recipes/hyperframes-motion-reel-skill` | HyperFrames 卡点展示片 skill：一句主题生成 120BPM/60fps 节拍对齐的 showreel，GSAP 时间线写法 | 写法手册/卡点片 | MIT（HyperFrames Apache-2.0） | 只能参考 |
